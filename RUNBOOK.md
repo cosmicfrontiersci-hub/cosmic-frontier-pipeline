@@ -62,4 +62,4 @@ It checks the channel and the 4-a-day cap, uploads as Scheduled, adds chapters t
 
 ## 5. Finish
 Copy changes into the repo clone `/home/claude/cosmic-frontier-pipeline` (tar with excludes: node_modules, secrets, remotion/public/ep, episodes/*/media, episodes/*/audio, episodes/_*, *.mp4, *.wav, *.mp3), commit and push to `main`. Never commit secrets.
-Send Manzoor one short message: each title + youtu.be link + playlist + publish time (KSA), anything pending or failed, thumbnails waiting for phone verification.
+Send Manzoor one short message: each title + youtu.be link + playlist + publish time (KSA), anything pending or failed, thumbnails that failed to set.

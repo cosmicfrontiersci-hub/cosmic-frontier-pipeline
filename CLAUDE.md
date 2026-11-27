@@ -48,7 +48,7 @@ For every video in a scheduled or manual run:
 - **Hard rules:** `python3 scripts/youtube.py whoami` must print this channel before any upload; never publish directly as Public; never use Chrome "Browser 1" (poetry channel); never commit `secrets/`.
 - **Google sign-in:** the Frontier Science API app is in Testing mode (cosmicfrontiersci@gmail.com is the test user), so its sign-in lasts 7 days. If it lapses, `youtube.py` falls back to the shared poetry-channel project and warns — ask Manzoor to redo `scripts/oauth_setup.py`. Publishing the app needs a public home page + privacy policy.
 - **API uploads** were verified on 27 Nov 2026 to stay Unlisted/Scheduled (not locked). Uploads still go out as private + publishAt, per section 5.
-- **Custom thumbnails** are refused until the channel is phone-verified (youtube.com/verify). Keep making `thumbnail.jpg`; `status.json` notes "thumbnail: FAILED" so a later run can set it with `youtube.py thumb`.
+- **Channel phone-verified on 28 Nov 2026:** custom thumbnails and videos longer than 15 minutes (Sunday compilations) are enabled. If a thumbnail ever fails, `status.json` notes "thumbnail: FAILED" and a later run retries with `youtube.py thumb`.
 - **Playlists** (created 27 Nov 2026): Space & Black Holes, Quantum Physics & The Universe, Everyday Science Experiments, 20+ Min Science Documentaries.
 - **Published channel art** (logo, banner, watermark from 27 Nov) uses an earlier, close palette (#050816 / #5CD6FF / #FFC266); video captions, cards and thumbnails use the palette above.
 - **Long-form render:** Remotion takes ~70 min for 9 minutes of 1080p on this 2-core workspace — run it in the background and poll; `render_fast.py` (FFmpeg) is the fallback if it fails.
