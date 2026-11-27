@@ -77,7 +77,7 @@
   },
   "upload": {
     "method": "youtube-api",
-    "note": "API uploads verified 27 Nov 2026 (test Short stayed Unlisted, no restrictions). If an upload ever comes back forced to private (locked_private), stop API uploads and send files to the user to upload in Studio.",
+    "note": "API uploads verified 27 Nov 2026 on both projects (test videos stayed Unlisted, no notices). If an upload ever comes back forced to private (locked_private), stop API uploads and send files to the user.",
     "default_privacy": "private+publishAt",
     "made_for_kids": false,
     "hashtags": [
@@ -93,7 +93,10 @@
     "scopes": [
       "https://www.googleapis.com/auth/youtube",
       "https://www.googleapis.com/auth/youtube.force-ssl"
-    ]
+    ],
+    "project": "frontier-science-api (own quota; app in Testing mode, sign-in lasts 7 days)",
+    "fallback_token_path": "secrets/token_shared_project.json",
+    "fallback_project": "platinum-trees-431308-r8 (shared with the poetry channel)"
   },
   "schedule": {
     "timezone": "America/New_York",

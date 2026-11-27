@@ -8,18 +8,32 @@ import json, re, sys, urllib.error, urllib.parse, urllib.request
 from common import CFG, ROOT, episode_dir
 
 API = "https://www.googleapis.com/youtube/v3"
-TOKEN = json.loads((ROOT / CFG["oauth"]["token_path"]).read_text())
+# Primary: this channel's own Google Cloud project (own upload quota). Fallback: the shared project's token.
+TOKEN_FILES = [ROOT / CFG["oauth"]["token_path"], ROOT / "secrets" / "token_shared_project.json"]
 _access = None
 
 
 def access_token():
     global _access
-    if not _access:
-        data = urllib.parse.urlencode({"client_id": TOKEN["client_id"], "client_secret": TOKEN["client_secret"],
-                                       "refresh_token": TOKEN["refresh_token"], "grant_type": "refresh_token"}).encode()
-        with urllib.request.urlopen(urllib.request.Request(TOKEN["token_uri"], data=data), timeout=30) as r:
-            _access = json.load(r)["access_token"]
-    return _access
+    if _access:
+        return _access
+    errors = []
+    for path in TOKEN_FILES:
+        if not path.exists():
+            continue
+        tok = json.loads(path.read_text())
+        data = urllib.parse.urlencode({"client_id": tok["client_id"], "client_secret": tok["client_secret"],
+                                       "refresh_token": tok["refresh_token"], "grant_type": "refresh_token"}).encode()
+        try:
+            with urllib.request.urlopen(urllib.request.Request(tok["token_uri"], data=data), timeout=30) as r:
+                _access = json.load(r)["access_token"]
+            if path != TOKEN_FILES[0]:
+                print(f"WARNING: main token failed ({errors[-1] if errors else 'missing'}); using fallback {path.name}. "
+                      "Ask Manzoor to redo the Google sign-in (scripts/oauth_setup.py).", file=sys.stderr)
+            return _access
+        except urllib.error.HTTPError as e:
+            errors.append(f"{path.name}: {e.code} {e.read().decode()[:120]}")
+    raise SystemExit("No working YouTube token: " + " | ".join(errors))
 
 
 def call(method, path, params=None, body=None):

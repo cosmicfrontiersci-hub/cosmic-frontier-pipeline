@@ -18,3 +18,4 @@ logs/
 __pycache__/
 branding/out/cfs_banner_2560x1440.png
 branding/out/channel_live_check.jpg
+episodes/_upload-test/
