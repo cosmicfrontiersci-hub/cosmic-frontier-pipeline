@@ -1,0 +1,116 @@
+{
+  "channel_name": "Cosmic Frontier Science",
+  "channel_id": "UCwjvFS7uHZMnIa4AHq1B_LA",
+  "handle": "@CosmicFrontierScience360",
+  "account_email": "cosmicfrontiersci@gmail.com",
+  "language": "en",
+  "voice": {
+    "engine": "edge-tts",
+    "voice": "en-US-AndrewNeural",
+    "rate": "-10%",
+    "pitch": "+0Hz"
+  },
+  "formats": {
+    "short": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "words": [
+        115,
+        130
+      ],
+      "seconds": [
+        45,
+        55
+      ],
+      "shot_seconds": [
+        4,
+        6
+      ]
+    },
+    "long": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "words": [
+        1350,
+        1550
+      ],
+      "minutes": [
+        8,
+        10
+      ],
+      "rehook_seconds": 90,
+      "days": [
+        "Sat",
+        "Mon",
+        "Thu"
+      ]
+    },
+    "compilation": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "min_minutes": 20,
+      "days": [
+        "Fri"
+      ],
+      "source": "the week's long-form episodes, rebuilt from their recipes"
+    }
+  },
+  "audio": {
+    "music_db": -24,
+    "voice_lufs": -14
+  },
+  "captions": {
+    "style": "dynamic-word-highlight",
+    "font": "Montserrat ExtraBold"
+  },
+  "visual_sources": [
+    "pixabay",
+    "nasa"
+  ],
+  "visual_rules": {
+    "contact_sheet": true,
+    "no_text_in_frames": true,
+    "motion": "subtle zoom/pan"
+  },
+  "upload": {
+    "method": "youtube-studio-browser",
+    "note": "API uploads from an unaudited Google Cloud project are locked private; upload through YouTube Studio until the project passes the YouTube API audit.",
+    "default_privacy": "unlisted",
+    "made_for_kids": false,
+    "hashtags": [
+      "#space",
+      "#science",
+      "#physics",
+      "#universe"
+    ]
+  },
+  "oauth": {
+    "client_secret_path": "secrets/client_secret.json",
+    "token_path": "secrets/token_cosmic_frontier.json",
+    "scopes": [
+      "https://www.googleapis.com/auth/youtube",
+      "https://www.googleapis.com/auth/youtube.force-ssl"
+    ]
+  },
+  "schedule": {
+    "timezone": "America/New_York",
+    "shorts_per_day": 3,
+    "shorts_publish_times": [
+      "08:00",
+      "13:00",
+      "19:00"
+    ],
+    "long_publish_time": "15:00",
+    "compilation_publish_time": "15:00",
+    "note": "Times are US Eastern, aimed at high-RPM US/UK/EU viewers. Uploads saved as Scheduled (or Unlisted) for human review."
+  },
+  "chrome": {
+    "device_id": "ca1f6053-a07b-4642-b242-a96b1a30e3af",
+    "name": "Browser 2 (Windows)",
+    "never_use": "7b5714f3-607e-4004-bd92-979754b4a42c (poetry channel)"
+  },
+  "repo": "cosmicfrontiersci-hub/cosmic-frontier-pipeline"
+}

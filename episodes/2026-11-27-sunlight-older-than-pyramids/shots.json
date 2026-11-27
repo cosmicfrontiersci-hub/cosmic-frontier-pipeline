@@ -1,0 +1,232 @@
+[
+ {
+  "id": 1,
+  "at": "The sunlight on your face",
+  "desc": "Pyramids at golden hour / sunlight",
+  "queries": [
+   [
+    "pixabay_video",
+    "pyramids sunset"
+   ],
+   [
+    "pixabay_video",
+    "pyramids egypt"
+   ],
+   [
+    "pixabay_video",
+    "face sunlight"
+   ]
+  ],
+  "pick": "px309430",
+  "fit": "cover",
+  "motion": "in"
+ },
+ {
+  "id": 2,
+  "at": "Well, the energy",
+  "desc": "Sunbeam through dust",
+  "queries": [
+   [
+    "pixabay_video",
+    "sunbeam dust"
+   ],
+   [
+    "pixabay_video",
+    "sun rays forest"
+   ]
+  ],
+  "pick": "px382582",
+  "fit": "cover",
+  "motion": "in"
+ },
+ {
+  "id": 3,
+  "at": "It was born deep",
+  "desc": "The Sun, glowing, from space",
+  "queries": [
+   [
+    "nasa_image",
+    "SDO sun full disk"
+   ],
+   [
+    "pixabay_video",
+    "sun surface"
+   ]
+  ],
+  "pick": "nasa_GSFC_20171208_Archive_e002069",
+  "fit": "contain",
+  "motion": "in"
+ },
+ {
+  "id": 12,
+  "at": "where hydrogen fuses",
+  "desc": "Fusion: fiery swirl",
+  "queries": [],
+  "pool": 4,
+  "pick": "px359437",
+  "fit": "cover",
+  "motion": "in"
+ },
+ {
+  "id": 4,
+  "at": "But the core is",
+  "desc": "Dense churning plasma",
+  "queries": [
+   [
+    "pixabay_video",
+    "sun plasma"
+   ],
+   [
+    "nasa_image",
+    "SDO sun close up plasma"
+   ],
+   [
+    "pixabay_video",
+    "fire plasma abstract"
+   ]
+  ],
+  "pick": "px53882",
+  "fit": "cover",
+  "motion": "out"
+ },
+ {
+  "id": 5,
+  "at": "It gets absorbed",
+  "desc": "Light particles bouncing, abstract",
+  "queries": [
+   [
+    "pixabay_video",
+    "light particles abstract"
+   ],
+   [
+    "pixabay_video",
+    "glowing particles"
+   ]
+  ],
+  "pick": "px27669",
+  "fit": "cover",
+  "motion": "in"
+ },
+ {
+  "id": 13,
+  "at": "Again and again",
+  "desc": "Particles scattering again and again",
+  "queries": [],
+  "pool": 5,
+  "pick": "px48569",
+  "fit": "cover",
+  "motion": "out"
+ },
+ {
+  "id": 6,
+  "at": "Imagine escaping a",
+  "desc": "Packed stadium crowd",
+  "queries": [
+   [
+    "pixabay_video",
+    "stadium crowd"
+   ],
+   [
+    "pixabay_video",
+    "crowd people walking"
+   ]
+  ],
+  "pick": "px3630",
+  "fit": "cover",
+  "motion": "pan"
+ },
+ {
+  "id": 7,
+  "at": "That zigzag journey",
+  "desc": "Time passing, star trails over ancient land",
+  "queries": [
+   [
+    "pixabay_video",
+    "star trails time lapse"
+   ],
+   [
+    "pixabay_video",
+    "night sky time lapse"
+   ]
+  ],
+  "pick": "px326910",
+  "fit": "cover",
+  "motion": "out"
+ },
+ {
+  "id": 8,
+  "at": "But once it breaks",
+  "desc": "Solar flare / prominence erupting",
+  "queries": [
+   [
+    "nasa_image",
+    "SDO solar flare"
+   ],
+   [
+    "nasa_image",
+    "solar prominence eruption"
+   ],
+   [
+    "pixabay_video",
+    "solar flare"
+   ]
+  ],
+  "pick": "px188306",
+  "fit": "cover",
+  "motion": "in"
+ },
+ {
+  "id": 9,
+  "at": "the last ninety-three",
+  "desc": "Earth from space, sunlit",
+  "queries": [
+   [
+    "pixabay_video",
+    "earth from space sunrise"
+   ],
+   [
+    "nasa_image",
+    "earth sunrise from ISS"
+   ]
+  ],
+  "pick": "px308799",
+  "fit": "cover",
+  "motion": "in"
+ },
+ {
+  "id": 10,
+  "at": "Light, the fastest",
+  "desc": "Light streaking through space",
+  "queries": [
+   [
+    "pixabay_video",
+    "light speed space"
+   ],
+   [
+    "pixabay_video",
+    "light rays space"
+   ]
+  ],
+  "pick": "px121563",
+  "fit": "cover",
+  "motion": "in"
+ },
+ {
+  "id": 11,
+  "at": "So the next time",
+  "desc": "Stepping into morning sunlight",
+  "queries": [
+   [
+    "pixabay_video",
+    "morning sunlight sunrise"
+   ],
+   [
+    "pixabay_video",
+    "walking sunlight"
+   ]
+  ],
+  "pick": "px220364",
+  "fit": "cover",
+  "motion": "in"
+ }
+]

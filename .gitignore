@@ -1,0 +1,20 @@
+# secrets stay out of git (encrypted copy: secrets.enc)
+secrets/
+# heavy / generated files
+node_modules/
+remotion/public/ep/
+episodes/*/media/
+episodes/*/audio/
+episodes/*/*.mp4
+episodes/*/*.mp3
+episodes/*/*.wav
+episodes/*/*.jpg
+episodes/*/*.ass
+episodes/*/concat.txt
+episodes/*/parts.txt
+episodes/*/filter.txt
+*.mp4
+logs/
+__pycache__/
+branding/out/cfs_banner_2560x1440.png
+branding/out/channel_live_check.jpg

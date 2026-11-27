@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; padding: 0; background: transparent; }
+  #stage { position: relative; overflow: hidden; }
+  .abs { position: absolute; }
+  .title { font-family: 'Montserrat', 'Inter', sans-serif; font-weight: 800; color: #fff; line-height: 1; white-space: nowrap; }
+  .tag { font-family: 'Inter', sans-serif; font-weight: 500; color: #c9d6ff; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script>
+// Brand palette
+const C = { deep: '#050816', navy: '#0b1638', gold: '#FFC266', orange: '#FF7A1A', cream: '#FFF1D6', cyan: '#5CD6FF', violet: '#7B5CFF' };
+
+function rng(seed) { return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+
+function defs(id) {
+  return `
+  <defs>
+    <linearGradient id="${id}disk" x1="-1" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox" gradientTransform="translate(0.5 0) scale(0.5 1)">
+      <stop offset="0" stop-color="${C.cyan}"/>
+      <stop offset="0.28" stop-color="${C.orange}"/>
+      <stop offset="0.55" stop-color="${C.cream}"/>
+      <stop offset="0.8" stop-color="${C.gold}"/>
+      <stop offset="1" stop-color="${C.orange}"/>
+    </linearGradient>
+    <linearGradient id="${id}ring" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="${C.cream}"/>
+      <stop offset="0.5" stop-color="${C.gold}"/>
+      <stop offset="1" stop-color="${C.orange}" stop-opacity="0.6"/>
+    </linearGradient>
+    <radialGradient id="${id}halo">
+      <stop offset="0.45" stop-color="${C.orange}" stop-opacity="0.55"/>
+      <stop offset="0.7" stop-color="${C.violet}" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="${C.violet}" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="${id}soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+    <filter id="${id}glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="${id}neb" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+    <clipPath id="${id}upper"><rect x="-500" y="-500" width="1000" height="500"/></clipPath>
+    <clipPath id="${id}lower"><rect x="-500" y="0" width="1000" height="500"/></clipPath>
+  </defs>`;
+}
+
+// Black-hole emblem centred on (0,0); fits roughly inside a 300-unit radius.
+function emblem(id, opts = {}) {
+  const tilt = -14;
+  const diskHalf = (clip) => `
+    <g transform="rotate(${tilt})"><g clip-path="url(#${id}${clip})">
+      <ellipse rx="268" ry="60" fill="none" stroke="url(#${id}disk)" stroke-width="30" filter="url(#${id}soft)" opacity="0.9"/>
+      <ellipse rx="268" ry="60" fill="none" stroke="url(#${id}disk)" stroke-width="14"/>
+      <ellipse rx="232" ry="49" fill="none" stroke="${C.cream}" stroke-opacity="0.55" stroke-width="3"/>
+      <ellipse rx="300" ry="70" fill="none" stroke="${C.gold}" stroke-opacity="0.25" stroke-width="2"/>
+    </g></g>`;
+  const orbit = opts.orbit === false ? '' : `
+    <g transform="rotate(24)">
+      <ellipse rx="335" ry="112" fill="none" stroke="${C.cyan}" stroke-opacity="0.45" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+      <circle cx="-300" cy="50" r="26" fill="${C.cyan}" opacity="0.35" filter="url(#${id}glow)"/>
+      <circle cx="-300" cy="50" r="15" fill="${C.cyan}"/>
+      <circle cx="-305" cy="45" r="6" fill="#ffffff" opacity="0.8"/>
+    </g>`;
+  const sparkle = opts.sparkle === false ? '' : `
+    <g transform="translate(205 -205)">
+      <path d="M0 -34 L6 -6 L34 0 L6 6 L0 34 L-6 6 L-34 0 L-6 -6 Z" fill="#ffffff"/>
+      <circle r="10" fill="#ffffff" filter="url(#${id}glow)"/>
+    </g>`;
+  return `
+    <circle r="230" fill="url(#${id}halo)"/>
+    ${orbit}
+    ${diskHalf('upper')}
+    <circle r="128" fill="none" stroke="url(#${id}ring)" stroke-width="16" filter="url(#${id}soft)"/>
+    <circle r="122" fill="none" stroke="url(#${id}ring)" stroke-width="7"/>
+    <circle r="114" fill="#000"/>
+    ${diskHalf('lower')}
+    ${sparkle}`;
+}
+
+function stars(w, h, n, seed, maxR) {
+  const r = rng(seed); let s = '';
+  for (let i = 0; i < n; i++) {
+    const x = r() * w, y = r() * h, rad = Math.pow(r(), 3) * maxR + 0.4, o = 0.35 + r() * 0.65;
+    const tint = r() < 0.15 ? C.cyan : (r() < 0.12 ? C.gold : '#ffffff');
+    s += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${rad.toFixed(2)}" fill="${tint}" opacity="${o.toFixed(2)}"/>`;
+  }
+  return s;
+}
+
+function background(id, w, h, seed, nebulae) {
+  let neb = '';
+  for (const n of nebulae) neb += `<ellipse cx="${n[0]}" cy="${n[1]}" rx="${n[2]}" ry="${n[3]}" fill="${n[4]}" opacity="${n[5]}" filter="url(#${id}neb)"/>`;
+  return `
+    <rect width="${w}" height="${h}" fill="url(#${id}bg)"/>
+    ${neb}
+    ${stars(w, h, Math.round(w * h / 2600), seed, 1.8)}`;
+}
+
+function bgGradient(id, cx, cy) {
+  return `<radialGradient id="${id}bg" cx="${cx}" cy="${cy}" r="0.9"><stop offset="0" stop-color="#101d48"/><stop offset="0.55" stop-color="${C.navy}"/><stop offset="1" stop-color="${C.deep}"/></radialGradient>`;
+}
+
+const mode = new URLSearchParams(location.search).get('mode') || 'logo';
+const stage = document.getElementById('stage');
+
+if (mode === 'logo') {
+  const W = 800, H = 800;
+  stage.style.width = W + 'px'; stage.style.height = H + 'px';
+  stage.innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
+    ${defs('l')}<defs>${bgGradient('l', 0.5, 0.5)}</defs>
+    ${background('l', W, H, 7, [[220, 260, 260, 180, C.violet, 0.45], [600, 560, 260, 200, '#1f6f9a', 0.40], [420, 420, 200, 140, '#3a2a8a', 0.35]])}
+    <g transform="translate(400 405) scale(1.02)">${emblem('l')}</g>
+  </svg>`;
+}
+
+if (mode === 'watermark') {
+  const W = 300, H = 300;
+  stage.style.width = W + 'px'; stage.style.height = H + 'px';
+  stage.innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
+    ${defs('w')}
+    <circle cx="150" cy="150" r="146" fill="${C.deep}" fill-opacity="0.72"/>
+    <circle cx="150" cy="150" r="144" fill="none" stroke="${C.gold}" stroke-opacity="0.55" stroke-width="3"/>
+    <g transform="translate(150 152) scale(0.4)">${emblem('w', { orbit: false })}</g>
+  </svg>`;
+}
+
+if (mode === 'banner') {
+  const W = 2560, H = 1440;
+  stage.style.width = W + 'px'; stage.style.height = H + 'px';
+  stage.innerHTML = `<svg class="abs" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
+    ${defs('b')}
+    <defs>
+      ${bgGradient('b', 0.45, 0.5)}
+      <radialGradient id="batmo" cx="0.5" cy="0.5" r="0.5"><stop offset="0.93" stop-color="${C.cyan}" stop-opacity="0.0"/><stop offset="0.965" stop-color="${C.cyan}" stop-opacity="0.55"/><stop offset="1" stop-color="${C.cyan}" stop-opacity="0"/></radialGradient>
+      <radialGradient id="bplanet" cx="0.5" cy="0.02" r="0.6"><stop offset="0" stop-color="#1b3c6e"/><stop offset="0.5" stop-color="#0a1630"/><stop offset="1" stop-color="#03060f"/></radialGradient>
+      <linearGradient id="bgold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${C.gold}"/><stop offset="0.5" stop-color="${C.cream}"/><stop offset="1" stop-color="${C.orange}"/></linearGradient>
+    </defs>
+    ${background('b', W, H, 42, [
+      [700, 620, 520, 260, C.violet, 0.55], [1250, 760, 600, 220, '#2a2f8f', 0.45],
+      [1900, 640, 560, 260, '#1f6f9a', 0.50], [2250, 820, 380, 200, C.violet, 0.30], [420, 860, 300, 160, '#1f6f9a', 0.30]])}
+    <circle cx="1280" cy="3050" r="1880" fill="url(#batmo)"/>
+    <circle cx="1280" cy="3050" r="1790" fill="url(#bplanet)"/>
+    <g transform="translate(745 722) scale(0.66)">${emblem('b')}</g>
+  </svg>
+  <div class="abs" style="left:990px; top:566px; width:1000px;">
+    <div class="title" id="t1" style="font-size:92px; letter-spacing:3px;">COSMIC FRONTIER</div>
+    <div class="title" id="t2" style="display:inline-block; font-size:92px; letter-spacing:26px; margin-top:12px; background:linear-gradient(90deg, ${C.gold}, ${C.cream} 50%, ${C.orange}); -webkit-background-clip:text; background-clip:text; color:transparent;">SCIENCE</div>
+    <div class="tag" id="tg" style="font-size:33px; margin-top:30px;">Space &nbsp;·&nbsp; Black Holes &nbsp;·&nbsp; Quantum Physics &nbsp;·&nbsp; Everyday Science</div>
+  </div>`;
+  document.fonts.ready.then(() => {
+    // Report the text block's right edge so the render step can check the 1546x423 safe area (x 507-2053, y 508-931).
+    const els = ['t1', 't2', 'tg'].map(id => document.getElementById(id));
+    const box = els.reduce((b, el) => { const r = document.createRange(); r.selectNodeContents(el); const q = r.getBoundingClientRect(); return { l: Math.min(b.l, q.left), r: Math.max(b.r, q.right), t: Math.min(b.t, q.top), b: Math.max(b.b, q.bottom) }; }, { l: 1e9, r: 0, t: 1e9, b: 0 });
+    window.__textBox = box;
+    window.__ready = true;
+  });
+} else { window.__ready = true; }
+</script>
+</body>
+</html>

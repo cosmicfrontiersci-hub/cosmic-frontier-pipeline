@@ -1,0 +1,637 @@
+[
+ {
+  "text": "The",
+  "start": 0.1,
+  "end": 0.308
+ },
+ {
+  "text": "sunlight",
+  "start": 0.322,
+  "end": 0.85
+ },
+ {
+  "text": "on",
+  "start": 0.864,
+  "end": 0.961
+ },
+ {
+  "text": "your",
+  "start": 0.975,
+  "end": 1.086
+ },
+ {
+  "text": "face",
+  "start": 1.1,
+  "end": 1.489
+ },
+ {
+  "text": "right",
+  "start": 1.503,
+  "end": 1.753
+ },
+ {
+  "text": "now",
+  "start": 1.767,
+  "end": 2.156
+ },
+ {
+  "text": "is",
+  "start": 2.211,
+  "end": 2.392
+ },
+ {
+  "text": "older",
+  "start": 2.419,
+  "end": 2.753
+ },
+ {
+  "text": "than",
+  "start": 2.767,
+  "end": 2.892
+ },
+ {
+  "text": "the",
+  "start": 2.906,
+  "end": 2.989
+ },
+ {
+  "text": "pyramids",
+  "start": 3.003,
+  "end": 3.656
+ },
+ {
+  "text": "Well",
+  "start": 4.064,
+  "end": 4.494
+ },
+ {
+  "text": "the",
+  "start": 4.661,
+  "end": 4.744
+ },
+ {
+  "text": "energy",
+  "start": 4.758,
+  "end": 5.119
+ },
+ {
+  "text": "inside",
+  "start": 5.133,
+  "end": 5.564
+ },
+ {
+  "text": "it",
+  "start": 5.578,
+  "end": 5.661
+ },
+ {
+  "text": "is",
+  "start": 5.675,
+  "end": 6.022
+ },
+ {
+  "text": "It",
+  "start": 6.425,
+  "end": 6.606
+ },
+ {
+  "text": "was",
+  "start": 6.619,
+  "end": 6.758
+ },
+ {
+  "text": "born",
+  "start": 6.772,
+  "end": 7.106
+ },
+ {
+  "text": "deep",
+  "start": 7.119,
+  "end": 7.369
+ },
+ {
+  "text": "in",
+  "start": 7.383,
+  "end": 7.453
+ },
+ {
+  "text": "the",
+  "start": 7.467,
+  "end": 7.55
+ },
+ {
+  "text": "Sun's",
+  "start": 7.564,
+  "end": 7.911
+ },
+ {
+  "text": "core",
+  "start": 7.925,
+  "end": 8.272
+ },
+ {
+  "text": "where",
+  "start": 8.619,
+  "end": 8.772
+ },
+ {
+  "text": "hydrogen",
+  "start": 8.786,
+  "end": 9.383
+ },
+ {
+  "text": "fuses",
+  "start": 9.397,
+  "end": 9.869
+ },
+ {
+  "text": "into",
+  "start": 9.883,
+  "end": 10.078
+ },
+ {
+  "text": "helium",
+  "start": 10.092,
+  "end": 10.675
+ },
+ {
+  "text": "at",
+  "start": 10.731,
+  "end": 10.842
+ },
+ {
+  "text": "fifteen",
+  "start": 10.856,
+  "end": 11.453
+ },
+ {
+  "text": "million",
+  "start": 11.467,
+  "end": 11.856
+ },
+ {
+  "text": "degrees",
+  "start": 11.869,
+  "end": 12.356
+ },
+ {
+  "text": "Celsius",
+  "start": 12.369,
+  "end": 13.119
+ },
+ {
+  "text": "But",
+  "start": 13.522,
+  "end": 13.703
+ },
+ {
+  "text": "the",
+  "start": 13.717,
+  "end": 13.8
+ },
+ {
+  "text": "core",
+  "start": 13.814,
+  "end": 14.078
+ },
+ {
+  "text": "is",
+  "start": 14.092,
+  "end": 14.203
+ },
+ {
+  "text": "so",
+  "start": 14.217,
+  "end": 14.481
+ },
+ {
+  "text": "dense",
+  "start": 14.494,
+  "end": 14.8
+ },
+ {
+  "text": "that",
+  "start": 14.814,
+  "end": 14.994
+ },
+ {
+  "text": "energy",
+  "start": 15.022,
+  "end": 15.397
+ },
+ {
+  "text": "can't",
+  "start": 15.411,
+  "end": 15.717
+ },
+ {
+  "text": "just",
+  "start": 15.731,
+  "end": 15.953
+ },
+ {
+  "text": "fly",
+  "start": 15.967,
+  "end": 16.272
+ },
+ {
+  "text": "out",
+  "start": 16.286,
+  "end": 16.564
+ },
+ {
+  "text": "It",
+  "start": 16.967,
+  "end": 17.189
+ },
+ {
+  "text": "gets",
+  "start": 17.203,
+  "end": 17.425
+ },
+ {
+  "text": "absorbed",
+  "start": 17.439,
+  "end": 17.981
+ },
+ {
+  "text": "then",
+  "start": 18.286,
+  "end": 18.425
+ },
+ {
+  "text": "released",
+  "start": 18.439,
+  "end": 18.856
+ },
+ {
+  "text": "in",
+  "start": 18.869,
+  "end": 18.939
+ },
+ {
+  "text": "a",
+  "start": 18.953,
+  "end": 19.008
+ },
+ {
+  "text": "random",
+  "start": 19.022,
+  "end": 19.453
+ },
+ {
+  "text": "direction",
+  "start": 19.467,
+  "end": 20.036
+ },
+ {
+  "text": "Again",
+  "start": 20.439,
+  "end": 21.008
+ },
+ {
+  "text": "and",
+  "start": 21.203,
+  "end": 21.314
+ },
+ {
+  "text": "again",
+  "start": 21.328,
+  "end": 21.758
+ },
+ {
+  "text": "Trillions",
+  "start": 22.161,
+  "end": 22.744
+ },
+ {
+  "text": "of",
+  "start": 22.758,
+  "end": 22.842
+ },
+ {
+  "text": "trillions",
+  "start": 22.856,
+  "end": 23.383
+ },
+ {
+  "text": "of",
+  "start": 23.397,
+  "end": 23.494
+ },
+ {
+  "text": "times",
+  "start": 23.508,
+  "end": 24.133
+ },
+ {
+  "text": "Imagine",
+  "start": 24.536,
+  "end": 25.092
+ },
+ {
+  "text": "escaping",
+  "start": 25.106,
+  "end": 25.633
+ },
+ {
+  "text": "a",
+  "start": 25.647,
+  "end": 25.717
+ },
+ {
+  "text": "packed",
+  "start": 25.731,
+  "end": 26.119
+ },
+ {
+  "text": "stadium",
+  "start": 26.133,
+  "end": 26.647
+ },
+ {
+  "text": "with",
+  "start": 26.675,
+  "end": 26.8
+ },
+ {
+  "text": "your",
+  "start": 26.814,
+  "end": 26.925
+ },
+ {
+  "text": "eyes",
+  "start": 26.939,
+  "end": 27.175
+ },
+ {
+  "text": "closed",
+  "start": 27.189,
+  "end": 27.717
+ },
+ {
+  "text": "That",
+  "start": 28.119,
+  "end": 28.383
+ },
+ {
+  "text": "zigzag",
+  "start": 28.397,
+  "end": 28.897
+ },
+ {
+  "text": "journey",
+  "start": 28.911,
+  "end": 29.286
+ },
+ {
+  "text": "can",
+  "start": 29.3,
+  "end": 29.453
+ },
+ {
+  "text": "take",
+  "start": 29.467,
+  "end": 29.689
+ },
+ {
+  "text": "ten",
+  "start": 29.703,
+  "end": 29.939
+ },
+ {
+  "text": "thousand",
+  "start": 29.953,
+  "end": 30.383
+ },
+ {
+  "text": "to",
+  "start": 30.397,
+  "end": 30.494
+ },
+ {
+  "text": "over",
+  "start": 30.508,
+  "end": 30.814
+ },
+ {
+  "text": "a",
+  "start": 30.828,
+  "end": 30.869
+ },
+ {
+  "text": "hundred",
+  "start": 30.883,
+  "end": 31.258
+ },
+ {
+  "text": "thousand",
+  "start": 31.272,
+  "end": 31.689
+ },
+ {
+  "text": "years",
+  "start": 31.703,
+  "end": 32.175
+ },
+ {
+  "text": "But",
+  "start": 32.578,
+  "end": 32.758
+ },
+ {
+  "text": "once",
+  "start": 32.772,
+  "end": 32.953
+ },
+ {
+  "text": "it",
+  "start": 32.967,
+  "end": 33.064
+ },
+ {
+  "text": "breaks",
+  "start": 33.078,
+  "end": 33.383
+ },
+ {
+  "text": "free",
+  "start": 33.397,
+  "end": 33.619
+ },
+ {
+  "text": "at",
+  "start": 33.633,
+  "end": 33.703
+ },
+ {
+  "text": "the",
+  "start": 33.717,
+  "end": 33.8
+ },
+ {
+  "text": "surface",
+  "start": 33.814,
+  "end": 34.467
+ },
+ {
+  "text": "the",
+  "start": 34.661,
+  "end": 34.758
+ },
+ {
+  "text": "last",
+  "start": 34.772,
+  "end": 35.119
+ },
+ {
+  "text": "ninety-three",
+  "start": 35.133,
+  "end": 35.731
+ },
+ {
+  "text": "million",
+  "start": 35.744,
+  "end": 36.133
+ },
+ {
+  "text": "miles",
+  "start": 36.147,
+  "end": 36.522
+ },
+ {
+  "text": "to",
+  "start": 36.536,
+  "end": 36.675
+ },
+ {
+  "text": "Earth",
+  "start": 36.703,
+  "end": 36.994
+ },
+ {
+  "text": "take",
+  "start": 37.008,
+  "end": 37.258
+ },
+ {
+  "text": "just",
+  "start": 37.272,
+  "end": 37.536
+ },
+ {
+  "text": "eight",
+  "start": 37.564,
+  "end": 37.703
+ },
+ {
+  "text": "minutes",
+  "start": 37.717,
+  "end": 38.203
+ },
+ {
+  "text": "Light",
+  "start": 38.606,
+  "end": 39.008
+ },
+ {
+  "text": "the",
+  "start": 39.342,
+  "end": 39.439
+ },
+ {
+  "text": "fastest",
+  "start": 39.453,
+  "end": 40.036
+ },
+ {
+  "text": "thing",
+  "start": 40.05,
+  "end": 40.203
+ },
+ {
+  "text": "in",
+  "start": 40.217,
+  "end": 40.286
+ },
+ {
+  "text": "the",
+  "start": 40.3,
+  "end": 40.356
+ },
+ {
+  "text": "universe",
+  "start": 40.369,
+  "end": 41.064
+ },
+ {
+  "text": "trapped",
+  "start": 41.314,
+  "end": 41.619
+ },
+ {
+  "text": "for",
+  "start": 41.633,
+  "end": 41.758
+ },
+ {
+  "text": "thousands",
+  "start": 41.772,
+  "end": 42.3
+ },
+ {
+  "text": "of",
+  "start": 42.314,
+  "end": 42.397
+ },
+ {
+  "text": "years",
+  "start": 42.411,
+  "end": 42.897
+ },
+ {
+  "text": "So",
+  "start": 43.3,
+  "end": 43.536
+ },
+ {
+  "text": "the",
+  "start": 43.55,
+  "end": 43.647
+ },
+ {
+  "text": "next",
+  "start": 43.661,
+  "end": 43.911
+ },
+ {
+  "text": "time",
+  "start": 43.925,
+  "end": 44.161
+ },
+ {
+  "text": "you",
+  "start": 44.175,
+  "end": 44.286
+ },
+ {
+  "text": "step",
+  "start": 44.3,
+  "end": 44.606
+ },
+ {
+  "text": "outside",
+  "start": 44.619,
+  "end": 45.231
+ },
+ {
+  "text": "remember",
+  "start": 45.647,
+  "end": 46.022
+ },
+ {
+  "text": "this",
+  "start": 46.036,
+  "end": 46.425
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_px309430.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-309430/",
+  "credit": "doktorkleinmusic"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_px382582.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-382582/",
+  "credit": "Matthias_Groeneveld"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_nasa_GSFC_20171208_Archive_e002069.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002069",
+  "credit": "GSFC"
+ },
+ {
+  "shot": 12,
+  "file": "media/shot12_px359437.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-359437/",
+  "credit": "doktorkleinmusic"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_px53882.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-53882/",
+  "credit": "SYG_Anime"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_px27669.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-27669/",
+  "credit": "motionstock"
+ },
+ {
+  "shot": 13,
+  "file": "media/shot13_px48569.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-48569/",
+  "credit": "motionstock"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_px3630.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-3630/",
+  "credit": "Coverr-Free-Footage"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_px326910.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-326910/",
+  "credit": "Solarselle77"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_px188306.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-188306/",
+  "credit": "UniverseUnique"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_px308799.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-308799/",
+  "credit": "Solarselle77"
+ },
+ {
+  "shot": 10,
+  "file": "media/shot10_px121563.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-121563/",
+  "credit": "tommyvideo"
+ },
+ {
+  "shot": 11,
+  "file": "media/shot11_px220364.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-220364/",
+  "credit": "Matthias_Groeneveld"
+ }
+]
