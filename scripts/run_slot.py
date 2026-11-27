@@ -108,6 +108,11 @@ def main(kind, dry=False, do_push=True):
     date = (when - timedelta(days=1) if when.hour < 10 else when).date().isoformat()  # 02:30 belongs to the previous day's batch
 
     if kind == "compilation":
+        longs = [d for d in EPISODES.iterdir() if (d / "metadata.json").exists()
+                 and json.loads((d / "metadata.json").read_text()).get("format") == "long"]
+        if len(longs) < 3:
+            print(f"Only {len(longs)} long-form episodes so far; the compilation starts once there are 3. Skipping.")
+            return
         comp = py("generate_script.py", "compilation", "--publish-at", publish_at, "--date", date, capture=True).splitlines()[-1]
         for k in ("hook", "bridge1", "bridge2"):
             build(f"{comp}-{k}", "long")
