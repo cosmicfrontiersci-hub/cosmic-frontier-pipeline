@@ -102,9 +102,11 @@ def main(kind, dry=False, do_push=True):
     publish_at = when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     print(f"slot {kind} -> {when:%a %d %b %H:%M} KSA ({publish_at})", flush=True)
     filled = already_filled(publish_at)
-    if filled:
+    if filled and not dry:
         print(f"Slot already filled by {filled}; nothing to do.")
         return
+    if filled:
+        print(f"Slot is filled by {filled}, but this is a dry run, so building a test video anyway.")
     date = (when - timedelta(days=1) if when.hour < 10 else when).date().isoformat()  # 02:30 belongs to the previous day's batch
 
     if kind == "compilation":
