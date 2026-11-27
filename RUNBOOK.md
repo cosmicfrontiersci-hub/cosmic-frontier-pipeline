@@ -5,8 +5,8 @@ Chrome for this channel: **Browser 2 (Windows)** `ca1f6053-a07b-4642-b242-a96b1a
 
 ## Hard rules
 - Before any YouTube action, `python3 scripts/youtube.py whoami` must print `UCwjvFS7uHZMnIa4AHq1B_LA Cosmic Frontier Science`, and in Studio the URL must contain that channel ID and the account/sidebar must show "Cosmic Frontier Science". Otherwise stop and report.
-- Never publish directly as Public. Shorts: **Scheduled** (fallback **Unlisted**). Long-form/compilations go through the manual upload + `apply-pending`.
-- Never type passwords or approve Google sign-ins. If Chrome is signed out or unreachable, render anyway, send the files to the user, and report.
+- Never publish directly as Public: every upload is **Scheduled** (private + publishAt) or **Unlisted**.
+- Never type passwords or approve Google sign-ins. If the token stops working (invalid_grant), render anyway, send the files to the user, and ask them to redo the sign-in (`scripts/oauth_setup.py`).
 - Facts in scripts must be checked with web search the same day. No medical/financial advice, no politics, nothing region-locked.
 - Commit only text recipes (script, shots, metadata, words, candidates, media, status). Never commit `secrets/`, media, audio or video.
 
@@ -14,7 +14,8 @@ Chrome for this channel: **Browser 2 (Windows)** `ca1f6053-a07b-4642-b242-a96b1a
 ```
 add_repo cosmicfrontiersci-hub/cosmic-frontier-pipeline (push) → clone → cd into it
 CFS_SECRETS_KEY='<from the task prompt>' bash setup.sh        # must end with the whoami line above
-python3 scripts/youtube.py apply-pending                     # titles any long-form the user uploaded by hand
+python3 scripts/youtube.py apply-pending                     # titles any video the user uploaded by hand
+# retry any episode whose status.json says pending_retry before making new ones
 ```
 
 ## 1. Today's line-up (dates in Asia/Riyadh; publish slots in config.schedule, US Eastern)
@@ -47,16 +48,13 @@ python3 fetch_media.py download <slug>
 - **Compilation (Fri):** `python3 compile_week.py <date>-weekly-best-of` (rebuilds the week's long-forms from their recipes)
 - Check every output: extract 3–4 frames with ffmpeg and look at them; duration in range; finalize prints loudness ≈ −14 LUFS.
 
-## 4. Upload
-**Shorts (automatic, Chrome):**
-1. `select_browser` `ca1f6053-a07b-4642-b242-a96b1a30e3af` → `tabs_context_mcp` (createIfEmpty) → open `https://studio.youtube.com/channel/UCwjvFS7uHZMnIa4AHq1B_LA/videos/upload?d=ud` → verify channel (hard rule).
-2. `cp episodes/<slug>/final_720p_small.mp4 /home/claude/<slug>.mp4` (≤ 3.5 MB; Chrome upload limit 3.8 MB) → `find` the file input → `file_upload`.
-3. Details: Title, Description, "Show more" → Tags, Video language **English**; Audience **No, it's not made for kids**; Related video → newest long-form (`python3 scripts/youtube.py latest --long`) if one exists.
-4. Next → Next → Visibility → **Schedule** at the slot (US Eastern) → Schedule. If scheduling fails: **Unlisted** → Save.
-5. `python3 scripts/youtube.py latest` to confirm; write `status.json` `{"state":"uploaded","video_id":"…"}`. If typing into Studio fails, close the dialog (draft) and run `python3 scripts/youtube.py apply <slug> <videoId>`.
-
-**Long-form and compilation (manual until the YouTube API audit passes):**
-`cp episodes/<slug>/final.mp4 /home/claude/<slug>.mp4` → SendUserFile (status proactive) with: "Drag this into YouTube Studio → Create → Upload videos on Cosmic Frontier Science, then just close the dialog. Title, description, tags and schedule are applied automatically." → write `status.json` `{"state":"pending_upload"}`. The evening check task runs `apply-pending`.
+## 4. Upload (YouTube Data API — verified working 27 Nov 2026)
+For each finished episode, in this order (Shorts first):
+1. Set `publishAt` in metadata.json from the schedule: `python3 scripts/youtube.py slot short 0|1|2`, `slot long`, `slot compilation` (US Eastern slots; prints UTC). Leave `privacy` as "private" — publishAt makes it a **Scheduled** video.
+2. Upload: `python3 scripts/youtube.py upload <slug> episodes/<slug>/final.mp4` (1080p master; Shorts are detected automatically from the 9:16 shape and <60 s length). It runs the channel guard first and writes status.json.
+3. If it prints **LOCKED PRIVATE**, stop all API uploads: send the remaining final.mp4 files to the user (SendUserFile, status proactive) to upload in Studio, write `{"state":"pending_upload"}`, and say why. `apply-pending` will title them once they appear.
+4. If YouTube refuses with a quota/limit error, keep the files, write `{"state":"pending_retry"}` and tell the user; the next run retries them first.
+5. Optional (only when the Cosmic Frontier Chrome, `ca1f6053-a07b-4642-b242-a96b1a30e3af`, is connected): in Studio set each Short's **Related video** to the newest long-form (`python3 scripts/youtube.py latest --long`). The API cannot set this field.
 
 ## 5. Finish
 `git add episodes/*/{script.txt,shots.json,metadata.json,words.json,candidates.json,media.json,status.json}` + any code fixes → commit → push to `main`.

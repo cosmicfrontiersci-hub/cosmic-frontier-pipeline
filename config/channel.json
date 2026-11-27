@@ -76,9 +76,9 @@
     "motion": "subtle zoom/pan"
   },
   "upload": {
-    "method": "youtube-studio-browser",
-    "note": "API uploads from an unaudited Google Cloud project are locked private; upload through YouTube Studio until the project passes the YouTube API audit.",
-    "default_privacy": "unlisted",
+    "method": "youtube-api",
+    "note": "API uploads verified 27 Nov 2026 (test Short stayed Unlisted, no restrictions). If an upload ever comes back forced to private (locked_private), stop API uploads and send files to the user to upload in Studio.",
+    "default_privacy": "private+publishAt",
     "made_for_kids": false,
     "hashtags": [
       "#space",

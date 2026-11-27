@@ -79,6 +79,58 @@ def apply(slug, video_id):
     print(f"Updated {video_id}: '{snippet['title']}' -> {status['privacyStatus']}{' at ' + meta['publishAt'] if meta.get('publishAt') else ''}")
 
 
+def upload(slug, path):
+    """Resumable API upload with the episode's metadata. Only works fully if the Google Cloud project passed
+    YouTube's API audit; otherwise YouTube forces the video to private (we detect and report that)."""
+    import os
+    guard()
+    meta = json.loads((episode_dir(slug) / "metadata.json").read_text())
+    want = meta.get("privacy", CFG["upload"]["default_privacy"])
+    status = {"privacyStatus": want, "selfDeclaredMadeForKids": False, "embeddable": True}
+    if meta.get("publishAt"):
+        status.update(privacyStatus="private", publishAt=meta["publishAt"])
+    body = {"snippet": {"title": meta["title"][:100], "description": meta["description"], "tags": meta["tags"],
+                        "categoryId": "28", "defaultLanguage": "en", "defaultAudioLanguage": "en"}, "status": status}
+    size = os.path.getsize(path)
+    init = urllib.request.Request(
+        "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+        data=json.dumps(body).encode(), method="POST",
+        headers={"Authorization": f"Bearer {access_token()}", "Content-Type": "application/json; charset=UTF-8",
+                 "X-Upload-Content-Length": str(size), "X-Upload-Content-Type": "video/mp4"})
+    with urllib.request.urlopen(init, timeout=60) as r:
+        location = r.headers["Location"]
+    with open(path, "rb") as f:
+        put = urllib.request.Request(location, data=f.read(), method="PUT", headers={"Content-Type": "video/mp4", "Content-Length": str(size)})
+    try:
+        with urllib.request.urlopen(put, timeout=900) as r:
+            v = json.load(r)
+    except urllib.error.HTTPError as e:
+        raise SystemExit(f"Upload failed {e.code}: {e.read().decode()[:600]}")
+    got = v["status"]["privacyStatus"]
+    locked = got != status["privacyStatus"]
+    (episode_dir(slug) / "status.json").write_text(json.dumps({"state": "uploaded", "video_id": v["id"], "via": "api",
+                                                                 "privacy": got, "locked_private": locked}, indent=1))
+    print(f"Uploaded {v['id']} https://youtu.be/{v['id']} privacy={got}" + ("  (LOCKED PRIVATE: project not audited)" if locked else ""))
+    return v
+
+
+def slot(kind, index=0, date=None):
+    """publishAt (UTC ISO) for a schedule slot in config.schedule (US Eastern). Uses the next future occurrence."""
+    from datetime import datetime, timedelta, timezone
+    from zoneinfo import ZoneInfo
+    sch = CFG["schedule"]
+    tz = ZoneInfo(sch["timezone"])
+    hhmm = {"short": sch["shorts_publish_times"][int(index)], "long": sch["long_publish_time"],
+            "compilation": sch["compilation_publish_time"]}[kind]
+    h, m = map(int, hhmm.split(":"))
+    now = datetime.now(tz)
+    day = datetime.fromisoformat(date).date() if date else now.date()
+    when = datetime(day.year, day.month, day.day, h, m, tzinfo=tz)
+    while when < now + timedelta(minutes=30):
+        when += timedelta(days=1)
+    return when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
 def apply_pending():
     """Long-form/compilation files are dragged into Studio by hand; YouTube titles them with the file name (= slug).
     Find those uploads and apply each episode's metadata, then mark the episode uploaded."""
@@ -105,6 +157,13 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "whoami"
     if cmd == "apply-pending":
         apply_pending(); sys.exit()
+    if cmd == "slot":   # slot short 0|1|2  /  slot long  /  slot compilation
+        print(slot(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else 0)); sys.exit()
+    if cmd == "upload":
+        upload(sys.argv[2], sys.argv[3]); sys.exit()
+    if cmd == "status":
+        v = call("GET", "videos", {"part": "status,processingDetails,snippet", "id": sys.argv[2]})
+        print(json.dumps(v.get("items", []), indent=1)); sys.exit()
     if cmd == "whoami":
         ch = guard()
         print(ch["id"], ch["snippet"]["title"])

@@ -1,1 +1,7 @@
-{"state":"tested","note":"pipeline test Short, not uploaded yet"}
+{
+ "state": "uploaded",
+ "video_id": "9Gkiv-NYq5I",
+ "via": "api",
+ "privacy": "unlisted",
+ "locked_private": false
+}
