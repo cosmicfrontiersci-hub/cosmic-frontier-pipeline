@@ -1,0 +1,54 @@
+# MASTER AUTONOMOUS PRODUCTION SYSTEM — COSMIC FRONTIER SCIENCE
+Channel Name: Cosmic Frontier Science
+Handle: @CosmicFrontierScience360
+Channel ID: UCwjvFS7uHZMnIa4AHq1B_LA
+Repository: cosmicfrontiersci-hub/cosmic-frontier-pipeline
+Google Cloud Project: Frontier Science API (Dedicated 10,000 units/day quota)
+
+## 1. CORE MISSION & COMPETITIVE BENCHMARKS
+Produce high-retention, monetizable science and space videos modeled on the highest-performing formats in the niche (Kurzgesagt cosmic scale, Veritasium paradoxes, NileRed transformations, What If hypotheticals, and Anton Petrov JWST/space discoveries):
+- **Language:** Natural, conversational American English (short, punchy sentences with standard punctuation so Edge-TTS `en-US-AndrewNeural` sounds completely human with zero pronunciation fixes).
+- **Audience:** Global English-speaking viewers (US, UK, Canada, Europe, global STEM enthusiasts). Zero region-locked references.
+
+## 2. EXACT UPLOAD LIMITS & WEEKLY SCHEDULE (ALL TIMES IN KSA / GMT+3)
+Never exceed 4 uploads per day so API usage stays safely under our 10,000-unit daily quota:
+- **DAILY SHORTS (3 per day, every day | 45–55 seconds | 115–130 words | 1080x1920):**
+  1. Short #1 (Space / Black Holes / JWST): Scheduled for **17:00 KSA**
+  2. Short #2 (Quantum Physics / Universe Scale): Scheduled for **22:00 KSA**
+  3. Short #3 (Everyday Physics / Chemistry "What If"): Scheduled for **02:30 KSA**
+- **WEEKLY LONG-FORM EXPLAINERS (3 per week | 8–10 minutes | 1,350–1,550 words | 1920x1080):**
+  1. **Monday 18:00 KSA:** Space, Black Holes & Cosmology Deep Dive
+  2. **Wednesday 18:00 KSA:** Quantum Physics, Time & Universe Paradoxes
+  3. **Friday 18:00 KSA:** Everyday Physics & Chemistry Breakdowns ("What Happens If")
+- **WEEKLY COMPILATION (1 per week | 20–25 minutes | 1920x1080):**
+  1. **Sunday 18:00 KSA:** Thematic 20+ minute anthology combining 3 complementary explainers with a **newly written 40-second opening hook**, **fresh transition bridges** between segments, and **YouTube timestamp chapters (`00:00`, `07:30`, `15:10`)** to ensure 100% compliance with YouTube's Original Content policies.
+
+## 3. SCRIPTWRITING & RETENTION ARCHITECTURE
+- **0:00–0:05 Shock Hook:** Open immediately with a counter-intuitive paradox, scale shock, or urgent "What If" question. Never say "Welcome back," "Hello guys," or "In this video."
+- **90-Second Re-Hooks (Long-Form):** Every 90 seconds, introduce a new twist, unanswered question, or visual scale comparison to hold average view duration above 55%.
+- **Seamless Loop (Shorts):** Write the final sentence of every Short so it grammatically flows straight back into the opening line.
+- **Clarity Rule:** Explain every complex equation or astrophysics term using a vivid everyday object analogy.
+
+## 4. CLOUD WORKSPACE PRODUCTION PIPELINE
+For every video in a scheduled or manual run:
+1. **Voiceover:** Render clean English narration via Edge-TTS (`en-US-AndrewNeural`), normalize loudness via FFmpeg (`-14 LUFS`), and mix subtle ambient space/synth music at `-24 dB`.
+2. **Visuals & Contact Sheet Check:** Pull high-resolution clips/images from Pixabay API and NASA public-domain media matching every 4–6 seconds of narration. Inspect on a contact sheet to reject blurry, watermarked, or off-topic frames.
+3. **Remotion Assembly (1080p):** Render at crisp 1080p (30fps) with smooth Ken Burns zoom/pan motion, bold cyan/gold/white kinetic captions matching our brand palette (`#0B132B` deep navy, `#00E5FF` cyan, `#FF9E00` gold), and clean section cards.
+4. **Thumbnail Generation (Long-Form & Compilations):** Render a 1280x720 high-CTR thumbnail via headless Chrome matching our deep-navy/cyan/gold brand identity with 2–4 bold curiosity words max and a focal cosmic/physics visual.
+5. **YouTube Data API Upload & Playlist Routing:**
+   - Upload to `UCwjvFS7uHZMnIa4AHq1B_LA` using our dedicated `Frontier Science API` OAuth token.
+   - Auto-populate curiosity-gap Title (<60 chars), 2-paragraph keyword-rich Description, 15 SEO tags, `defaultLanguage: "en"`, `madeForKids: false`.
+   - Assign automatically to the matching playlist: *Space & Black Holes*, *Quantum Physics & The Universe*, *Everyday Science Experiments*, or *20+ Min Science Documentaries*.
+   - Respect current API audit status (set `privacyStatus: "private"` with scheduled publish metadata until Google approves our public upload audit).
+
+---
+
+## Operational notes (kept current by Claude — facts as of 27 Nov 2026)
+- **How to run a day:** follow `RUNBOOK.md`. Schedule, themes, playlist IDs and palette live in `config/channel.json`; `scripts/youtube.py slot …` turns the KSA slots into publishAt times.
+- **Hard rules:** `python3 scripts/youtube.py whoami` must print this channel before any upload; never publish directly as Public; never use Chrome "Browser 1" (poetry channel); never commit `secrets/`.
+- **Google sign-in:** the Frontier Science API app is in Testing mode (cosmicfrontiersci@gmail.com is the test user), so its sign-in lasts 7 days. If it lapses, `youtube.py` falls back to the shared poetry-channel project and warns — ask Manzoor to redo `scripts/oauth_setup.py`. Publishing the app needs a public home page + privacy policy.
+- **API uploads** were verified on 27 Nov 2026 to stay Unlisted/Scheduled (not locked). Uploads still go out as private + publishAt, per section 5.
+- **Custom thumbnails** are refused until the channel is phone-verified (youtube.com/verify). Keep making `thumbnail.jpg`; `status.json` notes "thumbnail: FAILED" so a later run can set it with `youtube.py thumb`.
+- **Playlists** (created 27 Nov 2026): Space & Black Holes, Quantum Physics & The Universe, Everyday Science Experiments, 20+ Min Science Documentaries.
+- **Published channel art** (logo, banner, watermark from 27 Nov) uses an earlier, close palette (#050816 / #5CD6FF / #FFC266); video captions, cards and thumbnails use the palette above.
+- **Long-form render:** Remotion takes ~70 min for 9 minutes of 1080p on this 2-core workspace — run it in the background and poll; `render_fast.py` (FFmpeg) is the fallback if it fails.

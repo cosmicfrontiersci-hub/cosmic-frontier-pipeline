@@ -5,9 +5,13 @@ import {
 
 export type Shot = {src: string; from: number; dur: number; motion: 'in' | 'out' | 'pan'};
 export type Word = {text: string; start: number; end: number};
-export type EpisodeProps = {width: number; height: number; fps: number; durationInFrames: number; shots: Shot[]; words: Word[]; captions: boolean};
+export type Card = {from: number; dur: number; title: string; kicker?: string};
+export type EpisodeProps = {width: number; height: number; fps: number; durationInFrames: number; shots: Shot[]; words: Word[]; captions: boolean; cards?: Card[]};
 
-const GOLD = '#FFC266';
+// Brand palette (master plan): deep navy, cyan, gold.
+const NAVY = '#0B132B';
+const CYAN = '#00E5FF';
+const GOLD = '#FF9E00';
 const XFADE = 8; // frames
 
 // Load Montserrat from /public so captions render identically on every machine.
@@ -87,8 +91,9 @@ const Captions: React.FC<{words: Word[]}> = ({words}) => {
           return (
             <span key={i} style={{
               color: active ? GOLD : '#FFFFFF', margin: '0 12px', display: 'inline-block',
-              WebkitTextStroke: '10px rgba(5,8,22,0.92)', paintOrder: 'stroke fill',
-              textShadow: '0 6px 18px rgba(0,0,0,0.65)', transform: active ? 'scale(1.06)' : 'none',
+              WebkitTextStroke: '10px rgba(11,19,43,0.94)', paintOrder: 'stroke fill',
+              textShadow: active ? `0 0 22px ${CYAN}88, 0 6px 18px rgba(0,0,0,0.65)` : '0 6px 18px rgba(0,0,0,0.65)',
+              transform: active ? 'scale(1.07)' : 'none',
             }}>{w.text}</span>
           );
         })}
@@ -97,10 +102,33 @@ const Captions: React.FC<{words: Word[]}> = ({words}) => {
   );
 };
 
-export const Episode: React.FC<EpisodeProps> = ({shots, words, captions, fps}) => {
+const SectionCard: React.FC<{card: Card}> = ({card}) => {
+  const frame = useCurrentFrame();
+  const {fps, width, height} = useVideoConfig();
+  const total = card.dur * fps;
+  const inP = interpolate(frame, [0, 0.45 * fps], [0, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+  const outP = interpolate(frame, [total - 0.4 * fps, total], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const o = Math.min(inP, outP);
+  const vertical = height > width;
+  return (
+    <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center'}}>
+      <div style={{
+        opacity: o, transform: `translateY(${(1 - inP) * 30}px)`, background: 'rgba(11,19,43,0.80)', borderTop: `6px solid ${CYAN}`,
+        padding: vertical ? '36px 48px' : '34px 64px', maxWidth: width * 0.78, textAlign: 'center', fontFamily: FONT,
+        boxShadow: `0 0 60px ${CYAN}33`,
+      }}>
+        {card.kicker ? <div style={{color: CYAN, fontWeight: 700, fontSize: vertical ? 34 : 30, letterSpacing: 6, textTransform: 'uppercase', marginBottom: 12}}>{card.kicker}</div> : null}
+        <div style={{color: '#FFFFFF', fontWeight: 800, fontSize: vertical ? 64 : 62, lineHeight: 1.1}}>{card.title}</div>
+        <div style={{width: 120, height: 5, background: GOLD, margin: '20px auto 0'}} />
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+export const Episode: React.FC<EpisodeProps> = ({shots, words, captions, fps, cards}) => {
   useBrandFont();
   return (
-    <AbsoluteFill style={{backgroundColor: '#050816'}}>
+    <AbsoluteFill style={{backgroundColor: NAVY}}>
       {shots.map((s, i) => {
         const from = Math.round(s.from * fps);
         const dur = Math.round(s.dur * fps) + (i + 1 < shots.length ? XFADE : 0);
@@ -113,6 +141,11 @@ export const Episode: React.FC<EpisodeProps> = ({shots, words, captions, fps}) =
       {/* soft vignette + darker band behind captions for readability */}
       <AbsoluteFill style={{background: 'radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(0,0,0,0.45) 100%)'}} />
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0) 50%, rgba(0,0,0,0.28) 62%, rgba(0,0,0,0) 78%)'}} />
+      {(cards || []).map((c, i) => (
+        <Sequence key={`card${i}`} from={Math.round(c.from * fps)} durationInFrames={Math.max(1, Math.round(c.dur * fps))} layout="none">
+          <SectionCard card={c} />
+        </Sequence>
+      ))}
       {captions ? <Captions words={words} /> : null}
     </AbsoluteFill>
   );

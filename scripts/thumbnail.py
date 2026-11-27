@@ -1,0 +1,70 @@
+"""1280x720 thumbnail in the brand palette (deep navy / cyan / gold), rendered with headless Chrome.
+
+  python3 scripts/thumbnail.py <slug> "WORD WORD WORD" [--shot N] [--at SECONDS] [--hl N] [--image PATH]
+
+- 2-4 bold curiosity words; word number N (1-based, default last) is gold.
+- Background: a clean frame (no captions) from shot N's source footage (default shot 1), --at seconds into it, or --image.
+-> episodes/<slug>/thumbnail.jpg
+"""
+import base64, html, pathlib, subprocess, sys
+from common import CFG, ROOT, episode_dir
+from playwright.sync_api import sync_playwright
+
+B = CFG["brand"]
+
+
+def frame(video, at, out):
+    seek = [] if video.suffix.lower() in (".jpg", ".jpeg", ".png") else ["-ss", f"{at:.2f}"]
+    subprocess.run(["ffmpeg", "-y", "-v", "error", *seek, "-i", str(video), "-frames:v", "1",
+                    "-vf", "scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720", str(out)], check=True)
+
+
+def main():
+    args = sys.argv[1:]
+    slug, words = args[0], args[1].split()
+    if not 2 <= len(words) <= 4:
+        raise SystemExit("Use 2-4 words.")
+    opt = lambda k, d=None: args[args.index(k) + 1] if k in args else d
+    hl = int(opt("--hl", len(words))) - 1
+    ep = episode_dir(slug)
+    bg = pathlib.Path(opt("--image")) if opt("--image") else ep / "thumb_bg.jpg"
+    if not opt("--image"):
+        import json
+        media = {m["shot"]: ep / m["file"] for m in json.loads((ep / "media.json").read_text())}
+        src = media[int(opt("--shot", next(iter(media))))]
+        frame(src, float(opt("--at", 1.0)), bg)
+    bg64 = base64.b64encode(bg.read_bytes()).decode()
+    font = (ROOT / "remotion" / "public" / "fonts" / "Montserrat.ttf").as_uri()
+    logo = base64.b64encode((ROOT / "branding" / "out" / "cfs_watermark_300.png").read_bytes()).decode()
+    lines = "".join(f'<div class="w{" hl" if i == hl else ""}">{html.escape(w.upper())}</div>' for i, w in enumerate(words))
+    size = {2: 168, 3: 140, 4: 118}[len(words)]
+    page = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{{font-family:M;src:url("{font}");font-weight:100 900}}
+html,body{{margin:0}}
+.c{{width:1280px;height:720px;position:relative;overflow:hidden;background:{B['navy']} url(data:image/jpeg;base64,{bg64}) center/cover}}
+.shade{{position:absolute;inset:0;background:linear-gradient(90deg,{B['navy']}F2 0%,{B['navy']}C8 38%,{B['navy']}10 70%,transparent 100%)}}
+.vig{{position:absolute;inset:0;box-shadow:inset 0 0 160px rgba(0,0,0,.65)}}
+.t{{position:absolute;left:64px;top:50%;transform:translateY(-50%);font-family:M;font-weight:900;font-size:{size}px;line-height:.98;letter-spacing:-1px}}
+.w{{color:#fff;-webkit-text-stroke:10px {B['navy']};paint-order:stroke fill;text-shadow:0 10px 30px rgba(0,0,0,.7)}}
+.hl{{color:{B['gold']};text-shadow:0 0 40px {B['gold']}66,0 10px 30px rgba(0,0,0,.7)}}
+.bar{{position:absolute;left:64px;bottom:70px;width:220px;height:12px;background:{B['cyan']};box-shadow:0 0 30px {B['cyan']}AA}}
+.edge{{position:absolute;inset:0;border:6px solid {B['cyan']}55}}
+.logo{{position:absolute;right:34px;bottom:30px;width:96px;height:96px;opacity:.95}}
+</style></head><body><div class="c"><div class="shade"></div><div class="vig"></div><div class="t">{lines}</div>
+<div class="bar"></div><div class="edge"></div><img class="logo" src="data:image/png;base64,{logo}"></div></body></html>"""
+    tmp = ep / "thumb.html"
+    tmp.write_text(page)
+    out = ep / "thumbnail.jpg"
+    with sync_playwright() as p:
+        b = p.chromium.launch(channel="chrome")
+        pg = b.new_page(viewport={"width": 1280, "height": 720})
+        pg.goto(tmp.as_uri())
+        pg.wait_for_timeout(500)
+        pg.screenshot(path=str(out), type="jpeg", quality=90)
+        b.close()
+    tmp.unlink()
+    print(f"thumbnail: {out} ({out.stat().st_size / 1024:.0f} KB)")
+
+
+if __name__ == "__main__":
+    main()

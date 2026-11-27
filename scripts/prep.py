@@ -48,6 +48,31 @@ def shot_times(words, shots, total):
     return [(a, b - a) for a, b in zip(starts, ends)]
 
 
+def chapter_times(ep, words):
+    """metadata.json "chapters": [{"at": "<first words>", "title": "..."}] -> chapters.json (+ section cards)."""
+    meta_f = ep / "metadata.json"
+    meta = json.loads(meta_f.read_text()) if meta_f.exists() else {}
+    chs = meta.get("chapters") or []
+    if not chs:
+        return [], []
+    toks = [norm(w["text"]) for w in words]
+    out, i = [], 0
+    for c in chs:
+        target = [norm(x) for x in c["at"].split()]
+        for j in range(i, len(toks) - len(target) + 1):
+            if toks[j:j + len(target)] == target:
+                out.append({"start": 0.0 if j == 0 else round(words[j]["start"], 2), "title": c["title"]})
+                i = j + 1
+                break
+        else:
+            raise SystemExit(f"Chapter '{c['title']}': could not find '{c['at']}' in the voiceover words")
+    if out[0]["start"] > 0:
+        out.insert(0, {"start": 0.0, "title": "Intro"})
+    (ep / "chapters.json").write_text(json.dumps(out, indent=1))
+    cards = [{"from": c["start"], "dur": 2.8, "title": c["title"], "kicker": f"Part {n}"} for n, c in enumerate(out[1:], 2)]
+    return out, cards
+
+
 def make_clip(src, out, dur, fit, w, h):
     need = dur + XFADE + 0.3
     vf_cover = f"scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h},fps={FPS},setsar=1"
@@ -115,7 +140,9 @@ def main(slug, fmt="short"):
     run(["ffmpeg", "-y", "-i", str(work / "voice_norm.wav"), "-i", str(work / "music_norm.wav"), "-filter_complex",
          f"[0:a]apad[v];[v][1:a]amix=inputs=2:normalize=0:duration=longest,atrim=0:{total},alimiter=limit=0.9[a]", "-map", "[a]", "-c:a", "pcm_s16le", str(ep / "mix.wav")])
 
-    props = {"width": W, "height": H, "fps": FPS, "durationInFrames": round(total * FPS), "shots": props_shots, "words": words, "captions": fmt == "short" or True}
+    chapters, cards = chapter_times(ep, words)
+    props = {"width": W, "height": H, "fps": FPS, "durationInFrames": round(total * FPS), "shots": props_shots, "words": words,
+             "captions": True, "cards": cards if fmt != "short" else []}
     (pub / "props.json").write_text(json.dumps(props))
     print(f"total {total}s = {props['durationInFrames']} frames; props -> {pub / 'props.json'}")
 

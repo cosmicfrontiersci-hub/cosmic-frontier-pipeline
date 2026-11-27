@@ -7,9 +7,10 @@ burns word-highlight captions (ASS) and writes episodes/<slug>/render_video.mp4 
 import json, subprocess, sys
 from common import ROOT, episode_dir
 
-GOLD = "&H0066C2FF&"   # ASS colours are &HAABBGGRR
+GOLD = "&H00009EFF&"   # #FF9E00 (ASS colours are &HAABBGGRR)
 WHITE = "&H00FFFFFF&"
-OUTLINE = "&H00160805&"
+OUTLINE = "&H002B130B&"  # #0B132B
+CYAN = "&H00FFE500&"     # #00E5FF
 
 
 def ts(t):
@@ -18,7 +19,7 @@ def ts(t):
     return f"{int(h)}:{int(m):02d}:{s:05.2f}"
 
 
-def captions_ass(words, W, H, path):
+def captions_ass(words, W, H, path, cards=()):
     groups, cur = [], []
     for i, w in enumerate(words):
         prev = words[i - 1] if i else None
@@ -35,8 +36,12 @@ def captions_ass(words, W, H, path):
         "[V4+ Styles]",
         "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
         f"Style: Cap,Montserrat ExtraBold,{size},{WHITE},{WHITE},{OUTLINE},&H80000000&,-1,0,0,0,100,100,1,0,1,6,3,2,60,60,{margin_v},1",
+        f"Style: Card,Montserrat ExtraBold,{62 if W > H else 64},{WHITE},{WHITE},&H402B130B&,&H402B130B&,-1,0,0,0,100,100,1,0,3,28,0,5,80,80,0,1",
         "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
     ]
+    for c in cards:
+        kicker = "{\\fs30\\c" + CYAN + "}" + c.get("kicker", "").upper() + "\\N{\\fs" + str(62 if W > H else 64) + "\\c" + WHITE + "}"
+        lines.append(f"Dialogue: 1,{ts(c['from'])},{ts(c['from'] + c['dur'])},Card,,0,0,0,,{{\\fad(350,350)}}{kicker}{c['title']}")
     for gi, g in enumerate(groups):
         g_end = min(groups[gi + 1][0]["start"], g[-1]["end"] + 0.6) if gi + 1 < len(groups) else g[-1]["end"] + 0.4
         for wi, w in enumerate(g):
@@ -66,7 +71,7 @@ def main(slug):
     concat.write_text("\n".join(listing) + "\n")
     total = total_frames / fps
     ass = ep / "captions.ass"
-    captions_ass(props["words"], W, H, ass)
+    captions_ass(props["words"], W, H, ass, props.get("cards", []))
     fonts = ROOT / "remotion" / "public" / "fonts"
     cmd = ["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(concat),
            "-vf", f"fps={fps},trim=end_frame={total_frames},setpts=PTS-STARTPTS,ass={ass}:fontsdir={fonts}",

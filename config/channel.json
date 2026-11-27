@@ -42,20 +42,23 @@
       ],
       "rehook_seconds": 90,
       "days": [
-        "Sat",
         "Mon",
-        "Thu"
+        "Wed",
+        "Fri"
       ]
     },
     "compilation": {
       "width": 1920,
       "height": 1080,
       "fps": 30,
-      "min_minutes": 20,
-      "days": [
-        "Fri"
+      "minutes": [
+        20,
+        25
       ],
-      "source": "the week's long-form episodes, rebuilt from their recipes"
+      "days": [
+        "Sun"
+      ],
+      "structure": "new ~40 s opening hook + 3 complementary explainers + fresh voiced transition bridges + timestamp chapters"
     }
   },
   "audio": {
@@ -63,7 +66,7 @@
     "voice_lufs": -14
   },
   "captions": {
-    "style": "dynamic-word-highlight",
+    "style": "kinetic word highlight: white words, active word gold, cyan accents, deep-navy outline",
     "font": "Montserrat ExtraBold"
   },
   "visual_sources": [
@@ -99,21 +102,77 @@
     "fallback_project": "platinum-trees-431308-r8 (shared with the poetry channel)"
   },
   "schedule": {
-    "timezone": "America/New_York",
-    "shorts_per_day": 3,
-    "shorts_publish_times": [
-      "08:00",
-      "13:00",
-      "19:00"
+    "timezone": "Asia/Riyadh",
+    "max_uploads_per_day": 4,
+    "shorts": [
+      {
+        "time": "17:00",
+        "theme": "Space / Black Holes / JWST",
+        "playlist": "space"
+      },
+      {
+        "time": "22:00",
+        "theme": "Quantum Physics / Universe Scale",
+        "playlist": "quantum"
+      },
+      {
+        "time": "02:30",
+        "theme": "Everyday Physics / Chemistry \"What If\"",
+        "playlist": "everyday"
+      }
     ],
-    "long_publish_time": "15:00",
-    "compilation_publish_time": "15:00",
-    "note": "Times are US Eastern, aimed at high-RPM US/UK/EU viewers. Uploads saved as Scheduled (or Unlisted) for human review."
+    "long": {
+      "time": "18:00",
+      "days": {
+        "Mon": {
+          "theme": "Space, Black Holes & Cosmology Deep Dive",
+          "playlist": "space"
+        },
+        "Wed": {
+          "theme": "Quantum Physics, Time & Universe Paradoxes",
+          "playlist": "quantum"
+        },
+        "Fri": {
+          "theme": "Everyday Physics & Chemistry Breakdowns (\"What Happens If\")",
+          "playlist": "everyday"
+        }
+      }
+    },
+    "compilation": {
+      "time": "18:00",
+      "day": "Sun",
+      "playlist": "docs"
+    },
+    "note": "KSA times from Manzoor's master plan (27 Nov 2026): 17:00 = 9 AM EST, 22:00 = 2 PM EST, 02:30 = 6:30 PM EST, 18:00 = 10 AM EST."
   },
   "chrome": {
     "device_id": "ca1f6053-a07b-4642-b242-a96b1a30e3af",
     "name": "Browser 2 (Windows)",
     "never_use": "7b5714f3-607e-4004-bd92-979754b4a42c (poetry channel)"
   },
-  "repo": "cosmicfrontiersci-hub/cosmic-frontier-pipeline"
+  "repo": "cosmicfrontiersci-hub/cosmic-frontier-pipeline",
+  "playlists": {
+    "space": {
+      "title": "Space & Black Holes",
+      "id": "PLTX2EVPkyqO4"
+    },
+    "quantum": {
+      "title": "Quantum Physics & The Universe",
+      "id": "PLRQXrZZKfC5s"
+    },
+    "everyday": {
+      "title": "Everyday Science Experiments",
+      "id": "PLaRvYb433KQc"
+    },
+    "docs": {
+      "title": "20+ Min Science Documentaries",
+      "id": "PLd0QGbCgNRI0"
+    }
+  },
+  "brand": {
+    "navy": "#0B132B",
+    "cyan": "#00E5FF",
+    "gold": "#FF9E00",
+    "white": "#FFFFFF"
+  }
 }
