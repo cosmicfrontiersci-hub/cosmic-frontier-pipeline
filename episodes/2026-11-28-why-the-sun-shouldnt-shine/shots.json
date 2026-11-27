@@ -1,0 +1,256 @@
+[
+ {
+  "id": 1,
+  "at": "By the rules of",
+  "desc": "The Sun glowing in space",
+  "queries": [
+   [
+    "nasa_image",
+    "SDO sun full disk"
+   ],
+   [
+    "pixabay_video",
+    "sun space"
+   ]
+  ],
+  "pick": "px159409",
+  "motion": "in",
+  "fit": "cover"
+ },
+ {
+  "id": 2,
+  "at": "Its core is about",
+  "desc": "Sun surface plasma close-up",
+  "queries": [
+   [
+    "pixabay_video",
+    "sun surface"
+   ],
+   [
+    "pixabay_video",
+    "sun plasma"
+   ]
+  ],
+  "pick": "px53882",
+  "motion": "out",
+  "fit": "cover"
+ },
+ {
+  "id": 3,
+  "at": "Protons carry a positive",
+  "desc": "Glowing particles",
+  "queries": [
+   [
+    "pixabay_video",
+    "particles abstract blue"
+   ],
+   [
+    "pixabay_video",
+    "glowing particles"
+   ]
+  ],
+  "pick": "px5187",
+  "motion": "in",
+  "fit": "cover"
+ },
+ {
+  "id": 4,
+  "at": "Like two magnets forced",
+  "desc": "Magnets / repulsion",
+  "queries": [
+   [
+    "pixabay_video",
+    "magnets"
+   ],
+   [
+    "pixabay_video",
+    "magnetic field"
+   ]
+  ],
+  "pick": "px239680",
+  "motion": "pan",
+  "fit": "cover",
+  "pool": 5
+ },
+ {
+  "id": 5,
+  "at": "To break through that",
+  "desc": "Invisible energy wall",
+  "queries": [
+   [
+    "pixabay_video",
+    "energy field abstract"
+   ],
+   [
+    "pixabay_video",
+    "force field"
+   ]
+  ],
+  "pick": "px342580",
+  "motion": "in",
+  "fit": "cover"
+ },
+ {
+  "id": 6,
+  "at": "That's hundreds of times",
+  "desc": "Extreme heat, fire plasma",
+  "queries": [
+   [
+    "pixabay_video",
+    "plasma fire"
+   ],
+   [
+    "pixabay_video",
+    "fire slow motion"
+   ]
+  ],
+  "pick": "px40743",
+  "motion": "out",
+  "fit": "cover"
+ },
+ {
+  "id": 7,
+  "at": "So how does the",
+  "desc": "Solar flares",
+  "queries": [
+   [
+    "pixabay_video",
+    "solar flare"
+   ],
+   [
+    "pixabay_video",
+    "sun corona"
+   ]
+  ],
+  "pick": "px298956",
+  "motion": "in",
+  "fit": "cover"
+ },
+ {
+  "id": 8,
+  "at": "At tiny scales, a",
+  "desc": "Atom / particle",
+  "queries": [
+   [
+    "pixabay_video",
+    "atom"
+   ],
+   [
+    "pixabay_video",
+    "atom particles"
+   ]
+  ],
+  "pick": "px13232",
+  "motion": "in",
+  "fit": "cover"
+ },
+ {
+  "id": 9,
+  "at": "It's also a wave",
+  "desc": "Light waves",
+  "queries": [
+   [
+    "pixabay_video",
+    "light waves abstract"
+   ],
+   [
+    "pixabay_video",
+    "wave abstract"
+   ]
+  ],
+  "pick": "px47712",
+  "motion": "pan",
+  "fit": "cover"
+ },
+ {
+  "id": 10,
+  "at": "Once in a while",
+  "desc": "Passing through a wall of light",
+  "queries": [
+   [
+    "pixabay_video",
+    "light tunnel"
+   ],
+   [
+    "pixabay_video",
+    "portal light"
+   ]
+  ],
+  "pick": "px31495",
+  "motion": "in",
+  "fit": "cover"
+ },
+ {
+  "id": 11,
+  "at": "It's incredibly rare",
+  "desc": "Starfield",
+  "queries": [
+   [
+    "pixabay_video",
+    "stars space"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ]
+  ],
+  "pick": "px215697",
+  "motion": "out",
+  "fit": "cover"
+ },
+ {
+  "id": 12,
+  "at": "But the Sun has",
+  "desc": "Sun in space",
+  "queries": [
+   [
+    "pixabay_video",
+    "sun rotating"
+   ],
+   [
+    "pixabay_video",
+    "sun"
+   ]
+  ],
+  "pick": "px191325",
+  "motion": "in",
+  "fit": "cover",
+  "pool": 1
+ },
+ {
+  "id": 13,
+  "at": "than there are grains",
+  "desc": "Sand grains / dunes",
+  "queries": [
+   [
+    "pixabay_video",
+    "sand dunes"
+   ],
+   [
+    "pixabay_video",
+    "sand grains"
+   ]
+  ],
+  "pick": "px339347",
+  "motion": "in",
+  "fit": "cover"
+ },
+ {
+  "id": 14,
+  "at": "And here's the strange",
+  "desc": "Sunrise over Earth",
+  "queries": [
+   [
+    "pixabay_video",
+    "earth sunrise space"
+   ],
+   [
+    "pixabay_video",
+    "sunrise"
+   ]
+  ],
+  "pick": "px20763",
+  "motion": "in",
+  "fit": "cover"
+ }
+]

@@ -2,6 +2,10 @@
  "state": "uploaded",
  "video_id": "9Gkiv-NYq5I",
  "via": "api",
- "privacy": "unlisted",
- "locked_private": false
+ "privacy": "private",
+ "locked_private": false,
+ "publishAt": "2026-11-28T14:00:00Z",
+ "notes": [
+  "playlist: Space & Black Holes"
+ ]
 }

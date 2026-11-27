@@ -1,0 +1,642 @@
+[
+ {
+  "text": "What",
+  "start": 0.1,
+  "end": 0.322
+ },
+ {
+  "text": "if",
+  "start": 0.336,
+  "end": 0.419
+ },
+ {
+  "text": "ice",
+  "start": 0.433,
+  "end": 0.614
+ },
+ {
+  "text": "sank",
+  "start": 0.628,
+  "end": 1.044
+ },
+ {
+  "text": "Many",
+  "start": 1.453,
+  "end": 1.856
+ },
+ {
+  "text": "lakes",
+  "start": 1.869,
+  "end": 2.231
+ },
+ {
+  "text": "and",
+  "start": 2.244,
+  "end": 2.369
+ },
+ {
+  "text": "rivers",
+  "start": 2.383,
+  "end": 2.758
+ },
+ {
+  "text": "would",
+  "start": 2.772,
+  "end": 2.925
+ },
+ {
+  "text": "freeze",
+  "start": 2.939,
+  "end": 3.356
+ },
+ {
+  "text": "from",
+  "start": 3.369,
+  "end": 3.522
+ },
+ {
+  "text": "the",
+  "start": 3.536,
+  "end": 3.619
+ },
+ {
+  "text": "bottom",
+  "start": 3.633,
+  "end": 3.994
+ },
+ {
+  "text": "up",
+  "start": 4.008,
+  "end": 4.203
+ },
+ {
+  "text": "some",
+  "start": 4.508,
+  "end": 4.661
+ },
+ {
+  "text": "of",
+  "start": 4.675,
+  "end": 4.744
+ },
+ {
+  "text": "them",
+  "start": 4.758,
+  "end": 4.883
+ },
+ {
+  "text": "solid",
+  "start": 4.897,
+  "end": 5.411
+ },
+ {
+  "text": "And",
+  "start": 5.814,
+  "end": 6.022
+ },
+ {
+  "text": "most",
+  "start": 6.036,
+  "end": 6.356
+ },
+ {
+  "text": "of",
+  "start": 6.369,
+  "end": 6.439
+ },
+ {
+  "text": "the",
+  "start": 6.453,
+  "end": 6.536
+ },
+ {
+  "text": "life",
+  "start": 6.55,
+  "end": 6.911
+ },
+ {
+  "text": "inside",
+  "start": 6.925,
+  "end": 7.369
+ },
+ {
+  "text": "them",
+  "start": 7.383,
+  "end": 7.494
+ },
+ {
+  "text": "would",
+  "start": 7.508,
+  "end": 7.647
+ },
+ {
+  "text": "die",
+  "start": 7.661,
+  "end": 7.994
+ },
+ {
+  "text": "Almost",
+  "start": 8.397,
+  "end": 8.925
+ },
+ {
+  "text": "every",
+  "start": 9.05,
+  "end": 9.286
+ },
+ {
+  "text": "substance",
+  "start": 9.3,
+  "end": 9.856
+ },
+ {
+  "text": "gets",
+  "start": 9.869,
+  "end": 10.092
+ },
+ {
+  "text": "denser",
+  "start": 10.106,
+  "end": 10.508
+ },
+ {
+  "text": "when",
+  "start": 10.522,
+  "end": 10.633
+ },
+ {
+  "text": "it",
+  "start": 10.647,
+  "end": 10.717
+ },
+ {
+  "text": "freezes",
+  "start": 10.731,
+  "end": 11.397
+ },
+ {
+  "text": "Solids",
+  "start": 11.8,
+  "end": 12.369
+ },
+ {
+  "text": "sink",
+  "start": 12.383,
+  "end": 12.758
+ },
+ {
+  "text": "But",
+  "start": 13.161,
+  "end": 13.369
+ },
+ {
+  "text": "water",
+  "start": 13.383,
+  "end": 13.731
+ },
+ {
+  "text": "breaks",
+  "start": 13.744,
+  "end": 14.064
+ },
+ {
+  "text": "the",
+  "start": 14.078,
+  "end": 14.175
+ },
+ {
+  "text": "rule",
+  "start": 14.189,
+  "end": 14.564
+ },
+ {
+  "text": "When",
+  "start": 14.967,
+  "end": 15.203
+ },
+ {
+  "text": "water",
+  "start": 15.217,
+  "end": 15.536
+ },
+ {
+  "text": "freezes",
+  "start": 15.55,
+  "end": 16.119
+ },
+ {
+  "text": "its",
+  "start": 16.258,
+  "end": 16.383
+ },
+ {
+  "text": "molecules",
+  "start": 16.397,
+  "end": 17.05
+ },
+ {
+  "text": "lock",
+  "start": 17.064,
+  "end": 17.356
+ },
+ {
+  "text": "into",
+  "start": 17.369,
+  "end": 17.619
+ },
+ {
+  "text": "a",
+  "start": 17.633,
+  "end": 17.731
+ },
+ {
+  "text": "roomy",
+  "start": 17.744,
+  "end": 18.244
+ },
+ {
+  "text": "six-sided",
+  "start": 18.55,
+  "end": 19.231
+ },
+ {
+  "text": "crystal",
+  "start": 19.244,
+  "end": 19.8
+ },
+ {
+  "text": "like",
+  "start": 20.203,
+  "end": 20.342
+ },
+ {
+  "text": "people",
+  "start": 20.356,
+  "end": 20.744
+ },
+ {
+  "text": "holding",
+  "start": 20.758,
+  "end": 21.078
+ },
+ {
+  "text": "hands",
+  "start": 21.092,
+  "end": 21.494
+ },
+ {
+  "text": "in",
+  "start": 21.508,
+  "end": 21.578
+ },
+ {
+  "text": "a",
+  "start": 21.592,
+  "end": 21.661
+ },
+ {
+  "text": "wide",
+  "start": 21.675,
+  "end": 22.078
+ },
+ {
+  "text": "circle",
+  "start": 22.092,
+  "end": 22.536
+ },
+ {
+  "text": "That",
+  "start": 22.939,
+  "end": 23.189
+ },
+ {
+  "text": "leaves",
+  "start": 23.203,
+  "end": 23.481
+ },
+ {
+  "text": "extra",
+  "start": 23.494,
+  "end": 23.814
+ },
+ {
+  "text": "space",
+  "start": 23.828,
+  "end": 24.411
+ },
+ {
+  "text": "So",
+  "start": 24.814,
+  "end": 25.133
+ },
+ {
+  "text": "ice",
+  "start": 25.147,
+  "end": 25.397
+ },
+ {
+  "text": "is",
+  "start": 25.411,
+  "end": 25.536
+ },
+ {
+  "text": "about",
+  "start": 25.55,
+  "end": 25.842
+ },
+ {
+  "text": "nine",
+  "start": 25.856,
+  "end": 26.189
+ },
+ {
+  "text": "percent",
+  "start": 26.203,
+  "end": 26.633
+ },
+ {
+  "text": "less",
+  "start": 26.647,
+  "end": 26.911
+ },
+ {
+  "text": "dense",
+  "start": 26.925,
+  "end": 27.203
+ },
+ {
+  "text": "than",
+  "start": 27.217,
+  "end": 27.411
+ },
+ {
+  "text": "liquid",
+  "start": 27.425,
+  "end": 27.717
+ },
+ {
+  "text": "water",
+  "start": 27.731,
+  "end": 28.175
+ },
+ {
+  "text": "That's",
+  "start": 28.578,
+  "end": 28.842
+ },
+ {
+  "text": "why",
+  "start": 28.856,
+  "end": 29.05
+ },
+ {
+  "text": "it",
+  "start": 29.064,
+  "end": 29.147
+ },
+ {
+  "text": "floats",
+  "start": 29.161,
+  "end": 29.731
+ },
+ {
+  "text": "And",
+  "start": 30.133,
+  "end": 30.328
+ },
+ {
+  "text": "there's",
+  "start": 30.342,
+  "end": 30.55
+ },
+ {
+  "text": "more",
+  "start": 30.564,
+  "end": 30.953
+ },
+ {
+  "text": "Water",
+  "start": 31.356,
+  "end": 31.786
+ },
+ {
+  "text": "is",
+  "start": 31.8,
+  "end": 31.925
+ },
+ {
+  "text": "densest",
+  "start": 31.939,
+  "end": 32.494
+ },
+ {
+  "text": "at",
+  "start": 32.508,
+  "end": 32.619
+ },
+ {
+  "text": "four",
+  "start": 32.633,
+  "end": 32.925
+ },
+ {
+  "text": "degrees",
+  "start": 32.939,
+  "end": 33.411
+ },
+ {
+  "text": "Celsius",
+  "start": 33.425,
+  "end": 34.133
+ },
+ {
+  "text": "So",
+  "start": 34.536,
+  "end": 34.814
+ },
+ {
+  "text": "in",
+  "start": 34.828,
+  "end": 34.953
+ },
+ {
+  "text": "winter",
+  "start": 34.967,
+  "end": 35.356
+ },
+ {
+  "text": "the",
+  "start": 35.536,
+  "end": 35.633
+ },
+ {
+  "text": "coldest",
+  "start": 35.647,
+  "end": 36.05
+ },
+ {
+  "text": "water",
+  "start": 36.064,
+  "end": 36.411
+ },
+ {
+  "text": "rises",
+  "start": 36.425,
+  "end": 37.05
+ },
+ {
+  "text": "and",
+  "start": 37.147,
+  "end": 37.272
+ },
+ {
+  "text": "ice",
+  "start": 37.286,
+  "end": 37.481
+ },
+ {
+  "text": "forms",
+  "start": 37.494,
+  "end": 37.842
+ },
+ {
+  "text": "on",
+  "start": 37.856,
+  "end": 38.008
+ },
+ {
+  "text": "top",
+  "start": 38.022,
+  "end": 38.467
+ },
+ {
+  "text": "like",
+  "start": 38.772,
+  "end": 38.911
+ },
+ {
+  "text": "a",
+  "start": 38.925,
+  "end": 38.967
+ },
+ {
+  "text": "lid",
+  "start": 38.981,
+  "end": 39.369
+ },
+ {
+  "text": "That",
+  "start": 39.772,
+  "end": 40.008
+ },
+ {
+  "text": "lid",
+  "start": 40.022,
+  "end": 40.175
+ },
+ {
+  "text": "insulates",
+  "start": 40.189,
+  "end": 40.731
+ },
+ {
+  "text": "everything",
+  "start": 40.772,
+  "end": 41.203
+ },
+ {
+  "text": "below",
+  "start": 41.217,
+  "end": 41.661
+ },
+ {
+  "text": "Fish",
+  "start": 42.064,
+  "end": 42.397
+ },
+ {
+  "text": "survive",
+  "start": 42.411,
+  "end": 42.897
+ },
+ {
+  "text": "the",
+  "start": 42.911,
+  "end": 42.967
+ },
+ {
+  "text": "whole",
+  "start": 42.981,
+  "end": 43.3
+ },
+ {
+  "text": "winter",
+  "start": 43.314,
+  "end": 43.633
+ },
+ {
+  "text": "under",
+  "start": 43.647,
+  "end": 43.869
+ },
+ {
+  "text": "it",
+  "start": 43.883,
+  "end": 44.022
+ },
+ {
+  "text": "So",
+  "start": 44.425,
+  "end": 44.675
+ },
+ {
+  "text": "next",
+  "start": 44.689,
+  "end": 44.953
+ },
+ {
+  "text": "time",
+  "start": 44.967,
+  "end": 45.161
+ },
+ {
+  "text": "you",
+  "start": 45.175,
+  "end": 45.258
+ },
+ {
+  "text": "drop",
+  "start": 45.272,
+  "end": 45.606
+ },
+ {
+  "text": "ice",
+  "start": 45.619,
+  "end": 45.883
+ },
+ {
+  "text": "in",
+  "start": 45.897,
+  "end": 45.981
+ },
+ {
+  "text": "a",
+  "start": 45.994,
+  "end": 46.064
+ },
+ {
+  "text": "drink",
+  "start": 46.078,
+  "end": 46.494
+ },
+ {
+  "text": "ask",
+  "start": 46.856,
+  "end": 47.078
+ },
+ {
+  "text": "yourself",
+  "start": 47.092,
+  "end": 47.619
+ }
+]

@@ -3,9 +3,9 @@
   python3 scripts/fetch_media.py candidates <slug>   -> candidates.json + contact_sheet.jpg (3 per query, labelled)
   python3 scripts/fetch_media.py download <slug>     -> downloads each shot's pick (shots.json "pick": "<cand id>", default first)
 """
-import io, json, sys, textwrap, urllib.parse, urllib.request
+import io, json, pathlib, sys, textwrap, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
-from common import episode_dir, pixabay_key
+from common import EPISODES, episode_dir, pixabay_key
 from PIL import Image, ImageDraw, ImageFont
 
 UA = {"User-Agent": "CosmicFrontierScience/1.0"}
@@ -159,5 +159,81 @@ def download(slug):
         print(m["shot"], m["file"], m["source"])
 
 
+# ---------- rule-based picking (no visual review) ----------
+BAD_TAGS = {"text", "logo", "words", "word", "letters", "letter", "typography", "sign", "signage", "banner", "watermark",
+            "brand", "advertising", "advertisement", "font", "quote", "title", "intro", "subscribe", "youtube", "christmas",
+            "portrait", "selfie", "face", "model", "woman", "man", "girl", "boy", "beer", "wine", "alcohol", "whiskey",
+            "cocktail", "cigarette", "smoking", "gun", "weapon", "blood", "religion", "church", "temple", "flag"}
+STOP = {"the", "a", "of", "in", "and", "on", "with", "to", "from", "for"}
+
+
+def pixabay_search(q):
+    import math
+    url = "https://pixabay.com/api/videos/?" + urllib.parse.urlencode({"key": pixabay_key(), "q": q, "per_page": 30, "safesearch": "true"})
+    out = []
+    for h in http_json(url).get("hits", []):
+        v = h["videos"]
+        best = v.get("large") if v.get("large", {}).get("url") else v.get("medium")
+        if not best or not best.get("url") or best.get("width", 0) < 1920 or best.get("height", 0) < 1080:
+            continue  # >= 1080p only
+        tags = {t.strip().lower() for t in h.get("tags", "").split(",")}
+        tag_words = {w for t in tags for w in t.split()}
+        if tag_words & BAD_TAGS:
+            continue
+        out.append({"src": "pixabay", "kind": "video", "id": f"px{h['id']}", "page": h["pageURL"], "url": best["url"],
+                    "w": best["width"], "h": best["height"], "dur": h["duration"], "thumb": best.get("thumbnail"),
+                    "credit": h.get("user", ""), "tags": sorted(tags), "pop": math.log10(h.get("downloads", 0) + 1)})
+    return out
+
+
+def score(c, query, need):
+    qw = {w for w in query.lower().split() if w not in STOP}
+    tw = {w for t in c.get("tags", []) for w in t.split()}
+    s = 10 * len(qw & tw) + c.get("pop", 0) + (3 if c.get("w", 0) >= 3840 else 0)
+    if c["kind"] == "video":
+        s += 2 if c["dur"] >= need + 1 else (-4 if c["dur"] < need else 0)
+    return s
+
+
+def auto(slug, fmt="short"):
+    """Pick footage for every shot by resolution, duration and tag match. Needs words.json (run tts.py first)."""
+    import random
+    sys.path.insert(0, str(pathlib.Path(__file__).parent))
+    from prep import shot_times, probe_duration, TAIL
+    ep = episode_dir(slug)
+    shots = json.loads((ep / "shots.json").read_text())
+    words = json.loads((ep / "words.json").read_text())
+    total = round(probe_duration(ep / "voice.mp3") + TAIL, 2)
+    times = shot_times(words, shots, total)
+    used = set()
+    for mj in sorted(EPISODES.glob("*/media.json"), reverse=True)[:40]:  # don't reuse recent clips
+        try:
+            used |= {m["file"].split("_", 1)[1].rsplit(".", 1)[0] for m in json.loads(mj.read_text())}
+        except Exception:
+            pass
+    cache, cands_out, motions = {}, {}, ["in", "out", "in", "pan"]
+    for s, (start, dur) in zip(shots, times):
+        pool = []
+        for src, q in s["queries"]:
+            if q not in cache:
+                cache[q] = pixabay_search(q) if src == "pixabay_video" else nasa_image(q)
+            pool += [(score(c, q, dur), c) for c in cache[q]]
+        pool = [(sc, c) for sc, c in pool if c["id"] not in used]
+        if not pool:  # fall back to safe generic footage
+            for q in ("space stars", "galaxy", "nebula"):
+                cache.setdefault(q, pixabay_search(q))
+                pool += [(score(c, q, dur), c) for c in cache[q] if c["id"] not in used]
+        pool.sort(key=lambda x: -x[0])
+        if not pool:
+            raise SystemExit(f"No usable footage for shot {s['id']} ({s['queries']})")
+        best = pool[0][1]
+        used.add(best["id"])
+        cands_out[str(s["id"])] = [c for _, c in pool[:5]]
+        s.update(pick=best["id"], fit="cover", motion=motions[(s["id"] - 1) % 4], pool=s["id"])
+        print(f"shot {s['id']:>3} {dur:4.1f}s  {best['id']:<14} {best.get('w')}x{best.get('h')}  {s['queries'][0][1]}")
+    (ep / "candidates.json").write_text(json.dumps(cands_out, indent=1))
+    (ep / "shots.json").write_text(json.dumps(shots, indent=1))
+
+
 if __name__ == "__main__":
-    {"candidates": candidates, "download": download}[sys.argv[1]](sys.argv[2])
+    {"candidates": candidates, "download": download, "auto": auto}[sys.argv[1]](sys.argv[2])

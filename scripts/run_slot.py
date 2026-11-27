@@ -1,0 +1,139 @@
+"""One publishing slot, end to end, with no human or Claude in the loop (used by GitHub Actions).
+
+  python3 scripts/run_slot.py short0|short1|short2|long|compilation [--dry-run] [--no-push]
+
+1. channel guard, work out the publish time (next occurrence of the slot's KSA time), skip if already filled
+2. script via the free LLM chain (generate_script.py) with an automatic fact-check
+3. voice (Edge-TTS Andrew) -> rule-based footage -> render (Remotion for Shorts; FFmpeg fast renderer for long-form by default)
+4. thumbnail (long-form, compilation) -> upload as Scheduled + playlist + chapters -> commit the recipe back to the repo
+"""
+import json, os, subprocess, sys
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
+from common import CFG, EPISODES, ROOT
+
+KSA = ZoneInfo("Asia/Riyadh")
+S = ROOT / "scripts"
+LONG_RENDERER = os.environ.get("LONG_RENDERER", "fast")  # fast | remotion
+
+
+def sh(*cmd, cwd=S, capture=False):
+    print("+", " ".join(str(c) for c in cmd), flush=True)
+    r = subprocess.run([str(c) for c in cmd], cwd=cwd, check=True, text=True, capture_output=capture)
+    return r.stdout.strip() if capture else None
+
+
+def py(*args, capture=False):
+    return sh(sys.executable, *args, capture=capture)
+
+
+def slot_time(kind):
+    sch = CFG["schedule"]
+    hhmm = {"short0": sch["shorts"][0]["time"], "short1": sch["shorts"][1]["time"], "short2": sch["shorts"][2]["time"],
+            "long": sch["long"]["time"], "compilation": sch["compilation"]["time"]}[kind]
+    h, m = map(int, hhmm.split(":"))
+    now = datetime.now(KSA)
+    t = now.replace(hour=h, minute=m, second=0, microsecond=0)
+    while t < now + timedelta(minutes=20):
+        t += timedelta(days=1)
+    return t
+
+
+def already_filled(publish_at):
+    for st in EPISODES.glob("*/status.json"):
+        s = json.loads(st.read_text())
+        if s.get("publishAt") == publish_at and s.get("state") == "uploaded":
+            return st.parent.name
+    return None
+
+
+def render(slug, fmt):
+    py("prep.py", slug, "short" if fmt == "short" else "long")
+    if fmt == "short" or LONG_RENDERER == "remotion":
+        sh("npx", "remotion", "render", "src/index.ts", "Episode", f"../episodes/{slug}/render_video.mp4",
+           "--props=public/ep/props.json", f"--browser-executable={os.environ.get('CHROME_PATH', '/usr/bin/google-chrome')}",
+           f"--concurrency={os.environ.get('RENDER_CONCURRENCY', '2')}", "--muted", "--codec=h264", "--crf=18",
+           "--x264-preset=veryfast", "--log=error", cwd=ROOT / "remotion")
+    else:
+        py("render_fast.py", slug)
+    py("finalize.py", slug)
+
+
+def build(slug, fmt):
+    py("tts.py", slug)
+    py("fetch_media.py", "auto", slug)
+    py("fetch_media.py", "download", slug)
+    render(slug, fmt)
+
+
+def thumb(slug, image=None):
+    meta = json.loads((EPISODES / slug / "metadata.json").read_text())
+    words = (meta.get("thumb_words") or " ".join(meta["title"].split()[:3])).replace("?", "").split()[:4]
+    if len(words) < 2:
+        words = meta["title"].split()[:3]
+    args = ["thumbnail.py", slug, " ".join(words)] + (["--image", image] if image else ["--shot", "1", "--at", "1"])
+    try:
+        py(*args)
+    except subprocess.CalledProcessError:
+        print("thumbnail failed; continuing without it", flush=True)
+
+
+def push(paths, message):
+    sh("git", "add", *paths, cwd=ROOT)
+    if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT).returncode == 0:
+        return
+    sh("git", "commit", "-m", message, cwd=ROOT)
+    for _ in range(4):
+        if subprocess.run(["git", "pull", "--rebase", "-X", "theirs"], cwd=ROOT).returncode == 0 and \
+           subprocess.run(["git", "push"], cwd=ROOT).returncode == 0:
+            return
+    print("WARNING: could not push the recipe", flush=True)
+
+
+def recipe_paths(slug):
+    ep = EPISODES / slug
+    return [str(p) for n in ("script.txt", "shots.json", "metadata.json", "words.json", "candidates.json", "media.json", "status.json", "chapters.json", "parts.json")
+            for p in [ep / n] if p.exists()]
+
+
+def main(kind, dry=False, do_push=True):
+    py("youtube.py", "whoami")
+    when = slot_time(kind)
+    publish_at = when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    print(f"slot {kind} -> {when:%a %d %b %H:%M} KSA ({publish_at})", flush=True)
+    filled = already_filled(publish_at)
+    if filled:
+        print(f"Slot already filled by {filled}; nothing to do.")
+        return
+    date = (when - timedelta(days=1) if when.hour < 10 else when).date().isoformat()  # 02:30 belongs to the previous day's batch
+
+    if kind == "compilation":
+        comp = py("generate_script.py", "compilation", "--publish-at", publish_at, "--date", date, capture=True).splitlines()[-1]
+        for k in ("hook", "bridge1", "bridge2"):
+            build(f"{comp}-{k}", "long")
+        py("compile_week.py", comp, *json.loads((EPISODES / comp / "metadata.json").read_text())["parts"])
+        frame = EPISODES / comp / "thumb_src.jpg"
+        sh("ffmpeg", "-y", "-v", "error", "-ss", "8", "-i", EPISODES / f"{comp}-hook" / "media" / sorted(os.listdir(EPISODES / f"{comp}-hook" / "media"))[0],
+           "-frames:v", "1", frame, cwd=ROOT)
+        thumb(comp, str(frame))
+        slug, segs = comp, [f"{comp}-{k}" for k in ("hook", "bridge1", "bridge2")]
+    else:
+        slug = py("generate_script.py", kind, "--publish-at", publish_at, "--date", date, capture=True).splitlines()[-1]
+        fmt = "short" if kind.startswith("short") else "long"
+        build(slug, fmt)
+        if fmt == "long":
+            thumb(slug)
+        segs = []
+
+    if dry:
+        print(f"DRY RUN: built episodes/{slug}/final.mp4, not uploading.")
+        return
+    py("youtube.py", "upload", slug, f"../episodes/{slug}/final.mp4")
+    if do_push:
+        paths = recipe_paths(slug) + [p for s in segs for p in recipe_paths(s)]
+        push(paths, f"Episode {slug} ({kind}) scheduled {publish_at}")
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    main(a[0], dry="--dry-run" in a, do_push="--no-push" not in a)

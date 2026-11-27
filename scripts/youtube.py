@@ -70,17 +70,55 @@ def guard():
 
 
 # ---------- schedule ----------
-def slot(kind, index=0):
-    """publishAt (UTC ISO) for the next future occurrence of a KSA slot from config.schedule."""
+def batch_slots(day=None):
+    """Publish slots for one day's batch (KSA). Times before 10:00 (e.g. the 02:30 Short) fall the following night."""
     sch = CFG["schedule"]
-    hhmm = {"short": lambda: sch["shorts"][int(index)]["time"], "long": lambda: sch["long"]["time"],
-            "compilation": lambda: sch["compilation"]["time"]}[kind]()
-    h, m = map(int, hhmm.split(":"))
-    now = datetime.now(KSA)
-    when = now.replace(hour=h, minute=m, second=0, microsecond=0)
-    while when < now + timedelta(minutes=30):
-        when += timedelta(days=1)
-    return when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    d = datetime.fromisoformat(day).date() if day else datetime.now(KSA).date()
+    def at(hhmm):
+        h, m = map(int, hhmm.split(":"))
+        t = datetime(d.year, d.month, d.day, h, m, tzinfo=KSA)
+        return t + timedelta(days=1) if h < 10 else t
+    out = [(f"short {i}", s["theme"], s["playlist"], at(s["time"])) for i, s in enumerate(sch["shorts"])]
+    wd = d.strftime("%a")
+    if wd in sch["long"]["days"]:
+        L = sch["long"]["days"][wd]
+        out.append(("long", L["theme"], L["playlist"], at(sch["long"]["time"])))
+    if wd == sch["compilation"]["day"]:
+        out.append(("compilation", "20-25 min compilation of the week's 3 long-forms", sch["compilation"]["playlist"], at(sch["compilation"]["time"])))
+    return d, out
+
+
+def utc(t):
+    return t.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def slot(kind, index=0, day=None):
+    """publishAt (UTC ISO) for a slot of today's batch (or --date YYYY-MM-DD)."""
+    name = f"short {int(index)}" if kind == "short" else kind
+    _, slots = batch_slots(day)
+    match = next((s for s in slots if s[0] == name), None)
+    if not match:
+        raise SystemExit(f"No '{name}' slot in this day's plan.")
+    if match[3] < datetime.now(KSA) + timedelta(minutes=30):
+        raise SystemExit(f"The {name} slot ({match[3]:%a %d %b %H:%M} KSA) has already passed or is too close.")
+    return utc(match[3])
+
+
+def lineup(day=None):
+    """Which of the day's slots already have a video scheduled (from status.json publishAt)."""
+    d, slots = batch_slots(day)
+    taken = {}
+    for st in EPISODES.glob("*/status.json"):
+        s = json.loads(st.read_text())
+        if s.get("publishAt") and s.get("state") in ("uploaded", "scheduled"):
+            taken[s["publishAt"]] = st.parent.name
+    print(f"Batch {d} ({d:%A}):")
+    todo = 0
+    for name, theme, pl, t in slots:
+        who = taken.get(utc(t))
+        todo += not who
+        print(f"  {name:<12} {t:%a %H:%M} KSA  {theme:<55} [{pl}]  -> {'DONE: ' + who if who else 'TO MAKE'}")
+    print(f"{todo} still to make.")
 
 
 def uploads_today():
@@ -268,6 +306,11 @@ def apply(slug, video_id):
     snippet, status = build_body(slug, meta)
     call("PUT", "videos", {"part": "snippet,status"}, {"id": video_id, "snippet": snippet, "status": status})
     notes = finish(slug, video_id, meta)
+    st = episode_dir(slug) / "status.json"
+    prev = json.loads(st.read_text()) if st.exists() else {}
+    prev.update({"state": "uploaded", "video_id": video_id, "privacy": status["privacyStatus"],
+                 "publishAt": status.get("publishAt"), "notes": notes})
+    st.write_text(json.dumps(prev, indent=1))
     print(f"Updated {video_id}: '{snippet['title']}' -> {status['privacyStatus']}"
           + (f" at {status['publishAt']}" if status.get("publishAt") else "") + (f" | {'; '.join(notes)}" if notes else ""))
 
@@ -298,7 +341,11 @@ if __name__ == "__main__":
     elif cmd == "latest":
         print(json.dumps(latest_long() if "--long" in a else uploads(10), indent=1))
     elif cmd == "slot":
-        print(slot(a[1], a[2] if len(a) > 2 else 0))
+        day = a[a.index("--date") + 1] if "--date" in a else None
+        rest = [x for x in a[1:] if x != "--date" and x != day]
+        print(slot(rest[0], rest[1] if len(rest) > 1 else 0, day))
+    elif cmd == "lineup":
+        lineup(a[a.index("--date") + 1] if "--date" in a else None)
     elif cmd == "playlists":
         for k, p in ensure_playlists().items():
             print(k, p["id"], p["title"])

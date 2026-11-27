@@ -1,0 +1,106 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_px209665.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-209665/",
+  "credit": "Afzaal0001"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_px64085.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-64085/",
+  "credit": "jasimasif"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_px105322.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-105322/",
+  "credit": "KiFoKu"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_px152085.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-152085/",
+  "credit": "Gylfi"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_px229254.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-229254/",
+  "credit": "u_0m97lsp80x"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_px326483.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-326483/",
+  "credit": "adege"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_px110984.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-110984/",
+  "credit": "Tolmachev_Alexander"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_px332240.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-332240/",
+  "credit": "doktorkleinmusic"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_px286908.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-286908/",
+  "credit": "seyhmuskino"
+ },
+ {
+  "shot": 10,
+  "file": "media/shot10_px3146.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-3146/",
+  "credit": "Life-Of-Vids"
+ },
+ {
+  "shot": 11,
+  "file": "media/shot11_px385136.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-385136/",
+  "credit": "doktorkleinmusic"
+ },
+ {
+  "shot": 12,
+  "file": "media/shot12_px85683.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-85683/",
+  "credit": "RoyBuri"
+ },
+ {
+  "shot": 13,
+  "file": "media/shot13_px79908.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-79908/",
+  "credit": "TPMotion"
+ }
+]

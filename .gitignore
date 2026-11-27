@@ -22,3 +22,5 @@ branding/out/channel_live_check.jpg
 episodes/_*/
 episodes/*/thumb_bg.jpg
 episodes/*/thumb.html
+# raw benchmark data (summary lives in docs/benchmark-research.md)
+research/

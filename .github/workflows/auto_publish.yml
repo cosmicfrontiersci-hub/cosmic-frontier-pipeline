@@ -1,0 +1,127 @@
+name: Auto publish (Cosmic Frontier Science)
+
+# Each run builds ONE video and uploads it as a Scheduled video for its KSA slot.
+# Cron is UTC (KSA = UTC+3). Runs start ahead of the publish time to absorb GitHub's cron delays.
+#   short0  publish 17:00 KSA  <- starts 15:17 KSA (12:17 UTC) daily
+#   short1  publish 22:00 KSA  <- starts 20:17 KSA (17:17 UTC) daily
+#   short2  publish 02:30 KSA  <- starts 00:47 KSA (21:47 UTC, previous UTC day) daily
+#   long    publish 18:00 KSA  <- starts 14:07 KSA (11:07 UTC) Mon, Wed, Fri
+#   compilation publish 18:00 KSA <- starts 13:07 KSA (10:07 UTC) Sunday
+on:
+  schedule:
+    - cron: "17 12 * * *"
+    - cron: "17 17 * * *"
+    - cron: "47 21 * * *"
+    - cron: "7 11 * * 1,3,5"
+    - cron: "7 10 * * 0"
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: "Which slot to build"
+        required: true
+        default: short0
+        type: choice
+        options: [short0, short1, short2, long, compilation]
+      dry_run:
+        description: "Build only, do not upload"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write   # commit episode recipes back to the repo
+  models: read      # GitHub Models (3rd LLM fallback) via GITHUB_TOKEN
+
+concurrency:
+  group: publish-${{ github.event.schedule || inputs.kind }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      LONG_RENDERER: fast          # fast = FFmpeg (fits the free minutes); remotion = full Remotion render (~70+ min)
+      RENDER_CONCURRENCY: "2"
+      TZ: Asia/Riyadh
+    steps:
+      - name: Pick slot
+        id: slot
+        run: |
+          case "${{ github.event.schedule }}" in
+            "17 12 * * *") K=short0 ;;
+            "17 17 * * *") K=short1 ;;
+            "47 21 * * *") K=short2 ;;
+            "7 11 * * 1,3,5") K=long ;;
+            "7 10 * * 0") K=compilation ;;
+            *) K="${{ inputs.kind }}" ;;
+          esac
+          echo "kind=$K" >> "$GITHUB_OUTPUT"
+          echo "Building slot: $K"
+
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+
+      - name: System packages (FFmpeg, fonts)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-montserrat fonts-dejavu-core > /dev/null
+          ffmpeg -version | head -1
+          google-chrome --version
+
+      - name: Python and Node packages
+        run: |
+          pip install -q -r requirements.txt
+          cd remotion && npm ci --no-audit --no-fund --loglevel=error
+
+      - name: Write secrets to files
+        env:
+          CLIENT_SECRET_JSON: ${{ secrets.CLIENT_SECRET_JSON }}
+          TOKEN_COSMIC_JSON: ${{ secrets.TOKEN_COSMIC_JSON }}
+          TOKEN_SHARED_JSON: ${{ secrets.TOKEN_SHARED_JSON }}
+        run: |
+          mkdir -p secrets && chmod 700 secrets
+          printf '%s' "$CLIENT_SECRET_JSON" > secrets/client_secret.json
+          printf '%s' "$TOKEN_COSMIC_JSON" > secrets/token_cosmic_frontier.json
+          if [ -n "$TOKEN_SHARED_JSON" ]; then printf '%s' "$TOKEN_SHARED_JSON" > secrets/token_shared_project.json; fi
+          chmod 600 secrets/*
+          python3 scripts/youtube.py whoami
+
+      - name: Git identity
+        run: |
+          git config user.name "cosmic-frontier-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Build and upload
+        run: |
+          ARGS=""
+          if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="--dry-run"; fi
+          python3 scripts/run_slot.py "${{ steps.slot.outputs.kind }}" $ARGS
+
+      - name: Keep the video if something failed
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: failed-${{ steps.slot.outputs.kind }}-${{ github.run_id }}
+          path: |
+            episodes/*/final.mp4
+            episodes/*/metadata.json
+          retention-days: 3
+          if-no-files-found: ignore
+
+      - name: Remove secrets
+        if: always()
+        run: rm -rf secrets

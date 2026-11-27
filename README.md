@@ -22,3 +22,6 @@ Network notes: Edge-TTS needs Python to trust the proxy CA (/root/.ccr/ca-bundle
 - Daily steps, upload rules and the weekly cadence: see **RUNBOOK.md**.
 - Cadence: 3 Shorts every day · long-form Sat/Mon/Thu · 20+ min compilation Fri.
 - Re-do Google sign-in: `python3 scripts/oauth_setup.py url`, then `exchange "<redirect URL>"`; re-encrypt secrets into `secrets.enc`.
+
+## GitHub Actions
+Everything runs automatically from `.github/workflows/auto_publish.yml` (see RUNBOOK.md, section A). Required secrets: GROQ_API_KEY, OPENROUTER_API_KEY, PIXABAY_API_KEY, CLIENT_SECRET_JSON, TOKEN_COSMIC_JSON (optional TOKEN_SHARED_JSON).

@@ -1,0 +1,308 @@
+"""Write an episode recipe with the free LLM chain (no Claude needed).
+
+  python3 scripts/generate_script.py short0|short1|short2|long --publish-at <UTC ISO> [--date YYYY-MM-DD]
+  python3 scripts/generate_script.py compilation --publish-at <UTC ISO> [--date ...]
+
+Writes episodes/<date>-<slug>/{script.txt, shots.json (with search queries), metadata.json} and prints the slug.
+Compilation: writes <comp>, <comp>-hook, <comp>-bridge1, <comp>-bridge2 and prints the compilation slug.
+Rules come from CLAUDE.md and docs/benchmark-research.md; every script gets an automatic fact-check pass.
+"""
+import json, re, sys, urllib.request, xml.etree.ElementTree as ET
+from datetime import datetime
+from zoneinfo import ZoneInfo
+from common import CFG, EPISODES, ROOT, episode_dir
+CFG_DIR = ROOT / "config"
+from llm import chat_json
+
+KSA = ZoneInfo("Asia/Riyadh")
+STYLE = """You write narration for the YouTube channel "Cosmic Frontier Science" (space, black holes, quantum physics, everyday physics and chemistry), modeled on Kurzgesagt, Veritasium, NileRed, What If and Anton Petrov.
+VOICE: natural, conversational American English read by a text-to-speech narrator. Short punchy sentences, active verbs, plain punctuation (periods, commas, question marks only). No emojis, no stage directions, no headings, no lists, no parentheses, no quotation marks, no abbreviations. Write numbers the way they are spoken ("fifteen million degrees", "four degrees Celsius").
+RULES:
+- Sentence one is a shock hook: a counter-intuitive fact, a scale shock, or an urgent "What if" question. Never say "Welcome back", "Hello guys" or "In this video".
+- Lead with a concrete object (a coin, an ice cube, a sandwich), then the science. Explain every hard term with a vivid everyday analogy.
+- Only state well-established, verifiable science. Use ONLY facts and numbers listed for the chosen topic: no other distances, sizes, masses, dates or statistics. When in doubt, leave it out. Never invent studies, quotes, names or dates.
+- No politics, no medical or financial advice, no region-locked references, nothing graphic.
+TITLE (35-55 characters, no hashtags, at most one ALL-CAPS word), pick one formula: everyday object x cosmic extreme ("The Deadly Power of a Coin-Sized Black Hole"); "What If" + one concrete change ("What If Ice Sank Instead of Floating?"); impossible/shouldn't exist ("Why the Sun Shouldn't Be Shining at All"); exact big number + why; short object + feeling ("This Star Is Too Big to Exist"); fresh discovery reveal.
+Answer with one JSON object only."""
+
+FORBIDDEN = ("welcome back", "hello guys", "in this video", "smash that", "like and subscribe")
+
+
+def recent_titles(n=60):
+    out = []
+    for m in sorted(EPISODES.glob("*/metadata.json"), reverse=True)[:n]:
+        try:
+            out.append(json.loads(m.read_text())["title"])
+        except Exception:
+            pass
+    return out
+
+
+def headlines(limit=12):
+    feeds = ["https://www.sciencedaily.com/rss/space_time.xml", "https://www.sciencedaily.com/rss/matter_energy.xml",
+             "https://www.nasa.gov/feed/"]
+    items = []
+    for f in feeds:
+        try:
+            with urllib.request.urlopen(urllib.request.Request(f, headers={"User-Agent": "Mozilla/5.0"}), timeout=20) as r:
+                root = ET.fromstring(r.read())
+            items += [i.findtext("title", "").strip() for i in root.iter("item")][:6]
+        except Exception:
+            pass
+    return [t for t in items if t][:limit]
+
+
+def topic_options(playlist, k=8):
+    import random
+    pool = json.loads((CFG_DIR / "topics.json").read_text()).get(playlist, [])
+    used = set()
+    for m in EPISODES.glob("*/metadata.json"):
+        try:
+            used.add(json.loads(m.read_text()).get("topic"))
+        except Exception:
+            pass
+    free = [t for t in pool if t["topic"] not in used] or pool
+    random.shuffle(free)
+    return free[:k]
+
+
+def slugify(t):
+    return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", t.lower())).strip("-")[:60]
+
+
+def words(s):
+    return len(s.split())
+
+
+def chunk_script(script, target):
+    """Split narration into shots of ~target words (≈4-6 s each), preferring sentence and comma boundaries."""
+    sentences = re.split(r"(?<=[.?!])\s+", script.strip())
+    pieces = []
+    for s in sentences:
+        w = s.split()
+        if len(w) <= target + 6:
+            pieces.append(w)
+        else:  # long sentence: cut at commas, then evenly
+            parts, cur = [], []
+            for tok in w:
+                cur.append(tok)
+                if tok.endswith(",") and len(cur) >= target * 0.6:
+                    parts.append(cur); cur = []
+            if cur:
+                parts.append(cur)
+            for p in parts:
+                for i in range(0, len(p), target + 4):
+                    pieces.append(p[i:i + target + 4])
+    shots, cur = [], []
+    for p in pieces:
+        if cur and len(cur) + len(p) > target + 4:
+            shots.append(cur); cur = []
+        cur = cur + p
+        if len(cur) >= target:
+            shots.append(cur); cur = []
+    if cur:
+        if shots and len(cur) < target / 2:
+            shots[-1] += cur
+        else:
+            shots.append(cur)
+    return [" ".join(s) for s in shots]
+
+
+def check(data, kind):
+    errs = []
+    sc = data.get("script", "")
+    lo, hi = (115, 130) if kind.startswith("short") else (1350, 1550)
+    n = words(sc)
+    if not lo <= n <= hi:
+        errs.append(f"script has {n} words; it must have {lo}-{hi}")
+    t = data.get("title", "")
+    if not 20 <= len(t) <= 58 or "#" in t:
+        errs.append(f"title must be 20-58 characters with no hashtags (got {len(t)})")
+    stop = {"the", "a", "an", "of", "in", "and", "on", "with", "to", "why", "what", "how", "if", "is", "are", "it", "at", "all", "your", "you", "this", "that", "be", "for", "from", "really", "actually"}
+    tw = {w for w in re.findall(r"[a-z]+", t.lower()) if w not in stop and len(w) > 2}
+    if tw and not any(w[:5] in sc.lower() for w in tw):
+        errs.append("the title must describe exactly what the script is about (share its key words)")
+    if len(data.get("tags", [])) < 12:
+        errs.append("give 15 tags")
+    if any(f in sc.lower() for f in FORBIDDEN):
+        errs.append("remove banned phrases like 'welcome back' or 'in this video'")
+    if re.search(r"[()\[\]*#\"]", sc):
+        errs.append("no brackets, asterisks, hashtags or quotation marks in the script")
+    if kind == "long":
+        norm = lambda s: re.sub(r"[^a-z0-9' ]", "", s.lower())
+        body = " ".join(norm(sc).split())
+        chs = data.get("chapters", [])
+        if not 4 <= len(chs) <= 7:
+            errs.append("give 4-6 chapters")
+        for c in chs:
+            if " ".join(norm(c.get("at", "")).split()) not in body:
+                errs.append(f"chapter 'at' text not found verbatim in script: {c.get('at')}")
+    return errs
+
+
+def ask(system, prompt, kind, schema_hint, tries=3, max_tokens=4096):
+    msg = prompt + "\n\nReturn JSON with exactly these keys: " + schema_hint
+    last = None
+    for _ in range(tries):
+        data, prov = chat_json(system, msg, max_tokens=max_tokens)
+        errs = check(data, kind)
+        if not errs:
+            return data, prov
+        last = errs
+        msg = prompt + "\n\nYour previous answer had these problems, fix all of them: " + "; ".join(errs) + \
+            "\nPrevious script for reference:\n" + data.get("script", "")[:9000] + "\n\nReturn JSON with exactly these keys: " + schema_hint
+    raise SystemExit(f"Could not get a valid {kind} script: {last}")
+
+
+def fact_check(script, kind, gen_provider):
+    """Independent check by a different provider when possible. Returns a list of false statements (empty = OK)."""
+    sys_fc = "You are a strict science fact-checker for a science YouTube channel. Answer with one JSON object only."
+    prompt = ("Check this narration ONLY for statements that are factually false, wildly exaggerated, speculative claims presented as fact, or wrong numbers.\n"
+              "Simplifications, everyday analogies and clearly hypothetical what-if scenarios are fine.\n"
+              'Return {"ok": true} if nothing is false, otherwise {"ok": false, "issues": ["<false statement> -> <correct fact>", ...]}.\n\n'
+              "NARRATION:\n" + script)
+    from llm import PROVIDERS
+    import os
+    names = [p["name"] for p in PROVIDERS if os.environ.get(p["key"])]
+    order = [n for n in names if n != gen_provider] + [n for n in names if n == gen_provider]
+    issues, checks = [], 0
+    for n in order:  # two independent approvals required (other providers first, generator last)
+        try:
+            data, prov = chat_json(sys_fc, prompt, max_tokens=1500, temperature=0.1, skip=tuple(x for x in names if x != n))
+        except RuntimeError:
+            continue
+        found = [] if data.get("ok") is True else [str(i) for i in data.get("issues", [])] or ["unspecified issue"]
+        print(f"[fact-check by {prov}] " + ("OK" if not found else "; ".join(found)[:400]), file=sys.stderr)
+        issues += found
+        checks += 1
+        if issues or checks == 2:
+            break
+    if checks == 0:
+        issues = ["no fact-checker available"]
+    return issues
+
+
+def shot_queries(chunks, title):
+    numbered = "\n".join(f"{i + 1}. {c}" for i, c in enumerate(chunks))
+    data, _ = chat_json("You choose stock footage for a science video. Answer with one JSON object only.", (
+        f"Video: {title}\nFor each numbered narration chunk give 2 stock-footage search queries of 1-3 words "
+        "that a free library like Pixabay or NASA would have (space objects, planets, stars, nature, laboratory, water, fire, "
+        "everyday objects, abstract light). Concrete visual nouns only. Avoid people's faces, text, logos and brands.\n"
+        f'Return {{"queries": [["q1","q2"], ...]}} with exactly {len(chunks)} items.\n\n{numbered}'),
+        max_tokens=4096, temperature=0.4)
+    q = data.get("queries", [])
+    while len(q) < len(chunks):
+        q.append(["space", "stars"])
+    return q[:len(chunks)]
+
+
+def write_episode(slug, kind, data, publish_at, playlist, fmt):
+    ep = episode_dir(slug)
+    script = data["script"].strip()
+    (ep / "script.txt").write_text(script + "\n")
+    chunks = chunk_script(script, 12 if fmt == "short" else 13)
+    qs = shot_queries(chunks, data.get("title", slug))
+    shots = []
+    for i, (c, q) in enumerate(zip(chunks, qs), 1):
+        at = " ".join(c.split()[:4])
+        shots.append({"id": i, "at": at, "desc": c[:80], "queries": [["pixabay_video", x] for x in q[:2]]})
+    (ep / "shots.json").write_text(json.dumps(shots, indent=1))
+    tags_line = " ".join(dict.fromkeys(["#space", "#science", "#physics", "#universe"] +
+                                       ["#" + re.sub(r"[^A-Za-z0-9]", "", h.lstrip("#")) for h in data.get("hashtags", [])][:3] +
+                                       (["#shorts"] if fmt == "short" else [])))
+    desc = f"{data.get('description_p1', '').strip()}\n\n{data.get('description_p2', '').strip()}\n\nFootage: Pixabay and NASA (public domain).\n\n{tags_line}"
+    meta = {"format": fmt, "title": data["title"].strip()[:60], "description": desc, "tags": data.get("tags", [])[:15],
+            "privacy": "private", "publishAt": publish_at, "playlist": playlist, "slot": kind,
+            "thumb_words": data.get("thumb_words", ""), "generated_by": "llm-chain"}
+    if data.get("chapters"):
+        meta["chapters"] = [{"at": c["at"], "title": c["title"]} for c in data["chapters"]]
+    (ep / "metadata.json").write_text(json.dumps(meta, indent=1))
+    return ep
+
+
+def make_video(kind, publish_at, date):
+    sch = CFG["schedule"]
+    if kind.startswith("short"):
+        slot = sch["shorts"][int(kind[-1])]
+        theme, playlist, fmt = slot["theme"], slot["playlist"], "short"
+        spec = ("Write a YouTube Short narration of 115-130 words (about 45-55 seconds). "
+                "The final sentence must flow grammatically straight back into the first sentence so the video loops seamlessly.")
+        hint = '{"title", "script", "description_p1", "description_p2", "hashtags" (3 topic hashtags), "tags" (15 search tags), "thumb_words" (2-4 words)}'
+    else:
+        wd = datetime.fromisoformat(date).strftime("%a")
+        L = sch["long"]["days"].get(wd) or next(iter(sch["long"]["days"].values()))
+        theme, playlist, fmt = L["theme"], L["playlist"], "long"
+        spec = ("Write a long-form YouTube explainer narration of 1,350-1,550 words (8-10 minutes). Every ~200 words add a "
+                "re-hook: a new twist, an unanswered question or a visual scale comparison. End with one short line inviting viewers to subscribe. "
+                "Also give 4-6 chapters: each has a short title and 'at' = the exact first 4-6 words of the sentence where it starts, copied verbatim "
+                "from your script; the first chapter starts at the very first words.")
+        hint = ('{"title", "script", "description_p1", "description_p2", "hashtags", "tags" (15), "thumb_words" (2-4 words), '
+                '"chapters": [{"title", "at"}]}')
+    news = headlines()
+    options = topic_options(playlist)
+    hint = hint[:-1] + ', "topic" (copy the chosen topic name exactly, or "news: <headline>")}'
+    prompt = (f"Slot theme: {theme}.\n{spec}\n"
+              "Build the whole video around ONE well-established core fact. Choose a topic from this vetted list "
+              f"(each has verified facts): {json.dumps(options)}\n"
+              "Do not add speculative or exaggerated claims; every statement must be true. The title must describe exactly what the script covers.\n"
+              f"Do not repeat or closely copy these recent titles: {json.dumps(recent_titles())}\n"
+              + (f"Fresh science headlines you may use if one fits the theme (otherwise pick a strong evergreen topic): {json.dumps(news)}\n" if news else "")
+              + "description_p1: 2-3 sentences, the first one a punchy hook in plain words, keyword-rich. "
+              "description_p2: 2-3 sentences that add one more fact and invite viewers to subscribe to Cosmic Frontier Science.")
+    issues, base = [], prompt
+    for attempt in range(4):
+        data, prov = ask(STYLE, prompt, kind, hint, max_tokens=8000 if fmt == "long" else 3000)
+        issues = fact_check(data["script"], kind, prov)
+        if not issues:
+            break
+        prompt = base + "\nA fact-checker rejected your last script. These statements were false: " + "; ".join(issues) + \
+            ". Write a completely new script on a solid topic from the list, with only true statements."
+    if issues:
+        raise SystemExit("Fact-check failed 4 times; nothing will be uploaded for this slot: " + "; ".join(issues))
+    slug = f"{date}-{slugify(data['title'])}"
+    write_episode(slug, kind, data, publish_at, playlist, fmt)
+    m = episode_dir(slug) / "metadata.json"
+    meta = json.loads(m.read_text()); meta["topic"] = data.get("topic", ""); m.write_text(json.dumps(meta, indent=1))
+    return slug
+
+
+def make_compilation(publish_at, date, parts):
+    infos = []
+    for s in parts:
+        m = json.loads((EPISODES / s / "metadata.json").read_text())
+        infos.append({"slug": s, "title": m["title"], "opening": (EPISODES / s / "script.txt").read_text()[:600]})
+    hint = ('{"title", "hook" (85-100 words), "bridge1" (35-55 words), "bridge2" (35-55 words), "description_p1", '
+            '"description_p2", "hashtags", "tags" (15), "thumb_words" (2-4 words)}')
+    prompt = ("We are joining three of our explainers into one 20-25 minute documentary. Write ORIGINAL new narration:\n"
+              "- hook: a brand-new opening (about 40 seconds) that sets up all three stories and makes viewers stay to the end;\n"
+              "- bridge1: a fresh transition from part 1 into part 2; bridge2: from part 2 into part 3 (each 15-25 seconds);\n"
+              "- a compilation title (formula rules apply) and description.\n\n" +
+              "\n".join(f"PART {i + 1}: {x['title']}\nOpening: {x['opening']}" for i, x in enumerate(infos)))
+    data, _ = chat_json(STYLE, prompt + "\n\nReturn JSON with exactly these keys: " + hint, max_tokens=3000)
+    comp = f"{date}-{slugify(data['title'])}"
+    for key in ("hook", "bridge1", "bridge2"):
+        seg = {"title": f"{data['title']} ({key})", "script": data[key], "tags": [], "description_p1": "", "description_p2": ""}
+        ep = write_episode(f"{comp}-{key}", "segment", seg, None, None, "long")
+        m = json.loads((ep / "metadata.json").read_text())
+        m["format"] = "segment"
+        (ep / "metadata.json").write_text(json.dumps(m, indent=1))
+    ep = episode_dir(comp)
+    tags_line = "#space #science #physics #universe #documentary"
+    desc = f"{data['description_p1'].strip()}\n\n{data['description_p2'].strip()}\n\nFootage: Pixabay and NASA (public domain).\n\n{tags_line}"
+    meta = {"format": "compilation", "title": data["title"][:60], "description": desc, "tags": data.get("tags", [])[:15],
+            "privacy": "private", "publishAt": publish_at, "playlist": CFG["schedule"]["compilation"]["playlist"],
+            "slot": "compilation", "thumb_words": data.get("thumb_words", ""), "parts": parts, "generated_by": "llm-chain"}
+    (ep / "metadata.json").write_text(json.dumps(meta, indent=1))
+    return comp
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    kind = a[0]
+    publish_at = a[a.index("--publish-at") + 1] if "--publish-at" in a else None
+    date = a[a.index("--date") + 1] if "--date" in a else datetime.now(KSA).date().isoformat()
+    if kind == "compilation":
+        from compile_week import newest_longs
+        print(make_compilation(publish_at, date, newest_longs()))
+    else:
+        print(make_video(kind, publish_at, date))

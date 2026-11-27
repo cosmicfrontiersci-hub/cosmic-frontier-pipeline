@@ -1,0 +1,336 @@
+{
+ "note": "Vetted evergreen topics (core facts checked 28 Nov 2026). The LLM builds each video around one of these, or a fresh headline that clearly fits. Used topics are skipped via metadata.json 'topic'.",
+ "space": [
+  {
+   "topic": "Neutron star density",
+   "facts": [
+    "A sugar-cube-sized piece of neutron star material would weigh about a billion tons on Earth.",
+    "A neutron star packs more than the Sun's mass into a ball only about 20 km across.",
+    "Neutron stars form when the core of a massive star collapses in a supernova."
+   ]
+  },
+  {
+   "topic": "Sunlight is 8 minutes old",
+   "facts": [
+    "Sunlight takes about 8 minutes 20 seconds to reach Earth, so we always see the Sun as it was about 8 minutes ago.",
+    "The Sun is about 150 million km from Earth.",
+    "Light travels about 300,000 km every second."
+   ]
+  },
+  {
+   "topic": "The Milky Way's black hole",
+   "facts": [
+    "Sagittarius A*, the black hole at the center of our galaxy, has about 4 million times the mass of the Sun.",
+    "Sagittarius A* lies about 26,000 light-years from Earth.",
+    "The Event Horizon Telescope released the first image of its shadow in 2022.",
+    "Stars close to it whip around it at thousands of km per second."
+   ]
+  },
+  {
+   "topic": "Venus day longer than its year",
+   "facts": [
+    "Venus takes about 243 Earth days to spin once but only about 225 Earth days to orbit the Sun.",
+    "Venus spins backwards compared with most planets.",
+    "Its surface is about 465 degrees Celsius, hot enough to melt lead."
+   ]
+  },
+  {
+   "topic": "Saturn would float",
+   "facts": [
+    "Saturn's average density is lower than water's, so in a big enough ocean it would float.",
+    "Saturn's average density is about 0.7 grams per cubic centimeter; water's is 1.",
+    "Saturn is made mostly of hydrogen and helium.",
+    "Saturn is about nine times wider than Earth."
+   ]
+  },
+  {
+   "topic": "James Webb's mirror",
+   "facts": [
+    "JWST orbits about 1.5 million km from Earth near the L2 point; its 6.5-meter mirror has 18 gold-coated hexagonal segments.",
+    "Each of the 18 mirror segments is about 1.3 meters across.",
+    "Webb sees in infrared light, which passes through cosmic dust.",
+    "Webb launched on December 25, 2021."
+   ]
+  },
+  {
+   "topic": "Moon footprints last for ages",
+   "facts": [
+    "Apollo footprints can last millions of years because the Moon has no wind or flowing water to erase them.",
+    "The Moon has almost no atmosphere.",
+    "Twelve astronauts walked on the Moon between 1969 and 1972."
+   ]
+  },
+  {
+   "topic": "Olympus Mons",
+   "facts": [
+    "Olympus Mons on Mars is about 22 km tall, roughly two and a half times the height of Mount Everest.",
+    "Olympus Mons is a shield volcano about 600 km wide at its base.",
+    "It is the tallest known volcano in the solar system."
+   ]
+  },
+  {
+   "topic": "Space is silent",
+   "facts": [
+    "Sound needs a medium like air to travel, so in the near-vacuum of space there is no sound.",
+    "Radio waves are a form of light, so astronauts talk to each other by radio.",
+    "Sound travels about 343 meters per second in air."
+   ]
+  },
+  {
+   "topic": "More stars than sand",
+   "facts": [
+    "Estimates put the stars in the observable universe at around ten thousand billion billion, far more than the grains of sand on all of Earth's beaches.",
+    "The Milky Way alone holds roughly 100 to 400 billion stars."
+   ]
+  },
+  {
+   "topic": "GPS needs relativity",
+   "facts": [
+    "GPS satellite clocks run about 38 microseconds per day fast relative to the ground, and GPS must correct for it.",
+    "Weaker gravity makes satellite clocks tick faster while their speed makes them tick slower; the net effect is about 38 microseconds a day.",
+    "Without corrections, GPS positions would drift by roughly 10 km a day."
+   ]
+  },
+  {
+   "topic": "Pulsars spin hundreds of times a second",
+   "facts": [
+    "The fastest known pulsar spins about 716 times per second.",
+    "Pulsars are spinning neutron stars that sweep beams of radio waves past Earth like lighthouses.",
+    "Jocelyn Bell Burnell discovered the first pulsar in 1967."
+   ]
+  },
+  {
+   "topic": "The Sun is almost everything",
+   "facts": [
+    "The Sun contains about 99.8 percent of all the mass in the solar system.",
+    "About 1.3 million Earths could fit inside the Sun.",
+    "Jupiter holds most of the remaining mass of the solar system."
+   ]
+  },
+  {
+   "topic": "Jupiter's Great Red Spot",
+   "facts": [
+    "Jupiter's Great Red Spot is a storm wider than Earth that has been watched for more than 150 years.",
+    "The storm is shrinking; today it is about 1.3 times as wide as Earth.",
+    "Its winds reach over 400 km per hour."
+   ]
+  },
+  {
+   "topic": "Black holes are not vacuum cleaners",
+   "facts": [
+    "If the Sun were replaced by a black hole of the same mass, Earth's orbit would not change.",
+    "A black hole with the Sun's mass would be only about 6 km across.",
+    "Gravity far away depends on mass, not size."
+   ]
+  }
+ ],
+ "quantum": [
+  {
+   "topic": "Atoms are almost empty",
+   "facts": [
+    "An atom is about 100,000 times wider than its nucleus; nearly all of its volume is empty space.",
+    "If an atom were a stadium, its nucleus would be about the size of a pea at the center.",
+    "Almost all of an atom's mass is in its nucleus."
+   ]
+  },
+  {
+   "topic": "You never really touch anything",
+   "facts": [
+    "Electromagnetic repulsion between electrons stops atoms from making contact; what you feel as touch is that force.",
+    "The Pauli exclusion principle also stops electrons from crowding into the same state."
+   ]
+  },
+  {
+   "topic": "The double-slit experiment",
+   "facts": [
+    "Single electrons or photons fired one at a time through two slits still build up an interference pattern.",
+    "Thomas Young first did the double-slit experiment with light around 1801.",
+    "Checking which slit each particle goes through makes the interference pattern disappear."
+   ]
+  },
+  {
+   "topic": "Entanglement can't send messages",
+   "facts": [
+    "Entangled particles show correlated results however far apart they are, but this cannot be used to send information faster than light.",
+    "Einstein called entanglement spooky action at a distance.",
+    "The 2022 Nobel Prize in Physics was awarded for experiments with entangled photons."
+   ]
+  },
+  {
+   "topic": "The uncertainty principle",
+   "facts": [
+    "You cannot know both the exact position and the exact momentum of a particle at the same time.",
+    "Werner Heisenberg proposed it in 1927.",
+    "It is not a flaw of our instruments; it is built into nature."
+   ]
+  },
+  {
+   "topic": "The observable universe is 93 billion light-years wide",
+   "facts": [
+    "The universe is about 13.8 billion years old, yet because space expanded, the observable universe is about 93 billion light-years across.",
+    "The oldest light we can see is the cosmic microwave background, released about 380,000 years after the Big Bang."
+   ]
+  },
+  {
+   "topic": "Looking back in time",
+   "facts": [
+    "Light from distant galaxies is old; JWST has seen galaxies as they were only a few hundred million years after the Big Bang.",
+    "Light from the Andromeda galaxy left it about 2.5 million years ago."
+   ]
+  },
+  {
+   "topic": "Empty space isn't empty",
+   "facts": [
+    "Quantum fields fill even a vacuum; the Casimir effect, a tiny force between close metal plates, has been measured.",
+    "The Casimir force only becomes noticeable when the plates are less than about a micrometer apart, far thinner than a human hair.",
+    "Hendrik Casimir predicted the effect in 1948."
+   ]
+  },
+  {
+   "topic": "Astronauts age slower",
+   "facts": [
+    "Because of time dilation, astronauts on the ISS age slightly slower; after six months they are a few milliseconds younger than they would be on Earth.",
+    "Moving fast slows time while weaker gravity speeds it up; for the ISS the speed effect wins."
+   ]
+  },
+  {
+   "topic": "We can't see 95 percent of the universe",
+   "facts": [
+    "Ordinary matter is only about 5 percent of the universe; dark matter is about 27 percent and dark energy about 68 percent.",
+    "Dark matter was inferred because galaxies spin too fast for the visible matter they contain.",
+    "Dark energy makes the expansion of the universe speed up; it was discovered in 1998."
+   ]
+  },
+  {
+   "topic": "Gold comes from colliding stars",
+   "facts": [
+    "Much of the universe's gold is forged when neutron stars collide, as seen in the 2017 kilonova GW170817.",
+    "GW170817 was detected in both gravitational waves and light.",
+    "That collision happened about 130 million light-years away."
+   ]
+  },
+  {
+   "topic": "Electrons are clouds, not planets",
+   "facts": [
+    "Electrons don't orbit the nucleus like planets; they exist as probability clouds called orbitals.",
+    "An orbital shows where an electron is likely to be found.",
+    "Quantum rules stop electrons from spiraling into the nucleus."
+   ]
+  },
+  {
+   "topic": "Qubits and superposition",
+   "facts": [
+    "A qubit can be in a superposition of 0 and 1, which quantum computers use for certain calculations.",
+    "Measuring a qubit forces it to become either 0 or 1.",
+    "Many of today's quantum computers must be cooled close to absolute zero."
+   ]
+  },
+  {
+   "topic": "The Planck length",
+   "facts": [
+    "At around 1.6 times ten to the minus 35 meters, the Planck length is where our current theories of physics stop working.",
+    "The Planck length is about a hundred billion billion times smaller than a proton."
+   ]
+  },
+  {
+   "topic": "Quantum tunneling powers the Sun",
+   "facts": [
+    "Protons in the Sun's core lack the energy to overcome their repulsion classically; quantum tunneling lets fusion happen at about 15 million degrees.",
+    "Without tunneling, the core would need temperatures of around ten billion degrees.",
+    "Every second the Sun fuses about 600 million tons of hydrogen into helium."
+   ]
+  }
+ ],
+ "everyday": [
+  {
+   "topic": "Why ice floats",
+   "facts": [
+    "Ice is about 9 percent less dense than liquid water, and water is densest at about 4 degrees Celsius."
+   ]
+  },
+  {
+   "topic": "How microwaves heat food",
+   "facts": [
+    "Microwaves make water molecules in food rotate back and forth, and that jostling becomes heat."
+   ]
+  },
+  {
+   "topic": "Why the sky is blue",
+   "facts": [
+    "Air molecules scatter short blue wavelengths of sunlight much more than red ones (Rayleigh scattering)."
+   ]
+  },
+  {
+   "topic": "Why popcorn pops",
+   "facts": [
+    "Water inside a kernel turns to steam; at about 180 degrees Celsius the pressure bursts the hull."
+   ]
+  },
+  {
+   "topic": "Why onions make you cry",
+   "facts": [
+    "Cutting an onion releases a gas called syn-propanethial-S-oxide that irritates your eyes."
+   ]
+  },
+  {
+   "topic": "Lightning is hotter than the Sun's surface",
+   "facts": [
+    "A lightning bolt can reach about 30,000 kelvin, around five times hotter than the Sun's surface."
+   ]
+  },
+  {
+   "topic": "Glass is not a slow liquid",
+   "facts": [
+    "Glass is an amorphous solid; old windows are thicker at the bottom because of how they were made, not because glass flows."
+   ]
+  },
+  {
+   "topic": "A penny dropped from a skyscraper",
+   "facts": [
+    "A falling penny tumbles and reaches a terminal velocity of only about 40 to 80 km per hour, so it would sting but not kill."
+   ]
+  },
+  {
+   "topic": "Bananas are radioactive",
+   "facts": [
+    "Bananas contain potassium-40, a naturally radioactive isotope, but the dose is tiny and harmless."
+   ]
+  },
+  {
+   "topic": "Boiling and freezing at once",
+   "facts": [
+    "At water's triple point, about 0.01 degrees Celsius and very low pressure, water can boil and freeze at the same time."
+   ]
+  },
+  {
+   "topic": "Why metal feels colder than wood",
+   "facts": [
+    "At the same temperature, metal feels colder because it conducts heat away from your hand much faster than wood."
+   ]
+  },
+  {
+   "topic": "How soap kills grease",
+   "facts": [
+    "Soap molecules have a water-loving head and an oil-loving tail that grab grease and let water wash it away."
+   ]
+  },
+  {
+   "topic": "What if you shrank to ant size",
+   "facts": [
+    "At ant size, surface tension would dominate; a water droplet could trap you."
+   ]
+  },
+  {
+   "topic": "Folding paper in half",
+   "facts": [
+    "Each fold doubles the thickness, which is why a sheet is so hard to fold more than seven or eight times; the record is 12 folds."
+   ]
+  },
+  {
+   "topic": "Why you can't tickle yourself",
+   "facts": [
+    "Your brain predicts the sensation of your own movements and dampens it, so self-tickling feels weaker."
+   ]
+  }
+ ]
+}

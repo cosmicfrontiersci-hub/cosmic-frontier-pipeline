@@ -1,4 +1,23 @@
-# Cosmic Frontier Science — daily run book
+# Cosmic Frontier Science — run book
+
+## A. Automatic mode (GitHub Actions) — the normal way since 28 Nov 2026
+`.github/workflows/auto_publish.yml` runs `scripts/run_slot.py <slot>` on GitHub's Ubuntu servers:
+
+| Slot | Publishes (KSA) | Workflow starts (KSA) | Days |
+|---|---|---|---|
+| short0 — Space / Black Holes / JWST | 17:00 | 15:17 | daily |
+| short1 — Quantum / Universe Scale | 22:00 | 20:17 | daily |
+| short2 — Everyday Physics / Chemistry | 02:30 | 00:47 | daily |
+| long — explainer 8–10 min | 18:00 | 14:07 | Mon, Wed, Fri |
+| compilation — 20–25 min | 18:00 | 13:07 | Sun |
+
+Each run: channel check → skip if the slot already has a video → script from the free LLM chain on a vetted topic (`config/topics.json`) → two independent fact-checks (fail = nothing uploaded) → Edge-TTS Andrew → rule-based footage (>=1080p, duration, tags) → render (Remotion for Shorts, FFmpeg for long-form) → thumbnail → upload as Scheduled + playlist + chapters → commit the recipe.
+- **Secrets** (repo → Settings → Secrets and variables → Actions): `GROQ_API_KEY`, `OPENROUTER_API_KEY`, `PIXABAY_API_KEY`, `CLIENT_SECRET_JSON`, `TOKEN_COSMIC_JSON`, optional `TOKEN_SHARED_JSON` (fallback token). `GITHUB_TOKEN` is automatic (GitHub Models).
+- **Run one by hand:** Actions → Auto publish → Run workflow → choose the slot (tick "dry run" to build without uploading).
+- **If a run fails:** the log shows why; a failed video is kept as an artifact for 3 days. Fact-check failures intentionally skip the slot.
+- **Google sign-in expires every 7 days** while the Google Cloud app is in Testing mode: redo `scripts/oauth_setup.py` and paste the new token into `TOKEN_COSMIC_JSON`, or publish the app.
+
+## B. Manual mode (only when Manzoor asks Claude)
 Rules and the master plan are in **CLAUDE.md**. Channel: Cosmic Frontier Science · `UCwjvFS7uHZMnIa4AHq1B_LA` · cosmicfrontiersci@gmail.com.
 Chrome for this channel (only if ever needed): `ca1f6053-a07b-4642-b242-a96b1a30e3af`. Never use `7b5714f3-…` (poetry channel).
 
@@ -31,6 +50,8 @@ Retry first: any `episodes/*/status.json` with `pending_retry` (upload again), a
 Topics: `ls episodes` to avoid repeats; web-search space/science news from the last 48 h (JWST, black holes, missions, physics results). Use fresh news where it fits a slot's theme; otherwise strong evergreen hooks (Kurzgesagt scale, Veritasium paradoxes, NileRed transformations, What If time-bound hypotheticals). Build Shorts first, then the long-form or compilation.
 
 ## 2. Recipe — `episodes/YYYY-MM-DD-<slug>/`
+Titles, hooks, descriptions and thumbnails follow **docs/benchmark-research.md** (pick one title formula per video; long-form descriptions end with a "Sources:" list of the fact-check links). On the first run of each month, run `python3 scripts/research_channels.py` and refresh that file.
+
 - `script.txt` — CLAUDE.md section 3. Short: 115–130 words, shock hook in 0–5 s, last line loops into the first. Long: 1,350–1,550 words (aim ~1,400 so compilations stay near 25 min), a re-hook every ~90 s (~200 words), an everyday analogy for every hard term.
 - `shots.json` — one shot per 4–6 s: `{"id", "at": "<exact first 2–4 words where the shot starts>", "desc", "queries": [["pixabay_video","…"],["nasa_image","…"]]}`.
 - `metadata.json` — `format` (short|long|compilation|segment), `title` (<60 chars), `description` (2 keyword-rich paragraphs, then "Footage: NASA (public domain) and Pixabay.", then one hashtag line with `#space #science #physics #universe` + 2–3 topic tags; Shorts add `#shorts`), `tags` (15), `privacy` "private", `publishAt` (from `slot`), `playlist` (space|quantum|everyday|docs). Long-form also `"chapters": [{"at": "<first words>", "title": "…"}]` (4–6 chapters at the re-hooks, the first at the opening words) and `thumb_words` (2–4 curiosity words).

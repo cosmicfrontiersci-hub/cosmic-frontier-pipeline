@@ -1,0 +1,237 @@
+[
+ {
+  "id": 1,
+  "at": "What if ice sank",
+  "desc": "Ice cubes in water",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice cubes water"
+   ],
+   [
+    "pixabay_video",
+    "ice cube"
+   ]
+  ],
+  "pick": "px209665",
+  "motion": "in",
+  "fit": "cover"
+ },
+ {
+  "id": 2,
+  "at": "Many lakes and rivers",
+  "desc": "Frozen lake",
+  "queries": [
+   [
+    "pixabay_video",
+    "frozen lake"
+   ],
+   [
+    "pixabay_video",
+    "frozen river"
+   ]
+  ],
+  "pick": "px64085",
+  "motion": "pan",
+  "fit": "cover"
+ },
+ {
+  "id": 3,
+  "at": "And most of the",
+  "desc": "Fish underwater",
+  "queries": [
+   [
+    "pixabay_video",
+    "fish underwater lake"
+   ],
+   [
+    "pixabay_video",
+    "fish swimming"
+   ]
+  ],
+  "pick": "px105322",
+  "motion": "in",
+  "fit": "cover"
+ },
+ {
+  "id": 4,
+  "at": "Almost every substance gets",
+  "desc": "Molten metal solidifying",
+  "queries": [
+   [
+    "pixabay_video",
+    "molten metal"
+   ],
+   [
+    "pixabay_video",
+    "lava"
+   ]
+  ],
+  "pick": "px152085",
+  "motion": "out",
+  "fit": "cover"
+ },
+ {
+  "id": 5,
+  "at": "But water breaks the",
+  "desc": "Water droplet slow motion",
+  "queries": [
+   [
+    "pixabay_video",
+    "water drop slow motion"
+   ],
+   [
+    "pixabay_video",
+    "water splash"
+   ]
+  ],
+  "pick": "px229254",
+  "motion": "in",
+  "fit": "cover"
+ },
+ {
+  "id": 6,
+  "at": "When water freezes, its",
+  "desc": "Ice crystals forming",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice crystals"
+   ],
+   [
+    "pixabay_video",
+    "frost forming"
+   ]
+  ],
+  "pick": "px326483",
+  "motion": "in",
+  "fit": "cover"
+ },
+ {
+  "id": 7,
+  "at": "like people holding hands",
+  "desc": "Snowflake hexagon",
+  "queries": [
+   [
+    "pixabay_video",
+    "snowflake macro"
+   ],
+   [
+    "pixabay_video",
+    "snowflake"
+   ]
+  ],
+  "pick": "px110984",
+  "motion": "out",
+  "fit": "cover",
+  "pool": 11
+ },
+ {
+  "id": 8,
+  "at": "So ice is about",
+  "desc": "Iceberg",
+  "queries": [
+   [
+    "pixabay_video",
+    "iceberg"
+   ],
+   [
+    "pixabay_video",
+    "ice floating ocean"
+   ]
+  ],
+  "pick": "px332240",
+  "motion": "in",
+  "fit": "cover"
+ },
+ {
+  "id": 9,
+  "at": "And there's more",
+  "desc": "Glass with ice",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice glass water"
+   ],
+   [
+    "pixabay_video",
+    "ice drink"
+   ]
+  ],
+  "pick": "px286908",
+  "motion": "out",
+  "fit": "cover"
+ },
+ {
+  "id": 10,
+  "at": "So in winter, the",
+  "desc": "Frozen lake from above",
+  "queries": [
+   [
+    "pixabay_video",
+    "frozen lake aerial"
+   ],
+   [
+    "pixabay_video",
+    "winter lake"
+   ]
+  ],
+  "pick": "px3146",
+  "motion": "pan",
+  "fit": "cover"
+ },
+ {
+  "id": 11,
+  "at": "That lid insulates everything",
+  "desc": "Under the ice",
+  "queries": [
+   [
+    "pixabay_video",
+    "under ice"
+   ],
+   [
+    "pixabay_video",
+    "ice underwater"
+   ]
+  ],
+  "pick": "px385136",
+  "motion": "in",
+  "fit": "cover"
+ },
+ {
+  "id": 12,
+  "at": "Fish survive the whole",
+  "desc": "Fish swimming",
+  "queries": [
+   [
+    "pixabay_video",
+    "fish swimming"
+   ],
+   [
+    "pixabay_video",
+    "trout underwater"
+   ]
+  ],
+  "pick": "px85683",
+  "motion": "in",
+  "fit": "cover"
+ },
+ {
+  "id": 13,
+  "at": "So next time you",
+  "desc": "Drink with ice",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice drink glass"
+   ],
+   [
+    "pixabay_video",
+    "pouring drink ice"
+   ]
+  ],
+  "pick": "px79908",
+  "motion": "in",
+  "fit": "cover"
+ }
+]
