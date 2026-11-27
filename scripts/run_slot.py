@@ -19,7 +19,7 @@ LONG_RENDERER = os.environ.get("LONG_RENDERER", "fast")  # fast | remotion
 
 def sh(*cmd, cwd=S, capture=False):
     print("+", " ".join(str(c) for c in cmd), flush=True)
-    r = subprocess.run([str(c) for c in cmd], cwd=cwd, check=True, text=True, capture_output=capture)
+    r = subprocess.run([str(c) for c in cmd], cwd=cwd, check=True, text=True, stdout=subprocess.PIPE if capture else None)
     return r.stdout.strip() if capture else None
 
 

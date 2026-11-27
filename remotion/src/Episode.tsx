@@ -90,7 +90,7 @@ const Captions: React.FC<{words: Word[]}> = ({words}) => {
           const active = t >= w.start && t < (next ? next.start : g.until);
           return (
             <span key={i} style={{
-              color: active ? GOLD : '#FFFFFF', margin: '0 12px', display: 'inline-block',
+              color: active ? GOLD : '#FFFFFF', margin: '0 18px', display: 'inline-block',
               WebkitTextStroke: '10px rgba(11,19,43,0.94)', paintOrder: 'stroke fill',
               textShadow: active ? `0 0 22px ${CYAN}88, 0 6px 18px rgba(0,0,0,0.65)` : '0 6px 18px rgba(0,0,0,0.65)',
               transform: active ? 'scale(1.07)' : 'none',
