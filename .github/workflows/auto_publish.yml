@@ -23,7 +23,7 @@ on:
         required: true
         default: short0
         type: choice
-        options: [short0, short1, short2, long, compilation, trends]
+        options: [short0, short1, short2, long, compilation, trends, llmtest]
       dry_run:
         description: "Build only, do not upload"
         type: boolean
@@ -108,6 +108,10 @@ jobs:
           git config user.name "cosmic-frontier-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+      - name: LLM provider self-test
+        if: steps.slot.outputs.kind == 'llmtest'
+        run: python3 scripts/llm.py --selftest
+
       - name: Weekly topic demand scan
         if: steps.slot.outputs.kind == 'trends'
         run: |
@@ -119,7 +123,7 @@ jobs:
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
 
       - name: Build and upload
-        if: steps.slot.outputs.kind != 'trends'
+        if: steps.slot.outputs.kind != 'trends' && steps.slot.outputs.kind != 'llmtest'
         run: |
           ARGS=""
           if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="--dry-run"; fi

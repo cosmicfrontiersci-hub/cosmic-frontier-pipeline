@@ -56,3 +56,16 @@ def chat_json(system, user, max_tokens=4096, temperature=0.8, skip=()):
                     break  # quota exhausted: go straight to the next provider
                 time.sleep(4 * (attempt + 1))
     raise RuntimeError("All LLM providers failed: " + " | ".join(errors))
+
+
+if __name__ == "__main__" and "--selftest" in sys.argv:
+    for p in PROVIDERS:
+        if not os.environ.get(p["key"]):
+            print(f"{p['name']}: no {p['key']}")
+            continue
+        try:
+            out, _ = chat_json("Answer with one JSON object only.", 'Return {"ok": true}.', max_tokens=50, temperature=0,
+                               skip=tuple(q["name"] for q in PROVIDERS if q["name"] != p["name"]))
+            print(f"{p['name']}: OK {out}")
+        except RuntimeError as e:
+            print(f"{p['name']}: FAILED {str(e)[:400]}")
