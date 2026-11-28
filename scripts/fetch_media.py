@@ -160,7 +160,8 @@ def download(slug):
 
 
 # ---------- rule-based picking (no visual review) ----------
-BAD_TAGS = {"text", "logo", "words", "word", "letters", "letter", "typography", "sign", "signage", "banner", "watermark",
+BAD_PHRASES = {"green screen", "chroma key", "lower third", "end screen"}
+BAD_TAGS = {"greenscreen", "chromakey", "text", "logo", "words", "word", "letters", "letter", "typography", "sign", "signage", "banner", "watermark",
             "brand", "advertising", "advertisement", "font", "quote", "title", "intro", "subscribe", "youtube", "christmas",
             "portrait", "selfie", "face", "model", "woman", "man", "girl", "boy", "beer", "wine", "alcohol", "whiskey",
             "cocktail", "cigarette", "smoking", "gun", "weapon", "blood", "religion", "church", "temple", "flag"}
@@ -178,7 +179,7 @@ def pixabay_search(q):
             continue  # >= 1080p only
         tags = {t.strip().lower() for t in h.get("tags", "").split(",")}
         tag_words = {w for t in tags for w in t.split()}
-        if tag_words & BAD_TAGS:
+        if tag_words & BAD_TAGS or tags & BAD_PHRASES:
             continue
         out.append({"src": "pixabay", "kind": "video", "id": f"px{h['id']}", "page": h["pageURL"], "url": best["url"],
                     "w": best["width"], "h": best["height"], "dur": h["duration"], "thumb": best.get("thumbnail"),
