@@ -84,18 +84,107 @@ def scan(topic, days):
             "videos": rel[:5], "all_videos": rows}
 
 
-def main(days=30):
+DISCOVERY_QUERIES = ["james webb discovery", "nasa breakthrough", "quantum physics discovery", "space news"]
+BANNED = re.compile(r"(?i)alien|ufo|conspiracy|hiding|cover.?up|flat earth|end of the world|doomsday|prophecy|hoax")
+
+
+def discover(days=14, n=5):
+    """New topic ideas from what is trending right now (4 broad searches, last `days` days, by views).
+    Ideas are grounded in the trending videos' own titles/descriptions plus textbook science, then checked by a
+    second LLM provider before they are appended to config/topics.json. ~410 YouTube quota units."""
+    from llm import chat_json, PROVIDERS
+    import os
+    after = (datetime.now(timezone.utc) - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    ids = []
+    for q in DISCOVERY_QUERIES:
+        ids += [i["id"]["videoId"] for i in call("GET", "search", {"part": "id", "q": q, "type": "video", "order": "viewCount",
+                "publishedAfter": after, "maxResults": 15, "relevanceLanguage": "en"}).get("items", [])]
+    ids = list(dict.fromkeys(ids))
+    vids = []
+    for k in range(0, len(ids), 50):
+        vids += call("GET", "videos", {"part": "snippet,statistics", "id": ",".join(ids[k:k + 50])}).get("items", [])
+    rows = sorted(({"id": v["id"], "title": v["snippet"]["title"], "channel": v["snippet"]["channelTitle"],
+                    "views": int(v["statistics"].get("viewCount", 0)), "desc": v["snippet"].get("description", "")[:400]}
+                   for v in vids if not BANNED.search(v["snippet"]["title"])), key=lambda r: -r["views"])[:30]
     topics = json.loads((CFG_DIR / "topics.json").read_text())
-    out = {"scanned": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "days": days, "topics": {}}
-    for theme in ("space", "quantum", "everyday"):
-        for t in topics[theme]:
-            import time; time.sleep(2.5)
-            r = scan(t["topic"], days)
-            r["theme"] = theme
-            out["topics"][t["topic"]] = r
-            print(f"{r['score']:7.1f}  {theme:<8} {t['topic'][:44]:<44} top {r.get('top_views', 0)/1e6:5.2f}M  "
-                  f">1M:{r.get('over_1m', 0)}  >100K:{r.get('over_100k', 0)}", flush=True)
-    (CFG_DIR / "topic_demand.json").write_text(json.dumps(out, indent=1))
+    existing = [t["topic"] for th in ("space", "quantum", "everyday") for t in topics[th]]
+    listing = "\n".join(f"[{r['id']}] {r['views']:,} views | {r['title']} | {r['desc'][:250]}" for r in rows)
+    system = "You plan topics for a science YouTube channel. Answer with one JSON object only."
+    prompt = (f"These are the most-viewed science videos of the last {days} days:\n{listing}\n\n"
+              f"Propose {n} NEW topic ideas for 45-second science Shorts that ride these trends. Rules:\n"
+              "- Each idea must be real, established science or a real, reported discovery described in the videos above.\n"
+              "- facts: 2-4 short facts, each either stated in the listed titles/descriptions or long-established textbook science. "
+              "No speculation, no rumors, no aliens or conspiracies, no politics.\n"
+              f"- Do not repeat or closely overlap these existing topics: {json.dumps(existing)}\n"
+              "- theme: space (space, black holes, JWST, NASA), quantum (quantum physics, universe scale) or everyday (everyday physics/chemistry).\n"
+              'Return {"ideas": [{"theme", "topic" (max 8 words), "facts": [...], "source_ids": ["video id", ...]}]}')
+    print(f"discovery: {len(rows)} trending videos; top: {rows[0]['views']:,} views - {rows[0]['title'][:70]}" if rows else "discovery: no videos", flush=True)
+    data, gen = chat_json(system, prompt, max_tokens=2500, temperature=0.4)
+    print(f"discovery: {len(data.get('ideas', []))} ideas from {gen}", flush=True)
+    names = [p["name"] for p in PROVIDERS if os.environ.get(p["key"])]
+    checker = [x for x in names if x != gen]
+    by_id = {r["id"]: r for r in rows}
+    added = []
+    for idea in data.get("ideas", [])[:n]:
+        theme, name, facts = idea.get("theme"), (idea.get("topic") or "").strip(), [f for f in idea.get("facts", []) if f][:4]
+        if theme not in ("space", "quantum", "everyday") or not name or len(facts) < 2 or BANNED.search(name):
+            print(f"  skipped idea (format): {idea}", flush=True)
+            continue
+        if any(name.lower() == e.lower() for e in existing + [a["topic"] for a in added]):
+            print(f"  skipped idea (duplicate): {name}", flush=True)
+            continue
+        src = [by_id[i] for i in idea.get("source_ids", []) if i in by_id][:2]
+        if not src or max(x["views"] for x in src) < 100_000:
+            print(f"  skipped idea (no trending video over 100K views behind it): {name}", flush=True)
+            continue
+        v = None
+        for c in checker:  # independent check: never the provider that proposed the idea
+            try:
+                v, _ = chat_json("You are a strict science fact-checker. Answer with one JSON object only.",
+                                 "Are ALL of these statements accurate and well-established (or accurately reported)? "
+                                 'Return {"ok": true} or {"ok": false, "issues": [...]}.\n' + "\n".join(f"- {f}" for f in facts),
+                                 max_tokens=600, temperature=0.1, skip=tuple(x for x in names if x != c))
+                break
+            except RuntimeError:
+                continue
+        if v is None:
+            print(f"  skipped idea (no checker available): {name}", flush=True)
+            continue
+        if v.get("ok") is not True:
+            print(f"  rejected idea '{name}': {v.get('issues')}", flush=True)
+            continue
+        entry = {"topic": name, "facts": facts, "source": f"trend-discovery {datetime.now(timezone.utc):%Y-%m-%d}",
+                 "evidence": [{"title": s["title"], "views": s["views"], "channel": s["channel"]} for s in src]}
+        topics[theme].append(entry)
+        added.append(entry)
+        print(f"  + [{theme}] {name}  ({', '.join(f'{s['views']:,} views' for s in src)})", flush=True)
+    (CFG_DIR / "topics.json").write_text(json.dumps(topics, indent=1))
+    return [a["topic"] for a in added]
+
+
+def main(days=30, budget=24, new_topics=()):
+    """Scan topic demand within a quota budget: new topics first, then the ones scanned longest ago
+    (each topic is refreshed about every two weeks; ~102 units per topic)."""
+    import time
+    topics = json.loads((CFG_DIR / "topics.json").read_text())
+    f = CFG_DIR / "topic_demand.json"
+    out = json.loads(f.read_text()) if f.exists() else {"topics": {}}
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    out.update(scanned=today, days=days)
+    allt = [(th, t["topic"]) for th in ("space", "quantum", "everyday") for t in topics[th]]
+    order = sorted(allt, key=lambda x: (x[1] not in new_topics, out["topics"].get(x[1], {}).get("scanned_on", "")))
+    for theme, name in order[:budget]:
+        time.sleep(2.5)
+        try:
+            r = scan(name, days)
+        except SystemExit as e:  # quota exhausted: keep what we have
+            print(f"stopping scan: {e}", flush=True)
+            break
+        r.update(theme=theme, scanned_on=today, rescored=today)
+        out["topics"][name] = r
+        f.write_text(json.dumps(out, indent=1))
+        print(f"{r['score']:7.1f}  {theme:<8} {name[:44]:<44} top {r.get('top_views', 0)/1e6:5.2f}M  "
+              f">1M:{r.get('over_1m', 0)}  >100K:{r.get('over_100k', 0)}", flush=True)
 
 
 def rescore():
@@ -116,7 +205,11 @@ def rescore():
 
 
 if __name__ == "__main__":
-    if "--rescore" in sys.argv:
+    a = sys.argv
+    opt = lambda k, d: int(a[a.index(k) + 1]) if k in a else d
+    if "--rescore" in a:
         rescore()
     else:
-        main(int(sys.argv[sys.argv.index("--days") + 1]) if "--days" in sys.argv else 30)
+        new = discover(days=14) if "--discover" in a else []
+        if "--discover-only" not in a:
+            main(opt("--days", 30), opt("--budget", 24), new)

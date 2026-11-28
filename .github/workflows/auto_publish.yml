@@ -111,9 +111,11 @@ jobs:
       - name: Weekly topic demand scan
         if: steps.slot.outputs.kind == 'trends'
         run: |
-          python3 scripts/trend_scan.py --days 30
-          git add config/topic_demand.json
-          git diff --cached --quiet || git commit -m "Weekly topic demand scan"
+          # 1) 4 broad trend searches (last 14 days) -> 5 new fact-checked topics appended to config/topics.json
+          # 2) demand scan (last 30 days) of 24 topics per week: new topics first, then the oldest scans (~2,900 quota units in total)
+          python3 scripts/trend_scan.py --discover --days 30 --budget 24
+          git add config/topics.json config/topic_demand.json
+          git diff --cached --quiet || git commit -m "Weekly trend discovery and topic demand scan"
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
 
       - name: Build and upload
