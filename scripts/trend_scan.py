@@ -210,6 +210,11 @@ if __name__ == "__main__":
     if "--rescore" in a:
         rescore()
     else:
-        new = discover(days=14) if "--discover" in a else []
+        new = []
+        if "--discover" in a:
+            try:
+                new = discover(days=14)
+            except (SystemExit, RuntimeError) as e:  # YouTube quota or all LLMs down: still run the demand scan
+                print(f"discovery skipped this week: {e}", flush=True)
         if "--discover-only" not in a:
             main(opt("--days", 30), opt("--budget", 24), new)
