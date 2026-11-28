@@ -10,8 +10,9 @@
 | short2 — Everyday Physics / Chemistry | 02:30 | 00:47 | daily |
 | long — explainer 8–10 min | 18:00 | 14:07 | Mon, Wed, Fri |
 | compilation — 20–25 min | 18:00 | 13:07 | Sun |
+| trends — weekly YouTube demand scan of all topics | — | 11:37 | Sat |
 
-Each run: channel check → skip if the slot already has a video → script from the free LLM chain on a vetted topic (`config/topics.json`) → two independent fact-checks (fail = nothing uploaded) → Edge-TTS Andrew → rule-based footage (>=1080p, duration, tags) → render (Remotion for Shorts, FFmpeg for long-form) → thumbnail → upload as Scheduled + playlist + chapters → commit the recipe.
+Each run: channel check → skip if the slot already has a video → script from the free LLM chain on the highest-demand unused vetted topic (`config/topics.json` ranked by `config/topic_demand.json`) → two independent fact-checks (fail = nothing uploaded) → Edge-TTS Andrew → rule-based footage (>=1080p, duration, tags) → render (Remotion for Shorts, FFmpeg for long-form) → thumbnail → upload as Scheduled + playlist + chapters → commit the recipe.
 - **Secrets** (repo → Settings → Secrets and variables → Actions): `GROQ_API_KEY`, `OPENROUTER_API_KEY`, `PIXABAY_API_KEY`, `CLIENT_SECRET_JSON`, `TOKEN_COSMIC_JSON`, optional `TOKEN_SHARED_JSON` (fallback token). `GITHUB_TOKEN` is automatic (GitHub Models).
 - **Run one by hand:** Actions → Auto publish → Run workflow → choose the slot (tick "dry run" to build without uploading).
 - **If a run fails:** the log shows why; a failed video is kept as an artifact for 3 days. Fact-check failures intentionally skip the slot.

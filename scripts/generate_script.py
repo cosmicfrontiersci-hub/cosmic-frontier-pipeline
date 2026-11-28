@@ -63,6 +63,18 @@ def topic_options(playlist, k=8):
             pass
     free = [t for t in pool if t["topic"] not in used] or pool
     random.shuffle(free)
+    dem_f = CFG_DIR / "topic_demand.json"
+    if dem_f.exists():  # proven demand first (weekly YouTube scan of the last 30 days)
+        dem = json.loads(dem_f.read_text()).get("topics", {})
+        free.sort(key=lambda t: -dem.get(t["topic"], {}).get("score", 0))
+        out = []
+        for t in free[:k]:
+            d = dem.get(t["topic"], {})
+            best = (d.get("videos") or [{}])[0]
+            t = dict(t, demand_last_30_days=f"top video {d.get('top_views', 0):,} views; {d.get('over_100k', 0)} videos over 100K",
+                     winning_title=best.get("title", ""))
+            out.append(t)
+        return out
     return free[:k]
 
 
@@ -242,8 +254,9 @@ def make_video(kind, publish_at, date):
     options = topic_options(playlist)
     hint = hint[:-1] + ', "topic" (copy the chosen topic name exactly, or "news: <headline>")}'
     prompt = (f"Slot theme: {theme}.\n{spec}\n"
-              "Build the whole video around ONE well-established core fact. Choose a topic from this vetted list "
-              f"(each has verified facts): {json.dumps(options)}\n"
+              "Build the whole video around ONE well-established core fact. Choose a topic from this vetted list. It is sorted by "
+              "proven YouTube demand in the last 30 days, so prefer the first ones. Each has verified facts, its recent demand and the "
+              f"title of the best-performing recent video: learn from that video's angle but never copy its title. {json.dumps(options)}\n"
               "Do not add speculative or exaggerated claims; every statement must be true. The title must describe exactly what the script covers.\n"
               f"Do not repeat or closely copy these recent titles: {json.dumps(recent_titles())}\n"
               + (f"Fresh science headlines you may use if one fits the theme (otherwise pick a strong evergreen topic): {json.dumps(news)}\n" if news else "")

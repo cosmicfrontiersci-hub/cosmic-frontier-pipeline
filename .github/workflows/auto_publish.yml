@@ -7,6 +7,7 @@ name: Auto publish (Cosmic Frontier Science)
 #   short2  publish 02:30 KSA  <- starts 00:47 KSA (21:47 UTC, previous UTC day) daily
 #   long    publish 18:00 KSA  <- starts 14:07 KSA (11:07 UTC) Mon, Wed, Fri
 #   compilation publish 18:00 KSA <- starts 13:07 KSA (10:07 UTC) Sunday
+#   trends  weekly YouTube demand scan of all topics <- Saturday 11:37 KSA (08:37 UTC, right after the API quota resets)
 on:
   schedule:
     - cron: "17 12 * * *"
@@ -14,6 +15,7 @@ on:
     - cron: "47 21 * * *"
     - cron: "7 11 * * 1,3,5"
     - cron: "7 10 * * 0"
+    - cron: "37 8 * * 6"
   workflow_dispatch:
     inputs:
       kind:
@@ -21,7 +23,7 @@ on:
         required: true
         default: short0
         type: choice
-        options: [short0, short1, short2, long, compilation]
+        options: [short0, short1, short2, long, compilation, trends]
       dry_run:
         description: "Build only, do not upload"
         type: boolean
@@ -57,6 +59,7 @@ jobs:
             "47 21 * * *") K=short2 ;;
             "7 11 * * 1,3,5") K=long ;;
             "7 10 * * 0") K=compilation ;;
+            "37 8 * * 6") K=trends ;;
             *) K="${{ inputs.kind }}" ;;
           esac
           echo "kind=$K" >> "$GITHUB_OUTPUT"
@@ -105,7 +108,16 @@ jobs:
           git config user.name "cosmic-frontier-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+      - name: Weekly topic demand scan
+        if: steps.slot.outputs.kind == 'trends'
+        run: |
+          python3 scripts/trend_scan.py --days 30
+          git add config/topic_demand.json
+          git diff --cached --quiet || git commit -m "Weekly topic demand scan"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
+
       - name: Build and upload
+        if: steps.slot.outputs.kind != 'trends'
         run: |
           ARGS=""
           if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="--dry-run"; fi
