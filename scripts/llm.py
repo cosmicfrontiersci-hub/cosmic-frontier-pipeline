@@ -45,7 +45,9 @@ def chat_json(system, user, max_tokens=4096, temperature=0.8, skip=()):
                 r = client.chat.completions.create(
                     model=p["model"], temperature=temperature, max_tokens=max_tokens,
                     messages=[{"role": "system", "content": system}, {"role": "user", "content": user}], **kw)
-                out = _parse(r.choices[0].message.content or "")
+                # GitHub Models (Actions token) answers with text/plain, so the SDK hands back the body as a str
+                content = r if isinstance(r, str) else (r.choices[0].message.content or "")
+                out = _parse(content)
                 print(f"[llm] {p['name']} ({p['model']}) ok", file=sys.stderr)
                 return out, p["name"]
             except Exception as e:  # rate limit, outage, bad JSON -> retry, then next provider
@@ -69,16 +71,3 @@ if __name__ == "__main__" and "--selftest" in sys.argv:
             print(f"{p['name']}: OK {out}")
         except RuntimeError as e:
             print(f"{p['name']}: FAILED {str(e)[:400]}")
-    import urllib.request, urllib.error
-    for url, model in (("https://models.github.ai/inference/chat/completions", "openai/gpt-4o-mini"),
-                       ("https://models.inference.ai.azure.com/chat/completions", "gpt-4o-mini")):
-        body = json.dumps({"model": model, "max_tokens": 20, "messages": [{"role": "user", "content": "Say OK"}]}).encode()
-        req = urllib.request.Request(url, body, {"Content-Type": "application/json", "Accept": "application/json",
-                                                 "Authorization": "Bearer " + os.environ.get("GITHUB_TOKEN", "")})
-        try:
-            with urllib.request.urlopen(req, timeout=60) as r:
-                print(f"RAW {url}: {r.status} {r.headers.get('content-type')} {r.read()[:300]!r}")
-        except urllib.error.HTTPError as e:
-            print(f"RAW {url}: HTTP {e.code} {e.headers.get('content-type')} {e.read()[:300]!r}")
-        except Exception as e:
-            print(f"RAW {url}: {type(e).__name__} {e}")
