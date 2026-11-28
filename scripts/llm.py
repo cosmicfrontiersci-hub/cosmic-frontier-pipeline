@@ -47,7 +47,10 @@ def chat_json(system, user, max_tokens=4096, temperature=0.8, skip=()):
                     messages=[{"role": "system", "content": system}, {"role": "user", "content": user}], **kw)
                 # GitHub Models (Actions token) answers with text/plain, so the SDK hands back the body as a str
                 content = r if isinstance(r, str) else (r.choices[0].message.content or "")
-                out = _parse(content)
+                try:
+                    out = _parse(content)
+                except ValueError as pe:
+                    raise ValueError(f"unparseable reply {content[:150]!r}") from pe
                 print(f"[llm] {p['name']} ({p['model']}) ok", file=sys.stderr)
                 return out, p["name"]
             except Exception as e:  # rate limit, outage, bad JSON -> retry, then next provider
