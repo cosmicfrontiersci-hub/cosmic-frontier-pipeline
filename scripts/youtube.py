@@ -228,9 +228,30 @@ def chapters_block(ep):
     return "\n\nChapters:\n" + "\n".join(f"{stamp(c['start'])} {c['title']}" for c in ch)
 
 
+def full_video_link(meta):
+    """A Short sends viewers to the newest long-form video on the same theme (else that theme's playlist)."""
+    best = None
+    for m in EPISODES.glob("*/metadata.json"):
+        try:
+            d = json.loads(m.read_text()); st = json.loads((m.parent / "status.json").read_text())
+        except Exception:
+            continue
+        if d.get("format") == "long" and d.get("playlist") == meta.get("playlist") and st.get("video_id"):
+            if best is None or m.parent.name > best[0]:
+                best = (m.parent.name, st["video_id"])
+    if best:
+        return f"https://youtu.be/{best[1]}"
+    pid = CFG["playlists"].get(meta.get("playlist"), {}).get("id")
+    return f"https://www.youtube.com/playlist?list={pid}" if pid else ""
+
+
 def build_body(slug, meta):
     ep = episode_dir(slug)
     desc = meta["description"]
+    if meta.get("format") == "short" and "Watch the full video" not in desc:
+        link = full_video_link(meta)
+        if link:
+            desc = f"Watch the full video: {link}\n\n" + desc
     if "Chapters:" not in desc:
         block = chapters_block(ep)
         if block:  # chapters go after the two paragraphs, before the hashtags

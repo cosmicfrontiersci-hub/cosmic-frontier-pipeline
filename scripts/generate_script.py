@@ -243,7 +243,7 @@ def make_video(kind, publish_at, date):
         slot = sch["shorts"][int(kind[-1])]
         theme, playlist, fmt = slot["theme"], slot["playlist"], "short"
         spec = ("Write a YouTube Short narration of 115-130 words (about 45-55 seconds). "
-                "Put one short spoken line asking viewers to like, subscribe and tap the bell (for example: Like this, subscribe, and tap the bell for more) "
+                "Put one short spoken line asking viewers to like, subscribe and tap the bell (for example: Like this, subscribe, and tap the bell, and watch the full video through the link in the description) "
                 "about two thirds of the way through. The final sentence must flow grammatically straight back into the first sentence so the video loops seamlessly.")
         hint = '{"title", "script", "description_p1", "description_p2", "hashtags" (3 topic hashtags), "tags" (15 search tags), "thumb_words" (2-4 words)}'
     else:
