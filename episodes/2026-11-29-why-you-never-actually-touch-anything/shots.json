@@ -1,0 +1,192 @@
+[
+ {
+  "id": 1,
+  "at": "A single tiny grain",
+  "desc": "A single tiny grain of sand feels solid, but you never actually touch it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sand grain"
+   ],
+   [
+    "pixabay_video",
+    "granular texture"
+   ]
+  ],
+  "pick": "px190039",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "When your finger meets",
+  "desc": "When your finger meets the grain, billions of electrons in the outer shells of b",
+  "queries": [
+   [
+    "pixabay_video",
+    "finger tip"
+   ],
+   [
+    "pixabay_video",
+    "electron cloud"
+   ]
+  ],
+  "pick": "px9153",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "push each other away.",
+  "desc": "push each other away.",
+  "queries": [
+   [
+    "pixabay_video",
+    "electric repulsion"
+   ],
+   [
+    "pixabay_video",
+    "charged particles"
+   ]
+  ],
+  "pick": "px176918",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Imagine trying to squeeze",
+  "desc": "Imagine trying to squeeze two magnets with the same pole together; they refuse t",
+  "queries": [
+   [
+    "pixabay_video",
+    "magnet poles"
+   ],
+   [
+    "pixabay_video",
+    "magnetic repulsion"
+   ]
+  ],
+  "pick": "px50247",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "This electric push is",
+  "desc": "This electric push is called electromagnetic repulsion.",
+  "queries": [
+   [
+    "pixabay_video",
+    "electromagnetic field"
+   ],
+   [
+    "pixabay_video",
+    "field lines"
+   ]
+  ],
+  "pick": "px26470",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "At the same time",
+  "desc": "At the same time the Pauli exclusion principle forbids electrons from occupying ",
+  "queries": [
+   [
+    "pixabay_video",
+    "atomic orbitals"
+   ],
+   [
+    "pixabay_video",
+    "quantum shells"
+   ]
+  ],
+  "pick": "px383866",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "adding another invisible barrier.",
+  "desc": "adding another invisible barrier.",
+  "queries": [
+   [
+    "pixabay_video",
+    "energy barrier"
+   ],
+   [
+    "pixabay_video",
+    "invisible wall"
+   ]
+  ],
+  "pick": "px261121",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "The result is that",
+  "desc": "The result is that the force you feel is a tiny spring between clouds of electro",
+  "queries": [
+   [
+    "pixabay_video",
+    "spring coil"
+   ],
+   [
+    "pixabay_video",
+    "electron cloud"
+   ]
+  ],
+  "pick": "px121537",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "not direct contact. Like",
+  "desc": "not direct contact. Like this, subscribe, and tap the bell for more mind\u2011bending",
+  "queries": [
+   [
+    "pixabay_video",
+    "bell shape"
+   ],
+   [
+    "pixabay_video",
+    "sound wave"
+   ]
+  ],
+  "pick": "px37169",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "So you never actually",
+  "desc": "So you never actually touch that tiny grain of sand.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sand grain closeup"
+   ],
+   [
+    "pixabay_video",
+    "touch illusion"
+   ]
+  ],
+  "pick": "px122421",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]

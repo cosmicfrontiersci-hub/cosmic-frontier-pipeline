@@ -1,0 +1,82 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_px190039.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-190039/",
+  "credit": "MiraMorph"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_px9153.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-9153/",
+  "credit": "Jacques_Barrette"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_px176918.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-176918/",
+  "credit": "Bored_Cat"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_px50247.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-50247/",
+  "credit": "Mohamed_hassan"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_px26470.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-26470/",
+  "credit": "motionstock"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_px383866.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-383866/",
+  "credit": "cmb4054"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_px261121.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-261121/",
+  "credit": "iwsky"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_px121537.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-121537/",
+  "credit": "tommyvideo"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_px37169.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-37169/",
+  "credit": "FindingFootage"
+ },
+ {
+  "shot": 10,
+  "file": "media/shot10_px122421.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-122421/",
+  "credit": "krzysztofniewolny"
+ }
+]
