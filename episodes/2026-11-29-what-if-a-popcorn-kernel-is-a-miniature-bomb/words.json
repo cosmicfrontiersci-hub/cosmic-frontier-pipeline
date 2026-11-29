@@ -1,0 +1,607 @@
+[
+ {
+  "text": "What",
+  "start": 0.1,
+  "end": 0.336
+ },
+ {
+  "text": "if",
+  "start": 0.35,
+  "end": 0.447
+ },
+ {
+  "text": "I",
+  "start": 0.461,
+  "end": 0.531
+ },
+ {
+  "text": "told",
+  "start": 0.544,
+  "end": 0.808
+ },
+ {
+  "text": "you",
+  "start": 0.822,
+  "end": 0.947
+ },
+ {
+  "text": "a",
+  "start": 0.961,
+  "end": 1.031
+ },
+ {
+  "text": "tiny",
+  "start": 1.044,
+  "end": 1.461
+ },
+ {
+  "text": "kernel",
+  "start": 1.475,
+  "end": 1.878
+ },
+ {
+  "text": "hides",
+  "start": 1.892,
+  "end": 2.253
+ },
+ {
+  "text": "enough",
+  "start": 2.267,
+  "end": 2.531
+ },
+ {
+  "text": "pressure",
+  "start": 2.544,
+  "end": 3.003
+ },
+ {
+  "text": "to",
+  "start": 3.031,
+  "end": 3.156
+ },
+ {
+  "text": "explode",
+  "start": 3.169,
+  "end": 3.725
+ },
+ {
+  "text": "like",
+  "start": 3.739,
+  "end": 3.906
+ },
+ {
+  "text": "a",
+  "start": 3.919,
+  "end": 3.961
+ },
+ {
+  "text": "miniature",
+  "start": 3.975,
+  "end": 4.447
+ },
+ {
+  "text": "bomb",
+  "start": 4.461,
+  "end": 4.794
+ },
+ {
+  "text": "Inside",
+  "start": 5.203,
+  "end": 5.8
+ },
+ {
+  "text": "each",
+  "start": 5.828,
+  "end": 6.022
+ },
+ {
+  "text": "golden",
+  "start": 6.036,
+  "end": 6.383
+ },
+ {
+  "text": "popcorn",
+  "start": 6.397,
+  "end": 7.022
+ },
+ {
+  "text": "seed",
+  "start": 7.092,
+  "end": 7.314
+ },
+ {
+  "text": "a",
+  "start": 7.328,
+  "end": 7.397
+ },
+ {
+  "text": "droplet",
+  "start": 7.411,
+  "end": 7.925
+ },
+ {
+  "text": "of",
+  "start": 7.939,
+  "end": 8.064
+ },
+ {
+  "text": "water",
+  "start": 8.078,
+  "end": 8.481
+ },
+ {
+  "text": "sits",
+  "start": 8.494,
+  "end": 8.786
+ },
+ {
+  "text": "trapped",
+  "start": 8.8,
+  "end": 9.175
+ },
+ {
+  "text": "in",
+  "start": 9.189,
+  "end": 9.286
+ },
+ {
+  "text": "starch",
+  "start": 9.3,
+  "end": 9.856
+ },
+ {
+  "text": "When",
+  "start": 10.258,
+  "end": 10.494
+ },
+ {
+  "text": "heat",
+  "start": 10.508,
+  "end": 10.758
+ },
+ {
+  "text": "reaches",
+  "start": 10.772,
+  "end": 11.133
+ },
+ {
+  "text": "about",
+  "start": 11.147,
+  "end": 11.411
+ },
+ {
+  "text": "one",
+  "start": 11.425,
+  "end": 11.564
+ },
+ {
+  "text": "hundred",
+  "start": 11.578,
+  "end": 11.994
+ },
+ {
+  "text": "eighty",
+  "start": 12.022,
+  "end": 12.258
+ },
+ {
+  "text": "degrees",
+  "start": 12.272,
+  "end": 12.828
+ },
+ {
+  "text": "Celsius",
+  "start": 12.869,
+  "end": 13.383
+ },
+ {
+  "text": "the",
+  "start": 13.397,
+  "end": 13.508
+ },
+ {
+  "text": "water",
+  "start": 13.522,
+  "end": 13.897
+ },
+ {
+  "text": "turns",
+  "start": 13.911,
+  "end": 14.314
+ },
+ {
+  "text": "to",
+  "start": 14.328,
+  "end": 14.411
+ },
+ {
+  "text": "steam",
+  "start": 14.425,
+  "end": 14.939
+ },
+ {
+  "text": "Steam",
+  "start": 15.342,
+  "end": 15.758
+ },
+ {
+  "text": "wants",
+  "start": 15.772,
+  "end": 15.994
+ },
+ {
+  "text": "more",
+  "start": 16.008,
+  "end": 16.203
+ },
+ {
+  "text": "space",
+  "start": 16.217,
+  "end": 16.772
+ },
+ {
+  "text": "so",
+  "start": 16.994,
+  "end": 17.133
+ },
+ {
+  "text": "pressure",
+  "start": 17.147,
+  "end": 17.619
+ },
+ {
+  "text": "builds",
+  "start": 17.633,
+  "end": 17.925
+ },
+ {
+  "text": "like",
+  "start": 17.939,
+  "end": 18.05
+ },
+ {
+  "text": "a",
+  "start": 18.064,
+  "end": 18.119
+ },
+ {
+  "text": "balloon",
+  "start": 18.133,
+  "end": 18.536
+ },
+ {
+  "text": "being",
+  "start": 18.55,
+  "end": 18.856
+ },
+ {
+  "text": "blown",
+  "start": 18.869,
+  "end": 19.286
+ },
+ {
+  "text": "inside",
+  "start": 19.3,
+  "end": 19.744
+ },
+ {
+  "text": "a",
+  "start": 19.758,
+  "end": 19.8
+ },
+ {
+  "text": "sealed",
+  "start": 19.814,
+  "end": 20.217
+ },
+ {
+  "text": "bottle",
+  "start": 20.231,
+  "end": 20.647
+ },
+ {
+  "text": "The",
+  "start": 21.05,
+  "end": 21.217
+ },
+ {
+  "text": "hull",
+  "start": 21.231,
+  "end": 21.467
+ },
+ {
+  "text": "of",
+  "start": 21.481,
+  "end": 21.564
+ },
+ {
+  "text": "the",
+  "start": 21.578,
+  "end": 21.675
+ },
+ {
+  "text": "kernel",
+  "start": 21.689,
+  "end": 22.147
+ },
+ {
+  "text": "can",
+  "start": 22.161,
+  "end": 22.356
+ },
+ {
+  "text": "only",
+  "start": 22.369,
+  "end": 22.661
+ },
+ {
+  "text": "hold",
+  "start": 22.675,
+  "end": 23.078
+ },
+ {
+  "text": "so",
+  "start": 23.092,
+  "end": 23.453
+ },
+ {
+  "text": "much",
+  "start": 23.467,
+  "end": 23.758
+ },
+ {
+  "text": "before",
+  "start": 23.772,
+  "end": 24.161
+ },
+ {
+  "text": "it",
+  "start": 24.175,
+  "end": 24.314
+ },
+ {
+  "text": "ruptures",
+  "start": 24.328,
+  "end": 24.925
+ },
+ {
+  "text": "releasing",
+  "start": 25.217,
+  "end": 25.703
+ },
+ {
+  "text": "the",
+  "start": 25.717,
+  "end": 25.814
+ },
+ {
+  "text": "fluffy",
+  "start": 25.828,
+  "end": 26.314
+ },
+ {
+  "text": "interior",
+  "start": 26.328,
+  "end": 26.939
+ },
+ {
+  "text": "in",
+  "start": 26.953,
+  "end": 27.092
+ },
+ {
+  "text": "a",
+  "start": 27.106,
+  "end": 27.147
+ },
+ {
+  "text": "flash",
+  "start": 27.161,
+  "end": 27.55
+ },
+ {
+  "text": "of",
+  "start": 27.564,
+  "end": 27.689
+ },
+ {
+  "text": "white",
+  "start": 27.703,
+  "end": 28.133
+ },
+ {
+  "text": "Like",
+  "start": 28.536,
+  "end": 28.814
+ },
+ {
+  "text": "this",
+  "start": 28.828,
+  "end": 29.231
+ },
+ {
+  "text": "subscribe",
+  "start": 29.467,
+  "end": 30.036
+ },
+ {
+  "text": "and",
+  "start": 30.397,
+  "end": 30.481
+ },
+ {
+  "text": "tap",
+  "start": 30.494,
+  "end": 30.8
+ },
+ {
+  "text": "the",
+  "start": 30.814,
+  "end": 30.911
+ },
+ {
+  "text": "bell",
+  "start": 30.925,
+  "end": 31.189
+ },
+ {
+  "text": "to",
+  "start": 31.203,
+  "end": 31.286
+ },
+ {
+  "text": "catch",
+  "start": 31.3,
+  "end": 31.592
+ },
+ {
+  "text": "more",
+  "start": 31.606,
+  "end": 31.828
+ },
+ {
+  "text": "mind\u2011blowing",
+  "start": 31.842,
+  "end": 32.397
+ },
+ {
+  "text": "science",
+  "start": 32.411,
+  "end": 33.036
+ },
+ {
+  "text": "So",
+  "start": 33.439,
+  "end": 33.689
+ },
+ {
+  "text": "the",
+  "start": 33.703,
+  "end": 33.8
+ },
+ {
+  "text": "next",
+  "start": 33.814,
+  "end": 34.078
+ },
+ {
+  "text": "time",
+  "start": 34.092,
+  "end": 34.328
+ },
+ {
+  "text": "you",
+  "start": 34.342,
+  "end": 34.439
+ },
+ {
+  "text": "hear",
+  "start": 34.453,
+  "end": 34.661
+ },
+ {
+  "text": "a",
+  "start": 34.675,
+  "end": 34.731
+ },
+ {
+  "text": "pop",
+  "start": 34.744,
+  "end": 35.161
+ },
+ {
+  "text": "remember",
+  "start": 35.522,
+  "end": 35.897
+ },
+ {
+  "text": "that",
+  "start": 35.911,
+  "end": 36.078
+ },
+ {
+  "text": "steam",
+  "start": 36.092,
+  "end": 36.55
+ },
+ {
+  "text": "pressure",
+  "start": 36.564,
+  "end": 36.994
+ },
+ {
+  "text": "turned",
+  "start": 37.008,
+  "end": 37.328
+ },
+ {
+  "text": "a",
+  "start": 37.342,
+  "end": 37.383
+ },
+ {
+  "text": "seed",
+  "start": 37.397,
+  "end": 37.758
+ },
+ {
+  "text": "into",
+  "start": 37.772,
+  "end": 38.022
+ },
+ {
+  "text": "a",
+  "start": 38.036,
+  "end": 38.133
+ },
+ {
+  "text": "puff",
+  "start": 38.147,
+  "end": 38.522
+ },
+ {
+  "text": "that",
+  "start": 38.536,
+  "end": 38.647
+ },
+ {
+  "text": "was",
+  "start": 38.661,
+  "end": 38.814
+ },
+ {
+  "text": "ready",
+  "start": 38.828,
+  "end": 39.106
+ },
+ {
+  "text": "to",
+  "start": 39.119,
+  "end": 39.244
+ },
+ {
+  "text": "explode",
+  "start": 39.258,
+  "end": 39.828
+ },
+ {
+  "text": "like",
+  "start": 39.842,
+  "end": 40.008
+ },
+ {
+  "text": "a",
+  "start": 40.022,
+  "end": 40.064
+ },
+ {
+  "text": "miniature",
+  "start": 40.078,
+  "end": 40.633
+ },
+ {
+  "text": "bomb",
+  "start": 40.647,
+  "end": 40.994
+ }
+]

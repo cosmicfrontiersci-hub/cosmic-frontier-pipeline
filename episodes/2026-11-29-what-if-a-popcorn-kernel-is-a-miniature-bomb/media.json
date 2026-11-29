@@ -1,0 +1,74 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_px138115.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-138115/",
+  "credit": "AiVreaSaStii"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_px121625.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-121625/",
+  "credit": "tommyvideo"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_px13305.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-13305/",
+  "credit": "Felix-Mittermeier"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_px62348.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-62348/",
+  "credit": "angelanlin"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_px138630.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-138630/",
+  "credit": "Nova2000"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_px331787.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-331787/",
+  "credit": "u_qphoaarhp5"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_px374797.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-374797/",
+  "credit": "SurkhabAhmad-786"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_px124869.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-124869/",
+  "credit": "Engin_Akyurt"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_px278845.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-278845/",
+  "credit": "doktorkleinmusic"
+ }
+]

@@ -1,0 +1,173 @@
+[
+ {
+  "id": 1,
+  "at": "What if I told",
+  "desc": "What if I told you a tiny kernel hides enough pressure to explode like a miniatu",
+  "queries": [
+   [
+    "pixabay_video",
+    "popcorn kernel"
+   ],
+   [
+    "pixabay_video",
+    "mini bomb"
+   ]
+  ],
+  "pick": "px138115",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Inside each golden popcorn",
+  "desc": "Inside each golden popcorn seed a droplet of water sits trapped in starch.",
+  "queries": [
+   [
+    "pixabay_video",
+    "water droplet"
+   ],
+   [
+    "pixabay_video",
+    "starch granule"
+   ]
+  ],
+  "pick": "px121625",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "When heat reaches about",
+  "desc": "When heat reaches about one hundred eighty degrees Celsius the water turns to st",
+  "queries": [
+   [
+    "pixabay_video",
+    "heat wave"
+   ],
+   [
+    "pixabay_video",
+    "steam cloud"
+   ]
+  ],
+  "pick": "px13305",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Steam wants more space,",
+  "desc": "Steam wants more space, so pressure builds like a balloon being blown inside a s",
+  "queries": [
+   [
+    "pixabay_video",
+    "balloon inflation"
+   ],
+   [
+    "pixabay_video",
+    "sealed bottle"
+   ]
+  ],
+  "pick": "px62348",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "The hull of the",
+  "desc": "The hull of the kernel can only hold so much before it ruptures,",
+  "queries": [
+   [
+    "pixabay_video",
+    "kernel hull"
+   ],
+   [
+    "pixabay_video",
+    "rupture crack"
+   ]
+  ],
+  "pick": "px138630",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "releasing the fluffy interior",
+  "desc": "releasing the fluffy interior in a flash of white.",
+  "queries": [
+   [
+    "pixabay_video",
+    "popcorn fluff"
+   ],
+   [
+    "pixabay_video",
+    "white burst"
+   ]
+  ],
+  "pick": "px331787",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell to catch more mind\u2011blowing science.",
+  "queries": [
+   [
+    "pixabay_video",
+    "subscribe button"
+   ],
+   [
+    "pixabay_video",
+    "notification bell"
+   ]
+  ],
+  "pick": "px374797",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "So the next time",
+  "desc": "So the next time you hear a pop,",
+  "queries": [
+   [
+    "pixabay_video",
+    "popping corn"
+   ],
+   [
+    "pixabay_video",
+    "sound wave"
+   ]
+  ],
+  "pick": "px124869",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "remember that steam pressure",
+  "desc": "remember that steam pressure turned a seed into a puff that was ready to explode",
+  "queries": [
+   [
+    "pixabay_video",
+    "steam pressure"
+   ],
+   [
+    "pixabay_video",
+    "exploding seed"
+   ]
+  ],
+  "pick": "px278845",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ }
+]
