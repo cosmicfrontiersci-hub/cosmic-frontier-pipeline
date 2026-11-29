@@ -25,7 +25,7 @@ RULES:
 TITLE (35-55 characters, no hashtags, at most one ALL-CAPS word), pick one formula: everyday object x cosmic extreme ("The Deadly Power of a Coin-Sized Black Hole"); "What If" + one concrete change ("What If Ice Sank Instead of Floating?"); impossible/shouldn't exist ("Why the Sun Shouldn't Be Shining at All"); exact big number + why; short object + feeling ("This Star Is Too Big to Exist"); fresh discovery reveal.
 Answer with one JSON object only."""
 
-FORBIDDEN = ("welcome back", "hello guys", "in this video", "smash that", "like and subscribe")
+FORBIDDEN = ("welcome back", "hello guys", "in this video", "smash that")
 
 
 def recent_titles(n=60):
@@ -54,7 +54,9 @@ def headlines(limit=12):
 
 def topic_options(playlist, k=8):
     import random
-    pool = json.loads((CFG_DIR / "topics.json").read_text()).get(playlist, [])
+    allt = json.loads((CFG_DIR / "topics.json").read_text())
+    pool = ([dict(t, theme=th) for th in ("space", "quantum", "everyday") for t in allt.get(th, [])]
+            if playlist == "*" else [dict(t, theme=playlist) for t in allt.get(playlist, [])])
     used = set()
     for m in EPISODES.glob("*/metadata.json"):
         try:
@@ -138,6 +140,9 @@ def check(data, kind):
         errs.append("give 15 tags")
     if any(f in sc.lower() for f in FORBIDDEN):
         errs.append("remove banned phrases like 'welcome back' or 'in this video'")
+    tail = sc.lower()
+    if not ("subscribe" in tail and "bell" in tail and "like" in tail):
+        errs.append("ask viewers to like, subscribe and tap the bell icon")
     if re.search(r"[()\[\]*#\"]", sc):
         errs.append("no brackets, asterisks, hashtags or quotation marks in the script")
     if kind == "long":
@@ -238,14 +243,15 @@ def make_video(kind, publish_at, date):
         slot = sch["shorts"][int(kind[-1])]
         theme, playlist, fmt = slot["theme"], slot["playlist"], "short"
         spec = ("Write a YouTube Short narration of 115-130 words (about 45-55 seconds). "
-                "The final sentence must flow grammatically straight back into the first sentence so the video loops seamlessly.")
+                "Put one short spoken line asking viewers to like, subscribe and tap the bell (for example: Like this, subscribe, and tap the bell for more) "
+                "about two thirds of the way through. The final sentence must flow grammatically straight back into the first sentence so the video loops seamlessly.")
         hint = '{"title", "script", "description_p1", "description_p2", "hashtags" (3 topic hashtags), "tags" (15 search tags), "thumb_words" (2-4 words)}'
     else:
         wd = datetime.fromisoformat(date).strftime("%a")
         L = sch["long"]["days"].get(wd) or next(iter(sch["long"]["days"].values()))
-        theme, playlist, fmt = L["theme"], L["playlist"], "long"
+        theme, playlist, fmt = "any theme: the highest-demand topic in the list", "*", "long"
         spec = ("Write a long-form YouTube explainer narration of 1,350-1,550 words (8-10 minutes). Every ~200 words add a "
-                "re-hook: a new twist, an unanswered question or a visual scale comparison. End with one short line inviting viewers to subscribe. "
+                "re-hook: a new twist, an unanswered question or a visual scale comparison. After the first re-hook add one short line asking viewers to like the video and subscribe, and end with a closing line asking them to like, subscribe and tap the bell icon so they never miss a new video. "
                 "Also give 4-6 chapters: each has a short title and 'at' = the exact first 4-6 words of the sentence where it starts, copied verbatim "
                 "from your script; the first chapter starts at the very first words.")
         hint = ('{"title", "script", "description_p1", "description_p2", "hashtags", "tags" (15), "thumb_words" (2-4 words), '
@@ -272,6 +278,8 @@ def make_video(kind, publish_at, date):
             ". Write a completely new script on a solid topic from the list, with only true statements."
     if issues:
         raise SystemExit("Fact-check failed 4 times; nothing will be uploaded for this slot: " + "; ".join(issues))
+    if playlist == "*":
+        playlist = next((o["theme"] for o in options if o["topic"] == data.get("topic")), None) or L["playlist"]
     slug = f"{date}-{slugify(data['title'])}"
     write_episode(slug, kind, data, publish_at, playlist, fmt)
     m = episode_dir(slug) / "metadata.json"
