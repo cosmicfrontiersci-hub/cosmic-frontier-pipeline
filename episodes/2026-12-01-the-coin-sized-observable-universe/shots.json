@@ -1,0 +1,230 @@
+[
+ {
+  "id": 1,
+  "at": "What if the universe",
+  "desc": "What if the universe you can see is the size of a coin held at arm's length?",
+  "text": "What if the universe you can see is the size of a coin held at arm's length?",
+  "queries": [
+   [
+    "pixabay_video",
+    "silver coin"
+   ],
+   [
+    "pixabay_video",
+    "galaxy cluster"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Imagine a silver coin,",
+  "desc": "Imagine a silver coin, tiny in your hand, but it holds the whole visible cosmos.",
+  "text": "Imagine a silver coin, tiny in your hand, but it holds the whole visible cosmos.",
+  "queries": [
+   [
+    "pixabay_video",
+    "silver coin"
+   ],
+   [
+    "pixabay_video",
+    "Milky Way"
+   ],
+   [
+    "nasa_image",
+    "milky way spitzer"
+   ]
+  ],
+  "pick": "nasa_PIA10750",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "The universe is about",
+  "desc": "The universe is about thirteen point eight billion years old,",
+  "text": "The universe is about thirteen point eight billion years old,",
+  "queries": [
+   [
+    "pixabay_video",
+    "ancient galaxy"
+   ],
+   [
+    "pixabay_video",
+    "old star cluster"
+   ],
+   [
+    "nasa_image",
+    "andromeda galaxy"
+   ],
+   [
+    "nasa_image",
+    "old star cluster"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "but as space stretched,",
+  "desc": "but as space stretched, the observable part grew to about ninety three billion l",
+  "text": "but as space stretched, the observable part grew to about ninety three billion light-years across.",
+  "queries": [
+   [
+    "pixabay_video",
+    "expanding universe"
+   ],
+   [
+    "pixabay_video",
+    "cosmic web"
+   ],
+   [
+    "nasa_image",
+    "webb deep field"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd2327",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "The oldest light we",
+  "desc": "The oldest light we can see is the cosmic microwave background,",
+  "text": "The oldest light we can see is the cosmic microwave background,",
+  "queries": [
+   [
+    "pixabay_video",
+    "cosmic microwave background"
+   ],
+   [
+    "pixabay_video",
+    "CMB map"
+   ],
+   [
+    "nasa_image",
+    "cosmic microwave background"
+   ]
+  ],
+  "pick": "nasa_PIA16877",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "released three hundred eighty",
+  "desc": "released three hundred eighty thousand years after the Big Bang.",
+  "text": "released three hundred eighty thousand years after the Big Bang.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Big Bang"
+   ],
+   [
+    "pixabay_video",
+    "early universe"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ]
+  ],
+  "pick": "nasa_hubble-reveals-stellar-fireworks-in-skyrocket-galaxy_27946907106_o",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "It traveled across space",
+  "desc": "It traveled across space for billions of years to reach us.",
+  "text": "It traveled across space for billions of years to reach us.",
+  "queries": [
+   [
+    "pixabay_video",
+    "light travel"
+   ],
+   [
+    "pixabay_video",
+    "interstellar space"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA20920",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell, and watch the full video through the lin",
+  "text": "Like this, subscribe, and tap the bell, and watch the full video through the link in the description.",
+  "queries": [
+   [
+    "pixabay_video",
+    "star field"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "star forming region"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ]
+  ],
+  "pick": "nasa_PIA07902",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "What if the universe",
+  "desc": "What if the universe you can see is the size of a coin held at arm's length?",
+  "text": "What if the universe you can see is the size of a coin held at arm's length?",
+  "queries": [
+   [
+    "pixabay_video",
+    "silver coin"
+   ],
+   [
+    "pixabay_video",
+    "galaxy cluster"
+   ],
+   [
+    "nasa_image",
+    "hubble deep field"
+   ]
+  ],
+  "pick": "nasa_PIA12110",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ }
+]
