@@ -7,7 +7,7 @@ Writes episodes/<date>-<slug>/{script.txt, shots.json (with search queries), met
 Compilation: writes <comp>, <comp>-hook, <comp>-bridge1, <comp>-bridge2 and prints the compilation slug.
 Rules come from CLAUDE.md and docs/benchmark-research.md; every script gets an automatic fact-check pass.
 """
-import json, re, sys, urllib.request, xml.etree.ElementTree as ET
+import json, pathlib, re, sys, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime
 from zoneinfo import ZoneInfo
 from common import CFG, EPISODES, ROOT, episode_dir
@@ -102,7 +102,7 @@ def take_spare(fmt, playlist):
         d = json.loads(f.read_text())
         if d.get("topic") in used or (fmt == "short" and d.get("_playlist") != playlist):
             continue
-        f.unlink()
+        d["_file"] = str(f)
         return d
     return None
 
@@ -198,6 +198,51 @@ def ask(system, prompt, kind, schema_hint, tries=3, max_tokens=4096):
     raise SystemExit(f"Could not get a valid {kind} script: {last}")
 
 
+def ask_long(system, prompt, options):
+    """Long-form in small steps (outline, then 6 sections of ~240 words): each request stays well under the free per-minute
+    token limits, so one long video no longer needs one huge request."""
+    outline_hint = ('{"title", "topic" (copy the chosen topic name exactly), "thumb_words" (2-4 words), "description_p1", "description_p2", '
+                    '"hashtags", "tags" (15), "sections": [{"heading" (3-6 words), "covers" (one sentence: what this part explains and its twist)}] }')
+    data, prov = chat_json(system, prompt.split("Write a long-form")[0] + "\nPLAN a long-form explainer (8-10 minutes) in exactly 6 sections. "
+                           "Section 1 opens with the shock hook, sections 2-5 each open with a re-hook (a new twist, an unanswered question or a scale comparison), "
+                           "section 6 resolves everything and ends with the closing call to action.\n"
+                           + prompt[prompt.index("Build the whole video"):] + "\nReturn JSON with exactly these keys: " + outline_hint, max_tokens=2500)
+    secs = data.get("sections", [])
+    if len(secs) != 6:
+        raise SystemExit(f"outline had {len(secs)} sections, need 6")
+    topic = next((o for o in options if o["topic"] == data.get("topic")), options[0])
+    facts = json.dumps(topic.get("facts", []))
+    plan = "\n".join(f"{i + 1}. {x['heading']}: {x['covers']}" for i, x in enumerate(secs))
+    texts, tail = [], ""
+    for i, x in enumerate(secs):
+        role = ["Open with a shock hook in the very first sentence. Never say welcome back or in this video.",
+                "Start with a re-hook (a new twist or an unanswered question). After about three sentences add one short line asking viewers to like the video and subscribe.",
+                "Start with a re-hook (a new twist or an unanswered question).",
+                "Start with a re-hook (a new twist or an unanswered question).",
+                "Start with a re-hook (a new twist or a scale comparison).",
+                "Resolve the story and tie it back to the opening. End with a closing line asking viewers to like, subscribe and tap the bell icon so they never miss a new video."][i]
+        for attempt in range(3):
+            d, _ = chat_json(system, (
+                f"Video: {data['title']}. Plan:\n{plan}\n\nVerified facts you may use: {facts}\n"
+                "You may add well-established textbook science explanations and everyday analogies, but every number, date, distance, mass or statistic must come from the verified facts.\n"
+                f"{'The previous section ended with: ' + tail if tail else ''}\n"
+                f"Write ONLY section {i + 1} of 6 ({x['heading']}): {x['covers']}. {role}\n"
+                "Length: 230 to 255 words. Spoken narration only, plain punctuation, no headings, no lists, no quotation marks, no parentheses.\n"
+                'Return JSON {"text": "<the narration>"}'), max_tokens=1800, temperature=0.7)
+            n = words(d.get("text", ""))
+            if 200 <= n <= 280:
+                break
+        texts.append(d["text"].strip())
+        tail = " ".join(d["text"].split()[-30:])
+    script = " ".join(texts)
+    data["script"] = script
+    data["chapters"] = [{"title": x["heading"], "at": " ".join(texts[i].split()[:5])} for i, x in enumerate(secs)]
+    errs = check(data, "long")
+    if errs:
+        raise SystemExit("long script problems: " + "; ".join(errs))
+    return data, prov
+
+
 def fact_check(script, kind, gen_provider):
     """Independent check by a different provider when possible. Returns a list of false statements (empty = OK)."""
     sys_fc = "You are a strict science fact-checker for a science YouTube channel. Answer with one JSON object only."
@@ -226,7 +271,38 @@ def fact_check(script, kind, gen_provider):
     return issues
 
 
+VISUALS = {"galaxy": "galaxy", "galaxies": "galaxy", "star": "stars", "stars": "stars", "sun": "sun", "solar": "sun", "light": "light rays",
+           "universe": "nebula", "space": "space", "planet": "planet", "earth": "earth from space", "moon": "moon", "atom": "atom",
+           "atoms": "atom", "electron": "abstract particles", "quantum": "abstract particles", "water": "water", "ice": "ice",
+           "fire": "fire", "lightning": "lightning", "coin": "coin", "paper": "paper", "ocean": "ocean", "sky": "night sky",
+           "black": "black hole", "telescope": "telescope", "time": "clock", "clock": "clock", "bread": "bread", "sound": "sound waves",
+           "heat": "flame", "hot": "flame", "cold": "frost", "balloon": "balloon", "ship": "ship at sea", "horizon": "horizon",
+           "glow": "glowing light", "radio": "radio telescope", "expand": "nebula", "stretch": "abstract motion", "fog": "fog"}
+DEFAULT_VISUALS = [["nebula", "stars"], ["galaxy", "space"], ["night sky", "milky way"], ["abstract light", "particles"], ["planet", "earth from space"]]
+
+
+def fallback_queries(chunks):
+    out = []
+    for i, c in enumerate(chunks):
+        hits = []
+        for w in re.findall(r"[a-z]+", c.lower()):
+            v = VISUALS.get(w)
+            if v and v not in hits:
+                hits.append(v)
+        pair = (hits + DEFAULT_VISUALS[i % len(DEFAULT_VISUALS)])[:2]
+        out.append(pair)
+    return out
+
+
 def shot_queries(chunks, title):
+    try:
+        return _llm_shot_queries(chunks, title)
+    except Exception as e:  # LLM down: pick footage by keywords so the slot still goes out
+        print(f"(footage queries by keyword fallback: {str(e)[:80]})", flush=True)
+        return fallback_queries(chunks)
+
+
+def _llm_shot_queries(chunks, title):
     numbered = "\n".join(f"{i + 1}. {c}" for i, c in enumerate(chunks))
     data, _ = chat_json("You choose stock footage for a science video. Answer with one JSON object only.", (
         f"Video: {title}\nFor each numbered narration chunk give 2 stock-footage search queries of 1-3 words "
@@ -301,7 +377,10 @@ def make_video(kind, publish_at, date):
     issues, base = [], prompt
     try:
         for attempt in range(4):
-            data, prov = ask(STYLE, prompt, kind, hint, max_tokens=8000 if fmt == "long" else 3000)
+            if fmt == "long":
+                data, prov = ask_long(STYLE, prompt, options)
+            else:
+                data, prov = ask(STYLE, prompt, kind, hint, max_tokens=3000)
             issues = fact_check(data["script"], kind, prov)
             if not issues:
                 break
@@ -328,6 +407,8 @@ def make_video(kind, publish_at, date):
     write_episode(slug, kind, data, publish_at, playlist, fmt)
     m = episode_dir(slug) / "metadata.json"
     meta = json.loads(m.read_text()); meta["topic"] = data.get("topic", ""); m.write_text(json.dumps(meta, indent=1))
+    if data.get("_file"):  # a banked spare is used up only once its episode exists
+        pathlib.Path(data["_file"]).unlink(missing_ok=True)
     return slug
 
 

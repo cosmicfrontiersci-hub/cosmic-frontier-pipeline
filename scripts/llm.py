@@ -16,7 +16,9 @@ PROVIDERS = [
      "model": os.environ.get("GROQ_MODEL", ""), "prefer": ["llama-3.3-70b-versatile", "openai/gpt-oss-120b"],
      "json_mode": True, "gap": 3.0},
     {"name": "groq-20b", "base_url": "https://api.groq.com/openai/v1", "key": "GROQ_API_KEY",
-     "model": "openai/gpt-oss-20b", "prefer": ["openai/gpt-oss-20b"], "json_mode": True, "gap": 3.0},
+     "model": "openai/gpt-oss-20b", "prefer": ["openai/gpt-oss-20b"], "json_mode": False, "gap": 3.0},
+    {"name": "groq-safeguard", "base_url": "https://api.groq.com/openai/v1", "key": "GROQ_API_KEY",
+     "model": "openai/gpt-oss-safeguard-20b", "prefer": ["openai/gpt-oss-safeguard-20b"], "json_mode": False, "gap": 3.0},
     {"name": "openrouter", "base_url": "https://openrouter.ai/api/v1", "key": "OPENROUTER_API_KEY",
      "model": os.environ.get("OPENROUTER_MODEL", "openrouter/free"), "json_mode": False},
     {"name": "github-models", "base_url": "https://models.github.ai/inference", "key": "GITHUB_TOKEN",
@@ -54,7 +56,8 @@ def _model(p, client):
 
 def chat_json(system, user, max_tokens=4096, temperature=0.8, skip=()):
     errors = []
-    for p in PROVIDERS:
+    first = os.environ.get("LLM_FIRST")  # e.g. spare-script jobs try the secondary model first to save the main model's daily budget
+    for p in sorted(PROVIDERS, key=lambda q: q["name"] != first):
         key = os.environ.get(p["key"])
         if not key or p["name"] in skip:
             continue
@@ -85,7 +88,12 @@ def chat_json(system, user, max_tokens=4096, temperature=0.8, skip=()):
                 if "json" in str(e).lower():
                     json_mode = False  # some models fail strict JSON mode; parse the plain answer instead
                 if "429" in str(e) or "rate" in str(e).lower():
-                    break  # quota exhausted: go straight to the next provider
+                    m = re.search(r"try again in ([0-9.]+)\s*(ms|s|m)\b", str(e))
+                    wait = float(m.group(1)) * {"ms": 0.001, "s": 1, "m": 60}[m.group(2)] if m else None
+                    if wait is not None and wait <= 75 and attempt < 2:
+                        time.sleep(wait + 1)  # a per-minute limit: wait it out on this provider
+                        continue
+                    break  # daily quota exhausted: go straight to the next provider
                 time.sleep(4 * (attempt + 1))
     raise RuntimeError("All LLM providers failed: " + " | ".join(errors))
 

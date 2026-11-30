@@ -3,7 +3,7 @@ generation fails. Run daily by GitHub Actions (kind: spares); costs only free LL
 
   python3 scripts/make_spares.py            # top up to the target
 """
-import json, subprocess, sys, time
+import json, os, subprocess, sys, time
 from datetime import datetime
 from zoneinfo import ZoneInfo
 from common import ROOT, CFG
@@ -25,6 +25,7 @@ def one(kind, date):
         try:
             r = subprocess.run([sys.executable, "generate_script.py", kind, "--spare", "--date", date,
                                 "--publish-at", "2099-01-01T00:00:00Z"], cwd=ROOT / "scripts", text=True,
+                               env=dict(os.environ, LLM_FIRST="groq-20b"),
                                stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=420)
         except subprocess.TimeoutExpired:
             print(f"spare {kind} timed out", flush=True)
