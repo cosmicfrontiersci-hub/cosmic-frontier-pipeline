@@ -32,7 +32,19 @@ def norm(t):
     return re.sub(r"[^a-z0-9']", "", t.lower())
 
 
+def split_words(words):
+    """The voice engine sometimes returns two spoken words as one timing entry (for example Every place):
+    split them so phrase matching works word by word."""
+    out = []
+    for w in words:
+        parts = w["text"].split() or [w["text"]]
+        for k, part in enumerate(parts):
+            out.append({**w, "text": part, "start": w["start"] + (w["end"] - w["start"]) * k / len(parts)})
+    return out
+
+
 def shot_times(words, shots, total):
+    words = split_words(words)
     toks = [norm(w["text"]) for w in words]
     starts, i = [], 0
     for s in shots:
@@ -55,6 +67,7 @@ def chapter_times(ep, words):
     chs = meta.get("chapters") or []
     if not chs:
         return [], []
+    words = split_words(words)
     toks = [norm(w["text"]) for w in words]
     out, i = [], 0
     for c in chs:
