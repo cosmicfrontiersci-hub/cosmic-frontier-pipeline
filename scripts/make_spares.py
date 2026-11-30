@@ -8,7 +8,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 from common import ROOT, CFG
 
-TARGET = {"short0": 2, "short1": 2, "short2": 2, "long": 2}   # spare scripts kept per slot type
+TARGET = {"short0": 2, "short1": 2, "short2": 2, "long": 1}   # spare scripts kept per slot type
 SPARES = ROOT / "config" / "spares"
 
 
@@ -20,19 +20,28 @@ def have(kind):
     return n
 
 
+def one(kind, date):
+    for attempt in range(2):
+        try:
+            r = subprocess.run([sys.executable, "generate_script.py", kind, "--spare", "--date", date,
+                                "--publish-at", "2099-01-01T00:00:00Z"], cwd=ROOT / "scripts", text=True,
+                               stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=420)
+        except subprocess.TimeoutExpired:
+            print(f"spare {kind} timed out", flush=True)
+            continue
+        if r.returncode == 0:
+            print(f"banked {kind}: {r.stdout.strip().splitlines()[-1]}", flush=True)
+            return
+        err = r.stderr.strip().splitlines()
+        print(f"spare {kind} failed (attempt {attempt + 1}): {err[-1][:200] if err else ''}", flush=True)
+        time.sleep(60)
+
+
 def main():
     date = datetime.now(ZoneInfo("Asia/Riyadh")).date().isoformat()
     for kind, want in TARGET.items():
         for _ in range(want - have(kind)):
-            for attempt in range(2):
-                r = subprocess.run([sys.executable, "generate_script.py", kind, "--spare", "--date", date,
-                                    "--publish-at", "2099-01-01T00:00:00Z"], cwd=ROOT / "scripts", text=True,
-                                   stdout=subprocess.PIPE, stderr=subprocess.PIPE)
-                if r.returncode == 0:
-                    print(f"banked {kind}: {r.stdout.strip().splitlines()[-1]}", flush=True)
-                    break
-                print(f"spare {kind} failed (attempt {attempt + 1}): {r.stderr.strip().splitlines()[-1][:200] if r.stderr.strip() else ''}", flush=True)
-                time.sleep(60)
+            one(kind, date)
     print({k: have(k) for k in TARGET})
 
 

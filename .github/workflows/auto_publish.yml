@@ -128,8 +128,13 @@ jobs:
 
       - name: Top up spare scripts
         if: steps.slot.outputs.kind == 'spares'
+        timeout-minutes: 25
+        continue-on-error: true
+        run: python3 scripts/make_spares.py
+
+      - name: Save spare scripts
+        if: always() && steps.slot.outputs.kind == 'spares'
         run: |
-          python3 scripts/make_spares.py
           git add config/spares
           git diff --cached --quiet || git commit -m "Top up spare scripts"
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
