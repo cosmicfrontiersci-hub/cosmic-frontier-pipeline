@@ -1,0 +1,82 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_nasa_PIA11968.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA11968",
+  "credit": "JPL"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_px86260.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-86260/",
+  "credit": "lumosajans"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_px81173.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-81173/",
+  "credit": "TPMotion"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_nasa_carina_nebula.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/carina_nebula",
+  "credit": "STScI (Webb)"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_nasa_PIA11828.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA11828",
+  "credit": "JPL"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_px86259.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-86259/",
+  "credit": "lumosajans"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_nasa_stsci-h-p1708c-m-2000x2000.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/stsci-h-p1708c-m-2000x2000",
+  "credit": "GSFC"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_nasa_PIA17009.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA17009",
+  "credit": "JPL"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_nasa_PIA24163.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA24163",
+  "credit": "JPL"
+ },
+ {
+  "shot": 10,
+  "file": "media/shot10_nasa_PIA25434.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA25434",
+  "credit": "JPL"
+ }
+]

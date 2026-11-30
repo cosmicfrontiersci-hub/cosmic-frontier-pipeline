@@ -1,0 +1,637 @@
+[
+ {
+  "text": "What",
+  "start": 0.1,
+  "end": 0.322
+ },
+ {
+  "text": "if",
+  "start": 0.336,
+  "end": 0.433
+ },
+ {
+  "text": "a",
+  "start": 0.447,
+  "end": 0.503
+ },
+ {
+  "text": "single",
+  "start": 0.517,
+  "end": 0.906
+ },
+ {
+  "text": "kitchen",
+  "start": 0.919,
+  "end": 1.281
+ },
+ {
+  "text": "onion",
+  "start": 1.294,
+  "end": 1.614
+ },
+ {
+  "text": "could",
+  "start": 1.642,
+  "end": 1.808
+ },
+ {
+  "text": "fill",
+  "start": 1.822,
+  "end": 2.1
+ },
+ {
+  "text": "a",
+  "start": 2.114,
+  "end": 2.156
+ },
+ {
+  "text": "room",
+  "start": 2.169,
+  "end": 2.461
+ },
+ {
+  "text": "with",
+  "start": 2.475,
+  "end": 2.614
+ },
+ {
+  "text": "invisible",
+  "start": 2.628,
+  "end": 3.156
+ },
+ {
+  "text": "tears",
+  "start": 3.169,
+  "end": 3.669
+ },
+ {
+  "text": "When",
+  "start": 4.078,
+  "end": 4.286
+ },
+ {
+  "text": "you",
+  "start": 4.3,
+  "end": 4.383
+ },
+ {
+  "text": "slice",
+  "start": 4.397,
+  "end": 4.772
+ },
+ {
+  "text": "an",
+  "start": 4.786,
+  "end": 4.897
+ },
+ {
+  "text": "onion",
+  "start": 4.911,
+  "end": 5.272
+ },
+ {
+  "text": "you",
+  "start": 5.411,
+  "end": 5.494
+ },
+ {
+  "text": "crush",
+  "start": 5.508,
+  "end": 5.828
+ },
+ {
+  "text": "cells",
+  "start": 5.842,
+  "end": 6.286
+ },
+ {
+  "text": "and",
+  "start": 6.3,
+  "end": 6.369
+ },
+ {
+  "text": "release",
+  "start": 6.383,
+  "end": 6.744
+ },
+ {
+  "text": "a",
+  "start": 6.758,
+  "end": 6.828
+ },
+ {
+  "text": "volatile",
+  "start": 6.842,
+  "end": 7.342
+ },
+ {
+  "text": "compound",
+  "start": 7.356,
+  "end": 7.981
+ },
+ {
+  "text": "called",
+  "start": 7.994,
+  "end": 8.328
+ },
+ {
+  "text": "syn-propanethial-S-oxide",
+  "start": 8.342,
+  "end": 10.175
+ },
+ {
+  "text": "This",
+  "start": 10.578,
+  "end": 10.856
+ },
+ {
+  "text": "gas",
+  "start": 10.869,
+  "end": 11.161
+ },
+ {
+  "text": "rises",
+  "start": 11.175,
+  "end": 11.703
+ },
+ {
+  "text": "and",
+  "start": 11.717,
+  "end": 11.8
+ },
+ {
+  "text": "meets",
+  "start": 11.814,
+  "end": 12.106
+ },
+ {
+  "text": "the",
+  "start": 12.119,
+  "end": 12.231
+ },
+ {
+  "text": "water",
+  "start": 12.244,
+  "end": 12.633
+ },
+ {
+  "text": "on",
+  "start": 12.647,
+  "end": 12.731
+ },
+ {
+  "text": "the",
+  "start": 12.744,
+  "end": 12.828
+ },
+ {
+  "text": "surface",
+  "start": 12.842,
+  "end": 13.342
+ },
+ {
+  "text": "of",
+  "start": 13.356,
+  "end": 13.439
+ },
+ {
+  "text": "your",
+  "start": 13.453,
+  "end": 13.606
+ },
+ {
+  "text": "eyes",
+  "start": 13.619,
+  "end": 14.119
+ },
+ {
+  "text": "It",
+  "start": 14.522,
+  "end": 14.717
+ },
+ {
+  "text": "forms",
+  "start": 14.731,
+  "end": 15.064
+ },
+ {
+  "text": "a",
+  "start": 15.078,
+  "end": 15.147
+ },
+ {
+  "text": "weak",
+  "start": 15.161,
+  "end": 15.425
+ },
+ {
+  "text": "acid",
+  "start": 15.439,
+  "end": 15.856
+ },
+ {
+  "text": "that",
+  "start": 15.869,
+  "end": 16.05
+ },
+ {
+  "text": "irritates",
+  "start": 16.092,
+  "end": 16.675
+ },
+ {
+  "text": "the",
+  "start": 16.689,
+  "end": 16.786
+ },
+ {
+  "text": "nerve",
+  "start": 16.8,
+  "end": 17.119
+ },
+ {
+  "text": "endings",
+  "start": 17.133,
+  "end": 17.592
+ },
+ {
+  "text": "sending",
+  "start": 17.897,
+  "end": 18.203
+ },
+ {
+  "text": "a",
+  "start": 18.217,
+  "end": 18.272
+ },
+ {
+  "text": "signal",
+  "start": 18.286,
+  "end": 18.772
+ },
+ {
+  "text": "to",
+  "start": 18.786,
+  "end": 18.883
+ },
+ {
+  "text": "your",
+  "start": 18.897,
+  "end": 19.036
+ },
+ {
+  "text": "brain",
+  "start": 19.05,
+  "end": 19.522
+ },
+ {
+  "text": "to",
+  "start": 19.536,
+  "end": 19.647
+ },
+ {
+  "text": "produce",
+  "start": 19.661,
+  "end": 20.022
+ },
+ {
+  "text": "tears",
+  "start": 20.036,
+  "end": 20.536
+ },
+ {
+  "text": "Your",
+  "start": 20.939,
+  "end": 21.175
+ },
+ {
+  "text": "tear",
+  "start": 21.189,
+  "end": 21.411
+ },
+ {
+  "text": "glands",
+  "start": 21.425,
+  "end": 21.8
+ },
+ {
+  "text": "work",
+  "start": 21.814,
+  "end": 22.119
+ },
+ {
+  "text": "fast",
+  "start": 22.133,
+  "end": 22.592
+ },
+ {
+  "text": "flooding",
+  "start": 22.828,
+  "end": 23.175
+ },
+ {
+  "text": "the",
+  "start": 23.189,
+  "end": 23.286
+ },
+ {
+  "text": "eye",
+  "start": 23.3,
+  "end": 23.411
+ },
+ {
+  "text": "to",
+  "start": 23.425,
+  "end": 23.536
+ },
+ {
+  "text": "wash",
+  "start": 23.55,
+  "end": 23.869
+ },
+ {
+  "text": "the",
+  "start": 23.883,
+  "end": 24.008
+ },
+ {
+  "text": "irritant",
+  "start": 24.022,
+  "end": 24.425
+ },
+ {
+  "text": "away",
+  "start": 24.439,
+  "end": 24.772
+ },
+ {
+  "text": "The",
+  "start": 25.175,
+  "end": 25.369
+ },
+ {
+  "text": "reaction",
+  "start": 25.383,
+  "end": 25.939
+ },
+ {
+  "text": "happens",
+  "start": 25.953,
+  "end": 26.356
+ },
+ {
+  "text": "in",
+  "start": 26.369,
+  "end": 26.467
+ },
+ {
+  "text": "seconds",
+  "start": 26.481,
+  "end": 27.106
+ },
+ {
+  "text": "so",
+  "start": 27.439,
+  "end": 27.578
+ },
+ {
+  "text": "even",
+  "start": 27.592,
+  "end": 27.828
+ },
+ {
+  "text": "a",
+  "start": 27.842,
+  "end": 27.897
+ },
+ {
+  "text": "tiny",
+  "start": 27.911,
+  "end": 28.397
+ },
+ {
+  "text": "onion",
+  "start": 28.411,
+  "end": 28.744
+ },
+ {
+  "text": "can",
+  "start": 28.814,
+  "end": 28.994
+ },
+ {
+  "text": "make",
+  "start": 29.008,
+  "end": 29.189
+ },
+ {
+  "text": "you",
+  "start": 29.203,
+  "end": 29.314
+ },
+ {
+  "text": "weep",
+  "start": 29.328,
+  "end": 29.633
+ },
+ {
+  "text": "Like",
+  "start": 30.036,
+  "end": 30.314
+ },
+ {
+  "text": "this",
+  "start": 30.328,
+  "end": 30.758
+ },
+ {
+  "text": "subscribe",
+  "start": 31.008,
+  "end": 31.592
+ },
+ {
+  "text": "and",
+  "start": 31.953,
+  "end": 32.05
+ },
+ {
+  "text": "tap",
+  "start": 32.064,
+  "end": 32.383
+ },
+ {
+  "text": "the",
+  "start": 32.397,
+  "end": 32.494
+ },
+ {
+  "text": "bell",
+  "start": 32.508,
+  "end": 32.8
+ },
+ {
+  "text": "so",
+  "start": 32.856,
+  "end": 32.994
+ },
+ {
+  "text": "you",
+  "start": 33.008,
+  "end": 33.133
+ },
+ {
+  "text": "never",
+  "start": 33.147,
+  "end": 33.425
+ },
+ {
+  "text": "miss",
+  "start": 33.439,
+  "end": 33.647
+ },
+ {
+  "text": "the",
+  "start": 33.661,
+  "end": 33.758
+ },
+ {
+  "text": "next",
+  "start": 33.772,
+  "end": 34.119
+ },
+ {
+  "text": "mystery",
+  "start": 34.133,
+  "end": 34.689
+ },
+ {
+  "text": "and",
+  "start": 34.981,
+  "end": 35.147
+ },
+ {
+  "text": "watch",
+  "start": 35.161,
+  "end": 35.411
+ },
+ {
+  "text": "the",
+  "start": 35.425,
+  "end": 35.536
+ },
+ {
+  "text": "full",
+  "start": 35.55,
+  "end": 35.897
+ },
+ {
+  "text": "video",
+  "start": 35.911,
+  "end": 36.356
+ },
+ {
+  "text": "through",
+  "start": 36.369,
+  "end": 36.536
+ },
+ {
+  "text": "the",
+  "start": 36.55,
+  "end": 36.675
+ },
+ {
+  "text": "link",
+  "start": 36.689,
+  "end": 36.994
+ },
+ {
+  "text": "in",
+  "start": 37.008,
+  "end": 37.078
+ },
+ {
+  "text": "the",
+  "start": 37.092,
+  "end": 37.175
+ },
+ {
+  "text": "description",
+  "start": 37.189,
+  "end": 37.8
+ },
+ {
+  "text": "And",
+  "start": 38.203,
+  "end": 38.397
+ },
+ {
+  "text": "that",
+  "start": 38.411,
+  "end": 38.578
+ },
+ {
+  "text": "tiny",
+  "start": 38.592,
+  "end": 39.008
+ },
+ {
+  "text": "cloud",
+  "start": 39.022,
+  "end": 39.508
+ },
+ {
+  "text": "can",
+  "start": 39.522,
+  "end": 39.675
+ },
+ {
+  "text": "turn",
+  "start": 39.689,
+  "end": 40.022
+ },
+ {
+  "text": "any",
+  "start": 40.203,
+  "end": 40.453
+ },
+ {
+  "text": "kitchen",
+  "start": 40.467,
+  "end": 40.856
+ },
+ {
+  "text": "into",
+  "start": 40.869,
+  "end": 41.133
+ },
+ {
+  "text": "a",
+  "start": 41.147,
+  "end": 41.244
+ },
+ {
+  "text": "room",
+  "start": 41.258,
+  "end": 41.564
+ },
+ {
+  "text": "filled",
+  "start": 41.578,
+  "end": 41.967
+ },
+ {
+  "text": "with",
+  "start": 41.981,
+  "end": 42.119
+ },
+ {
+  "text": "invisible",
+  "start": 42.133,
+  "end": 42.633
+ },
+ {
+  "text": "tears",
+  "start": 42.647,
+  "end": 43.133
+ }
+]

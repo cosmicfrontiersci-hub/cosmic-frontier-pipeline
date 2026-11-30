@@ -1,0 +1,246 @@
+[
+ {
+  "id": 1,
+  "at": "What if a single",
+  "desc": "What if a single kitchen onion could fill a room with invisible tears?",
+  "text": "What if a single kitchen onion could fill a room with invisible tears?",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "star field"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ],
+   [
+    "nasa_image",
+    "star forming region"
+   ]
+  ],
+  "pick": "nasa_PIA11968",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "When you slice an",
+  "desc": "When you slice an onion, you crush cells and release a volatile compound called ",
+  "text": "When you slice an onion, you crush cells and release a volatile compound called syn-propanethial-S-oxide.",
+  "queries": [
+   [
+    "pixabay_video",
+    "molecule"
+   ],
+   [
+    "pixabay_video",
+    "laboratory experiment"
+   ]
+  ],
+  "pick": "px86260",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "This gas rises and",
+  "desc": "This gas rises and meets the water on the surface of your eyes.",
+  "text": "This gas rises and meets the water on the surface of your eyes.",
+  "queries": [
+   [
+    "pixabay_video",
+    "gas cloud"
+   ],
+   [
+    "pixabay_video",
+    "water drop"
+   ]
+  ],
+  "pick": "px81173",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "It forms a weak",
+  "desc": "It forms a weak acid that irritates the nerve endings,",
+  "text": "It forms a weak acid that irritates the nerve endings,",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "particle collision"
+   ],
+   [
+    "nasa_image",
+    "carina nebula webb"
+   ],
+   [
+    "nasa_image",
+    "particle collision"
+   ]
+  ],
+  "pick": "nasa_carina_nebula",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "sending a signal to",
+  "desc": "sending a signal to your brain to produce tears.",
+  "text": "sending a signal to your brain to produce tears.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "pixabay_video",
+    "light beam"
+   ],
+   [
+    "nasa_image",
+    "colliding galaxies"
+   ]
+  ],
+  "pick": "nasa_PIA11828",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Your tear glands work",
+  "desc": "Your tear glands work fast, flooding the eye to wash the irritant away.",
+  "text": "Your tear glands work fast, flooding the eye to wash the irritant away.",
+  "queries": [
+   [
+    "pixabay_video",
+    "fluid dynamics"
+   ],
+   [
+    "pixabay_video",
+    "laboratory equipment"
+   ]
+  ],
+  "pick": "px86259",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "The reaction happens in",
+  "desc": "The reaction happens in seconds, so even a tiny onion can make you weep.",
+  "text": "The reaction happens in seconds, so even a tiny onion can make you weep.",
+  "queries": [
+   [
+    "pixabay_video",
+    "supernova"
+   ],
+   [
+    "pixabay_video",
+    "atom"
+   ],
+   [
+    "nasa_image",
+    "supernova 1987a"
+   ],
+   [
+    "nasa_image",
+    "atom"
+   ]
+  ],
+  "pick": "nasa_stsci-h-p1708c-m-2000x2000",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "satellite"
+   ],
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "nasa_image",
+    "milky way galactic center"
+   ]
+  ],
+  "pick": "nasa_PIA17009",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description.",
+  "text": "and watch the full video through the link in the description.",
+  "queries": [
+   [
+    "pixabay_video",
+    "telescope"
+   ],
+   [
+    "pixabay_video",
+    "space background"
+   ],
+   [
+    "nasa_image",
+    "telescope"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ]
+  ],
+  "pick": "nasa_PIA24163",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "And that tiny cloud",
+  "desc": "And that tiny cloud can turn any kitchen into a room filled with invisible tears",
+  "text": "And that tiny cloud can turn any kitchen into a room filled with invisible tears.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "water drop"
+   ],
+   [
+    "nasa_image",
+    "orion nebula"
+   ]
+  ],
+  "pick": "nasa_PIA25434",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
