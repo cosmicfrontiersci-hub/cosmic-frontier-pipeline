@@ -27,6 +27,19 @@ def py(*args, capture=False):
     return sh(sys.executable, *args, capture=capture)
 
 
+def generate(*args):
+    """Script generation with up to 3 attempts (free LLM limits and JSON glitches are usually gone a few minutes later)."""
+    import time
+    for attempt, wait in enumerate((90, 240, 0), 1):
+        try:
+            return py("generate_script.py", *args, capture=True).splitlines()[-1]
+        except subprocess.CalledProcessError:
+            if not wait:
+                raise
+            print(f"script generation failed (attempt {attempt}/3); retrying in {wait} s", flush=True)
+            time.sleep(wait)
+
+
 def slot_time(kind):
     sch = CFG["schedule"]
     hhmm = {"short0": sch["shorts"][0]["time"], "short1": sch["shorts"][1]["time"], "short2": sch["shorts"][2]["time"],
@@ -115,7 +128,7 @@ def main(kind, dry=False, do_push=True):
         if len(longs) < 3:
             print(f"Only {len(longs)} long-form episodes so far; the compilation starts once there are 3. Skipping.")
             return
-        comp = py("generate_script.py", "compilation", "--publish-at", publish_at, "--date", date, capture=True).splitlines()[-1]
+        comp = generate("compilation", "--publish-at", publish_at, "--date", date)
         for k in ("hook", "bridge1", "bridge2"):
             build(f"{comp}-{k}", "long")
         py("compile_week.py", comp, *json.loads((EPISODES / comp / "metadata.json").read_text())["parts"])
@@ -125,7 +138,7 @@ def main(kind, dry=False, do_push=True):
         thumb(comp, str(frame))
         slug, segs = comp, [f"{comp}-{k}" for k in ("hook", "bridge1", "bridge2")]
     else:
-        slug = py("generate_script.py", kind, "--publish-at", publish_at, "--date", date, capture=True).splitlines()[-1]
+        slug = generate(kind, "--publish-at", publish_at, "--date", date)
         fmt = "short" if kind.startswith("short") else "long"
         build(slug, fmt)
         if fmt == "long":
