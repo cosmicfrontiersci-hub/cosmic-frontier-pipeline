@@ -1,0 +1,40 @@
+"""Keep a bank of fact-checked spare scripts (config/spares) so a slot can still go out when live script
+generation fails. Run daily by GitHub Actions (kind: spares); costs only free LLM calls, no uploads.
+
+  python3 scripts/make_spares.py            # top up to the target
+"""
+import json, subprocess, sys, time
+from datetime import datetime
+from zoneinfo import ZoneInfo
+from common import ROOT, CFG
+
+TARGET = {"short0": 2, "short1": 2, "short2": 2, "long": 2}   # spare scripts kept per slot type
+SPARES = ROOT / "config" / "spares"
+
+
+def have(kind):
+    n = 0
+    for f in SPARES.glob("*.json") if SPARES.exists() else []:
+        d = json.loads(f.read_text())
+        n += d.get("_kind", "") == kind
+    return n
+
+
+def main():
+    date = datetime.now(ZoneInfo("Asia/Riyadh")).date().isoformat()
+    for kind, want in TARGET.items():
+        for _ in range(want - have(kind)):
+            for attempt in range(2):
+                r = subprocess.run([sys.executable, "generate_script.py", kind, "--spare", "--date", date,
+                                    "--publish-at", "2099-01-01T00:00:00Z"], cwd=ROOT / "scripts", text=True,
+                                   stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+                if r.returncode == 0:
+                    print(f"banked {kind}: {r.stdout.strip().splitlines()[-1]}", flush=True)
+                    break
+                print(f"spare {kind} failed (attempt {attempt + 1}): {r.stderr.strip().splitlines()[-1][:200] if r.stderr.strip() else ''}", flush=True)
+                time.sleep(60)
+    print({k: have(k) for k in TARGET})
+
+
+if __name__ == "__main__":
+    main()

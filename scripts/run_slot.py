@@ -60,6 +60,19 @@ def already_filled(publish_at):
     return None
 
 
+def taken_on_youtube(publish_at):
+    """True if the channel already has a video scheduled for this exact time (so a rescue run never duplicates)."""
+    from youtube import call
+    from common import CFG
+    cid = CFG["channel_id"] if "channel_id" in CFG else CFG.get("channel", {}).get("id", "")
+    ups = "UU" + cid[2:]
+    ids = [i["contentDetails"]["videoId"] for i in call("GET", "playlistItems", {"part": "contentDetails", "playlistId": ups, "maxResults": 25}).get("items", [])]
+    for v in call("GET", "videos", {"part": "status", "id": ",".join(ids)}).get("items", []) if ids else []:
+        if v["status"].get("publishAt", "").replace(".000Z", "Z") == publish_at:
+            return v["id"]
+    return None
+
+
 def render(slug, fmt):
     py("prep.py", slug, "short" if fmt == "short" else "long")
     if fmt == "short" or LONG_RENDERER == "remotion":
@@ -115,6 +128,11 @@ def main(kind, dry=False, do_push=True):
     publish_at = when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     print(f"slot {kind} -> {when:%a %d %b %H:%M} KSA ({publish_at})", flush=True)
     filled = already_filled(publish_at)
+    if not filled and not dry:
+        try:
+            filled = taken_on_youtube(publish_at)
+        except Exception as e:  # never block a slot because the check itself failed
+            print(f"(YouTube slot check skipped: {e})", flush=True)
     if filled and not dry:
         print(f"Slot already filled by {filled}; nothing to do.")
         return

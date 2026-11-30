@@ -63,6 +63,7 @@ def topic_options(playlist, k=8):
             used.add(json.loads(m.read_text()).get("topic"))
         except Exception:
             pass
+    used |= spare_topics()
     free = [t for t in pool if t["topic"] not in used] or pool
     random.shuffle(free)
     dem_f = CFG_DIR / "topic_demand.json"
@@ -78,6 +79,32 @@ def topic_options(playlist, k=8):
             out.append(t)
         return out
     return free[:k]
+
+
+SPARES = CFG_DIR / "spares"
+
+
+def spare_topics():
+    return {json.loads(f.read_text()).get("topic") for f in SPARES.glob("*.json")} if SPARES.exists() else set()
+
+
+def take_spare(fmt, playlist):
+    """Emergency: a script generated and fact-checked earlier, for the same format (and theme for Shorts)."""
+    if not SPARES.exists():
+        return None
+    used = set()
+    for m in EPISODES.glob("*/metadata.json"):
+        try:
+            used.add(json.loads(m.read_text()).get("topic"))
+        except Exception:
+            pass
+    for f in sorted(SPARES.glob(f"{fmt}-*.json")):
+        d = json.loads(f.read_text())
+        if d.get("topic") in used or (fmt == "short" and d.get("_playlist") != playlist):
+            continue
+        f.unlink()
+        return d
+    return None
 
 
 def slugify(t):
@@ -237,6 +264,9 @@ def write_episode(slug, kind, data, publish_at, playlist, fmt):
     return ep
 
 
+SPARE_MODE = "--spare" in sys.argv
+
+
 def make_video(kind, publish_at, date):
     sch = CFG["schedule"]
     if kind.startswith("short"):
@@ -269,17 +299,31 @@ def make_video(kind, publish_at, date):
               + "description_p1: 2-3 sentences, the first one a punchy hook in plain words, keyword-rich. "
               "description_p2: 2-3 sentences that add one more fact and invite viewers to subscribe to Cosmic Frontier Science.")
     issues, base = [], prompt
-    for attempt in range(4):
-        data, prov = ask(STYLE, prompt, kind, hint, max_tokens=8000 if fmt == "long" else 3000)
-        issues = fact_check(data["script"], kind, prov)
-        if not issues:
-            break
-        prompt = base + "\nA fact-checker rejected your last script. These statements were false: " + "; ".join(issues) + \
-            ". Write a completely new script on a solid topic from the list, with only true statements."
-    if issues:
-        raise SystemExit("Fact-check failed 4 times; nothing will be uploaded for this slot: " + "; ".join(issues))
+    try:
+        for attempt in range(4):
+            data, prov = ask(STYLE, prompt, kind, hint, max_tokens=8000 if fmt == "long" else 3000)
+            issues = fact_check(data["script"], kind, prov)
+            if not issues:
+                break
+            prompt = base + "\nA fact-checker rejected your last script. These statements were false: " + "; ".join(issues) + \
+                ". Write a completely new script on a solid topic from the list, with only true statements."
+        if issues:
+            raise SystemExit("Fact-check failed 4 times; nothing will be uploaded for this slot: " + "; ".join(issues))
+    except (RuntimeError, SystemExit) as e:
+        spare = None if SPARE_MODE else take_spare(fmt, playlist)
+        if not spare:
+            raise
+        print(f"live generation failed ({str(e)[:200]}); using a banked, fact-checked spare script: {spare.get('topic')}", flush=True)
+        data = spare
+        if playlist == "*":
+            playlist = spare.get("_playlist") or L["playlist"]
     if playlist == "*":
         playlist = next((o["theme"] for o in options if o["topic"] == data.get("topic")), None) or L["playlist"]
+    if SPARE_MODE:  # bank it for emergencies instead of building a video
+        SPARES.mkdir(exist_ok=True)
+        f = SPARES / f"{fmt}-{date}-{slugify(data['title'])}.json"
+        f.write_text(json.dumps(dict(data, _playlist=playlist, _kind=kind), indent=1))
+        return f.name
     slug = f"{date}-{slugify(data['title'])}"
     write_episode(slug, kind, data, publish_at, playlist, fmt)
     m = episode_dir(slug) / "metadata.json"

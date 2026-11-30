@@ -15,6 +15,8 @@ PROVIDERS = [
     {"name": "groq", "base_url": "https://api.groq.com/openai/v1", "key": "GROQ_API_KEY",
      "model": os.environ.get("GROQ_MODEL", ""), "prefer": ["llama-3.3-70b-versatile", "openai/gpt-oss-120b"],
      "json_mode": True, "gap": 3.0},
+    {"name": "groq-20b", "base_url": "https://api.groq.com/openai/v1", "key": "GROQ_API_KEY",
+     "model": "openai/gpt-oss-20b", "prefer": ["openai/gpt-oss-20b"], "json_mode": True, "gap": 3.0},
     {"name": "openrouter", "base_url": "https://openrouter.ai/api/v1", "key": "OPENROUTER_API_KEY",
      "model": os.environ.get("OPENROUTER_MODEL", "openrouter/free"), "json_mode": False},
     {"name": "github-models", "base_url": "https://models.github.ai/inference", "key": "GITHUB_TOKEN",
