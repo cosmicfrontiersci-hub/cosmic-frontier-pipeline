@@ -1,0 +1,90 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_px12564.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-12564/",
+  "credit": "ARTXROOM"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_px339326.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-339326/",
+  "credit": "Solarselle77"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_px197482.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-197482/",
+  "credit": "Roque_dg"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_nasa_PIA23682.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA23682",
+  "credit": "JPL"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_px55990.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-55990/",
+  "credit": "Sachingh"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_px65310.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-65310/",
+  "credit": "Cosmic_Level"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_nasa_PIA17744.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA17744",
+  "credit": "JPL"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_px51313.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-51313/",
+  "credit": "ChristianBodhi"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_nasa_KSC-20170809-PH_KLS02_0009.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/KSC-20170809-PH_KLS02_0009",
+  "credit": "KSC"
+ },
+ {
+  "shot": 10,
+  "file": "media/shot10_nasa_PIA22353.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA22353",
+  "credit": "JPL"
+ },
+ {
+  "shot": 11,
+  "file": "media/shot11_px339336.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-339336/",
+  "credit": "Solarselle77"
+ }
+]

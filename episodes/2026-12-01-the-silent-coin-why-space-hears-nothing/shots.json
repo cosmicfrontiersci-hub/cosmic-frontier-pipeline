@@ -1,0 +1,250 @@
+[
+ {
+  "id": 1,
+  "at": "Imagine dropping a coin",
+  "desc": "Imagine dropping a coin on the floor and hearing a sharp clink,",
+  "text": "Imagine dropping a coin on the floor and hearing a sharp clink,",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin"
+   ],
+   [
+    "pixabay_video",
+    "metal coin"
+   ]
+  ],
+  "pick": "px12564",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "but in space that",
+  "desc": "but in space that same coin would make no sound at all.",
+  "text": "but in space that same coin would make no sound at all.",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin"
+   ],
+   [
+    "pixabay_video",
+    "vacuum"
+   ]
+  ],
+  "pick": "px339326",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "Sound needs a material",
+  "desc": "Sound needs a material like air to push molecules,",
+  "text": "Sound needs a material like air to push molecules,",
+  "queries": [
+   [
+    "pixabay_video",
+    "air"
+   ],
+   [
+    "pixabay_video",
+    "molecules"
+   ]
+  ],
+  "pick": "px197482",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "so in the vacuum",
+  "desc": "so in the vacuum of space there is nothing to carry the vibration.",
+  "text": "so in the vacuum of space there is nothing to carry the vibration.",
+  "queries": [
+   [
+    "pixabay_video",
+    "vacuum"
+   ],
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ]
+  ],
+  "pick": "nasa_PIA23682",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "In air, a clink",
+  "desc": "In air, a clink travels at about three hundred forty meters per second,",
+  "text": "In air, a clink travels at about three hundred forty meters per second,",
+  "queries": [
+   [
+    "pixabay_video",
+    "air"
+   ],
+   [
+    "pixabay_video",
+    "sound wave"
+   ]
+  ],
+  "pick": "px55990",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "shaking the air into",
+  "desc": "shaking the air into a pressure wave we hear.",
+  "text": "shaking the air into a pressure wave we hear.",
+  "queries": [
+   [
+    "pixabay_video",
+    "pressure wave"
+   ],
+   [
+    "pixabay_video",
+    "air"
+   ]
+  ],
+  "pick": "px65310",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Astronauts still talk, but",
+  "desc": "Astronauts still talk, but they use radio waves,",
+  "text": "Astronauts still talk, but they use radio waves,",
+  "queries": [
+   [
+    "pixabay_video",
+    "radio waves"
+   ],
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "nasa_image",
+    "radio waves"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA17744",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "which are electromagnetic radiation",
+  "desc": "which are electromagnetic radiation like visible light, and can move through emp",
+  "text": "which are electromagnetic radiation like visible light, and can move through empty space.",
+  "queries": [
+   [
+    "pixabay_video",
+    "electromagnetic radiation"
+   ],
+   [
+    "pixabay_video",
+    "visible light"
+   ]
+  ],
+  "pick": "px51313",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "The same reason you",
+  "desc": "The same reason you can hear music on Earth but not on the Moon.",
+  "text": "The same reason you can hear music on Earth but not on the Moon.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Earth from space"
+   ],
+   [
+    "pixabay_video",
+    "Moon"
+   ],
+   [
+    "nasa_image",
+    "Earth from space"
+   ],
+   [
+    "nasa_image",
+    "full moon"
+   ]
+  ],
+  "pick": "nasa_KSC-20170809-PH_KLS02_0009",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell to catch more cosmic facts.",
+  "text": "Like this, subscribe, and tap the bell to catch more cosmic facts.",
+  "queries": [
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "white dwarf"
+   ],
+   [
+    "nasa_image",
+    "andromeda galaxy"
+   ]
+  ],
+  "pick": "nasa_PIA22353",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ },
+ {
+  "id": 11,
+  "at": "That is why a",
+  "desc": "That is why a coin can ring louder in air but is silent in space.",
+  "text": "That is why a coin can ring louder in air but is silent in space.",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin"
+   ],
+   [
+    "pixabay_video",
+    "vacuum"
+   ]
+  ],
+  "pick": "px339336",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 11
+ }
+]
