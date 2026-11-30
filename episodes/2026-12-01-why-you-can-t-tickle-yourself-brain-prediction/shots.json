@@ -1,0 +1,262 @@
+[
+ {
+  "id": 1,
+  "at": "Your brain stops you",
+  "desc": "Your brain stops you from feeling your own tickles.",
+  "text": "Your brain stops you from feeling your own tickles.",
+  "queries": [
+   [
+    "pixabay_video",
+    "brain MRI"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ]
+  ],
+  "pick": "nasa_PIA15420",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "When you try to",
+  "desc": "When you try to tickle yourself a copy of the movement is sent to the sensory",
+  "text": "When you try to tickle yourself a copy of the movement is sent to the sensory",
+  "queries": [
+   [
+    "pixabay_video",
+    "particle accelerator"
+   ],
+   [
+    "pixabay_video",
+    "reflection nebula"
+   ],
+   [
+    "nasa_image",
+    "particle accelerator"
+   ],
+   [
+    "nasa_image",
+    "pillars of creation"
+   ]
+  ],
+  "pick": "nasa_1300914",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "areas before the touch",
+  "desc": "areas before the touch actually happens.",
+  "text": "areas before the touch actually happens.",
+  "queries": [
+   [
+    "pixabay_video",
+    "early universe"
+   ],
+   [
+    "pixabay_video",
+    "pre-supernova"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ],
+   [
+    "nasa_image",
+    "supernova 1987a"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd2191",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "The brain compares the",
+  "desc": "The brain compares the expected sensation with the real one and cancels the surp",
+  "text": "The brain compares the expected sensation with the real one and cancels the surprise.",
+  "queries": [
+   [
+    "pixabay_video",
+    "binary stars"
+   ],
+   [
+    "pixabay_video",
+    "black hole"
+   ],
+   [
+    "nasa_image",
+    "globular cluster"
+   ],
+   [
+    "nasa_image",
+    "black hole chandra"
+   ]
+  ],
+  "pick": "nasa_hubble-sees-a-youthful-cluster_20330747093_o",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Surprise is what makes",
+  "desc": "Surprise is what makes a tickle feel intense.",
+  "text": "Surprise is what makes a tickle feel intense.",
+  "queries": [
+   [
+    "pixabay_video",
+    "supernova explosion"
+   ],
+   [
+    "pixabay_video",
+    "gamma ray burst"
+   ],
+   [
+    "nasa_image",
+    "crab nebula"
+   ]
+  ],
+  "pick": "nasa_PIA03606",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Without it the nerve",
+  "desc": "Without it the nerve signals are muted and the feeling fades.",
+  "text": "Without it the nerve signals are muted and the feeling fades.",
+  "queries": [
+   [
+    "pixabay_video",
+    "fading nebula"
+   ],
+   [
+    "pixabay_video",
+    "dark matter"
+   ],
+   [
+    "nasa_image",
+    "crab nebula"
+   ]
+  ],
+  "pick": "nasa_PIA17563",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "This prediction system also",
+  "desc": "This prediction system also helps you move smoothly without being distracted by ",
+  "text": "This prediction system also helps you move smoothly without being distracted by your own actions.",
+  "queries": [
+   [
+    "pixabay_video",
+    "orbiting planets"
+   ],
+   [
+    "pixabay_video",
+    "fluid dynamics"
+   ],
+   [
+    "nasa_image",
+    "exoplanet"
+   ]
+  ],
+  "pick": "nasa_hubble-sees-a-behemoth-bleeding-atmosphere-around-a-warm-exoplanet_19125041621_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "pulsar beacon"
+   ],
+   [
+    "pixabay_video",
+    "radio telescope"
+   ],
+   [
+    "nasa_image",
+    "pulsar beacon"
+   ],
+   [
+    "nasa_image",
+    "radio telescope"
+   ]
+  ],
+  "pick": "nasa_PIA17248",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description.",
+  "text": "and watch the full video through the link in the description.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Hubble Deep Field"
+   ],
+   [
+    "pixabay_video",
+    "cosmic web"
+   ],
+   [
+    "nasa_image",
+    "Hubble Deep Field"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd2557",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "And that is why",
+  "desc": "And that is why your brain stops you from feeling your own tickles",
+  "text": "And that is why your brain stops you from feeling your own tickles",
+  "queries": [
+   [
+    "pixabay_video",
+    "brain scan"
+   ],
+   [
+    "pixabay_video",
+    "Andromeda galaxy"
+   ],
+   [
+    "nasa_image",
+    "andromeda galaxy"
+   ]
+  ],
+  "pick": "nasa_PIA25163",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]

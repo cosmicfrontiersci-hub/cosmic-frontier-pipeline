@@ -1,0 +1,82 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_nasa_PIA15420.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA15420",
+  "credit": "JPL"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_nasa_1300914.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/1300914",
+  "credit": "MSFC"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_nasa_KSC-08pd2191.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/KSC-08pd2191",
+  "credit": "KSC"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_nasa_hubble-sees-a-youthful-cluster_20330747093_o.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/hubble-sees-a-youthful-cluster_20330747093_o",
+  "credit": "GSFC"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_nasa_PIA03606.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA03606",
+  "credit": "JPL"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_nasa_PIA17563.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA17563",
+  "credit": "JPL"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_nasa_hubble-sees-a-behemoth-bleeding-atmosphere-around-a-warm-exoplanet_19125041621_o.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/hubble-sees-a-behemoth-bleeding-atmosphere-around-a-warm-exoplanet_19125041621_o",
+  "credit": "GSFC"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_nasa_PIA17248.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA17248",
+  "credit": "JPL"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_nasa_KSC-08pd2557.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/KSC-08pd2557",
+  "credit": "KSC"
+ },
+ {
+  "shot": 10,
+  "file": "media/shot10_nasa_PIA25163.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA25163",
+  "credit": "JPL"
+ }
+]
