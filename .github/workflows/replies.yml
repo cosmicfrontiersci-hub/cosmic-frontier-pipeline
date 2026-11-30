@@ -1,0 +1,80 @@
+name: Reply to comments (Cosmic Frontier Science)
+
+# Light job (no rendering): reads new comments, writes scientific human-sounding replies with the free LLM chain,
+# has a second provider fact-check them, and posts them. ~2 hours after each upload goes live, so replies feel natural.
+# Cron is UTC (KSA = UTC+3):
+#   05:43 UTC = 08:43 KSA   10:43 = 13:43   16:43 = 19:43 (after the 17:00/18:00 videos)
+#   20:43 = 23:43 (after the 22:00 Short)   01:43 = 04:43 (after the 02:30 Short)
+on:
+  schedule:
+    - cron: "43 5 * * *"
+    - cron: "43 10 * * *"
+    - cron: "43 16 * * *"
+    - cron: "43 20 * * *"
+    - cron: "43 1 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Write replies but do not post them"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write   # commit the reply history (config/replies_log.json)
+  models: read
+
+concurrency:
+  group: replies
+  cancel-in-progress: false
+
+jobs:
+  replies:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      LLM_FIRST: groq-safeguard   # its own daily token budget, so script writing keeps the main models' budgets
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Python packages
+        run: pip install -q openai
+
+      - name: Write secrets to files
+        env:
+          CLIENT_SECRET_JSON: ${{ secrets.CLIENT_SECRET_JSON }}
+          TOKEN_COSMIC_JSON: ${{ secrets.TOKEN_COSMIC_JSON }}
+          TOKEN_SHARED_JSON: ${{ secrets.TOKEN_SHARED_JSON }}
+        run: |
+          mkdir -p secrets && chmod 700 secrets
+          printf '%s' "$CLIENT_SECRET_JSON" > secrets/client_secret.json
+          printf '%s' "$TOKEN_COSMIC_JSON" > secrets/token_cosmic_frontier.json
+          if [ -n "$TOKEN_SHARED_JSON" ]; then printf '%s' "$TOKEN_SHARED_JSON" > secrets/token_shared_project.json; fi
+          chmod 600 secrets/*
+          python3 scripts/youtube.py whoami
+
+      - name: Reply to comments
+        run: |
+          ARGS=""
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="--dry-run"; fi
+          python3 scripts/reply_comments.py $ARGS
+
+      - name: Save reply history
+        if: always()
+        run: |
+          git config user.name "cosmic-frontier-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add config/replies_log.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "Reply history"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
+
+      - name: Remove secrets
+        if: always()
+        run: rm -rf secrets
