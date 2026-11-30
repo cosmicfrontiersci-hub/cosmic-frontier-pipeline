@@ -86,3 +86,6 @@ It checks the channel and the 4-a-day cap, uploads as Scheduled, adds chapters t
 ## 5. Finish
 Copy changes into the repo clone `/home/claude/cosmic-frontier-pipeline` (tar with excludes: node_modules, secrets, remotion/public/ep, episodes/*/media, episodes/*/audio, episodes/_*, *.mp4, *.wav, *.mp3), commit and push to `main`. Never commit secrets.
 Send Manzoor one short message: each title + youtu.be link + playlist + publish time (KSA), anything pending or failed, thumbnails that failed to set.
+
+## Comment replies
+- **Comment replies (30 Nov 2026, Manzoor's request):** `.github/workflows/replies.yml` runs `scripts/reply_comments.py` 5x a day (08:43, 13:43, 19:43, 23:43, 04:43 KSA, about 2 h after each upload goes live). It reads unanswered comments, skips spam/links/abuse/emoji-only, writes short human-sounding scientific replies with the free LLM chain (`LLM_FIRST=groq-safeguard` to save the main models' token budgets), has a second provider fact-check factual answers (otherwise only non-factual replies go out), and posts at most 25 a day (50 units each) with 25-75 s gaps. History is in `config/replies_log.json`. Test without posting: workflow `replies` dispatch with dry_run=true. Tone rules and examples live in `WRITER` in the script; never reply to the same comment twice.
