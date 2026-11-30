@@ -35,7 +35,7 @@ SPAM = re.compile(r"https?://|www\.|\.com\b|t\.me/|wa\.me|whatsapp|telegram|sub4
 ABUSE = re.compile(r"\b(fuck|shit|bitch|asshole|cunt|dick|retard|nigg|faggot|kill yourself|kys)\w*", re.I)
 ROBOTIC = re.compile(r"thank you for (your|the) (comment|feedback|support|kind)|great question|good question|excellent question|as an ai|"
                      r"i appreciate (your|the)|happy to help|feel free to|hope this helps|let me know if|stay curious|keep exploring|"
-                     r"don'?t forget to|dive (deeper )?into|fascinating (question|topic)|valid point|absolutely!|certainly!", re.I)
+                     r"fun fact|absolutely|totally agree|so true|don'?t forget to|dive (deeper )?into|fascinating (question|topic)|valid point|absolutely!|certainly!", re.I)
 EMOJI = re.compile("[\U0001F300-\U0001FAFF☀-➿]")
 
 
@@ -156,6 +156,12 @@ NEVER
 - Claim personal experiences (no "I watched this last night"), or promise a specific future video.
 - Reply to spam, ads, hate, or comments with nothing to answer: set "skip" to true.
 
+EXAMPLES OF THE RIGHT TONE (do not copy the wording)
+  comment "God is an amazing God, Creator" -> "It really is humbling to look up at all of that. Glad the video stirred it."
+  comment "Does the Sun ever run out of fuel?" -> "It does, just not soon. It has burned hydrogen for about 4.6 billion years and has roughly 5 billion to go, then it swells into a red giant."
+  comment "wait, isn't the universe 13.8 billion years old? how is it 93 billion wide?" -> "Both are true. Space kept stretching while the light was traveling, so the edge we can see is now about 46 billion light-years away in every direction."
+  comment "this was so cool" -> "Glad it landed! The ice one is next-level weird if you like this kind of thing."
+
 Answer in the commenter's language only if you write it fluently; otherwise answer in English.
 Return ONE JSON object: {"replies":[{"id":"<comment id>","skip":false,"kind":"question|correction|praise|opinion|other",
 "factual":true,"reply":"<text>"}]}. "factual" is true when the reply states any scientific fact or answer."""
@@ -209,6 +215,8 @@ def problem(reply, comment, log):
         return "link/tag"
     if ROBOTIC.search(reply):
         return "robotic phrase"
+    if "?" not in comment and len(reply) > 190:
+        return "too long for a comment that asked nothing"
     if len(EMOJI.findall(reply)) > 1:
         return "emoji"
     opening = " ".join(reply.lower().split()[:2])
