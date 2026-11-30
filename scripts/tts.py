@@ -3,7 +3,7 @@
   python3 scripts/tts.py <episode-slug>
 Reads episodes/<slug>/script.txt, writes voice.mp3 and words.json ([{text, start, end}] in seconds).
 """
-import asyncio, json, sys
+import asyncio, json, sys, time
 from common import CFG, episode_dir
 import edge_tts
 
@@ -26,5 +26,13 @@ async def synth(text: str, out_mp3, out_words):
 if __name__ == "__main__":
     ep = episode_dir(sys.argv[1])
     text = (ep / "script.txt").read_text().strip()
-    words = asyncio.run(synth(text, ep / "voice.mp3", ep / "words.json"))
+    for attempt, wait in enumerate((5, 15, 30, 60, 90, 0)):  # the free Edge service sometimes drops a connection: retry the same voice
+        try:
+            words = asyncio.run(synth(text, ep / "voice.mp3", ep / "words.json"))
+            break
+        except Exception as e:
+            print(f"Edge-TTS attempt {attempt + 1} failed: {type(e).__name__}: {str(e)[:120]}", flush=True)
+            if not wait:
+                raise
+            time.sleep(wait)
     print(f"{len(words)} words, voice ends at {words[-1]['end']:.1f}s -> {ep / 'voice.mp3'}")
