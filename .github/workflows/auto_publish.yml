@@ -124,7 +124,9 @@ jobs:
 
       - name: LLM provider self-test
         if: steps.slot.outputs.kind == 'llmtest'
-        run: python3 scripts/llm.py --selftest
+        run: |
+          python3 scripts/llm.py --selftest
+          python3 scripts/vision.py --selftest || true
 
       - name: Top up spare scripts
         if: steps.slot.outputs.kind == 'spares'

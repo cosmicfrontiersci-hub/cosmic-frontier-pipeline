@@ -334,14 +334,14 @@ def fact_check(script, kind, gen_provider):
     return issues
 
 
-VISUALS = {"galaxy": "galaxy", "galaxies": "galaxy", "star": "stars", "stars": "stars", "sun": "sun", "solar": "sun", "light": "light rays",
+VISUALS = {"andromeda": "andromeda galaxy", "hubble": "hubble deep field", "webb": "webb deep field", "microwave": "cosmic microwave background", "bang": "cosmic microwave background", "redshift": "galaxy cluster", "lightyear": "galaxy cluster", "expansion": "cosmic web", "cosmic": "cosmic web", "observable": "hubble ultra deep field", "galaxy": "galaxy", "galaxies": "galaxy", "star": "stars", "stars": "stars", "sun": "sun", "solar": "sun", "light": "sun",
            "universe": "nebula", "space": "space", "planet": "planet", "earth": "earth from space", "moon": "moon", "atom": "atom",
            "atoms": "atom", "electron": "abstract particles", "quantum": "abstract particles", "water": "water", "ice": "ice",
-           "fire": "fire", "lightning": "lightning", "coin": "coin", "paper": "paper", "ocean": "ocean", "sky": "night sky",
-           "black": "black hole", "telescope": "telescope", "time": "clock", "clock": "clock", "bread": "bread", "sound": "sound waves",
-           "heat": "flame", "hot": "flame", "cold": "frost", "balloon": "balloon", "ship": "ship at sea", "horizon": "horizon",
-           "glow": "glowing light", "radio": "radio telescope", "expand": "nebula", "stretch": "abstract motion", "fog": "fog"}
-DEFAULT_VISUALS = [["nebula", "stars"], ["galaxy", "space"], ["night sky", "milky way"], ["abstract light", "particles"], ["planet", "earth from space"]]
+           "lightning": "lightning", "coin": "coin", "paper": "nebula", "ocean": "earth from space", "sky": "milky way",
+           "black": "black hole", "telescope": "telescope", "time": "black hole", "clock": "black hole", "bread": "galaxy", "sound": "nebula",
+           "heat": "sun", "hot": "sun", "cold": "frost", "balloon": "balloon", "ship": "earth from space", "horizon": "earth from space",
+           "glow": "nebula", "radio": "radio telescope", "expand": "nebula", "stretch": "galaxy", "fog": "nebula", "supernova": "supernova", "comet": "comet", "mars": "mars surface", "jupiter": "jupiter hubble", "saturn": "saturn rings", "milky": "milky way"}
+DEFAULT_VISUALS = [["nebula", "stars"], ["galaxy", "space"], ["milky way", "stars"], ["nebula", "galaxy"], ["planet", "earth from space"]]
 
 
 def fallback_queries(chunks):
@@ -369,14 +369,37 @@ def _llm_shot_queries(chunks, title):
     numbered = "\n".join(f"{i + 1}. {c}" for i, c in enumerate(chunks))
     data, _ = chat_json("You choose stock footage for a science video. Answer with one JSON object only.", (
         f"Video: {title}\nFor each numbered narration chunk give 2 stock-footage search queries of 1-3 words "
-        "that a free library like Pixabay or NASA would have (space objects, planets, stars, nature, laboratory, water, fire, "
-        "everyday objects, abstract light). Concrete visual nouns only. Avoid people's faces, text, logos and brands.\n"
+        "that a free library like Pixabay or NASA would have. ONLY real space and science imagery: galaxies, nebulae, stars, black holes, "
+        "the Sun, planets, the Moon, Earth from space, telescopes, atoms, particles, laboratory scenes, or the specific everyday object the "
+        "narration names (ice, water drop, coin, balloon). NEVER people, animals, cities, buildings, vehicles, religion, text, logos or screens. "
+        "When the narration NAMES a real object or phenomenon, name it exactly (Andromeda galaxy, Ring Nebula, Hubble Deep Field, cosmic microwave background, Crab Nebula, Saturn rings). "
+        "When the narration is an abstract idea, a thought experiment or an analogy, choose the closest cosmic visual (nebula, galaxy, stars, "
+        "milky way, black hole). Concrete visual nouns only.\n"
         f'Return {{"queries": [["q1","q2"], ...]}} with exactly {len(chunks)} items.\n\n{numbered}'),
         max_tokens=4096, temperature=0.4)
     q = data.get("queries", [])
     while len(q) < len(chunks):
         q.append(["space", "stars"])
     return q[:len(chunks)]
+
+
+NASA_VARIANTS = {
+    "galax": ["spiral galaxy", "galaxy cluster", "hubble deep field", "andromeda galaxy", "elliptical galaxy", "colliding galaxies", "galaxy hubble"],
+    "nebula": ["nebula hubble", "planetary nebula", "pillars of creation", "orion nebula", "carina nebula webb", "supernova remnant", "crab nebula"],
+    "star": ["star cluster", "star forming region", "red giant star", "white dwarf", "globular cluster", "stellar nursery", "pleiades"],
+    "sun": ["solar flare", "sun corona", "solar eruption", "sunspot", "solar dynamics observatory sun", "solar prominence"],
+    "planet": ["exoplanet", "jupiter hubble", "saturn rings", "mars surface", "venus surface", "neptune", "earth from space"],
+    "black hole": ["black hole accretion disk", "supermassive black hole", "black hole jet", "event horizon telescope", "black hole chandra", "gravitational lensing"],
+    "space": ["hubble ultra deep field", "cosmic web", "galaxy cluster lensing", "webb first deep field", "deep space"],
+    "universe": ["cosmic microwave background", "hubble ultra deep field", "galaxy cluster", "cosmic web", "webb deep field"],
+    "milky way": ["milky way galactic center", "milky way infrared", "milky way spitzer", "galactic center"],
+    "moon": ["lunar surface", "full moon", "lunar crater", "moon apollo"],
+    "earth from space": ["earth from orbit", "blue marble", "earth horizon", "earth night lights"],
+    "comet": ["comet", "comet tail", "asteroid", "meteor"],
+    "supernova": ["supernova remnant", "crab nebula", "cassiopeia a", "supernova 1987a"],
+}
+COSMIC = re.compile(r"galax|nebula|black hole|sun\b|moon|mars|jupiter|saturn|venus|mercury|neptune|uranus|planet|supernova|comet|asteroid|milky way|aurora|"
+                    r"hubble|webb|telescope|earth from space|solar|star|space|cosmic|universe|cluster|pulsar|quasar|eclipse|radio|atom|particle")
 
 
 def write_episode(slug, kind, data, publish_at, playlist, fmt):
@@ -388,7 +411,12 @@ def write_episode(slug, kind, data, publish_at, playlist, fmt):
     shots = []
     for i, (c, q) in enumerate(zip(chunks, qs), 1):
         at = " ".join(c.split()[:4])
-        shots.append({"id": i, "at": at, "desc": c[:80], "queries": [["pixabay_video", x] for x in q[:2]]})
+        qq = [["pixabay_video", x] for x in q[:2]]
+        for x in q[:2]:  # real NASA imagery first: a specific, varied NASA query for every cosmic query
+            if COSMIC.search(x.lower()):
+                v = next((vs for k, vs in NASA_VARIANTS.items() if k in x.lower()), None)
+                qq.append(["nasa_image", v[i % len(v)] if v and len(x.split()) <= 2 else x])
+        shots.append({"id": i, "at": at, "desc": c[:80], "text": c, "queries": qq})
     (ep / "shots.json").write_text(json.dumps(shots, indent=1))
     tags_line = " ".join(dict.fromkeys(["#space", "#science", "#physics", "#universe"] +
                                        ["#" + re.sub(r"[^A-Za-z0-9]", "", h.lstrip("#")) for h in data.get("hashtags", [])][:3] +

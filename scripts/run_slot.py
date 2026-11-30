@@ -106,11 +106,12 @@ def thumb(slug, image=None):
 
 def push(paths, message):
     sh("git", "add", *paths, cwd=ROOT)
+    subprocess.run(["git", "add", "-A", "config"], cwd=ROOT)  # also stages a used-up spare script (deleted) and next_up.json
     if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT).returncode == 0:
         return
     sh("git", "commit", "-m", message, cwd=ROOT)
     for _ in range(4):
-        if subprocess.run(["git", "pull", "--rebase", "-X", "theirs"], cwd=ROOT).returncode == 0 and \
+        if subprocess.run(["git", "pull", "--rebase", "--autostash", "-X", "theirs"], cwd=ROOT).returncode == 0 and \
            subprocess.run(["git", "push"], cwd=ROOT).returncode == 0:
             return
     print("WARNING: could not push the recipe", flush=True)

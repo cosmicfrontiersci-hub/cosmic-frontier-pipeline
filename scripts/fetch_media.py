@@ -3,13 +3,14 @@
   python3 scripts/fetch_media.py candidates <slug>   -> candidates.json + contact_sheet.jpg (3 per query, labelled)
   python3 scripts/fetch_media.py download <slug>     -> downloads each shot's pick (shots.json "pick": "<cand id>", default first)
 """
-import io, json, pathlib, sys, textwrap, urllib.parse, urllib.request
+import io, json, pathlib, re, sys, textwrap, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from common import EPISODES, episode_dir, pixabay_key
 from PIL import Image, ImageDraw, ImageFont
 
 UA = {"User-Agent": "CosmicFrontierScience/1.0"}
 PER_QUERY = 3
+NASA_PER = 16   # real NASA/ESA/Hubble/Webb imagery: take many per query so a long video does not repeat itself
 
 
 def http_json(url, tries=5):
@@ -47,34 +48,45 @@ def pixabay_video(q):
 
 
 def nasa_image(q):
+    """Real NASA / Hubble / Webb / Spitzer / SDO images that match the query (public domain). Looked up in parallel."""
     url = "https://images-api.nasa.gov/search?" + urllib.parse.urlencode({"q": q, "media_type": "image"})
-    out = []
-    for it in http_json(url)["collection"]["items"]:
+    items = http_json(url)["collection"]["items"][:40]
+
+    def one(it):
         d = it["data"][0]
         nid = d["nasa_id"]
+        title = d.get("title", "")
+        if d.get("center") == "HQ" or nid.startswith("NHQ") or "_Archive_" in nid:
+            return None  # headquarters event photos (people at podiums) and video stills
+        if re.search(r"astronaut|cosmonaut|crew|expedition|training|commander|engineer|scientist|portrait|press|conference|ceremony|visit|team|employee|"
+                     r"director|administrator|launch|award|station|\biss\b|skylab|shuttle|capsule|cargo|spacecraft|satellite|instrument|facility|building|"
+                     r"observatory dome|artist|concept|illustration|animation|diagram|graphic|infographic|logo|poster|chart|graph|schematic|model of|"
+                     r"mission patch|tour|exhibit|museum|hangout|anniversary|legacy|montage|spectrum|spectra|\bmap\b|annotated|labeled|\blbti?\b|forecast|first full", title, re.I):
+            return None
         try:
             assets = http_json(it["href"])
         except Exception:
-            continue
+            return None
         jpgs = [a for a in assets if a.lower().endswith((".jpg", ".jpeg", ".png")) and "~thumb" not in a]
         large = next((a for a in jpgs if "~large" in a), None) or next((a for a in jpgs if "~orig" in a), None) or (jpgs[0] if jpgs else None)
         thumb = next((a for a in assets if "~thumb" in a or "~small" in a), large)
         if not large:
-            continue
+            return None
         meta = next((a for a in assets if a.endswith("metadata.json")), None)
         try:  # skip images too small for vertical HD
             md = http_json(meta.replace("http://", "https://")) if meta else {}
             width = int(md.get("File:ImageWidth") or md.get("EXIF:ImageWidth") or 0)
             if width and width < 1200:
-                continue
+                return None
         except Exception:
             pass
-        out.append({"src": "nasa", "kind": "image", "id": f"nasa_{nid}", "page": f"https://images.nasa.gov/details/{nid}",
-                    "url": large.replace("http://", "https://"), "thumb": thumb.replace("http://", "https://"), "title": d.get("title", ""),
-                    "credit": d.get("center", "NASA")})
-        if len(out) >= PER_QUERY:
-            break
-    return out
+        return {"src": "nasa", "kind": "image", "id": f"nasa_{nid}", "tags": sorted(set(re.findall(r"[a-z]+", title.lower()))),
+                "page": f"https://images.nasa.gov/details/{nid}", "url": large.replace("http://", "https://"),
+                "thumb": thumb.replace("http://", "https://"), "title": title, "credit": d.get("center", "NASA")}
+
+    with ThreadPoolExecutor(8) as ex:
+        found = [c for c in ex.map(one, items) if c]
+    return found[:NASA_PER]
 
 
 SOURCES = {"pixabay_video": pixabay_video, "nasa_image": nasa_image}
@@ -165,6 +177,40 @@ BAD_TAGS = {"greenscreen", "chromakey", "text", "logo", "words", "word", "letter
             "brand", "advertising", "advertisement", "font", "quote", "title", "intro", "subscribe", "youtube", "christmas",
             "portrait", "selfie", "face", "model", "woman", "man", "girl", "boy", "beer", "wine", "alcohol", "whiskey",
             "cocktail", "cigarette", "smoking", "gun", "weapon", "blood", "religion", "church", "temple", "flag"}
+BAD_TAGS |= {
+    # AI art, fantasy, religion and myth: never in a science video
+    "ai", "generated", "midjourney", "diffusion", "illustration", "illustrated", "cartoon", "anime", "fantasy", "magical", "magic", "mystical",
+    "mystic", "spiritual", "spirituality", "divine", "god", "gods", "goddess", "shiva", "hindu", "hinduism", "buddha", "buddhist", "jesus", "christ",
+    "allah", "islamic", "religious", "mythology", "mythological", "idol", "deity", "demon", "devil", "angel", "ritual", "prayer", "meditation", "yoga",
+    "poster", "painting", "dragon", "warrior", "superhero",
+    # people, animals, towns and everyday life
+    "people", "person", "human", "humans", "child", "children", "kid", "kids", "family", "father", "mother", "couple", "student", "students",
+    "teacher", "classroom", "school", "runner", "running", "jogging", "athlete", "fitness", "silhouette", "hand", "hands", "finger", "feet", "shoes",
+    "legs", "crowd", "party", "dance", "dancing", "wedding", "love", "heart", "hearts", "valentine", "baby", "men", "women", "lady", "guy", "friends",
+    "animal", "animals", "wildlife", "mammal", "bird", "birds", "parrot", "dog", "cat", "horse", "wolf", "wolves", "buffalo", "bison", "fish", "insect",
+    "butterfly", "snake", "city", "cityscape", "skyline", "skyscraper", "skyscrapers", "building", "buildings", "urban", "street", "traffic", "highway",
+    "car", "cars", "vehicle", "drone", "tourism", "travel", "restaurant", "house", "cabin", "home",
+    # news, web and UI graphics
+    "covid", "coronavirus", "virus", "pandemic", "quarantine", "mask", "hygiene", "notification", "notifications", "social", "media", "email", "chat",
+    "icon", "icons", "button", "like", "thumbs", "shield", "security", "cybersecurity", "interface", "hud", "hologram", "cyber", "network", "internet",
+    "digital", "technology", "business", "puzzle", "jigsaw", "partnership", "television", "tv", "retro", "candle", "candles", "romantic", "anniversary",
+    "meme", "emoji", "cursor", "screen", "monitor", "search",
+    # abstract loops, backgrounds and scenery: not real science imagery
+    "abstract", "neon", "psychedelic", "kaleidoscope", "fractal", "bokeh", "gradient", "glitch", "watercolor", "colorful", "colourful", "multicolored",
+    "colored", "wallpaper", "mysticism", "alien", "wyvern", "wyverns", "castle", "castles", "futuristic", "art", "3d", "design", "texture", "pattern",
+    "ink", "tunnel", "portal", "vj", "nature", "landscape", "mountain", "mountains", "forest", "village", "rural", "hiking", "sunset", "sunrise",
+    "beach", "coast", "cliff", "grain", "wheat", "field", "farm", "climate", "glacier", "iceland", "arctic", "night", "starry", "ocean", "sea",
+    "waves", "river", "lake", "waterfall", "campfire", "camping", "bonfire", "fireplace", "volcano", "clouds", "cloud", "desert", "sand",
+    "trees", "tree", "moss", "garden", "flower", "flowers", "grass", "rain"}
+# a clip must show real space or science ...
+SCI_OK = {"space", "galaxy", "galaxies", "nebula", "star", "stars", "starry", "astronomy", "astronomical", "astrophysics", "cosmos", "cosmic",
+          "universe", "planet", "planets", "exoplanet", "milky", "supernova", "comet", "asteroid", "meteor", "meteorite", "orbit", "satellite",
+          "telescope", "observatory", "hole", "eclipse", "cosmology", "physics", "quantum", "atom", "atoms", "atomic", "molecule", "molecules",
+          "particle", "particles", "electron", "laboratory", "lab", "chemistry", "chemical", "experiment", "science", "scientific", "microscope",
+          "plasma", "nasa", "mars", "jupiter", "saturn", "venus", "mercury", "neptune", "uranus", "pulsar", "quasar", "constellation", "solar"}
+# ... or an everyday science object that the query itself asked for
+EVERYDAY_OK = {"ice", "water", "droplet", "droplets", "drop", "flame", "frost", "steam", "bubble", "bubbles", "popcorn", "coin", "coins", "balloon",
+               "prism", "rainbow", "lightning", "lava", "crystal", "crystals", "magnet", "liquid", "glass", "snow", "sun", "moon", "aurora"}
 STOP = {"the", "a", "of", "in", "and", "on", "with", "to", "from", "for"}
 
 
@@ -181,6 +227,9 @@ def pixabay_search(q):
         tag_words = {w for t in tags for w in t.split()}
         if tag_words & BAD_TAGS or tags & BAD_PHRASES:
             continue
+        qw = {w for w in q.lower().split() if w not in STOP}
+        if not (tag_words & SCI_OK or qw & tag_words & (EVERYDAY_OK - {"sun", "moon", "aurora"})):
+            continue  # not space or science, and not what the query asked for
         out.append({"src": "pixabay", "kind": "video", "id": f"px{h['id']}", "page": h["pageURL"], "url": best["url"],
                     "w": best["width"], "h": best["height"], "dur": h["duration"], "thumb": best.get("thumbnail"),
                     "credit": h.get("user", ""), "tags": sorted(tags), "pop": math.log10(h.get("downloads", 0) + 1)})
@@ -191,9 +240,55 @@ def score(c, query, need):
     qw = {w for w in query.lower().split() if w not in STOP}
     tw = {w for t in c.get("tags", []) for w in t.split()}
     s = 10 * len(qw & tw) + c.get("pop", 0) + (3 if c.get("w", 0) >= 3840 else 0)
+    if c.get("src") == "nasa":
+        s += 20  # real, public-domain, accurately described: preferred over stock footage
+    elif not qw & tw:
+        s -= 6   # does not match this narration: only an acceptable generic backdrop
     if c["kind"] == "video":
         s += 2 if c["dur"] >= need + 1 else (-4 if c["dur"] < need else 0)
     return s
+
+
+_sane = {}
+
+
+def sane(c):
+    """Reject frames that are nearly black, flat colour, washed out or mostly chroma-key green (checked on the clip's preview image)."""
+    u = c.get("thumb")
+    if not u:
+        return False
+    if u not in _sane:
+        try:
+            from PIL import ImageStat
+            im = Image.open(io.BytesIO(http_bytes(u, 30))).convert("RGB").resize((160, 90))
+            g = im.convert("L")
+            st = ImageStat.Stat(g)
+            px = list(im.getdata())
+            green = sum(1 for r, gg, b in px if gg > 140 and r < 90 and b < 90) / len(px)
+            lo, sd = (6, 9) if c.get("src") == "nasa" else (22, 14)  # deep-field astronomy is legitimately dark
+            _sane[u] = lo <= st.mean[0] <= 205 and st.stddev[0] >= sd and green < 0.2
+        except Exception:
+            _sane[u] = True
+    return _sane[u]
+
+
+def vision_pick(pool, shot, title):
+    """Ask the vision model (picture editor) which of the best candidates really fits this narration; None if it is unavailable."""
+    try:
+        import vision
+    except Exception:
+        return None
+    tried = 0
+    while tried < 12 and tried < len(pool):
+        group = [c for _, c in pool[tried:tried + 4]]
+        ok = vision.review(shot.get("text") or shot.get("desc", ""), title, [c.get("thumb") for c in group])
+        if ok is None:
+            return None  # no vision model right now: rely on the rule-based filters
+        if ok:
+            return group[ok[0] - 1]
+        tried += 4
+    print(f"  (picture editor rejected all candidates for shot {shot['id']}; using the best rule-based pick)", flush=True)
+    return None
 
 
 def auto(slug, fmt="short"):
@@ -203,6 +298,10 @@ def auto(slug, fmt="short"):
     from prep import shot_times, probe_duration, TAIL
     ep = episode_dir(slug)
     shots = json.loads((ep / "shots.json").read_text())
+    try:
+        title = json.loads((ep / "metadata.json").read_text()).get("title", slug)
+    except Exception:
+        title = slug
     words = json.loads((ep / "words.json").read_text())
     total = round(probe_duration(ep / "voice.mp3") + TAIL, 2)
     times = shot_times(words, shots, total)
@@ -212,23 +311,40 @@ def auto(slug, fmt="short"):
             used |= {m["file"].split("_", 1)[1].rsplit(".", 1)[0] for m in json.loads(mj.read_text())}
         except Exception:
             pass
-    cache, cands_out, motions = {}, {}, ["in", "out", "in", "pan"]
-    for s, (start, dur) in zip(shots, times):
+    cache, cands_out, motions, here, count = {}, {}, ["in", "out", "in", "pan"], {}, {}
+    for shot_no, (s, (start, dur)) in enumerate(zip(shots, times)):
         pool = []
         for src, q in s["queries"]:
-            if q not in cache:
-                cache[q] = pixabay_search(q) if src == "pixabay_video" else nasa_image(q)
-            pool += [(score(c, q, dur), c) for c in cache[q]]
-        pool = [(sc, c) for sc, c in pool if c["id"] not in used]
-        if not pool:  # fall back to safe generic footage
-            for q in ("space stars", "galaxy", "nebula"):
-                cache.setdefault(q, pixabay_search(q))
-                pool += [(score(c, q, dur), c) for c in cache[q] if c["id"] not in used]
+            if (src, q) not in cache:  # NASA and Pixabay results for the same words must not share a cache entry
+                try:
+                    cache[(src, q)] = pixabay_search(q) if src == "pixabay_video" else nasa_image(q)
+                except Exception as e:
+                    print(f"  ({src} search for {q!r} failed: {str(e)[:80]})", flush=True)
+                    cache[(src, q)] = []
+            pool += [(score(c, q, dur), c) for c in cache[(src, q)]]
+        pool = [(sc, c) for sc, c in pool if c["id"] not in used and shot_no - here.get(c["id"], -99) > 40 and count.get(c["id"], 0) < 2]
+        if any(c["src"] == "nasa" for _, c in pool):
+            pool = [(sc, c) for sc, c in pool if c["src"] == "nasa"]  # real NASA / Hubble / Webb imagery whenever it exists
         pool.sort(key=lambda x: -x[0])
+        good = []
+        for sc, c in pool:  # best-scoring clips whose preview image passes the sanity check
+            if sane(c):
+                good.append((sc, c))
+            if len(good) >= 5:
+                break
+        pool = good
+        if not pool:  # fall back to safe generic footage (same strict filters)
+            for q in ("space stars", "galaxy", "nebula", "milky way", "planet", "black hole", "supernova", "earth from space"):
+                cache.setdefault(("pixabay_video", q), pixabay_search(q))
+                pool += [(score(c, q, dur), c) for c in cache[("pixabay_video", q)] if c["id"] not in used and shot_no - here.get(c["id"], -99) > 40 and sane(c)]
+                if len(pool) >= 3:
+                    break
+            pool.sort(key=lambda x: -x[0])
         if not pool:
             raise SystemExit(f"No usable footage for shot {s['id']} ({s['queries']})")
-        best = pool[0][1]
-        used.add(best["id"])
+        best = vision_pick(pool, s, title) or pool[0][1]
+        here[best["id"]] = shot_no  # a clip may come back only after 40 other shots, and at most twice
+        count[best["id"]] = count.get(best["id"], 0) + 1
         cands_out[str(s["id"])] = [c for _, c in pool[:5]]
         s.update(pick=best["id"], fit="cover", motion=motions[(s["id"] - 1) % 4], pool=s["id"])
         print(f"shot {s['id']:>3} {dur:4.1f}s  {best['id']:<14} {best.get('w')}x{best.get('h')}  {s['queries'][0][1]}")
