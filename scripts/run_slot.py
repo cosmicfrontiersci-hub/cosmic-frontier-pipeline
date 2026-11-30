@@ -168,7 +168,7 @@ def main(kind, dry=False, do_push=True):
         return
     py("youtube.py", "upload", slug, f"../episodes/{slug}/final.mp4")
     if do_push:
-        paths = recipe_paths(slug) + [p for s in segs for p in recipe_paths(s)]
+        paths = recipe_paths(slug) + [p for s in segs for p in recipe_paths(s)] + [str(ROOT / "config" / "next_up.json")] * (ROOT / "config" / "next_up.json").exists()
         push(paths, f"Episode {slug} ({kind}) scheduled {publish_at}")
 
 

@@ -52,7 +52,7 @@ def headlines(limit=12):
     return [t for t in items if t][:limit]
 
 
-def topic_options(playlist, k=8):
+def topic_options(playlist, k=8, kind=None):
     import random
     allt = json.loads((CFG_DIR / "topics.json").read_text())
     pool = ([dict(t, theme=th) for th in ("space", "quantum", "everyday") for t in allt.get(th, [])]
@@ -64,6 +64,7 @@ def topic_options(playlist, k=8):
         except Exception:
             pass
     used |= spare_topics()
+    used |= {v["topic"] for kk, v in load_plans().items() if kk != kind}  # announced to viewers for another slot
     free = [t for t in pool if t["topic"] not in used] or pool
     random.shuffle(free)
     dem_f = CFG_DIR / "topic_demand.json"
@@ -105,6 +106,68 @@ def take_spare(fmt, playlist):
         d["_file"] = str(f)
         return d
     return None
+
+
+PLANS = CFG_DIR / "next_up.json"
+
+
+def load_plans():
+    return json.loads(PLANS.read_text()) if PLANS.exists() else {}
+
+
+def planned_option(kind):
+    """The topic announced at the end of the previous video of this slot: it must be delivered next."""
+    pl = load_plans().get(kind)
+    if not pl:
+        return None
+    done = set()
+    for m in EPISODES.glob("*/metadata.json"):
+        try:
+            done.add(json.loads(m.read_text()).get("topic"))
+        except Exception:
+            pass
+    if pl["topic"] in done:
+        return None
+    allt = json.loads((CFG_DIR / "topics.json").read_text())
+    for th in ("space", "quantum", "everyday"):
+        for t in allt.get(th, []):
+            if t["topic"] == pl["topic"]:
+                return dict(t, theme=th)
+    return None
+
+
+TEASER_SYS = ("You write one-sentence teasers for the end of a science YouTube video, announcing the NEXT video. "
+              'Return JSON {"teaser": "<text>"}: 12 to 22 words, spoken English, a curiosity-gap question or promise, '
+              "no numbers or facts beyond those in the topic name, no quotation marks, no parentheses, no episode numbers.")
+
+
+def make_teaser(topic):
+    try:
+        out, _ = chat_json(TEASER_SYS, f"Next video topic: {topic}", max_tokens=300, temperature=0.7)
+        t = " ".join(str(out.get("teaser", "")).split()).strip().strip('"')
+        if 8 <= len(t.split()) <= 30 and not re.search(r"[()\[\]*#\"]", t):
+            return t if t[-1] in ".?!" else t + "."
+    except Exception as e:
+        print(f"teaser LLM failed ({str(e)[:120]}); using a template", flush=True)
+    return f"Next time, the strangest part of this: {topic.rstrip('.').lower()}."
+
+
+def add_next_teaser(data, kind, playlist, fmt, pool_playlist):
+    """Story-style ending: tell viewers what the next video is about, and keep that promise (next_up.json)."""
+    plans = load_plans()
+    cur = plans.get(kind)
+    if cur and cur["topic"] != data.get("topic"):  # a spare or a different topic was used: the promise still stands
+        nxt = cur
+    else:
+        opts = [o for o in topic_options(pool_playlist, 10, kind) if o["topic"] != data.get("topic")]
+        if not opts:
+            return
+        nxt = {"topic": opts[0]["topic"], "teaser": make_teaser(opts[0]["topic"])}
+        plans[kind] = nxt
+        PLANS.write_text(json.dumps(plans, indent=1))
+    if fmt == "long":  # the final sentence of the video
+        data["script"] = data["script"].rstrip() + " And next time: " + nxt["teaser"][0].lower() + nxt["teaser"][1:]
+    data["description_p2"] = (data.get("description_p2", "").rstrip() + " Coming next: " + nxt["teaser"]).strip()
 
 
 def slugify(t):
@@ -220,7 +283,7 @@ def ask_long(system, prompt, options):
                 "Start with a re-hook (a new twist or an unanswered question).",
                 "Start with a re-hook (a new twist or an unanswered question).",
                 "Start with a re-hook (a new twist or a scale comparison).",
-                "Resolve the story and tie it back to the opening. End with a closing line asking viewers to like, subscribe and tap the bell icon so they never miss a new video."][i]
+                "Resolve the story and tie it back to the opening. End with a closing line asking viewers to like, subscribe and tap the bell icon so they never miss the next chapter of the story."][i]
         for attempt in range(3):
             d, _ = chat_json(system, (
                 f"Video: {data['title']}. Plan:\n{plan}\n\nVerified facts you may use: {facts}\n"
@@ -349,7 +412,7 @@ def make_video(kind, publish_at, date):
         slot = sch["shorts"][int(kind[-1])]
         theme, playlist, fmt = slot["theme"], slot["playlist"], "short"
         spec = ("Write a YouTube Short narration of 115-130 words (about 45-55 seconds). "
-                "Put one short spoken line asking viewers to like, subscribe and tap the bell (for example: Like this, subscribe, and tap the bell, and watch the full video through the link in the description) "
+                "Put one short spoken line asking viewers to like, subscribe and tap the bell (for example: Like this, subscribe, and tap the bell so you never miss the next mystery, and watch the full video through the link in the description) "
                 "about two thirds of the way through. The final sentence must flow grammatically straight back into the first sentence so the video loops seamlessly.")
         hint = '{"title", "script", "description_p1", "description_p2", "hashtags" (3 topic hashtags), "tags" (15 search tags), "thumb_words" (2-4 words)}'
     else:
@@ -357,13 +420,16 @@ def make_video(kind, publish_at, date):
         L = sch["long"]["days"].get(wd) or next(iter(sch["long"]["days"].values()))
         theme, playlist, fmt = "any theme: the highest-demand topic in the list", "*", "long"
         spec = ("Write a long-form YouTube explainer narration of 1,350-1,550 words (8-10 minutes). Every ~200 words add a "
-                "re-hook: a new twist, an unanswered question or a visual scale comparison. After the first re-hook add one short line asking viewers to like the video and subscribe, and end with a closing line asking them to like, subscribe and tap the bell icon so they never miss a new video. "
+                "re-hook: a new twist, an unanswered question or a visual scale comparison. After the first re-hook add one short line asking viewers to like the video and subscribe, and end with a closing line asking them to like, subscribe and tap the bell icon so they never miss the next chapter of the story. "
                 "Also give 4-6 chapters: each has a short title and 'at' = the exact first 4-6 words of the sentence where it starts, copied verbatim "
                 "from your script; the first chapter starts at the very first words.")
         hint = ('{"title", "script", "description_p1", "description_p2", "hashtags", "tags" (15), "thumb_words" (2-4 words), '
                 '"chapters": [{"title", "at"}]}')
     news = headlines()
-    options = topic_options(playlist)
+    options = topic_options(playlist, kind=kind)
+    forced = planned_option(kind)
+    if forced:
+        options = [forced] + [o for o in options if o['topic'] != forced['topic']][:5]
     hint = hint[:-1] + ', "topic" (copy the chosen topic name exactly, or "news: <headline>")}'
     prompt = (f"Slot theme: {theme}.\n{spec}\n"
               "Build the whole video around ONE well-established core fact. Choose a topic from this vetted list. It is sorted by "
@@ -374,6 +440,9 @@ def make_video(kind, publish_at, date):
               + (f"Fresh science headlines you may use if one fits the theme (otherwise pick a strong evergreen topic): {json.dumps(news)}\n" if news else "")
               + "description_p1: 2-3 sentences, the first one a punchy hook in plain words, keyword-rich. "
               "description_p2: 2-3 sentences that add one more fact and invite viewers to subscribe to Cosmic Frontier Science.")
+    if forced:
+        prompt += (f"\nThis topic was already announced to viewers at the end of the previous video, so you MUST write about exactly this one: "
+                   f"{forced['topic']} (copy the name exactly).\n")
     issues, base = [], prompt
     try:
         for attempt in range(4):
@@ -403,6 +472,8 @@ def make_video(kind, publish_at, date):
         f = SPARES / f"{fmt}-{date}-{slugify(data['title'])}.json"
         f.write_text(json.dumps(dict(data, _playlist=playlist, _kind=kind), indent=1))
         return f.name
+    pool = "*" if fmt == "long" else playlist
+    add_next_teaser(data, kind, playlist, fmt, pool)
     slug = f"{date}-{slugify(data['title'])}"
     write_episode(slug, kind, data, publish_at, playlist, fmt)
     m = episode_dir(slug) / "metadata.json"
