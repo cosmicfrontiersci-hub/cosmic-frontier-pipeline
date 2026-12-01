@@ -1,0 +1,582 @@
+[
+ {
+  "text": "What",
+  "start": 0.1,
+  "end": 0.336
+ },
+ {
+  "text": "if",
+  "start": 0.35,
+  "end": 0.433
+ },
+ {
+  "text": "the",
+  "start": 0.447,
+  "end": 0.531
+ },
+ {
+  "text": "light",
+  "start": 0.544,
+  "end": 0.794
+ },
+ {
+  "text": "you",
+  "start": 0.808,
+  "end": 0.906
+ },
+ {
+  "text": "see",
+  "start": 0.919,
+  "end": 1.169
+ },
+ {
+  "text": "from",
+  "start": 1.183,
+  "end": 1.35
+ },
+ {
+  "text": "the",
+  "start": 1.364,
+  "end": 1.447
+ },
+ {
+  "text": "Sun",
+  "start": 1.461,
+  "end": 1.767
+ },
+ {
+  "text": "is",
+  "start": 1.781,
+  "end": 1.947
+ },
+ {
+  "text": "actually",
+  "start": 1.961,
+  "end": 2.558
+ },
+ {
+  "text": "eight",
+  "start": 2.614,
+  "end": 2.781
+ },
+ {
+  "text": "minutes",
+  "start": 2.794,
+  "end": 3.1
+ },
+ {
+  "text": "old",
+  "start": 3.114,
+  "end": 3.433
+ },
+ {
+  "text": "A",
+  "start": 3.842,
+  "end": 4.05
+ },
+ {
+  "text": "coffee",
+  "start": 4.064,
+  "end": 4.425
+ },
+ {
+  "text": "mug",
+  "start": 4.439,
+  "end": 4.703
+ },
+ {
+  "text": "of",
+  "start": 4.717,
+  "end": 4.8
+ },
+ {
+  "text": "water",
+  "start": 4.814,
+  "end": 5.175
+ },
+ {
+  "text": "sits",
+  "start": 5.189,
+  "end": 5.481
+ },
+ {
+  "text": "on",
+  "start": 5.494,
+  "end": 5.606
+ },
+ {
+  "text": "your",
+  "start": 5.619,
+  "end": 5.703
+ },
+ {
+  "text": "table",
+  "start": 5.717,
+  "end": 6.189
+ },
+ {
+  "text": "but",
+  "start": 6.397,
+  "end": 6.536
+ },
+ {
+  "text": "the",
+  "start": 6.55,
+  "end": 6.633
+ },
+ {
+  "text": "photons",
+  "start": 6.647,
+  "end": 7.272
+ },
+ {
+  "text": "that",
+  "start": 7.286,
+  "end": 7.425
+ },
+ {
+  "text": "brighten",
+  "start": 7.439,
+  "end": 7.897
+ },
+ {
+  "text": "it",
+  "start": 7.911,
+  "end": 8.022
+ },
+ {
+  "text": "left",
+  "start": 8.036,
+  "end": 8.272
+ },
+ {
+  "text": "the",
+  "start": 8.286,
+  "end": 8.383
+ },
+ {
+  "text": "Sun",
+  "start": 8.397,
+  "end": 8.744
+ },
+ {
+  "text": "five",
+  "start": 8.758,
+  "end": 9.133
+ },
+ {
+  "text": "hundred",
+  "start": 9.147,
+  "end": 9.467
+ },
+ {
+  "text": "seconds",
+  "start": 9.481,
+  "end": 9.967
+ },
+ {
+  "text": "ago",
+  "start": 9.981,
+  "end": 10.3
+ },
+ {
+  "text": "The",
+  "start": 10.703,
+  "end": 10.925
+ },
+ {
+  "text": "Sun",
+  "start": 10.939,
+  "end": 11.231
+ },
+ {
+  "text": "sits",
+  "start": 11.244,
+  "end": 11.522
+ },
+ {
+  "text": "150",
+  "start": 11.536,
+  "end": 12.494
+ },
+ {
+  "text": "million",
+  "start": 12.508,
+  "end": 12.911
+ },
+ {
+  "text": "kilometers",
+  "start": 12.925,
+  "end": 13.55
+ },
+ {
+  "text": "away",
+  "start": 13.564,
+  "end": 13.981
+ },
+ {
+  "text": "and",
+  "start": 14.314,
+  "end": 14.481
+ },
+ {
+  "text": "light",
+  "start": 14.494,
+  "end": 14.717
+ },
+ {
+  "text": "travels",
+  "start": 14.731,
+  "end": 15.286
+ },
+ {
+  "text": "300,000",
+  "start": 15.3,
+  "end": 16.383
+ },
+ {
+  "text": "kilometers",
+  "start": 16.397,
+  "end": 17.119
+ },
+ {
+  "text": "every",
+  "start": 17.203,
+  "end": 17.453
+ },
+ {
+  "text": "second",
+  "start": 17.467,
+  "end": 18.008
+ },
+ {
+  "text": "That",
+  "start": 18.411,
+  "end": 18.661
+ },
+ {
+  "text": "means",
+  "start": 18.675,
+  "end": 18.911
+ },
+ {
+  "text": "each",
+  "start": 18.953,
+  "end": 19.161
+ },
+ {
+  "text": "beam",
+  "start": 19.175,
+  "end": 19.383
+ },
+ {
+  "text": "of",
+  "start": 19.397,
+  "end": 19.481
+ },
+ {
+  "text": "sunlight",
+  "start": 19.494,
+  "end": 20.022
+ },
+ {
+  "text": "takes",
+  "start": 20.036,
+  "end": 20.369
+ },
+ {
+  "text": "eight",
+  "start": 20.494,
+  "end": 20.675
+ },
+ {
+  "text": "minutes",
+  "start": 20.689,
+  "end": 20.981
+ },
+ {
+  "text": "20 seconds",
+  "start": 20.994,
+  "end": 21.744
+ },
+ {
+  "text": "to",
+  "start": 21.758,
+  "end": 21.856
+ },
+ {
+  "text": "reach",
+  "start": 21.869,
+  "end": 22.147
+ },
+ {
+  "text": "us",
+  "start": 22.161,
+  "end": 22.508
+ },
+ {
+  "text": "So",
+  "start": 22.911,
+  "end": 23.175
+ },
+ {
+  "text": "when",
+  "start": 23.189,
+  "end": 23.328
+ },
+ {
+  "text": "you",
+  "start": 23.342,
+  "end": 23.425
+ },
+ {
+  "text": "look",
+  "start": 23.439,
+  "end": 23.606
+ },
+ {
+  "text": "up",
+  "start": 23.619,
+  "end": 23.731
+ },
+ {
+  "text": "at",
+  "start": 23.744,
+  "end": 23.814
+ },
+ {
+  "text": "the",
+  "start": 23.828,
+  "end": 23.897
+ },
+ {
+  "text": "sky",
+  "start": 23.911,
+  "end": 24.467
+ },
+ {
+  "text": "you\u2019re",
+  "start": 24.689,
+  "end": 24.814
+ },
+ {
+  "text": "seeing",
+  "start": 24.828,
+  "end": 25.147
+ },
+ {
+  "text": "a",
+  "start": 25.161,
+  "end": 25.217
+ },
+ {
+  "text": "snapshot",
+  "start": 25.231,
+  "end": 25.897
+ },
+ {
+  "text": "of",
+  "start": 25.911,
+  "end": 25.994
+ },
+ {
+  "text": "the",
+  "start": 26.008,
+  "end": 26.078
+ },
+ {
+  "text": "Sun",
+  "start": 26.092,
+  "end": 26.425
+ },
+ {
+  "text": "as",
+  "start": 26.439,
+  "end": 26.55
+ },
+ {
+  "text": "it",
+  "start": 26.564,
+  "end": 26.633
+ },
+ {
+  "text": "was",
+  "start": 26.647,
+  "end": 26.8
+ },
+ {
+  "text": "in",
+  "start": 26.814,
+  "end": 26.897
+ },
+ {
+  "text": "the",
+  "start": 26.911,
+  "end": 26.994
+ },
+ {
+  "text": "past",
+  "start": 27.008,
+  "end": 27.522
+ },
+ {
+  "text": "Like",
+  "start": 27.925,
+  "end": 28.189
+ },
+ {
+  "text": "this",
+  "start": 28.203,
+  "end": 28.619
+ },
+ {
+  "text": "subscribe",
+  "start": 28.883,
+  "end": 29.467
+ },
+ {
+  "text": "and",
+  "start": 29.8,
+  "end": 29.911
+ },
+ {
+  "text": "tap",
+  "start": 29.925,
+  "end": 30.244
+ },
+ {
+  "text": "the",
+  "start": 30.258,
+  "end": 30.356
+ },
+ {
+  "text": "bell",
+  "start": 30.369,
+  "end": 30.689
+ },
+ {
+  "text": "and",
+  "start": 31.036,
+  "end": 31.119
+ },
+ {
+  "text": "watch",
+  "start": 31.133,
+  "end": 31.369
+ },
+ {
+  "text": "the",
+  "start": 31.383,
+  "end": 31.494
+ },
+ {
+  "text": "full",
+  "start": 31.508,
+  "end": 31.856
+ },
+ {
+  "text": "video",
+  "start": 31.869,
+  "end": 32.286
+ },
+ {
+  "text": "through",
+  "start": 32.3,
+  "end": 32.439
+ },
+ {
+  "text": "the",
+  "start": 32.453,
+  "end": 32.564
+ },
+ {
+  "text": "link",
+  "start": 32.578,
+  "end": 32.883
+ },
+ {
+  "text": "in",
+  "start": 32.897,
+  "end": 32.981
+ },
+ {
+  "text": "the",
+  "start": 32.994,
+  "end": 33.078
+ },
+ {
+  "text": "description",
+  "start": 33.092,
+  "end": 33.717
+ },
+ {
+  "text": "What",
+  "start": 34.119,
+  "end": 34.356
+ },
+ {
+  "text": "if",
+  "start": 34.369,
+  "end": 34.453
+ },
+ {
+  "text": "the",
+  "start": 34.467,
+  "end": 34.55
+ },
+ {
+  "text": "light",
+  "start": 34.564,
+  "end": 34.814
+ },
+ {
+  "text": "you",
+  "start": 34.828,
+  "end": 34.925
+ },
+ {
+  "text": "see",
+  "start": 34.939,
+  "end": 35.189
+ },
+ {
+  "text": "from",
+  "start": 35.203,
+  "end": 35.369
+ },
+ {
+  "text": "the",
+  "start": 35.383,
+  "end": 35.467
+ },
+ {
+  "text": "Sun",
+  "start": 35.481,
+  "end": 35.786
+ },
+ {
+  "text": "is",
+  "start": 35.8,
+  "end": 35.967
+ },
+ {
+  "text": "actually",
+  "start": 35.981,
+  "end": 36.578
+ },
+ {
+  "text": "eight",
+  "start": 36.633,
+  "end": 36.8
+ },
+ {
+  "text": "minutes",
+  "start": 36.814,
+  "end": 37.119
+ },
+ {
+  "text": "old",
+  "start": 37.133,
+  "end": 37.453
+ }
+]

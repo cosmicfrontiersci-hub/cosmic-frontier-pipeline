@@ -1,0 +1,218 @@
+[
+ {
+  "id": 1,
+  "at": "What if the light",
+  "desc": "What if the light you see from the Sun is actually eight minutes old?",
+  "text": "What if the light you see from the Sun is actually eight minutes old?",
+  "queries": [
+   [
+    "pixabay_video",
+    "Sun"
+   ],
+   [
+    "pixabay_video",
+    "light beam"
+   ],
+   [
+    "nasa_image",
+    "sun corona"
+   ]
+  ],
+  "pick": "nasa_PIA09322",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "A coffee mug of",
+  "desc": "A coffee mug of water sits on your table,",
+  "text": "A coffee mug of water sits on your table,",
+  "queries": [
+   [
+    "pixabay_video",
+    "coffee mug"
+   ],
+   [
+    "pixabay_video",
+    "water drop"
+   ]
+  ],
+  "pick": "px23768",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "but the photons that",
+  "desc": "but the photons that brighten it left the Sun five hundred seconds ago.",
+  "text": "but the photons that brighten it left the Sun five hundred seconds ago.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sunlight"
+   ],
+   [
+    "pixabay_video",
+    "photons"
+   ]
+  ],
+  "pick": "px282486",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "The Sun sits 150",
+  "desc": "The Sun sits 150 million kilometers away, and light travels 300,000 kilometers e",
+  "text": "The Sun sits 150 million kilometers away, and light travels 300,000 kilometers every second.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Sun"
+   ],
+   [
+    "pixabay_video",
+    "light speed"
+   ],
+   [
+    "nasa_image",
+    "solar dynamics observatory sun"
+   ]
+  ],
+  "pick": "nasa_PIA26681",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "That means each beam",
+  "desc": "That means each beam of sunlight takes eight minutes 20 seconds to reach us.",
+  "text": "That means each beam of sunlight takes eight minutes 20 seconds to reach us.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sunbeam"
+   ],
+   [
+    "pixabay_video",
+    "solar rays"
+   ],
+   [
+    "nasa_image",
+    "solar rays"
+   ]
+  ],
+  "pick": "nasa_PIA18906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "So when you look",
+  "desc": "So when you look up at the sky,",
+  "text": "So when you look up at the sky,",
+  "queries": [
+   [
+    "pixabay_video",
+    "Milky Way"
+   ],
+   [
+    "pixabay_video",
+    "night sky"
+   ],
+   [
+    "nasa_image",
+    "milky way spitzer"
+   ]
+  ],
+  "pick": "nasa_PIA10749",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "you\u2019re seeing a snapshot",
+  "desc": "you\u2019re seeing a snapshot of the Sun as it was in the past.",
+  "text": "you\u2019re seeing a snapshot of the Sun as it was in the past.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Sun"
+   ],
+   [
+    "pixabay_video",
+    "solar observation"
+   ],
+   [
+    "nasa_image",
+    "sun corona"
+   ],
+   [
+    "nasa_image",
+    "solar observation"
+   ]
+  ],
+  "pick": "nasa_iss036e047953",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell, and watch the full video through the lin",
+  "text": "Like this, subscribe, and tap the bell, and watch the full video through the link in the description.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ]
+  ],
+  "pick": "nasa_PIA17253",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "What if the light",
+  "desc": "What if the light you see from the Sun is actually eight minutes old?",
+  "text": "What if the light you see from the Sun is actually eight minutes old?",
+  "queries": [
+   [
+    "pixabay_video",
+    "Sun"
+   ],
+   [
+    "pixabay_video",
+    "light travel"
+   ],
+   [
+    "nasa_image",
+    "sunspot"
+   ]
+  ],
+  "pick": "nasa_PIA21873",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ }
+]
