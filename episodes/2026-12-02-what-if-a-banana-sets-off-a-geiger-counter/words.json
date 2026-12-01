@@ -1,0 +1,582 @@
+[
+ {
+  "text": "A",
+  "start": 0.1,
+  "end": 0.267
+ },
+ {
+  "text": "banana",
+  "start": 0.281,
+  "end": 0.711
+ },
+ {
+  "text": "can",
+  "start": 0.725,
+  "end": 0.878
+ },
+ {
+  "text": "set",
+  "start": 0.892,
+  "end": 1.114
+ },
+ {
+  "text": "off",
+  "start": 1.128,
+  "end": 1.281
+ },
+ {
+  "text": "a",
+  "start": 1.294,
+  "end": 1.364
+ },
+ {
+  "text": "Geiger",
+  "start": 1.378,
+  "end": 1.767
+ },
+ {
+  "text": "counter",
+  "start": 1.781,
+  "end": 2.211
+ },
+ {
+  "text": "even",
+  "start": 2.6,
+  "end": 2.794
+ },
+ {
+  "text": "though",
+  "start": 2.808,
+  "end": 2.947
+ },
+ {
+  "text": "it\u2019s",
+  "start": 2.961,
+  "end": 3.114
+ },
+ {
+  "text": "just",
+  "start": 3.128,
+  "end": 3.364
+ },
+ {
+  "text": "a",
+  "start": 3.378,
+  "end": 3.419
+ },
+ {
+  "text": "snack",
+  "start": 3.433,
+  "end": 3.961
+ },
+ {
+  "text": "Inside",
+  "start": 4.369,
+  "end": 5.022
+ },
+ {
+  "text": "every",
+  "start": 5.092,
+  "end": 5.356
+ },
+ {
+  "text": "banana",
+  "start": 5.369,
+  "end": 5.842
+ },
+ {
+  "text": "lives",
+  "start": 5.856,
+  "end": 6.092
+ },
+ {
+  "text": "a",
+  "start": 6.106,
+  "end": 6.175
+ },
+ {
+  "text": "tiny",
+  "start": 6.189,
+  "end": 6.619
+ },
+ {
+  "text": "amount",
+  "start": 6.633,
+  "end": 6.967
+ },
+ {
+  "text": "of",
+  "start": 6.981,
+  "end": 7.078
+ },
+ {
+  "text": "potassium\u201140",
+  "start": 7.092,
+  "end": 8.508
+ },
+ {
+  "text": "an",
+  "start": 8.842,
+  "end": 8.967
+ },
+ {
+  "text": "atom",
+  "start": 8.981,
+  "end": 9.356
+ },
+ {
+  "text": "that",
+  "start": 9.369,
+  "end": 9.508
+ },
+ {
+  "text": "decays",
+  "start": 9.522,
+  "end": 10.022
+ },
+ {
+  "text": "on",
+  "start": 10.036,
+  "end": 10.119
+ },
+ {
+  "text": "its",
+  "start": 10.133,
+  "end": 10.286
+ },
+ {
+  "text": "own",
+  "start": 10.342,
+  "end": 10.772
+ },
+ {
+  "text": "and",
+  "start": 10.883,
+  "end": 11.022
+ },
+ {
+  "text": "emits",
+  "start": 11.036,
+  "end": 11.439
+ },
+ {
+  "text": "invisible",
+  "start": 11.453,
+  "end": 12.022
+ },
+ {
+  "text": "particles",
+  "start": 12.036,
+  "end": 12.731
+ },
+ {
+  "text": "When",
+  "start": 13.133,
+  "end": 13.356
+ },
+ {
+  "text": "it",
+  "start": 13.369,
+  "end": 13.439
+ },
+ {
+  "text": "decays",
+  "start": 13.453,
+  "end": 13.842
+ },
+ {
+  "text": "it",
+  "start": 13.856,
+  "end": 13.925
+ },
+ {
+  "text": "releases",
+  "start": 13.939,
+  "end": 14.467
+ },
+ {
+  "text": "a",
+  "start": 14.481,
+  "end": 14.536
+ },
+ {
+  "text": "beta",
+  "start": 14.564,
+  "end": 14.925
+ },
+ {
+  "text": "particle",
+  "start": 14.939,
+  "end": 15.606
+ },
+ {
+  "text": "and",
+  "start": 15.619,
+  "end": 15.703
+ },
+ {
+  "text": "a",
+  "start": 15.717,
+  "end": 15.758
+ },
+ {
+  "text": "faint",
+  "start": 15.772,
+  "end": 16.133
+ },
+ {
+  "text": "gamma",
+  "start": 16.147,
+  "end": 16.453
+ },
+ {
+  "text": "ray",
+  "start": 16.467,
+  "end": 16.828
+ },
+ {
+  "text": "which",
+  "start": 17.189,
+  "end": 17.328
+ },
+ {
+  "text": "a",
+  "start": 17.342,
+  "end": 17.397
+ },
+ {
+  "text": "Geiger",
+  "start": 17.411,
+  "end": 17.828
+ },
+ {
+  "text": "counter",
+  "start": 17.842,
+  "end": 18.203
+ },
+ {
+  "text": "can",
+  "start": 18.217,
+  "end": 18.397
+ },
+ {
+  "text": "detect",
+  "start": 18.411,
+  "end": 18.911
+ },
+ {
+  "text": "The",
+  "start": 19.314,
+  "end": 19.508
+ },
+ {
+  "text": "radiation",
+  "start": 19.522,
+  "end": 20.189
+ },
+ {
+  "text": "from",
+  "start": 20.203,
+  "end": 20.383
+ },
+ {
+  "text": "one",
+  "start": 20.397,
+  "end": 20.592
+ },
+ {
+  "text": "banana",
+  "start": 20.606,
+  "end": 21.078
+ },
+ {
+  "text": "is",
+  "start": 21.092,
+  "end": 21.244
+ },
+ {
+  "text": "tiny",
+  "start": 21.258,
+  "end": 21.8
+ },
+ {
+  "text": "and",
+  "start": 21.814,
+  "end": 21.925
+ },
+ {
+  "text": "harmless",
+  "start": 21.939,
+  "end": 22.508
+ },
+ {
+  "text": "compared",
+  "start": 22.522,
+  "end": 22.994
+ },
+ {
+  "text": "to",
+  "start": 23.008,
+  "end": 23.106
+ },
+ {
+  "text": "everyday",
+  "start": 23.147,
+  "end": 23.633
+ },
+ {
+  "text": "background",
+  "start": 23.647,
+  "end": 24.203
+ },
+ {
+  "text": "radiation",
+  "start": 24.217,
+  "end": 24.897
+ },
+ {
+  "text": "Scientists",
+  "start": 25.3,
+  "end": 25.994
+ },
+ {
+  "text": "sometimes",
+  "start": 26.008,
+  "end": 26.592
+ },
+ {
+  "text": "use",
+  "start": 26.606,
+  "end": 26.758
+ },
+ {
+  "text": "a",
+  "start": 26.772,
+  "end": 26.828
+ },
+ {
+  "text": "banana",
+  "start": 26.842,
+  "end": 27.272
+ },
+ {
+  "text": "equivalent",
+  "start": 27.286,
+  "end": 27.731
+ },
+ {
+  "text": "dose",
+  "start": 27.744,
+  "end": 28.036
+ },
+ {
+  "text": "to",
+  "start": 28.05,
+  "end": 28.161
+ },
+ {
+  "text": "show",
+  "start": 28.175,
+  "end": 28.439
+ },
+ {
+  "text": "how",
+  "start": 28.453,
+  "end": 28.689
+ },
+ {
+  "text": "small",
+  "start": 28.703,
+  "end": 29.092
+ },
+ {
+  "text": "the",
+  "start": 29.106,
+  "end": 29.175
+ },
+ {
+  "text": "exposure",
+  "start": 29.189,
+  "end": 29.842
+ },
+ {
+  "text": "is",
+  "start": 29.856,
+  "end": 30.161
+ },
+ {
+  "text": "Like",
+  "start": 30.564,
+  "end": 30.842
+ },
+ {
+  "text": "this",
+  "start": 30.856,
+  "end": 31.286
+ },
+ {
+  "text": "subscribe",
+  "start": 31.536,
+  "end": 32.119
+ },
+ {
+  "text": "and",
+  "start": 32.481,
+  "end": 32.578
+ },
+ {
+  "text": "tap",
+  "start": 32.592,
+  "end": 32.911
+ },
+ {
+  "text": "the",
+  "start": 32.925,
+  "end": 33.022
+ },
+ {
+  "text": "bell",
+  "start": 33.036,
+  "end": 33.328
+ },
+ {
+  "text": "so",
+  "start": 33.383,
+  "end": 33.522
+ },
+ {
+  "text": "you",
+  "start": 33.536,
+  "end": 33.661
+ },
+ {
+  "text": "never",
+  "start": 33.675,
+  "end": 33.953
+ },
+ {
+  "text": "miss",
+  "start": 33.967,
+  "end": 34.175
+ },
+ {
+  "text": "the",
+  "start": 34.189,
+  "end": 34.286
+ },
+ {
+  "text": "next",
+  "start": 34.3,
+  "end": 34.647
+ },
+ {
+  "text": "mystery",
+  "start": 34.661,
+  "end": 35.217
+ },
+ {
+  "text": "and",
+  "start": 35.508,
+  "end": 35.675
+ },
+ {
+  "text": "watch",
+  "start": 35.689,
+  "end": 35.939
+ },
+ {
+  "text": "the",
+  "start": 35.953,
+  "end": 36.064
+ },
+ {
+  "text": "full",
+  "start": 36.078,
+  "end": 36.425
+ },
+ {
+  "text": "video",
+  "start": 36.439,
+  "end": 36.883
+ },
+ {
+  "text": "through",
+  "start": 36.897,
+  "end": 37.064
+ },
+ {
+  "text": "the",
+  "start": 37.078,
+  "end": 37.203
+ },
+ {
+  "text": "link",
+  "start": 37.217,
+  "end": 37.522
+ },
+ {
+  "text": "in",
+  "start": 37.536,
+  "end": 37.606
+ },
+ {
+  "text": "the",
+  "start": 37.619,
+  "end": 37.703
+ },
+ {
+  "text": "description",
+  "start": 37.717,
+  "end": 38.328
+ },
+ {
+  "text": "That\u2019s",
+  "start": 38.731,
+  "end": 39.008
+ },
+ {
+  "text": "why",
+  "start": 39.022,
+  "end": 39.175
+ },
+ {
+  "text": "a",
+  "start": 39.189,
+  "end": 39.258
+ },
+ {
+  "text": "banana",
+  "start": 39.272,
+  "end": 39.758
+ },
+ {
+  "text": "can",
+  "start": 39.772,
+  "end": 39.939
+ },
+ {
+  "text": "set",
+  "start": 39.953,
+  "end": 40.189
+ },
+ {
+  "text": "off",
+  "start": 40.203,
+  "end": 40.342
+ },
+ {
+  "text": "a",
+  "start": 40.356,
+  "end": 40.411
+ },
+ {
+  "text": "Geiger",
+  "start": 40.425,
+  "end": 40.842
+ },
+ {
+  "text": "counter",
+  "start": 40.856,
+  "end": 41.356
+ }
+]

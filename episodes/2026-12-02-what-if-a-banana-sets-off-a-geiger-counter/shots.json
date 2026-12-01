@@ -1,0 +1,238 @@
+[
+ {
+  "id": 1,
+  "at": "A banana can set",
+  "desc": "A banana can set off a Geiger counter, even though it\u2019s just a snack.",
+  "text": "A banana can set off a Geiger counter, even though it\u2019s just a snack.",
+  "queries": [
+   [
+    "pixabay_video",
+    "banana"
+   ],
+   [
+    "pixabay_video",
+    "Geiger counter"
+   ]
+  ],
+  "pick": "px216987",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Inside every banana lives",
+  "desc": "Inside every banana lives a tiny amount of potassium\u201140,",
+  "text": "Inside every banana lives a tiny amount of potassium\u201140,",
+  "queries": [
+   [
+    "pixabay_video",
+    "potassium-40"
+   ],
+   [
+    "pixabay_video",
+    "atom"
+   ],
+   [
+    "nasa_image",
+    "atom"
+   ]
+  ],
+  "pick": "nasa_PIA23862",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "an atom that decays",
+  "desc": "an atom that decays on its own and emits invisible particles.",
+  "text": "an atom that decays on its own and emits invisible particles.",
+  "queries": [
+   [
+    "pixabay_video",
+    "beta particle"
+   ],
+   [
+    "pixabay_video",
+    "gamma ray"
+   ],
+   [
+    "nasa_image",
+    "beta particle"
+   ]
+  ],
+  "pick": "px15794",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "When it decays it",
+  "desc": "When it decays it releases a beta particle and a faint gamma ray,",
+  "text": "When it decays it releases a beta particle and a faint gamma ray,",
+  "queries": [
+   [
+    "pixabay_video",
+    "beta particle"
+   ],
+   [
+    "pixabay_video",
+    "gamma ray"
+   ],
+   [
+    "nasa_image",
+    "beta particle"
+   ]
+  ],
+  "pick": "px24241",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "which a Geiger counter",
+  "desc": "which a Geiger counter can detect.",
+  "text": "which a Geiger counter can detect.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Geiger counter"
+   ],
+   [
+    "pixabay_video",
+    "radiation detection"
+   ]
+  ],
+  "pick": "px184184",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "The radiation from one",
+  "desc": "The radiation from one banana is tiny and harmless compared to everyday backgrou",
+  "text": "The radiation from one banana is tiny and harmless compared to everyday background radiation.",
+  "queries": [
+   [
+    "pixabay_video",
+    "cosmic microwave background"
+   ],
+   [
+    "pixabay_video",
+    "Milky Way"
+   ],
+   [
+    "nasa_image",
+    "cosmic microwave background"
+   ],
+   [
+    "nasa_image",
+    "milky way spitzer"
+   ]
+  ],
+  "pick": "nasa_PIA03239",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Scientists sometimes use a",
+  "desc": "Scientists sometimes use a banana equivalent dose to show how small the exposure",
+  "text": "Scientists sometimes use a banana equivalent dose to show how small the exposure is.",
+  "queries": [
+   [
+    "pixabay_video",
+    "banana equivalent dose"
+   ],
+   [
+    "pixabay_video",
+    "radiation dose"
+   ]
+  ],
+  "pick": "px38220",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ]
+  ],
+  "pick": "nasa_PIA13335",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description.",
+  "text": "and watch the full video through the link in the description.",
+  "queries": [
+   [
+    "pixabay_video",
+    "star field"
+   ],
+   [
+    "pixabay_video",
+    "space telescope"
+   ],
+   [
+    "nasa_image",
+    "red giant star"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ]
+  ],
+  "pick": "nasa_PIA24573",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "That\u2019s why a banana",
+  "desc": "That\u2019s why a banana can set off a Geiger counter.",
+  "text": "That\u2019s why a banana can set off a Geiger counter.",
+  "queries": [
+   [
+    "pixabay_video",
+    "banana"
+   ],
+   [
+    "pixabay_video",
+    "Geiger counter"
+   ]
+  ],
+  "pick": "px139105",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
