@@ -1,0 +1,218 @@
+[
+ {
+  "id": 1,
+  "at": "A single coin holds",
+  "desc": "A single coin holds less mass than the invisible stuff that makes up most of the",
+  "text": "A single coin holds less mass than the invisible stuff that makes up most of the cosmos.",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin"
+   ],
+   [
+    "pixabay_video",
+    "dark matter"
+   ]
+  ],
+  "pick": "px77459",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Ordinary matter, the stuff",
+  "desc": "Ordinary matter, the stuff we see, is only about five percent of everything.",
+  "text": "Ordinary matter, the stuff we see, is only about five percent of everything.",
+  "queries": [
+   [
+    "pixabay_video",
+    "stars galaxy"
+   ],
+   [
+    "pixabay_video",
+    "baryonic matter"
+   ],
+   [
+    "nasa_image",
+    "hubble deep field"
+   ]
+  ],
+  "pick": "px264488",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "The rest is dark",
+  "desc": "The rest is dark matter and dark energy, the hidden scaffolding of the universe.",
+  "text": "The rest is dark matter and dark energy, the hidden scaffolding of the universe.",
+  "queries": [
+   [
+    "pixabay_video",
+    "dark matter"
+   ],
+   [
+    "pixabay_video",
+    "dark energy"
+   ]
+  ],
+  "pick": "px101792",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Dark matter was first",
+  "desc": "Dark matter was first noticed because galaxies spin far faster than their visibl",
+  "text": "Dark matter was first noticed because galaxies spin far faster than their visible stars should allow.",
+  "queries": [
+   [
+    "pixabay_video",
+    "spiral galaxy rotation"
+   ],
+   [
+    "pixabay_video",
+    "galaxy rotation curve"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy rotation"
+   ],
+   [
+    "nasa_image",
+    "galaxy rotation curve"
+   ]
+  ],
+  "pick": "nasa_potw1639a-1",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Dark energy, discovered in",
+  "desc": "Dark energy, discovered in nineteen ninety eight, pushes space itself to expand ",
+  "text": "Dark energy, discovered in nineteen ninety eight, pushes space itself to expand faster and faster.",
+  "queries": [
+   [
+    "pixabay_video",
+    "expanding universe"
+   ],
+   [
+    "pixabay_video",
+    "dark energy"
+   ],
+   [
+    "nasa_image",
+    "cosmic microwave background"
+   ]
+  ],
+  "pick": "nasa_KSC-01pp1174",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Imagine a glass of",
+  "desc": "Imagine a glass of water that keeps swelling on its own.",
+  "text": "Imagine a glass of water that keeps swelling on its own.",
+  "queries": [
+   [
+    "pixabay_video",
+    "water droplet"
+   ],
+   [
+    "pixabay_video",
+    "expanding nebula"
+   ],
+   [
+    "nasa_image",
+    "crab nebula"
+   ]
+  ],
+  "pick": "nasa_PIA21474",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "pulsar"
+   ],
+   [
+    "pixabay_video",
+    "supernova remnant"
+   ],
+   [
+    "nasa_image",
+    "pulsar"
+   ],
+   [
+    "nasa_image",
+    "supernova 1987a"
+   ]
+  ],
+  "pick": "nasa_PIA20970",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description.",
+  "text": "and watch the full video through the link in the description.",
+  "queries": [
+   [
+    "pixabay_video",
+    "telescope"
+   ],
+   [
+    "pixabay_video",
+    "spacecraft"
+   ],
+   [
+    "nasa_image",
+    "telescope"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ]
+  ],
+  "pick": "nasa_PIA05982",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "So the next time",
+  "desc": "So the next time you pick up a coin, remember the invisible mass that dwarfs it.",
+  "text": "So the next time you pick up a coin, remember the invisible mass that dwarfs it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin macro"
+   ],
+   [
+    "pixabay_video",
+    "dark matter"
+   ]
+  ],
+  "pick": "px136959",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ }
+]
