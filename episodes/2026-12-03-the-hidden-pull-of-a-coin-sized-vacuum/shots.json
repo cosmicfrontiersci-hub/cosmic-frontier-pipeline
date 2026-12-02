@@ -1,0 +1,218 @@
+[
+ {
+  "id": 1,
+  "at": "A tiny metal coin,",
+  "desc": "A tiny metal coin, placed a few hundred nanometers from another,",
+  "text": "A tiny metal coin, placed a few hundred nanometers from another,",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin macro"
+   ],
+   [
+    "pixabay_video",
+    "metal coin"
+   ]
+  ],
+  "pick": "px171106",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "feels an invisible pull",
+  "desc": "feels an invisible pull that proves empty space isn\u2019t empty.",
+  "text": "feels an invisible pull that proves empty space isn\u2019t empty.",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "black hole jet"
+   ],
+   [
+    "nasa_image",
+    "pillars of creation"
+   ]
+  ],
+  "pick": "nasa_PIA18462",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "The force comes from",
+  "desc": "The force comes from quantum fields that never stop fluctuating, even where we t",
+  "text": "The force comes from quantum fields that never stop fluctuating, even where we think there is nothing.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atom"
+   ],
+   [
+    "pixabay_video",
+    "particle"
+   ],
+   [
+    "nasa_image",
+    "atom"
+   ],
+   [
+    "nasa_image",
+    "particle"
+   ]
+  ],
+  "pick": "nasa_iss057e106407",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "When two metal surfaces",
+  "desc": "When two metal surfaces are closer than about a micrometer,",
+  "text": "When two metal surfaces are closer than about a micrometer,",
+  "queries": [
+   [
+    "pixabay_video",
+    "metal surface"
+   ],
+   [
+    "pixabay_video",
+    "microscope"
+   ]
+  ],
+  "pick": "px22318",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "the energy of those",
+  "desc": "the energy of those fluctuations creates the Casimir effect, a tiny attractive f",
+  "text": "the energy of those fluctuations creates the Casimir effect, a tiny attractive force measured in labs.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Casimir effect"
+   ],
+   [
+    "pixabay_video",
+    "laboratory experiment"
+   ]
+  ],
+  "pick": "px262189",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Hendrik Casimir predicted it",
+  "desc": "Hendrik Casimir predicted it in nineteen forty\u2011eight and experiments have confir",
+  "text": "Hendrik Casimir predicted it in nineteen forty\u2011eight and experiments have confirmed it countless times.",
+  "queries": [
+   [
+    "pixabay_video",
+    "physics lab"
+   ],
+   [
+    "pixabay_video",
+    "lab equipment"
+   ]
+  ],
+  "pick": "px285789",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "pixabay_video",
+    "star field"
+   ],
+   [
+    "nasa_image",
+    "galactic center"
+   ],
+   [
+    "nasa_image",
+    "star cluster"
+   ]
+  ],
+  "pick": "nasa_PIA12074",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description.",
+  "text": "and watch the full video through the link in the description.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ]
+  ],
+  "pick": "nasa_PIA19837",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "So the next time",
+  "desc": "So the next time you think a vacuum is nothing, remember that empty space isn\u2019t ",
+  "text": "So the next time you think a vacuum is nothing, remember that empty space isn\u2019t empty.",
+  "queries": [
+   [
+    "pixabay_video",
+    "cosmic microwave background"
+   ],
+   [
+    "pixabay_video",
+    "dark matter"
+   ],
+   [
+    "nasa_image",
+    "cosmic microwave background"
+   ]
+  ],
+  "pick": "nasa_01pp1126",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ }
+]
