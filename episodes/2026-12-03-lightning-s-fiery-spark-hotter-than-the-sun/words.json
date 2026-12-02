@@ -1,0 +1,587 @@
+[
+ {
+  "text": "Lightning",
+  "start": 0.1,
+  "end": 0.572
+ },
+ {
+  "text": "can",
+  "start": 0.586,
+  "end": 0.767
+ },
+ {
+  "text": "scorch",
+  "start": 0.781,
+  "end": 1.169
+ },
+ {
+  "text": "the",
+  "start": 1.183,
+  "end": 1.281
+ },
+ {
+  "text": "sky",
+  "start": 1.294,
+  "end": 1.808
+ },
+ {
+  "text": "reaching",
+  "start": 2.156,
+  "end": 2.489
+ },
+ {
+  "text": "temperatures",
+  "start": 2.503,
+  "end": 3.086
+ },
+ {
+  "text": "hotter",
+  "start": 3.1,
+  "end": 3.489
+ },
+ {
+  "text": "than",
+  "start": 3.503,
+  "end": 3.614
+ },
+ {
+  "text": "the",
+  "start": 3.628,
+  "end": 3.697
+ },
+ {
+  "text": "Sun",
+  "start": 3.711,
+  "end": 3.947
+ },
+ {
+  "text": "itself",
+  "start": 3.961,
+  "end": 4.503
+ },
+ {
+  "text": "Picture",
+  "start": 4.911,
+  "end": 5.356
+ },
+ {
+  "text": "a",
+  "start": 5.369,
+  "end": 5.439
+ },
+ {
+  "text": "tiny",
+  "start": 5.453,
+  "end": 5.842
+ },
+ {
+  "text": "metal",
+  "start": 5.856,
+  "end": 6.147
+ },
+ {
+  "text": "spark",
+  "start": 6.161,
+  "end": 6.564
+ },
+ {
+  "text": "in",
+  "start": 6.578,
+  "end": 6.675
+ },
+ {
+  "text": "a",
+  "start": 6.689,
+  "end": 6.731
+ },
+ {
+  "text": "storm",
+  "start": 6.744,
+  "end": 7.092
+ },
+ {
+  "text": "cloud",
+  "start": 7.106,
+  "end": 7.606
+ },
+ {
+  "text": "When",
+  "start": 8.008,
+  "end": 8.203
+ },
+ {
+  "text": "the",
+  "start": 8.217,
+  "end": 8.286
+ },
+ {
+  "text": "spark",
+  "start": 8.3,
+  "end": 8.661
+ },
+ {
+  "text": "jumps",
+  "start": 8.675,
+  "end": 9.119
+ },
+ {
+  "text": "it",
+  "start": 9.286,
+  "end": 9.369
+ },
+ {
+  "text": "sends",
+  "start": 9.383,
+  "end": 9.689
+ },
+ {
+  "text": "a",
+  "start": 9.703,
+  "end": 9.772
+ },
+ {
+  "text": "burst",
+  "start": 9.786,
+  "end": 10.175
+ },
+ {
+  "text": "of",
+  "start": 10.189,
+  "end": 10.258
+ },
+ {
+  "text": "electrons",
+  "start": 10.272,
+  "end": 10.925
+ },
+ {
+  "text": "racing",
+  "start": 10.939,
+  "end": 11.369
+ },
+ {
+  "text": "faster",
+  "start": 11.383,
+  "end": 11.953
+ },
+ {
+  "text": "than",
+  "start": 11.967,
+  "end": 12.092
+ },
+ {
+  "text": "a",
+  "start": 12.106,
+  "end": 12.161
+ },
+ {
+  "text": "cheetah",
+  "start": 12.175,
+  "end": 12.661
+ },
+ {
+  "text": "heating",
+  "start": 13.106,
+  "end": 13.328
+ },
+ {
+  "text": "the",
+  "start": 13.342,
+  "end": 13.439
+ },
+ {
+  "text": "air",
+  "start": 13.453,
+  "end": 13.647
+ },
+ {
+  "text": "to",
+  "start": 13.661,
+  "end": 13.744
+ },
+ {
+  "text": "thirty",
+  "start": 13.758,
+  "end": 14.106
+ },
+ {
+  "text": "thousand",
+  "start": 14.119,
+  "end": 14.564
+ },
+ {
+  "text": "kelvin",
+  "start": 14.578,
+  "end": 15.022
+ },
+ {
+  "text": "That\u2019s",
+  "start": 15.425,
+  "end": 15.689
+ },
+ {
+  "text": "about",
+  "start": 15.703,
+  "end": 15.967
+ },
+ {
+  "text": "five",
+  "start": 15.981,
+  "end": 16.356
+ },
+ {
+  "text": "times",
+  "start": 16.369,
+  "end": 16.731
+ },
+ {
+  "text": "hotter",
+  "start": 16.744,
+  "end": 17.106
+ },
+ {
+  "text": "than",
+  "start": 17.119,
+  "end": 17.231
+ },
+ {
+  "text": "the",
+  "start": 17.244,
+  "end": 17.314
+ },
+ {
+  "text": "Sun\u2019s",
+  "start": 17.328,
+  "end": 17.661
+ },
+ {
+  "text": "surface",
+  "start": 17.675,
+  "end": 18.286
+ },
+ {
+  "text": "The",
+  "start": 18.689,
+  "end": 18.869
+ },
+ {
+  "text": "heat",
+  "start": 18.883,
+  "end": 19.161
+ },
+ {
+  "text": "vaporizes",
+  "start": 19.175,
+  "end": 19.883
+ },
+ {
+  "text": "the",
+  "start": 19.897,
+  "end": 20.036
+ },
+ {
+  "text": "air",
+  "start": 20.05,
+  "end": 20.425
+ },
+ {
+  "text": "creating",
+  "start": 20.647,
+  "end": 21.119
+ },
+ {
+  "text": "a",
+  "start": 21.133,
+  "end": 21.203
+ },
+ {
+  "text": "bright",
+  "start": 21.217,
+  "end": 21.619
+ },
+ {
+  "text": "sizzling",
+  "start": 22.022,
+  "end": 22.481
+ },
+ {
+  "text": "ribbon",
+  "start": 22.494,
+  "end": 22.731
+ },
+ {
+  "text": "of",
+  "start": 22.744,
+  "end": 22.842
+ },
+ {
+  "text": "light",
+  "start": 22.856,
+  "end": 23.203
+ },
+ {
+  "text": "It\u2019s",
+  "start": 23.606,
+  "end": 23.842
+ },
+ {
+  "text": "like",
+  "start": 23.856,
+  "end": 24.036
+ },
+ {
+  "text": "watching",
+  "start": 24.05,
+  "end": 24.481
+ },
+ {
+  "text": "a",
+  "start": 24.494,
+  "end": 24.55
+ },
+ {
+  "text": "firework",
+  "start": 24.564,
+  "end": 25.231
+ },
+ {
+  "text": "explode",
+  "start": 25.244,
+  "end": 25.842
+ },
+ {
+  "text": "but",
+  "start": 26.203,
+  "end": 26.328
+ },
+ {
+  "text": "the",
+  "start": 26.342,
+  "end": 26.439
+ },
+ {
+  "text": "firework",
+  "start": 26.453,
+  "end": 27.161
+ },
+ {
+  "text": "is",
+  "start": 27.189,
+  "end": 27.356
+ },
+ {
+  "text": "a",
+  "start": 27.369,
+  "end": 27.397
+ },
+ {
+  "text": "natural",
+  "start": 27.411,
+  "end": 27.967
+ },
+ {
+  "text": "electric",
+  "start": 27.981,
+  "end": 28.383
+ },
+ {
+  "text": "storm",
+  "start": 28.397,
+  "end": 28.786
+ },
+ {
+  "text": "Like",
+  "start": 29.189,
+  "end": 29.453
+ },
+ {
+  "text": "this",
+  "start": 29.467,
+  "end": 29.883
+ },
+ {
+  "text": "subscribe",
+  "start": 30.147,
+  "end": 30.731
+ },
+ {
+  "text": "and",
+  "start": 31.064,
+  "end": 31.175
+ },
+ {
+  "text": "tap",
+  "start": 31.189,
+  "end": 31.508
+ },
+ {
+  "text": "the",
+  "start": 31.522,
+  "end": 31.619
+ },
+ {
+  "text": "bell",
+  "start": 31.633,
+  "end": 31.953
+ },
+ {
+  "text": "and",
+  "start": 32.3,
+  "end": 32.383
+ },
+ {
+  "text": "watch",
+  "start": 32.397,
+  "end": 32.633
+ },
+ {
+  "text": "the",
+  "start": 32.647,
+  "end": 32.758
+ },
+ {
+  "text": "full",
+  "start": 32.772,
+  "end": 33.119
+ },
+ {
+  "text": "video",
+  "start": 33.133,
+  "end": 33.55
+ },
+ {
+  "text": "through",
+  "start": 33.564,
+  "end": 33.703
+ },
+ {
+  "text": "the",
+  "start": 33.717,
+  "end": 33.828
+ },
+ {
+  "text": "link",
+  "start": 33.842,
+  "end": 34.147
+ },
+ {
+  "text": "in",
+  "start": 34.161,
+  "end": 34.244
+ },
+ {
+  "text": "the",
+  "start": 34.258,
+  "end": 34.342
+ },
+ {
+  "text": "description",
+  "start": 34.356,
+  "end": 34.981
+ },
+ {
+  "text": "Every",
+  "start": 35.383,
+  "end": 35.703
+ },
+ {
+  "text": "strike",
+  "start": 35.717,
+  "end": 36.092
+ },
+ {
+  "text": "lights",
+  "start": 36.106,
+  "end": 36.411
+ },
+ {
+  "text": "up",
+  "start": 36.425,
+  "end": 36.536
+ },
+ {
+  "text": "the",
+  "start": 36.55,
+  "end": 36.633
+ },
+ {
+  "text": "night",
+  "start": 36.647,
+  "end": 36.869
+ },
+ {
+  "text": "sky",
+  "start": 36.883,
+  "end": 37.3
+ },
+ {
+  "text": "That",
+  "start": 37.703,
+  "end": 37.939
+ },
+ {
+  "text": "same",
+  "start": 37.953,
+  "end": 38.203
+ },
+ {
+  "text": "scorching",
+  "start": 38.217,
+  "end": 38.731
+ },
+ {
+  "text": "power",
+  "start": 38.744,
+  "end": 39.147
+ },
+ {
+  "text": "lets",
+  "start": 39.161,
+  "end": 39.397
+ },
+ {
+  "text": "lightning",
+  "start": 39.411,
+  "end": 39.828
+ },
+ {
+  "text": "scorch",
+  "start": 39.842,
+  "end": 40.231
+ },
+ {
+  "text": "the",
+  "start": 40.244,
+  "end": 40.342
+ },
+ {
+  "text": "sky",
+  "start": 40.356,
+  "end": 40.883
+ },
+ {
+  "text": "hotter",
+  "start": 41.203,
+  "end": 41.467
+ },
+ {
+  "text": "than",
+  "start": 41.481,
+  "end": 41.578
+ },
+ {
+  "text": "the",
+  "start": 41.592,
+  "end": 41.661
+ },
+ {
+  "text": "Sun",
+  "start": 41.675,
+  "end": 41.911
+ },
+ {
+  "text": "itself",
+  "start": 41.925,
+  "end": 42.453
+ }
+]

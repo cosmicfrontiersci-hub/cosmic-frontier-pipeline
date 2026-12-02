@@ -1,0 +1,202 @@
+[
+ {
+  "id": 1,
+  "at": "Lightning can scorch the",
+  "desc": "Lightning can scorch the sky, reaching temperatures hotter than the Sun itself.",
+  "text": "Lightning can scorch the sky, reaching temperatures hotter than the Sun itself.",
+  "queries": [
+   [
+    "pixabay_video",
+    "lightning bolt"
+   ],
+   [
+    "pixabay_video",
+    "sun surface"
+   ],
+   [
+    "nasa_image",
+    "sun corona"
+   ]
+  ],
+  "pick": "nasa_PIA09320",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Picture a tiny metal",
+  "desc": "Picture a tiny metal spark in a storm cloud.",
+  "text": "Picture a tiny metal spark in a storm cloud.",
+  "queries": [
+   [
+    "pixabay_video",
+    "metal spark"
+   ],
+   [
+    "pixabay_video",
+    "storm cloud"
+   ]
+  ],
+  "pick": "px25168",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "When the spark jumps,",
+  "desc": "When the spark jumps, it sends a burst of electrons racing faster than a cheetah",
+  "text": "When the spark jumps, it sends a burst of electrons racing faster than a cheetah,",
+  "queries": [
+   [
+    "pixabay_video",
+    "electron burst"
+   ],
+   [
+    "pixabay_video",
+    "particle accelerator"
+   ],
+   [
+    "nasa_image",
+    "particle accelerator"
+   ]
+  ],
+  "pick": "nasa_1300913",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "heating the air to",
+  "desc": "heating the air to thirty thousand kelvin. That\u2019s about five times hotter than t",
+  "text": "heating the air to thirty thousand kelvin. That\u2019s about five times hotter than the Sun\u2019s surface.",
+  "queries": [
+   [
+    "pixabay_video",
+    "hot plasma"
+   ],
+   [
+    "pixabay_video",
+    "solar corona"
+   ],
+   [
+    "nasa_image",
+    "solar corona"
+   ]
+  ],
+  "pick": "nasa_KSC-20180419-PH_KLS01_0054",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "The heat vaporizes the",
+  "desc": "The heat vaporizes the air, creating a bright, sizzling ribbon of light.",
+  "text": "The heat vaporizes the air, creating a bright, sizzling ribbon of light.",
+  "queries": [
+   [
+    "pixabay_video",
+    "glowing plasma"
+   ],
+   [
+    "pixabay_video",
+    "light ribbon"
+   ]
+  ],
+  "pick": "px42427",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "It\u2019s like watching a",
+  "desc": "It\u2019s like watching a firework explode, but the firework is a natural electric st",
+  "text": "It\u2019s like watching a firework explode, but the firework is a natural electric storm.",
+  "queries": [
+   [
+    "pixabay_video",
+    "firework explosion"
+   ],
+   [
+    "pixabay_video",
+    "electric storm"
+   ]
+  ],
+  "pick": "px33049",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell, and watch the full video through the lin",
+  "text": "Like this, subscribe, and tap the bell, and watch the full video through the link in the description.",
+  "queries": [
+   [
+    "pixabay_video",
+    "radio telescope"
+   ],
+   [
+    "pixabay_video",
+    "communication satellite"
+   ],
+   [
+    "nasa_image",
+    "radio telescope"
+   ]
+  ],
+  "pick": "nasa_ACD17-0168-005",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Every strike lights up",
+  "desc": "Every strike lights up the night sky.",
+  "text": "Every strike lights up the night sky.",
+  "queries": [
+   [
+    "pixabay_video",
+    "night sky"
+   ],
+   [
+    "pixabay_video",
+    "lightning strike"
+   ]
+  ],
+  "pick": "px14139",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "That same scorching power",
+  "desc": "That same scorching power lets lightning scorch the sky, hotter than the Sun its",
+  "text": "That same scorching power lets lightning scorch the sky, hotter than the Sun itself.",
+  "queries": [
+   [
+    "pixabay_video",
+    "lightning bolt"
+   ],
+   [
+    "pixabay_video",
+    "solar flare"
+   ],
+   [
+    "nasa_image",
+    "solar flare"
+   ]
+  ],
+  "pick": "nasa_PIA21958",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ }
+]
