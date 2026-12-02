@@ -1,0 +1,627 @@
+[
+ {
+  "text": "A",
+  "start": 0.1,
+  "end": 0.253
+ },
+ {
+  "text": "volcano",
+  "start": 0.267,
+  "end": 0.892
+ },
+ {
+  "text": "on",
+  "start": 0.906,
+  "end": 0.989
+ },
+ {
+  "text": "Mars",
+  "start": 1.003,
+  "end": 1.308
+ },
+ {
+  "text": "towers",
+  "start": 1.322,
+  "end": 1.753
+ },
+ {
+  "text": "two",
+  "start": 1.767,
+  "end": 2.156
+ },
+ {
+  "text": "and",
+  "start": 2.253,
+  "end": 2.378
+ },
+ {
+  "text": "a",
+  "start": 2.392,
+  "end": 2.419
+ },
+ {
+  "text": "half",
+  "start": 2.433,
+  "end": 2.767
+ },
+ {
+  "text": "times",
+  "start": 2.781,
+  "end": 3.156
+ },
+ {
+  "text": "higher",
+  "start": 3.169,
+  "end": 3.544
+ },
+ {
+  "text": "than",
+  "start": 3.558,
+  "end": 3.697
+ },
+ {
+  "text": "Earth's",
+  "start": 3.711,
+  "end": 3.989
+ },
+ {
+  "text": "tallest",
+  "start": 4.003,
+  "end": 4.475
+ },
+ {
+  "text": "peak",
+  "start": 4.489,
+  "end": 4.85
+ },
+ {
+  "text": "Imagine",
+  "start": 5.258,
+  "end": 5.814
+ },
+ {
+  "text": "a",
+  "start": 5.828,
+  "end": 5.883
+ },
+ {
+  "text": "single",
+  "start": 5.897,
+  "end": 6.3
+ },
+ {
+  "text": "coin",
+  "start": 6.314,
+  "end": 6.661
+ },
+ {
+  "text": "in",
+  "start": 6.675,
+  "end": 6.758
+ },
+ {
+  "text": "your",
+  "start": 6.772,
+  "end": 6.911
+ },
+ {
+  "text": "hand",
+  "start": 6.925,
+  "end": 7.369
+ },
+ {
+  "text": "then",
+  "start": 7.647,
+  "end": 7.814
+ },
+ {
+  "text": "picture",
+  "start": 7.828,
+  "end": 8.244
+ },
+ {
+  "text": "that",
+  "start": 8.258,
+  "end": 8.439
+ },
+ {
+  "text": "coin",
+  "start": 8.453,
+  "end": 8.869
+ },
+ {
+  "text": "swelling",
+  "start": 8.883,
+  "end": 9.342
+ },
+ {
+  "text": "into",
+  "start": 9.356,
+  "end": 9.647
+ },
+ {
+  "text": "a",
+  "start": 9.661,
+  "end": 9.744
+ },
+ {
+  "text": "shield",
+  "start": 9.758,
+  "end": 10.203
+ },
+ {
+  "text": "that",
+  "start": 10.231,
+  "end": 10.356
+ },
+ {
+  "text": "spreads",
+  "start": 10.369,
+  "end": 10.786
+ },
+ {
+  "text": "about",
+  "start": 10.8,
+  "end": 11.078
+ },
+ {
+  "text": "six",
+  "start": 11.092,
+  "end": 11.439
+ },
+ {
+  "text": "hundred",
+  "start": 11.453,
+  "end": 11.758
+ },
+ {
+  "text": "kilometers",
+  "start": 11.772,
+  "end": 12.369
+ },
+ {
+  "text": "across",
+  "start": 12.383,
+  "end": 13.05
+ },
+ {
+  "text": "That",
+  "start": 13.453,
+  "end": 13.689
+ },
+ {
+  "text": "shield",
+  "start": 13.703,
+  "end": 14.078
+ },
+ {
+  "text": "is",
+  "start": 14.106,
+  "end": 14.203
+ },
+ {
+  "text": "Olympus",
+  "start": 14.217,
+  "end": 14.689
+ },
+ {
+  "text": "Mons",
+  "start": 14.703,
+  "end": 15.175
+ },
+ {
+  "text": "a",
+  "start": 15.453,
+  "end": 15.494
+ },
+ {
+  "text": "volcano",
+  "start": 15.508,
+  "end": 16.161
+ },
+ {
+  "text": "about",
+  "start": 16.175,
+  "end": 16.467
+ },
+ {
+  "text": "twenty",
+  "start": 16.481,
+  "end": 16.828
+ },
+ {
+  "text": "two",
+  "start": 16.842,
+  "end": 17.05
+ },
+ {
+  "text": "km",
+  "start": 17.064,
+  "end": 17.494
+ },
+ {
+  "text": "tall",
+  "start": 17.508,
+  "end": 17.897
+ },
+ {
+  "text": "making",
+  "start": 18.231,
+  "end": 18.494
+ },
+ {
+  "text": "it",
+  "start": 18.508,
+  "end": 18.592
+ },
+ {
+  "text": "the",
+  "start": 18.606,
+  "end": 18.703
+ },
+ {
+  "text": "tallest",
+  "start": 18.717,
+  "end": 19.217
+ },
+ {
+  "text": "known",
+  "start": 19.231,
+  "end": 19.494
+ },
+ {
+  "text": "volcano",
+  "start": 19.508,
+  "end": 20.217
+ },
+ {
+  "text": "in",
+  "start": 20.231,
+  "end": 20.314
+ },
+ {
+  "text": "the",
+  "start": 20.328,
+  "end": 20.397
+ },
+ {
+  "text": "solar",
+  "start": 20.411,
+  "end": 20.786
+ },
+ {
+  "text": "system",
+  "start": 20.8,
+  "end": 21.258
+ },
+ {
+  "text": "Its",
+  "start": 21.661,
+  "end": 21.925
+ },
+ {
+  "text": "gentle",
+  "start": 21.939,
+  "end": 22.272
+ },
+ {
+  "text": "slopes",
+  "start": 22.286,
+  "end": 22.703
+ },
+ {
+  "text": "spread",
+  "start": 22.717,
+  "end": 23.092
+ },
+ {
+  "text": "outward",
+  "start": 23.106,
+  "end": 23.536
+ },
+ {
+  "text": "like",
+  "start": 23.55,
+  "end": 23.731
+ },
+ {
+  "text": "a",
+  "start": 23.744,
+  "end": 23.786
+ },
+ {
+  "text": "massive",
+  "start": 23.8,
+  "end": 24.272
+ },
+ {
+  "text": "pancake",
+  "start": 24.286,
+  "end": 24.981
+ },
+ {
+  "text": "The",
+  "start": 25.383,
+  "end": 25.564
+ },
+ {
+  "text": "sheer",
+  "start": 25.578,
+  "end": 25.856
+ },
+ {
+  "text": "size",
+  "start": 25.869,
+  "end": 26.286
+ },
+ {
+  "text": "means",
+  "start": 26.3,
+  "end": 26.564
+ },
+ {
+  "text": "you",
+  "start": 26.578,
+  "end": 26.647
+ },
+ {
+  "text": "could",
+  "start": 26.661,
+  "end": 26.814
+ },
+ {
+  "text": "place",
+  "start": 26.828,
+  "end": 27.147
+ },
+ {
+  "text": "a",
+  "start": 27.161,
+  "end": 27.217
+ },
+ {
+  "text": "mountain",
+  "start": 27.231,
+  "end": 27.717
+ },
+ {
+  "text": "the",
+  "start": 27.731,
+  "end": 27.8
+ },
+ {
+  "text": "height",
+  "start": 27.814,
+  "end": 28.147
+ },
+ {
+  "text": "of",
+  "start": 28.161,
+  "end": 28.286
+ },
+ {
+  "text": "Everest",
+  "start": 28.314,
+  "end": 28.8
+ },
+ {
+  "text": "on",
+  "start": 28.814,
+  "end": 28.897
+ },
+ {
+  "text": "its",
+  "start": 28.911,
+  "end": 29.05
+ },
+ {
+  "text": "summit",
+  "start": 29.064,
+  "end": 29.494
+ },
+ {
+  "text": "and",
+  "start": 29.717,
+  "end": 29.814
+ },
+ {
+  "text": "still",
+  "start": 29.828,
+  "end": 30.133
+ },
+ {
+  "text": "have",
+  "start": 30.147,
+  "end": 30.356
+ },
+ {
+  "text": "room",
+  "start": 30.369,
+  "end": 30.592
+ },
+ {
+  "text": "to",
+  "start": 30.606,
+  "end": 30.731
+ },
+ {
+  "text": "walk",
+  "start": 30.744,
+  "end": 31.05
+ },
+ {
+  "text": "around",
+  "start": 31.064,
+  "end": 31.342
+ },
+ {
+  "text": "its",
+  "start": 31.356,
+  "end": 31.522
+ },
+ {
+  "text": "rim",
+  "start": 31.536,
+  "end": 31.842
+ },
+ {
+  "text": "Like",
+  "start": 32.244,
+  "end": 32.522
+ },
+ {
+  "text": "this",
+  "start": 32.536,
+  "end": 32.953
+ },
+ {
+  "text": "subscribe",
+  "start": 33.175,
+  "end": 33.744
+ },
+ {
+  "text": "and",
+  "start": 34.106,
+  "end": 34.203
+ },
+ {
+  "text": "tap",
+  "start": 34.217,
+  "end": 34.536
+ },
+ {
+  "text": "the",
+  "start": 34.55,
+  "end": 34.647
+ },
+ {
+  "text": "bell",
+  "start": 34.661,
+  "end": 34.939
+ },
+ {
+  "text": "so",
+  "start": 34.994,
+  "end": 35.119
+ },
+ {
+  "text": "you",
+  "start": 35.133,
+  "end": 35.258
+ },
+ {
+  "text": "never",
+  "start": 35.272,
+  "end": 35.55
+ },
+ {
+  "text": "miss",
+  "start": 35.564,
+  "end": 35.772
+ },
+ {
+  "text": "the",
+  "start": 35.786,
+  "end": 35.883
+ },
+ {
+  "text": "next",
+  "start": 35.897,
+  "end": 36.189
+ },
+ {
+  "text": "mystery",
+  "start": 36.203,
+  "end": 36.717
+ },
+ {
+  "text": "When",
+  "start": 37.119,
+  "end": 37.342
+ },
+ {
+  "text": "you",
+  "start": 37.356,
+  "end": 37.425
+ },
+ {
+  "text": "picture",
+  "start": 37.439,
+  "end": 37.828
+ },
+ {
+  "text": "that",
+  "start": 37.842,
+  "end": 37.967
+ },
+ {
+  "text": "shield",
+  "start": 37.981,
+  "end": 38.3
+ },
+ {
+  "text": "spreading",
+  "start": 38.314,
+  "end": 38.731
+ },
+ {
+  "text": "six",
+  "start": 38.744,
+  "end": 39.092
+ },
+ {
+  "text": "hundred",
+  "start": 39.106,
+  "end": 39.439
+ },
+ {
+  "text": "kilometers",
+  "start": 39.453,
+  "end": 40.078
+ },
+ {
+  "text": "across",
+  "start": 40.092,
+  "end": 40.731
+ },
+ {
+  "text": "you",
+  "start": 40.994,
+  "end": 41.119
+ },
+ {
+  "text": "realize",
+  "start": 41.133,
+  "end": 41.619
+ },
+ {
+  "text": "it\u2019s",
+  "start": 41.633,
+  "end": 41.758
+ },
+ {
+  "text": "a",
+  "start": 41.772,
+  "end": 41.828
+ },
+ {
+  "text": "volcano",
+  "start": 41.842,
+  "end": 42.536
+ },
+ {
+  "text": "on",
+  "start": 42.55,
+  "end": 42.633
+ },
+ {
+  "text": "Mars",
+  "start": 42.647,
+  "end": 42.967
+ },
+ {
+  "text": "towers",
+  "start": 42.981,
+  "end": 43.55
+ }
+]
