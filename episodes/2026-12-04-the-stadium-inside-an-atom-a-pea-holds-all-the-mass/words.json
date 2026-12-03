@@ -1,0 +1,642 @@
+[
+ {
+  "text": "A",
+  "start": 0.1,
+  "end": 0.281
+ },
+ {
+  "text": "football",
+  "start": 0.294,
+  "end": 0.725
+ },
+ {
+  "text": "stadium",
+  "start": 0.739,
+  "end": 1.322
+ },
+ {
+  "text": "is",
+  "start": 1.364,
+  "end": 1.461
+ },
+ {
+  "text": "the",
+  "start": 1.475,
+  "end": 1.572
+ },
+ {
+  "text": "size",
+  "start": 1.586,
+  "end": 1.989
+ },
+ {
+  "text": "of",
+  "start": 2.003,
+  "end": 2.072
+ },
+ {
+  "text": "a",
+  "start": 2.086,
+  "end": 2.156
+ },
+ {
+  "text": "city",
+  "start": 2.169,
+  "end": 2.614
+ },
+ {
+  "text": "yet",
+  "start": 2.933,
+  "end": 3.044
+ },
+ {
+  "text": "its",
+  "start": 3.058,
+  "end": 3.197
+ },
+ {
+  "text": "core",
+  "start": 3.211,
+  "end": 3.503
+ },
+ {
+  "text": "is",
+  "start": 3.517,
+  "end": 3.669
+ },
+ {
+  "text": "a",
+  "start": 3.683,
+  "end": 3.753
+ },
+ {
+  "text": "pea",
+  "start": 3.767,
+  "end": 4.044
+ },
+ {
+  "text": "that",
+  "start": 4.058,
+  "end": 4.225
+ },
+ {
+  "text": "contains",
+  "start": 4.239,
+  "end": 4.794
+ },
+ {
+  "text": "almost",
+  "start": 4.808,
+  "end": 5.267
+ },
+ {
+  "text": "all",
+  "start": 5.281,
+  "end": 5.475
+ },
+ {
+  "text": "its",
+  "start": 5.489,
+  "end": 5.628
+ },
+ {
+  "text": "mass",
+  "start": 5.642,
+  "end": 6.156
+ },
+ {
+  "text": "That",
+  "start": 6.564,
+  "end": 6.814
+ },
+ {
+  "text": "pea",
+  "start": 6.828,
+  "end": 7.008
+ },
+ {
+  "text": "is",
+  "start": 7.022,
+  "end": 7.161
+ },
+ {
+  "text": "like",
+  "start": 7.175,
+  "end": 7.286
+ },
+ {
+  "text": "the",
+  "start": 7.3,
+  "end": 7.397
+ },
+ {
+  "text": "nucleus",
+  "start": 7.411,
+  "end": 8.064
+ },
+ {
+  "text": "of",
+  "start": 8.078,
+  "end": 8.147
+ },
+ {
+  "text": "an",
+  "start": 8.161,
+  "end": 8.272
+ },
+ {
+  "text": "atom",
+  "start": 8.286,
+  "end": 8.647
+ },
+ {
+  "text": "The",
+  "start": 9.05,
+  "end": 9.244
+ },
+ {
+  "text": "rest",
+  "start": 9.258,
+  "end": 9.536
+ },
+ {
+  "text": "of",
+  "start": 9.55,
+  "end": 9.633
+ },
+ {
+  "text": "the",
+  "start": 9.647,
+  "end": 9.772
+ },
+ {
+  "text": "atom",
+  "start": 9.786,
+  "end": 10.189
+ },
+ {
+  "text": "is",
+  "start": 10.286,
+  "end": 10.439
+ },
+ {
+  "text": "mostly",
+  "start": 10.453,
+  "end": 11.022
+ },
+ {
+  "text": "empty",
+  "start": 11.036,
+  "end": 11.3
+ },
+ {
+  "text": "space",
+  "start": 11.314,
+  "end": 11.925
+ },
+ {
+  "text": "about",
+  "start": 12.133,
+  "end": 12.425
+ },
+ {
+  "text": "one",
+  "start": 12.439,
+  "end": 12.578
+ },
+ {
+  "text": "hundred",
+  "start": 12.592,
+  "end": 12.953
+ },
+ {
+  "text": "thousand",
+  "start": 12.967,
+  "end": 13.411
+ },
+ {
+  "text": "times",
+  "start": 13.425,
+  "end": 13.758
+ },
+ {
+  "text": "wider",
+  "start": 13.772,
+  "end": 14.189
+ },
+ {
+  "text": "than",
+  "start": 14.203,
+  "end": 14.314
+ },
+ {
+  "text": "the",
+  "start": 14.328,
+  "end": 14.397
+ },
+ {
+  "text": "nucleus",
+  "start": 14.411,
+  "end": 15.106
+ },
+ {
+  "text": "If",
+  "start": 15.508,
+  "end": 15.703
+ },
+ {
+  "text": "the",
+  "start": 15.717,
+  "end": 15.8
+ },
+ {
+  "text": "atom",
+  "start": 15.814,
+  "end": 16.106
+ },
+ {
+  "text": "were",
+  "start": 16.119,
+  "end": 16.272
+ },
+ {
+  "text": "a",
+  "start": 16.286,
+  "end": 16.342
+ },
+ {
+  "text": "stadium",
+  "start": 16.356,
+  "end": 16.967
+ },
+ {
+  "text": "the",
+  "start": 17.147,
+  "end": 17.217
+ },
+ {
+  "text": "empty",
+  "start": 17.231,
+  "end": 17.508
+ },
+ {
+  "text": "space",
+  "start": 17.522,
+  "end": 17.953
+ },
+ {
+  "text": "would",
+  "start": 17.967,
+  "end": 18.092
+ },
+ {
+  "text": "be",
+  "start": 18.106,
+  "end": 18.203
+ },
+ {
+  "text": "the",
+  "start": 18.217,
+  "end": 18.314
+ },
+ {
+  "text": "field",
+  "start": 18.328,
+  "end": 18.842
+ },
+ {
+  "text": "and",
+  "start": 18.856,
+  "end": 18.967
+ },
+ {
+  "text": "stands",
+  "start": 18.981,
+  "end": 19.592
+ },
+ {
+  "text": "Inside",
+  "start": 19.994,
+  "end": 20.522
+ },
+ {
+  "text": "that",
+  "start": 20.536,
+  "end": 20.661
+ },
+ {
+  "text": "field",
+  "start": 20.675,
+  "end": 21.133
+ },
+ {
+  "text": "only",
+  "start": 21.425,
+  "end": 21.661
+ },
+ {
+  "text": "a",
+  "start": 21.675,
+  "end": 21.744
+ },
+ {
+  "text": "tiny",
+  "start": 21.758,
+  "end": 22.189
+ },
+ {
+  "text": "dot",
+  "start": 22.203,
+  "end": 22.425
+ },
+ {
+  "text": "of",
+  "start": 22.439,
+  "end": 22.522
+ },
+ {
+  "text": "matter",
+  "start": 22.536,
+  "end": 22.897
+ },
+ {
+  "text": "holds",
+  "start": 22.911,
+  "end": 23.258
+ },
+ {
+  "text": "the",
+  "start": 23.272,
+  "end": 23.383
+ },
+ {
+  "text": "atom's",
+  "start": 23.397,
+  "end": 23.828
+ },
+ {
+  "text": "weight",
+  "start": 23.842,
+  "end": 24.175
+ },
+ {
+  "text": "The",
+  "start": 24.578,
+  "end": 24.758
+ },
+ {
+  "text": "nucleus",
+  "start": 24.772,
+  "end": 25.314
+ },
+ {
+  "text": "carries",
+  "start": 25.328,
+  "end": 25.786
+ },
+ {
+  "text": "almost",
+  "start": 25.8,
+  "end": 26.258
+ },
+ {
+  "text": "all",
+  "start": 26.272,
+  "end": 26.481
+ },
+ {
+  "text": "the",
+  "start": 26.494,
+  "end": 26.592
+ },
+ {
+  "text": "atom\u2019s",
+  "start": 26.606,
+  "end": 27.036
+ },
+ {
+  "text": "mass",
+  "start": 27.05,
+  "end": 27.564
+ },
+ {
+  "text": "while",
+  "start": 27.786,
+  "end": 27.953
+ },
+ {
+  "text": "electrons",
+  "start": 27.967,
+  "end": 28.661
+ },
+ {
+  "text": "orbit",
+  "start": 28.675,
+  "end": 29.05
+ },
+ {
+  "text": "in",
+  "start": 29.064,
+  "end": 29.161
+ },
+ {
+  "text": "a",
+  "start": 29.175,
+  "end": 29.231
+ },
+ {
+  "text": "vast",
+  "start": 29.244,
+  "end": 29.675
+ },
+ {
+  "text": "empty",
+  "start": 29.703,
+  "end": 29.953
+ },
+ {
+  "text": "volume",
+  "start": 29.967,
+  "end": 30.453
+ },
+ {
+  "text": "Like",
+  "start": 30.856,
+  "end": 31.119
+ },
+ {
+  "text": "this",
+  "start": 31.133,
+  "end": 31.55
+ },
+ {
+  "text": "subscribe",
+  "start": 31.814,
+  "end": 32.397
+ },
+ {
+  "text": "and",
+  "start": 32.731,
+  "end": 32.842
+ },
+ {
+  "text": "tap",
+  "start": 32.856,
+  "end": 33.175
+ },
+ {
+  "text": "the",
+  "start": 33.189,
+  "end": 33.286
+ },
+ {
+  "text": "bell",
+  "start": 33.3,
+  "end": 33.619
+ },
+ {
+  "text": "and",
+  "start": 33.967,
+  "end": 34.05
+ },
+ {
+  "text": "watch",
+  "start": 34.064,
+  "end": 34.3
+ },
+ {
+  "text": "the",
+  "start": 34.314,
+  "end": 34.425
+ },
+ {
+  "text": "full",
+  "start": 34.439,
+  "end": 34.786
+ },
+ {
+  "text": "video",
+  "start": 34.8,
+  "end": 35.217
+ },
+ {
+  "text": "through",
+  "start": 35.231,
+  "end": 35.369
+ },
+ {
+  "text": "the",
+  "start": 35.383,
+  "end": 35.494
+ },
+ {
+  "text": "link",
+  "start": 35.508,
+  "end": 35.814
+ },
+ {
+  "text": "in",
+  "start": 35.828,
+  "end": 35.911
+ },
+ {
+  "text": "the",
+  "start": 35.925,
+  "end": 36.008
+ },
+ {
+  "text": "description",
+  "start": 36.022,
+  "end": 36.647
+ },
+ {
+  "text": "Got",
+  "start": 37.05,
+  "end": 37.258
+ },
+ {
+  "text": "a",
+  "start": 37.272,
+  "end": 37.314
+ },
+ {
+  "text": "science",
+  "start": 37.328,
+  "end": 37.731
+ },
+ {
+  "text": "question",
+  "start": 37.744,
+  "end": 38.203
+ },
+ {
+  "text": "Ask",
+  "start": 38.606,
+  "end": 38.994
+ },
+ {
+  "text": "it",
+  "start": 39.008,
+  "end": 39.092
+ },
+ {
+  "text": "in",
+  "start": 39.106,
+  "end": 39.175
+ },
+ {
+  "text": "the",
+  "start": 39.189,
+  "end": 39.272
+ },
+ {
+  "text": "comments",
+  "start": 39.286,
+  "end": 39.967
+ },
+ {
+  "text": "The",
+  "start": 40.369,
+  "end": 40.564
+ },
+ {
+  "text": "stadium\u2019s",
+  "start": 40.578,
+  "end": 41.133
+ },
+ {
+  "text": "pea",
+  "start": 41.147,
+  "end": 41.369
+ },
+ {
+  "text": "core",
+  "start": 41.383,
+  "end": 41.606
+ },
+ {
+  "text": "contains",
+  "start": 41.619,
+  "end": 42.147
+ },
+ {
+  "text": "almost",
+  "start": 42.161,
+  "end": 42.592
+ },
+ {
+  "text": "all",
+  "start": 42.606,
+  "end": 42.786
+ },
+ {
+  "text": "its",
+  "start": 42.8,
+  "end": 42.939
+ },
+ {
+  "text": "mass",
+  "start": 42.953,
+  "end": 43.508
+ }
+]

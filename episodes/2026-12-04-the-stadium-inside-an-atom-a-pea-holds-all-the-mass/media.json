@@ -1,0 +1,82 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_px171907.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-171907/",
+  "credit": "AdisResic"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_px174453.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-174453/",
+  "credit": "olenchic"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_nasa_KSC-2011-1465.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/KSC-2011-1465",
+  "credit": "KSC"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_nasa_iss061e045472.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/iss061e045472",
+  "credit": "JSC"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_nasa_PIA14723.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA14723",
+  "credit": "JPL"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_nasa_PIA09262.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA09262",
+  "credit": "JPL"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_px1175.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-1175/",
+  "credit": "TBIT"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_nasa_9401028.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/9401028",
+  "credit": "MSFC"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_nasa_PIA17843.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA17843",
+  "credit": "JPL"
+ },
+ {
+  "shot": 10,
+  "file": "media/shot10_nasa_sts134-s-001.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/sts134-s-001",
+  "credit": "JSC"
+ }
+]

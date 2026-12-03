@@ -1,0 +1,242 @@
+[
+ {
+  "id": 1,
+  "at": "A football stadium is",
+  "desc": "A football stadium is the size of a city,",
+  "text": "A football stadium is the size of a city,",
+  "queries": [
+   [
+    "pixabay_video",
+    "city lights Earth"
+   ],
+   [
+    "pixabay_video",
+    "satellite view city"
+   ]
+  ],
+  "pick": "px171907",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "yet its core is",
+  "desc": "yet its core is a pea that contains almost all its mass.",
+  "text": "yet its core is a pea that contains almost all its mass.",
+  "queries": [
+   [
+    "pixabay_video",
+    "green pea"
+   ],
+   [
+    "pixabay_video",
+    "pea closeup"
+   ]
+  ],
+  "pick": "px174453",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "That pea is like",
+  "desc": "That pea is like the nucleus of an atom.",
+  "text": "That pea is like the nucleus of an atom.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atom nucleus"
+   ],
+   [
+    "pixabay_video",
+    "nuclear particle"
+   ],
+   [
+    "nasa_image",
+    "atom nucleus"
+   ],
+   [
+    "nasa_image",
+    "nuclear particle"
+   ]
+  ],
+  "pick": "nasa_KSC-2011-1465",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "The rest of the",
+  "desc": "The rest of the atom is mostly empty space, about one hundred thousand times wid",
+  "text": "The rest of the atom is mostly empty space, about one hundred thousand times wider than the nucleus.",
+  "queries": [
+   [
+    "pixabay_video",
+    "interstellar void"
+   ],
+   [
+    "pixabay_video",
+    "cosmic vacuum"
+   ],
+   [
+    "nasa_image",
+    "cosmic vacuum"
+   ]
+  ],
+  "pick": "nasa_iss061e045472",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "If the atom were",
+  "desc": "If the atom were a stadium, the empty space would be the field and stands.",
+  "text": "If the atom were a stadium, the empty space would be the field and stands.",
+  "queries": [
+   [
+    "pixabay_video",
+    "star field"
+   ],
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "nasa_image",
+    "stellar nursery"
+   ],
+   [
+    "nasa_image",
+    "milky way infrared"
+   ]
+  ],
+  "pick": "nasa_PIA14723",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Inside that field, only",
+  "desc": "Inside that field, only a tiny dot of matter holds the atom's weight.",
+  "text": "Inside that field, only a tiny dot of matter holds the atom's weight.",
+  "queries": [
+   [
+    "pixabay_video",
+    "single star"
+   ],
+   [
+    "pixabay_video",
+    "point light"
+   ],
+   [
+    "nasa_image",
+    "pleiades"
+   ]
+  ],
+  "pick": "nasa_PIA09262",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "The nucleus carries almost",
+  "desc": "The nucleus carries almost all the atom\u2019s mass, while electrons orbit in a vast ",
+  "text": "The nucleus carries almost all the atom\u2019s mass, while electrons orbit in a vast empty volume.",
+  "queries": [
+   [
+    "pixabay_video",
+    "electron cloud"
+   ],
+   [
+    "pixabay_video",
+    "orbital diagram"
+   ]
+  ],
+  "pick": "px1175",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell, and watch the full video through the lin",
+  "text": "Like this, subscribe, and tap the bell, and watch the full video through the link in the description.",
+  "queries": [
+   [
+    "pixabay_video",
+    "telescope lens"
+   ],
+   [
+    "pixabay_video",
+    "satellite dish"
+   ],
+   [
+    "nasa_image",
+    "telescope lens"
+   ]
+  ],
+  "pick": "nasa_9401028",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Got a science question?",
+  "desc": "Got a science question? Ask it in the comments.",
+  "text": "Got a science question? Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "cosmic nebula"
+   ],
+   [
+    "pixabay_video",
+    "star cluster"
+   ],
+   [
+    "nasa_image",
+    "pillars of creation"
+   ],
+   [
+    "nasa_image",
+    "red giant star"
+   ]
+  ],
+  "pick": "nasa_PIA17843",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "The stadium\u2019s pea core",
+  "desc": "The stadium\u2019s pea core contains almost all its mass.",
+  "text": "The stadium\u2019s pea core contains almost all its mass.",
+  "queries": [
+   [
+    "pixabay_video",
+    "pea closeup"
+   ],
+   [
+    "pixabay_video",
+    "atom nucleus"
+   ],
+   [
+    "nasa_image",
+    "atom nucleus"
+   ]
+  ],
+  "pick": "nasa_sts134-s-001",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
