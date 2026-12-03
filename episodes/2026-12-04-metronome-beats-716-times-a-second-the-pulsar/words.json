@@ -1,0 +1,627 @@
+[
+ {
+  "text": "What",
+  "start": 0.1,
+  "end": 0.336
+ },
+ {
+  "text": "if",
+  "start": 0.35,
+  "end": 0.447
+ },
+ {
+  "text": "a",
+  "start": 0.461,
+  "end": 0.517
+ },
+ {
+  "text": "star",
+  "start": 0.531,
+  "end": 0.947
+ },
+ {
+  "text": "could",
+  "start": 0.961,
+  "end": 1.128
+ },
+ {
+  "text": "beat",
+  "start": 1.142,
+  "end": 1.322
+ },
+ {
+  "text": "716",
+  "start": 1.336,
+  "end": 2.656
+ },
+ {
+  "text": "times",
+  "start": 2.669,
+  "end": 3.003
+ },
+ {
+  "text": "a",
+  "start": 3.017,
+  "end": 3.058
+ },
+ {
+  "text": "second",
+  "start": 3.072,
+  "end": 3.558
+ },
+ {
+  "text": "A",
+  "start": 3.967,
+  "end": 4.119
+ },
+ {
+  "text": "metronome",
+  "start": 4.133,
+  "end": 4.703
+ },
+ {
+  "text": "ticks",
+  "start": 4.717,
+  "end": 4.994
+ },
+ {
+  "text": "on",
+  "start": 5.008,
+  "end": 5.119
+ },
+ {
+  "text": "a",
+  "start": 5.133,
+  "end": 5.217
+ },
+ {
+  "text": "desk",
+  "start": 5.231,
+  "end": 5.744
+ },
+ {
+  "text": "but",
+  "start": 5.897,
+  "end": 6.05
+ },
+ {
+  "text": "this",
+  "start": 6.064,
+  "end": 6.231
+ },
+ {
+  "text": "star",
+  "start": 6.244,
+  "end": 6.508
+ },
+ {
+  "text": "ticks",
+  "start": 6.522,
+  "end": 6.814
+ },
+ {
+  "text": "in",
+  "start": 6.828,
+  "end": 6.897
+ },
+ {
+  "text": "the",
+  "start": 6.911,
+  "end": 7.008
+ },
+ {
+  "text": "cosmos",
+  "start": 7.022,
+  "end": 7.633
+ },
+ {
+  "text": "like",
+  "start": 7.647,
+  "end": 7.814
+ },
+ {
+  "text": "a",
+  "start": 7.828,
+  "end": 7.883
+ },
+ {
+  "text": "cosmic",
+  "start": 7.897,
+  "end": 8.425
+ },
+ {
+  "text": "metronome",
+  "start": 8.439,
+  "end": 8.994
+ },
+ {
+  "text": "It",
+  "start": 9.397,
+  "end": 9.592
+ },
+ {
+  "text": "is",
+  "start": 9.606,
+  "end": 9.717
+ },
+ {
+  "text": "a",
+  "start": 9.731,
+  "end": 9.8
+ },
+ {
+  "text": "pulsar",
+  "start": 9.814,
+  "end": 10.494
+ },
+ {
+  "text": "a",
+  "start": 10.897,
+  "end": 10.939
+ },
+ {
+  "text": "collapsed",
+  "start": 10.953,
+  "end": 11.481
+ },
+ {
+  "text": "core",
+  "start": 11.494,
+  "end": 11.717
+ },
+ {
+  "text": "of",
+  "start": 11.731,
+  "end": 11.8
+ },
+ {
+  "text": "a",
+  "start": 11.814,
+  "end": 11.897
+ },
+ {
+  "text": "dead",
+  "start": 11.911,
+  "end": 12.189
+ },
+ {
+  "text": "star",
+  "start": 12.203,
+  "end": 12.536
+ },
+ {
+  "text": "that",
+  "start": 12.55,
+  "end": 12.689
+ },
+ {
+  "text": "spins",
+  "start": 12.703,
+  "end": 13.119
+ },
+ {
+  "text": "like",
+  "start": 13.133,
+  "end": 13.258
+ },
+ {
+  "text": "a",
+  "start": 13.272,
+  "end": 13.314
+ },
+ {
+  "text": "spinning",
+  "start": 13.328,
+  "end": 13.758
+ },
+ {
+  "text": "top",
+  "start": 13.772,
+  "end": 14.175
+ },
+ {
+  "text": "Its",
+  "start": 14.578,
+  "end": 14.828
+ },
+ {
+  "text": "radio",
+  "start": 14.842,
+  "end": 15.3
+ },
+ {
+  "text": "beams",
+  "start": 15.314,
+  "end": 15.619
+ },
+ {
+  "text": "sweep",
+  "start": 15.633,
+  "end": 15.981
+ },
+ {
+  "text": "across",
+  "start": 15.994,
+  "end": 16.383
+ },
+ {
+  "text": "space",
+  "start": 16.397,
+  "end": 16.814
+ },
+ {
+  "text": "like",
+  "start": 16.828,
+  "end": 17.008
+ },
+ {
+  "text": "lighthouse",
+  "start": 17.022,
+  "end": 17.55
+ },
+ {
+  "text": "beams",
+  "start": 17.564,
+  "end": 18.119
+ },
+ {
+  "text": "and",
+  "start": 18.342,
+  "end": 18.494
+ },
+ {
+  "text": "every",
+  "start": 18.508,
+  "end": 18.758
+ },
+ {
+  "text": "spin",
+  "start": 18.772,
+  "end": 19.133
+ },
+ {
+  "text": "sends",
+  "start": 19.147,
+  "end": 19.453
+ },
+ {
+  "text": "a",
+  "start": 19.467,
+  "end": 19.522
+ },
+ {
+  "text": "pulse",
+  "start": 19.536,
+  "end": 19.939
+ },
+ {
+  "text": "that",
+  "start": 19.953,
+  "end": 20.078
+ },
+ {
+  "text": "we",
+  "start": 20.092,
+  "end": 20.189
+ },
+ {
+  "text": "detect",
+  "start": 20.203,
+  "end": 20.647
+ },
+ {
+  "text": "on",
+  "start": 20.661,
+  "end": 20.786
+ },
+ {
+  "text": "Earth",
+  "start": 20.8,
+  "end": 21.217
+ },
+ {
+  "text": "The",
+  "start": 21.619,
+  "end": 21.814
+ },
+ {
+  "text": "first",
+  "start": 21.828,
+  "end": 22.203
+ },
+ {
+  "text": "one",
+  "start": 22.217,
+  "end": 22.369
+ },
+ {
+  "text": "was",
+  "start": 22.383,
+  "end": 22.522
+ },
+ {
+  "text": "found",
+  "start": 22.536,
+  "end": 22.869
+ },
+ {
+  "text": "by",
+  "start": 22.883,
+  "end": 23.022
+ },
+ {
+  "text": "Jocelyn",
+  "start": 23.036,
+  "end": 23.717
+ },
+ {
+  "text": "Bell",
+  "start": 23.731,
+  "end": 24.008
+ },
+ {
+  "text": "Burnell",
+  "start": 24.022,
+  "end": 24.522
+ },
+ {
+  "text": "in 1967",
+  "start": 24.536,
+  "end": 26.161
+ },
+ {
+  "text": "and",
+  "start": 26.55,
+  "end": 26.619
+ },
+ {
+  "text": "it",
+  "start": 26.633,
+  "end": 26.717
+ },
+ {
+  "text": "changed",
+  "start": 26.731,
+  "end": 27.133
+ },
+ {
+  "text": "how",
+  "start": 27.147,
+  "end": 27.258
+ },
+ {
+  "text": "we",
+  "start": 27.272,
+  "end": 27.411
+ },
+ {
+  "text": "think",
+  "start": 27.425,
+  "end": 27.717
+ },
+ {
+  "text": "about",
+  "start": 27.731,
+  "end": 28.022
+ },
+ {
+  "text": "neutron",
+  "start": 28.036,
+  "end": 28.55
+ },
+ {
+  "text": "stars",
+  "start": 28.564,
+  "end": 29.092
+ },
+ {
+  "text": "Like",
+  "start": 29.494,
+  "end": 29.772
+ },
+ {
+  "text": "this",
+  "start": 29.786,
+  "end": 30.217
+ },
+ {
+  "text": "subscribe",
+  "start": 30.467,
+  "end": 31.05
+ },
+ {
+  "text": "and",
+  "start": 31.411,
+  "end": 31.508
+ },
+ {
+  "text": "tap",
+  "start": 31.522,
+  "end": 31.842
+ },
+ {
+  "text": "the",
+  "start": 31.856,
+  "end": 31.953
+ },
+ {
+  "text": "bell",
+  "start": 31.967,
+  "end": 32.258
+ },
+ {
+  "text": "so",
+  "start": 32.314,
+  "end": 32.453
+ },
+ {
+  "text": "you",
+  "start": 32.467,
+  "end": 32.592
+ },
+ {
+  "text": "never",
+  "start": 32.606,
+  "end": 32.883
+ },
+ {
+  "text": "miss",
+  "start": 32.897,
+  "end": 33.106
+ },
+ {
+  "text": "the",
+  "start": 33.119,
+  "end": 33.217
+ },
+ {
+  "text": "next",
+  "start": 33.231,
+  "end": 33.578
+ },
+ {
+  "text": "mystery",
+  "start": 33.592,
+  "end": 34.147
+ },
+ {
+  "text": "and",
+  "start": 34.439,
+  "end": 34.606
+ },
+ {
+  "text": "watch",
+  "start": 34.619,
+  "end": 34.869
+ },
+ {
+  "text": "the",
+  "start": 34.883,
+  "end": 34.994
+ },
+ {
+  "text": "full",
+  "start": 35.008,
+  "end": 35.356
+ },
+ {
+  "text": "video",
+  "start": 35.369,
+  "end": 35.814
+ },
+ {
+  "text": "through",
+  "start": 35.828,
+  "end": 35.994
+ },
+ {
+  "text": "the",
+  "start": 36.008,
+  "end": 36.133
+ },
+ {
+  "text": "link",
+  "start": 36.147,
+  "end": 36.453
+ },
+ {
+  "text": "in",
+  "start": 36.467,
+  "end": 36.536
+ },
+ {
+  "text": "the",
+  "start": 36.55,
+  "end": 36.633
+ },
+ {
+  "text": "description",
+  "start": 36.647,
+  "end": 37.258
+ },
+ {
+  "text": "Got",
+  "start": 37.661,
+  "end": 37.869
+ },
+ {
+  "text": "a",
+  "start": 37.883,
+  "end": 37.925
+ },
+ {
+  "text": "science",
+  "start": 37.939,
+  "end": 38.342
+ },
+ {
+  "text": "question",
+  "start": 38.356,
+  "end": 38.814
+ },
+ {
+  "text": "Ask",
+  "start": 39.217,
+  "end": 39.606
+ },
+ {
+  "text": "it",
+  "start": 39.619,
+  "end": 39.703
+ },
+ {
+  "text": "in",
+  "start": 39.717,
+  "end": 39.786
+ },
+ {
+  "text": "the",
+  "start": 39.8,
+  "end": 39.883
+ },
+ {
+  "text": "comments",
+  "start": 39.897,
+  "end": 40.578
+ },
+ {
+  "text": "Imagine",
+  "start": 40.981,
+  "end": 41.564
+ },
+ {
+  "text": "that",
+  "start": 41.578,
+  "end": 41.703
+ },
+ {
+  "text": "star",
+  "start": 41.717,
+  "end": 42.078
+ },
+ {
+  "text": "beating",
+  "start": 42.092,
+  "end": 42.439
+ },
+ {
+  "text": "faster",
+  "start": 42.453,
+  "end": 42.981
+ },
+ {
+  "text": "than",
+  "start": 42.994,
+  "end": 43.175
+ },
+ {
+  "text": "any",
+  "start": 43.189,
+  "end": 43.356
+ },
+ {
+  "text": "heart",
+  "start": 43.369,
+  "end": 43.786
+ }
+]

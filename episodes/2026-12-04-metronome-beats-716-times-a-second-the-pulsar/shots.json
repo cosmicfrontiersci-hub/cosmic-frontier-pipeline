@@ -1,0 +1,266 @@
+[
+ {
+  "id": 1,
+  "at": "What if a star",
+  "desc": "What if a star could beat 716 times a second?",
+  "text": "What if a star could beat 716 times a second?",
+  "queries": [
+   [
+    "pixabay_video",
+    "pulsar"
+   ],
+   [
+    "pixabay_video",
+    "rapid star"
+   ],
+   [
+    "nasa_image",
+    "pulsar"
+   ],
+   [
+    "nasa_image",
+    "star forming region"
+   ]
+  ],
+  "pick": "nasa_PIA13276",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "A metronome ticks on",
+  "desc": "A metronome ticks on a desk, but this star ticks in the cosmos like a cosmic met",
+  "text": "A metronome ticks on a desk, but this star ticks in the cosmos like a cosmic metronome.",
+  "queries": [
+   [
+    "pixabay_video",
+    "cosmic metronome"
+   ],
+   [
+    "pixabay_video",
+    "stellar heartbeat"
+   ],
+   [
+    "nasa_image",
+    "cosmic metronome"
+   ]
+  ],
+  "pick": "px15795",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "It is a pulsar,",
+  "desc": "It is a pulsar, a collapsed core of a dead star that spins like a spinning top.",
+  "text": "It is a pulsar, a collapsed core of a dead star that spins like a spinning top.",
+  "queries": [
+   [
+    "pixabay_video",
+    "pulsar spin"
+   ],
+   [
+    "pixabay_video",
+    "neutron star"
+   ],
+   [
+    "nasa_image",
+    "pulsar spin"
+   ],
+   [
+    "nasa_image",
+    "white dwarf"
+   ]
+  ],
+  "pick": "nasa_PIA22352",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Its radio beams sweep",
+  "desc": "Its radio beams sweep across space like lighthouse beams,",
+  "text": "Its radio beams sweep across space like lighthouse beams,",
+  "queries": [
+   [
+    "pixabay_video",
+    "pulsar beam"
+   ],
+   [
+    "pixabay_video",
+    "radio beam"
+   ],
+   [
+    "nasa_image",
+    "pulsar beam"
+   ],
+   [
+    "nasa_image",
+    "radio beam"
+   ]
+  ],
+  "pick": "nasa_EC02-0179-12",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "and every spin sends",
+  "desc": "and every spin sends a pulse that we detect on Earth.",
+  "text": "and every spin sends a pulse that we detect on Earth.",
+  "queries": [
+   [
+    "pixabay_video",
+    "pulsar signal"
+   ],
+   [
+    "pixabay_video",
+    "Earth detection"
+   ],
+   [
+    "nasa_image",
+    "pulsar signal"
+   ]
+  ],
+  "pick": "nasa_8113715",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "The first one was",
+  "desc": "The first one was found by Jocelyn Bell Burnell in 1967,",
+  "text": "The first one was found by Jocelyn Bell Burnell in 1967,",
+  "queries": [
+   [
+    "pixabay_video",
+    "radio telescope"
+   ],
+   [
+    "pixabay_video",
+    "pulsar discovery"
+   ],
+   [
+    "nasa_image",
+    "radio telescope"
+   ],
+   [
+    "nasa_image",
+    "pulsar discovery"
+   ]
+  ],
+  "pick": "nasa_PIA05736",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "and it changed how",
+  "desc": "and it changed how we think about neutron stars.",
+  "text": "and it changed how we think about neutron stars.",
+  "queries": [
+   [
+    "pixabay_video",
+    "neutron star"
+   ],
+   [
+    "pixabay_video",
+    "stellar core"
+   ],
+   [
+    "nasa_image",
+    "star cluster"
+   ]
+  ],
+  "pick": "nasa_PIA14096",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy swirl"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ]
+  ],
+  "pick": "nasa_PIA20063",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "cosmic mystery"
+   ],
+   [
+    "pixabay_video",
+    "deep space"
+   ],
+   [
+    "nasa_image",
+    "cosmic mystery"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ]
+  ],
+  "pick": "nasa_PIA18851",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. Imagine that star beating faster than any heart.",
+  "text": "Ask it in the comments. Imagine that star beating faster than any heart.",
+  "queries": [
+   [
+    "pixabay_video",
+    "fast pulsar"
+   ],
+   [
+    "pixabay_video",
+    "stellar pulse"
+   ],
+   [
+    "nasa_image",
+    "fast pulsar"
+   ]
+  ],
+  "pick": "nasa_0401581",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
