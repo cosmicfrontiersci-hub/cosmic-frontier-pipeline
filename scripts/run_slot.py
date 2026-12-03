@@ -28,15 +28,15 @@ def py(*args, capture=False):
 
 
 def generate(*args):
-    """Script generation with up to 3 attempts (free LLM limits and JSON glitches are usually gone a few minutes later)."""
+    """Script generation with up to 4 attempts (free LLM limits and JSON glitches are usually gone a few minutes later)."""
     import time
-    for attempt, wait in enumerate((90, 240, 0), 1):
+    for attempt, wait in enumerate((90, 240, 600, 0), 1):
         try:
             return py("generate_script.py", *args, capture=True).splitlines()[-1]
         except subprocess.CalledProcessError:
             if not wait:
                 raise
-            print(f"script generation failed (attempt {attempt}/3); retrying in {wait} s", flush=True)
+            print(f"script generation failed (attempt {attempt}/4); retrying in {wait} s", flush=True)
             time.sleep(wait)
 
 

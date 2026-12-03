@@ -89,16 +89,24 @@ def spare_topics():
     return {json.loads(f.read_text()).get("topic") for f in SPARES.glob("*.json")} if SPARES.exists() else set()
 
 
+def used_topics(fmt):
+    """Topics already published in this format. A Short on a topic does not block a long-form deep dive on it (and vice versa)."""
+    used = set()
+    for m in EPISODES.glob("*/metadata.json"):
+        try:
+            d = json.loads(m.read_text())
+            if d.get("format") == fmt:
+                used.add(d.get("topic"))
+        except Exception:
+            pass
+    return used
+
+
 def take_spare(fmt, playlist):
     """Emergency: a script generated and fact-checked earlier, for the same format (and theme for Shorts)."""
     if not SPARES.exists():
         return None
-    used = set()
-    for m in EPISODES.glob("*/metadata.json"):
-        try:
-            used.add(json.loads(m.read_text()).get("topic"))
-        except Exception:
-            pass
+    used = used_topics(fmt)
     for f in sorted(SPARES.glob(f"{fmt}-*.json")):
         d = json.loads(f.read_text())
         if d.get("topic") in used or (fmt == "short" and d.get("_playlist") != playlist):
@@ -149,7 +157,7 @@ def make_teaser(topic):
             return t if t[-1] in ".?!" else t + "."
     except Exception as e:
         print(f"teaser LLM failed ({str(e)[:120]}); using a template", flush=True)
-    return f"Next time, the strangest part of this: {topic.rstrip('.').lower()}."
+    return f"The surprising science behind one idea: {topic.rstrip('.').lower()}."
 
 
 def add_next_teaser(data, kind, playlist, fmt, pool_playlist):
@@ -168,6 +176,36 @@ def add_next_teaser(data, kind, playlist, fmt, pool_playlist):
     if fmt == "long":  # the final sentence of the video
         data["script"] = data["script"].rstrip() + " And next time: " + nxt["teaser"][0].lower() + nxt["teaser"][1:]
     data["description_p2"] = (data.get("description_p2", "").rstrip() + " Coming next: " + nxt["teaser"]).strip()
+
+
+ASK_SHORT = ["Got a science question? Ask it in the comments.", "Have a question about this? Drop it in the comments.",
+             "Curious about something else? Ask us in the comments."]
+ASK_LONG = ["Do you have a question about any of this? Ask it in the comments, and we will answer as many as we can.",
+            "Is there something here you still want explained? Ask your question in the comments, and we will answer the best ones.",
+            "What would you like to understand next? Ask your science question in the comments, and we will answer it."]
+
+
+def has_question_invite(script):
+    t = script.lower()
+    return "comment" in t and ("question" in t or " ask " in t or "ask us" in t or "tell us" in t)
+
+
+def ensure_question_invite(data, fmt):
+    """Every video invites viewers to ask questions in the comments (we answer them). Added in code so it never depends on the LLM.
+    Shorts: second-to-last sentence (the last one must still loop into the opening). Long-form: right at the end, before the next-video teaser."""
+    sc = data["script"].rstrip()
+    if not has_question_invite(sc):
+        k = sum(map(ord, data.get("title", "x"))) % 3
+        if fmt == "short":
+            sents = re.split(r"(?<=[.?!])\s+", sc)
+            sents.insert(max(len(sents) - 1, 1), ASK_SHORT[k])
+            sc = " ".join(sents)
+        else:
+            sc = sc + " " + ASK_LONG[k]
+        data["script"] = sc
+    d2 = data.get("description_p2", "").rstrip()
+    if "comments" not in d2.lower():
+        data["description_p2"] = (d2 + " Have a science question? Ask it in the comments and we will answer it.").strip()
 
 
 def slugify(t):
@@ -283,7 +321,7 @@ def ask_long(system, prompt, options):
                 "Start with a re-hook (a new twist or an unanswered question).",
                 "Start with a re-hook (a new twist or an unanswered question).",
                 "Start with a re-hook (a new twist or a scale comparison).",
-                "Resolve the story and tie it back to the opening. End with a closing line asking viewers to like, subscribe and tap the bell icon so they never miss the next chapter of the story."][i]
+                "Resolve the story and tie it back to the opening. End with a closing line asking viewers to like, subscribe and tap the bell icon so they never miss the next chapter of the story, then one more line inviting questions in the comments."][i]
         for attempt in range(3):
             d, _ = chat_json(system, (
                 f"Video: {data['title']}. Plan:\n{plan}\n\nVerified facts you may use: {facts}\n"
@@ -441,14 +479,15 @@ def make_video(kind, publish_at, date):
         theme, playlist, fmt = slot["theme"], slot["playlist"], "short"
         spec = ("Write a YouTube Short narration of 115-130 words (about 45-55 seconds). "
                 "Put one short spoken line asking viewers to like, subscribe and tap the bell (for example: Like this, subscribe, and tap the bell so you never miss the next mystery, and watch the full video through the link in the description) "
-                "about two thirds of the way through. The final sentence must flow grammatically straight back into the first sentence so the video loops seamlessly.")
+                "about two thirds of the way through. Make the second-to-last sentence a short spoken invitation such as: Got a science question? Ask it in the comments. "
+                "The final sentence must flow grammatically straight back into the first sentence so the video loops seamlessly.")
         hint = '{"title", "script", "description_p1", "description_p2", "hashtags" (3 topic hashtags), "tags" (15 search tags), "thumb_words" (2-4 words)}'
     else:
         wd = datetime.fromisoformat(date).strftime("%a")
         L = sch["long"]["days"].get(wd) or next(iter(sch["long"]["days"].values()))
         theme, playlist, fmt = "any theme: the highest-demand topic in the list", "*", "long"
         spec = ("Write a long-form YouTube explainer narration of 1,350-1,550 words (8-10 minutes). Every ~200 words add a "
-                "re-hook: a new twist, an unanswered question or a visual scale comparison. After the first re-hook add one short line asking viewers to like the video and subscribe, and end with a closing line asking them to like, subscribe and tap the bell icon so they never miss the next chapter of the story. "
+                "re-hook: a new twist, an unanswered question or a visual scale comparison. After the first re-hook add one short line asking viewers to like the video and subscribe, and end with a closing line asking them to like, subscribe and tap the bell icon so they never miss the next chapter of the story, then one more line inviting questions, such as: Ask your science question in the comments and we will answer it. "
                 "Also give 4-6 chapters: each has a short title and 'at' = the exact first 4-6 words of the sentence where it starts, copied verbatim "
                 "from your script; the first chapter starts at the very first words.")
         hint = ('{"title", "script", "description_p1", "description_p2", "hashtags", "tags" (15), "thumb_words" (2-4 words), '
@@ -501,6 +540,7 @@ def make_video(kind, publish_at, date):
         f.write_text(json.dumps(dict(data, _playlist=playlist, _kind=kind), indent=1))
         return f.name
     pool = "*" if fmt == "long" else playlist
+    ensure_question_invite(data, fmt)
     add_next_teaser(data, kind, playlist, fmt, pool)
     slug = f"{date}-{slugify(data['title'])}"
     write_episode(slug, kind, data, publish_at, playlist, fmt)

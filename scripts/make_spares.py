@@ -8,15 +8,30 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 from common import ROOT, CFG
 
-TARGET = {"short0": 2, "short1": 2, "short2": 2, "long": 1}   # spare scripts kept per slot type
+TARGET = {"short0": 2, "short1": 2, "short2": 2, "long": 2}   # spare scripts kept per slot type
 SPARES = ROOT / "config" / "spares"
 
 
+def used(fmt):
+    out = set()
+    for m in (ROOT / "episodes").glob("*/metadata.json"):
+        try:
+            d = json.loads(m.read_text())
+            if d.get("format") == fmt:
+                out.add(d.get("topic"))
+        except Exception:
+            pass
+    return out
+
+
 def have(kind):
+    """Spares that could still be used: for the same format, topics already published do not count."""
+    fmt = "short" if kind.startswith("short") else "long"
+    gone = used(fmt)
     n = 0
     for f in SPARES.glob("*.json") if SPARES.exists() else []:
         d = json.loads(f.read_text())
-        n += d.get("_kind", "") == kind
+        n += d.get("_kind", "") == kind and d.get("topic") not in gone
     return n
 
 
