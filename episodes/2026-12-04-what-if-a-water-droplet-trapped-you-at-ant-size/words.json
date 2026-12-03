@@ -1,0 +1,642 @@
+[
+ {
+  "text": "What",
+  "start": 0.1,
+  "end": 0.336
+ },
+ {
+  "text": "if",
+  "start": 0.35,
+  "end": 0.447
+ },
+ {
+  "text": "a",
+  "start": 0.461,
+  "end": 0.517
+ },
+ {
+  "text": "single",
+  "start": 0.531,
+  "end": 0.947
+ },
+ {
+  "text": "water",
+  "start": 0.961,
+  "end": 1.239
+ },
+ {
+  "text": "droplet",
+  "start": 1.253,
+  "end": 1.683
+ },
+ {
+  "text": "could",
+  "start": 1.697,
+  "end": 1.85
+ },
+ {
+  "text": "trap",
+  "start": 1.864,
+  "end": 2.225
+ },
+ {
+  "text": "you",
+  "start": 2.239,
+  "end": 2.35
+ },
+ {
+  "text": "like",
+  "start": 2.364,
+  "end": 2.558
+ },
+ {
+  "text": "a",
+  "start": 2.572,
+  "end": 2.628
+ },
+ {
+  "text": "tiny",
+  "start": 2.642,
+  "end": 3.017
+ },
+ {
+  "text": "cage",
+  "start": 3.031,
+  "end": 3.517
+ },
+ {
+  "text": "Imagine",
+  "start": 3.925,
+  "end": 4.536
+ },
+ {
+  "text": "a",
+  "start": 4.55,
+  "end": 4.606
+ },
+ {
+  "text": "pea\u2011sized",
+  "start": 4.619,
+  "end": 5.286
+ },
+ {
+  "text": "droplet",
+  "start": 5.3,
+  "end": 5.717
+ },
+ {
+  "text": "of",
+  "start": 5.731,
+  "end": 5.828
+ },
+ {
+  "text": "water",
+  "start": 5.842,
+  "end": 6.286
+ },
+ {
+  "text": "Shrink",
+  "start": 6.689,
+  "end": 7.106
+ },
+ {
+  "text": "yourself",
+  "start": 7.119,
+  "end": 7.578
+ },
+ {
+  "text": "down",
+  "start": 7.592,
+  "end": 7.828
+ },
+ {
+  "text": "to",
+  "start": 7.842,
+  "end": 7.911
+ },
+ {
+  "text": "the",
+  "start": 7.925,
+  "end": 8.008
+ },
+ {
+  "text": "size",
+  "start": 8.022,
+  "end": 8.411
+ },
+ {
+  "text": "of",
+  "start": 8.425,
+  "end": 8.508
+ },
+ {
+  "text": "an",
+  "start": 8.522,
+  "end": 8.647
+ },
+ {
+  "text": "ant",
+  "start": 8.661,
+  "end": 8.925
+ },
+ {
+  "text": "only",
+  "start": 9.383,
+  "end": 9.619
+ },
+ {
+  "text": "a",
+  "start": 9.633,
+  "end": 9.703
+ },
+ {
+  "text": "few",
+  "start": 9.717,
+  "end": 10.008
+ },
+ {
+  "text": "millimeters",
+  "start": 10.022,
+  "end": 10.619
+ },
+ {
+  "text": "tall",
+  "start": 10.633,
+  "end": 10.967
+ },
+ {
+  "text": "and",
+  "start": 11.328,
+  "end": 11.411
+ },
+ {
+  "text": "your",
+  "start": 11.425,
+  "end": 11.564
+ },
+ {
+  "text": "weight",
+  "start": 11.578,
+  "end": 11.786
+ },
+ {
+  "text": "drops",
+  "start": 11.8,
+  "end": 12.189
+ },
+ {
+  "text": "to",
+  "start": 12.203,
+  "end": 12.342
+ },
+ {
+  "text": "a",
+  "start": 12.356,
+  "end": 12.439
+ },
+ {
+  "text": "few",
+  "start": 12.453,
+  "end": 12.661
+ },
+ {
+  "text": "milligrams",
+  "start": 12.675,
+  "end": 13.453
+ },
+ {
+  "text": "At",
+  "start": 13.856,
+  "end": 14.05
+ },
+ {
+  "text": "that",
+  "start": 14.064,
+  "end": 14.244
+ },
+ {
+  "text": "scale",
+  "start": 14.258,
+  "end": 14.619
+ },
+ {
+  "text": "gravity",
+  "start": 14.633,
+  "end": 15.217
+ },
+ {
+  "text": "is",
+  "start": 15.231,
+  "end": 15.383
+ },
+ {
+  "text": "weak",
+  "start": 15.397,
+  "end": 15.758
+ },
+ {
+  "text": "and",
+  "start": 15.828,
+  "end": 15.925
+ },
+ {
+  "text": "surface",
+  "start": 15.939,
+  "end": 16.397
+ },
+ {
+  "text": "tension",
+  "start": 16.411,
+  "end": 16.828
+ },
+ {
+  "text": "rules",
+  "start": 16.842,
+  "end": 17.342
+ },
+ {
+  "text": "The",
+  "start": 17.744,
+  "end": 17.925
+ },
+ {
+  "text": "water\u2019s",
+  "start": 17.939,
+  "end": 18.356
+ },
+ {
+  "text": "surface",
+  "start": 18.369,
+  "end": 18.828
+ },
+ {
+  "text": "pulls",
+  "start": 18.842,
+  "end": 19.161
+ },
+ {
+  "text": "with",
+  "start": 19.175,
+  "end": 19.314
+ },
+ {
+  "text": "about",
+  "start": 19.328,
+  "end": 19.606
+ },
+ {
+  "text": "seventy",
+  "start": 19.619,
+  "end": 20.092
+ },
+ {
+  "text": "millinewtons",
+  "start": 20.106,
+  "end": 20.703
+ },
+ {
+  "text": "per",
+  "start": 20.717,
+  "end": 20.925
+ },
+ {
+  "text": "meter",
+  "start": 20.939,
+  "end": 21.356
+ },
+ {
+  "text": "a",
+  "start": 21.731,
+  "end": 21.758
+ },
+ {
+  "text": "force",
+  "start": 21.772,
+  "end": 22.217
+ },
+ {
+  "text": "many",
+  "start": 22.231,
+  "end": 22.731
+ },
+ {
+  "text": "times",
+  "start": 22.744,
+  "end": 23.161
+ },
+ {
+  "text": "stronger",
+  "start": 23.175,
+  "end": 23.731
+ },
+ {
+  "text": "than",
+  "start": 23.744,
+  "end": 23.897
+ },
+ {
+  "text": "your",
+  "start": 23.911,
+  "end": 24.022
+ },
+ {
+  "text": "tiny",
+  "start": 24.036,
+  "end": 24.411
+ },
+ {
+  "text": "weight",
+  "start": 24.425,
+  "end": 24.786
+ },
+ {
+  "text": "The",
+  "start": 25.189,
+  "end": 25.383
+ },
+ {
+  "text": "droplet\u2019s",
+  "start": 25.397,
+  "end": 25.883
+ },
+ {
+  "text": "skin",
+  "start": 25.897,
+  "end": 26.161
+ },
+ {
+  "text": "would",
+  "start": 26.175,
+  "end": 26.314
+ },
+ {
+  "text": "wrap",
+  "start": 26.328,
+  "end": 26.578
+ },
+ {
+  "text": "around",
+  "start": 26.592,
+  "end": 26.897
+ },
+ {
+  "text": "you",
+  "start": 26.911,
+  "end": 27.106
+ },
+ {
+  "text": "pulling",
+  "start": 27.383,
+  "end": 27.675
+ },
+ {
+  "text": "you",
+  "start": 27.689,
+  "end": 27.828
+ },
+ {
+  "text": "in",
+  "start": 27.842,
+  "end": 28.092
+ },
+ {
+  "text": "Like",
+  "start": 28.494,
+  "end": 28.772
+ },
+ {
+  "text": "this",
+  "start": 28.786,
+  "end": 29.217
+ },
+ {
+  "text": "subscribe",
+  "start": 29.467,
+  "end": 30.05
+ },
+ {
+  "text": "and",
+  "start": 30.411,
+  "end": 30.508
+ },
+ {
+  "text": "tap",
+  "start": 30.522,
+  "end": 30.842
+ },
+ {
+  "text": "the",
+  "start": 30.856,
+  "end": 30.953
+ },
+ {
+  "text": "bell",
+  "start": 30.967,
+  "end": 31.258
+ },
+ {
+  "text": "so",
+  "start": 31.314,
+  "end": 31.453
+ },
+ {
+  "text": "you",
+  "start": 31.467,
+  "end": 31.592
+ },
+ {
+  "text": "never",
+  "start": 31.606,
+  "end": 31.883
+ },
+ {
+  "text": "miss",
+  "start": 31.897,
+  "end": 32.106
+ },
+ {
+  "text": "the",
+  "start": 32.119,
+  "end": 32.217
+ },
+ {
+  "text": "next",
+  "start": 32.231,
+  "end": 32.578
+ },
+ {
+  "text": "mystery",
+  "start": 32.592,
+  "end": 33.147
+ },
+ {
+  "text": "and",
+  "start": 33.439,
+  "end": 33.606
+ },
+ {
+  "text": "watch",
+  "start": 33.619,
+  "end": 33.869
+ },
+ {
+  "text": "the",
+  "start": 33.883,
+  "end": 33.994
+ },
+ {
+  "text": "full",
+  "start": 34.008,
+  "end": 34.356
+ },
+ {
+  "text": "video",
+  "start": 34.369,
+  "end": 34.814
+ },
+ {
+  "text": "through",
+  "start": 34.828,
+  "end": 34.994
+ },
+ {
+  "text": "the",
+  "start": 35.008,
+  "end": 35.133
+ },
+ {
+  "text": "link",
+  "start": 35.147,
+  "end": 35.453
+ },
+ {
+  "text": "in",
+  "start": 35.467,
+  "end": 35.536
+ },
+ {
+  "text": "the",
+  "start": 35.55,
+  "end": 35.633
+ },
+ {
+  "text": "description",
+  "start": 35.647,
+  "end": 36.258
+ },
+ {
+  "text": "Got",
+  "start": 36.661,
+  "end": 36.869
+ },
+ {
+  "text": "a",
+  "start": 36.883,
+  "end": 36.925
+ },
+ {
+  "text": "science",
+  "start": 36.939,
+  "end": 37.342
+ },
+ {
+  "text": "question",
+  "start": 37.356,
+  "end": 37.814
+ },
+ {
+  "text": "Ask",
+  "start": 38.217,
+  "end": 38.606
+ },
+ {
+  "text": "it",
+  "start": 38.619,
+  "end": 38.703
+ },
+ {
+  "text": "in",
+  "start": 38.717,
+  "end": 38.786
+ },
+ {
+  "text": "the",
+  "start": 38.8,
+  "end": 38.883
+ },
+ {
+  "text": "comments",
+  "start": 38.897,
+  "end": 39.578
+ },
+ {
+  "text": "And",
+  "start": 39.981,
+  "end": 40.175
+ },
+ {
+  "text": "that",
+  "start": 40.189,
+  "end": 40.342
+ },
+ {
+  "text": "means",
+  "start": 40.356,
+  "end": 40.592
+ },
+ {
+  "text": "a",
+  "start": 40.606,
+  "end": 40.675
+ },
+ {
+  "text": "single",
+  "start": 40.689,
+  "end": 41.106
+ },
+ {
+  "text": "water",
+  "start": 41.119,
+  "end": 41.411
+ },
+ {
+  "text": "droplet",
+  "start": 41.425,
+  "end": 41.869
+ },
+ {
+  "text": "could",
+  "start": 41.883,
+  "end": 42.078
+ },
+ {
+  "text": "trap",
+  "start": 42.092,
+  "end": 42.453
+ },
+ {
+  "text": "you",
+  "start": 42.467,
+  "end": 42.578
+ },
+ {
+  "text": "like",
+  "start": 42.592,
+  "end": 42.786
+ },
+ {
+  "text": "a",
+  "start": 42.8,
+  "end": 42.856
+ },
+ {
+  "text": "tiny",
+  "start": 42.869,
+  "end": 43.244
+ },
+ {
+  "text": "cage",
+  "start": 43.258,
+  "end": 43.786
+ }
+]
