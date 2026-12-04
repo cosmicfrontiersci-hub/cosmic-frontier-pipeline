@@ -1,0 +1,266 @@
+[
+ {
+  "id": 1,
+  "at": "A single gold coin",
+  "desc": "A single gold coin holds the echo of a cosmic explosion.",
+  "text": "A single gold coin holds the echo of a cosmic explosion.",
+  "queries": [
+   [
+    "pixabay_video",
+    "gold coin closeup"
+   ],
+   [
+    "pixabay_video",
+    "supernova remnant"
+   ],
+   [
+    "nasa_image",
+    "crab nebula"
+   ]
+  ],
+  "pick": "nasa_7890338",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Picture a shiny quarter",
+  "desc": "Picture a shiny quarter and imagine two dead stars crashing together.",
+  "text": "Picture a shiny quarter and imagine two dead stars crashing together.",
+  "queries": [
+   [
+    "pixabay_video",
+    "quarter closeup"
+   ],
+   [
+    "pixabay_video",
+    "neutron star merger"
+   ],
+   [
+    "nasa_image",
+    "neutron star merger"
+   ]
+  ],
+  "pick": "nasa_PIA21910",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "In 2017 astronomers saw",
+  "desc": "In 2017 astronomers saw a kilonova named GW170817,",
+  "text": "In 2017 astronomers saw a kilonova named GW170817,",
+  "queries": [
+   [
+    "pixabay_video",
+    "GW170817 kilonova"
+   ],
+   [
+    "pixabay_video",
+    "gravitational wave detection"
+   ]
+  ],
+  "pick": "px67139",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "a flash of light",
+  "desc": "a flash of light and gravitational waves from merging neutron stars.",
+  "text": "a flash of light and gravitational waves from merging neutron stars.",
+  "queries": [
+   [
+    "pixabay_video",
+    "neutron star collision"
+   ],
+   [
+    "pixabay_video",
+    "gamma\u2011ray burst"
+   ],
+   [
+    "nasa_image",
+    "neutron star collision"
+   ]
+  ],
+  "pick": "nasa_0301103",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Those stars are balls",
+  "desc": "Those stars are balls of neutrons.",
+  "text": "Those stars are balls of neutrons.",
+  "queries": [
+   [
+    "pixabay_video",
+    "neutron star interior"
+   ],
+   [
+    "pixabay_video",
+    "dense star illustration"
+   ],
+   [
+    "nasa_image",
+    "neutron star interior"
+   ],
+   [
+    "nasa_image",
+    "dense star illustration"
+   ]
+  ],
+  "pick": "nasa_KSC-20170406-PH_FWM01_0115",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "When they smash, the",
+  "desc": "When they smash, the extreme pressure fuses lighter atoms into heavy elements, f",
+  "text": "When they smash, the extreme pressure fuses lighter atoms into heavy elements, forging gold.",
+  "queries": [
+   [
+    "pixabay_video",
+    "stellar nucleosynthesis"
+   ],
+   [
+    "pixabay_video",
+    "heavy element formation"
+   ]
+  ],
+  "pick": "px139586",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "The new gold spreads",
+  "desc": "The new gold spreads into space, mixing into dust that forms new planets like ou",
+  "text": "The new gold spreads into space, mixing into dust that forms new planets like ours.",
+  "queries": [
+   [
+    "pixabay_video",
+    "interstellar dust cloud"
+   ],
+   [
+    "pixabay_video",
+    "planet formation nebula"
+   ],
+   [
+    "nasa_image",
+    "planet formation nebula"
+   ]
+  ],
+  "pick": "nasa_PIA18164",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "telescope animation"
+   ],
+   [
+    "pixabay_video",
+    "spacecraft antenna"
+   ],
+   [
+    "nasa_image",
+    "telescope animation"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ]
+  ],
+  "pick": "nasa_PIA22089",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "space background stars"
+   ],
+   [
+    "pixabay_video",
+    "deep space view"
+   ],
+   [
+    "nasa_image",
+    "space background stars"
+   ],
+   [
+    "nasa_image",
+    "deep space view"
+   ]
+  ],
+  "pick": "nasa_PIA04232",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. That echo lives in every gold coin you hold,",
+  "text": "Ask it in the comments. That echo lives in every gold coin you hold,",
+  "queries": [
+   [
+    "pixabay_video",
+    "comment section icon"
+   ],
+   [
+    "pixabay_video",
+    "question mark overlay"
+   ]
+  ],
+  "pick": "px222962",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ },
+ {
+  "id": 11,
+  "at": "a single gold coin",
+  "desc": "a single gold coin contains the echo of a cosmic explosion.",
+  "text": "a single gold coin contains the echo of a cosmic explosion.",
+  "queries": [
+   [
+    "pixabay_video",
+    "gold coin macro"
+   ],
+   [
+    "pixabay_video",
+    "supernova explosion"
+   ],
+   [
+    "nasa_image",
+    "supernova 1987a"
+   ]
+  ],
+  "pick": "nasa_0400393",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 11
+ }
+]

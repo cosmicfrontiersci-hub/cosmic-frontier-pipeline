@@ -1,0 +1,647 @@
+[
+ {
+  "text": "A",
+  "start": 0.1,
+  "end": 0.281
+ },
+ {
+  "text": "single",
+  "start": 0.294,
+  "end": 0.683
+ },
+ {
+  "text": "gold",
+  "start": 0.697,
+  "end": 1.003
+ },
+ {
+  "text": "coin",
+  "start": 1.017,
+  "end": 1.392
+ },
+ {
+  "text": "holds",
+  "start": 1.406,
+  "end": 1.767
+ },
+ {
+  "text": "the",
+  "start": 1.781,
+  "end": 1.892
+ },
+ {
+  "text": "echo",
+  "start": 1.906,
+  "end": 2.35
+ },
+ {
+  "text": "of",
+  "start": 2.364,
+  "end": 2.433
+ },
+ {
+  "text": "a",
+  "start": 2.447,
+  "end": 2.517
+ },
+ {
+  "text": "cosmic",
+  "start": 2.531,
+  "end": 3.003
+ },
+ {
+  "text": "explosion",
+  "start": 3.017,
+  "end": 3.656
+ },
+ {
+  "text": "Picture",
+  "start": 4.064,
+  "end": 4.508
+ },
+ {
+  "text": "a",
+  "start": 4.522,
+  "end": 4.578
+ },
+ {
+  "text": "shiny",
+  "start": 4.592,
+  "end": 5.064
+ },
+ {
+  "text": "quarter",
+  "start": 5.078,
+  "end": 5.661
+ },
+ {
+  "text": "and",
+  "start": 5.689,
+  "end": 5.8
+ },
+ {
+  "text": "imagine",
+  "start": 5.814,
+  "end": 6.328
+ },
+ {
+  "text": "two",
+  "start": 6.342,
+  "end": 6.619
+ },
+ {
+  "text": "dead",
+  "start": 6.633,
+  "end": 6.925
+ },
+ {
+  "text": "stars",
+  "start": 6.939,
+  "end": 7.328
+ },
+ {
+  "text": "crashing",
+  "start": 7.342,
+  "end": 7.814
+ },
+ {
+  "text": "together",
+  "start": 7.828,
+  "end": 8.314
+ },
+ {
+  "text": "In 2017",
+  "start": 8.717,
+  "end": 10.175
+ },
+ {
+  "text": "astronomers",
+  "start": 10.189,
+  "end": 10.869
+ },
+ {
+  "text": "saw",
+  "start": 10.897,
+  "end": 11.092
+ },
+ {
+  "text": "a",
+  "start": 11.106,
+  "end": 11.203
+ },
+ {
+  "text": "kilonova",
+  "start": 11.217,
+  "end": 11.869
+ },
+ {
+  "text": "named",
+  "start": 11.883,
+  "end": 12.231
+ },
+ {
+  "text": "GW170817",
+  "start": 12.244,
+  "end": 15.356
+ },
+ {
+  "text": "a",
+  "start": 15.689,
+  "end": 15.717
+ },
+ {
+  "text": "flash",
+  "start": 15.731,
+  "end": 16.133
+ },
+ {
+  "text": "of",
+  "start": 16.147,
+  "end": 16.272
+ },
+ {
+  "text": "light",
+  "start": 16.286,
+  "end": 16.689
+ },
+ {
+  "text": "and",
+  "start": 16.717,
+  "end": 16.8
+ },
+ {
+  "text": "gravitational",
+  "start": 16.814,
+  "end": 17.689
+ },
+ {
+  "text": "waves",
+  "start": 17.703,
+  "end": 18.036
+ },
+ {
+  "text": "from",
+  "start": 18.05,
+  "end": 18.231
+ },
+ {
+  "text": "merging",
+  "start": 18.244,
+  "end": 18.633
+ },
+ {
+  "text": "neutron",
+  "start": 18.647,
+  "end": 19.147
+ },
+ {
+  "text": "stars",
+  "start": 19.161,
+  "end": 19.675
+ },
+ {
+  "text": "Those",
+  "start": 20.078,
+  "end": 20.411
+ },
+ {
+  "text": "stars",
+  "start": 20.425,
+  "end": 20.828
+ },
+ {
+  "text": "are",
+  "start": 20.842,
+  "end": 20.981
+ },
+ {
+  "text": "balls",
+  "start": 20.994,
+  "end": 21.3
+ },
+ {
+  "text": "of",
+  "start": 21.314,
+  "end": 21.397
+ },
+ {
+  "text": "neutrons",
+  "start": 21.411,
+  "end": 22.119
+ },
+ {
+  "text": "When",
+  "start": 22.522,
+  "end": 22.731
+ },
+ {
+  "text": "they",
+  "start": 22.744,
+  "end": 22.856
+ },
+ {
+  "text": "smash",
+  "start": 22.869,
+  "end": 23.55
+ },
+ {
+  "text": "the",
+  "start": 23.689,
+  "end": 23.772
+ },
+ {
+  "text": "extreme",
+  "start": 23.786,
+  "end": 24.231
+ },
+ {
+  "text": "pressure",
+  "start": 24.244,
+  "end": 24.661
+ },
+ {
+  "text": "fuses",
+  "start": 24.675,
+  "end": 25.147
+ },
+ {
+  "text": "lighter",
+  "start": 25.161,
+  "end": 25.536
+ },
+ {
+  "text": "atoms",
+  "start": 25.55,
+  "end": 25.967
+ },
+ {
+  "text": "into",
+  "start": 25.981,
+  "end": 26.133
+ },
+ {
+  "text": "heavy",
+  "start": 26.147,
+  "end": 26.522
+ },
+ {
+  "text": "elements",
+  "start": 26.536,
+  "end": 27.119
+ },
+ {
+  "text": "forging",
+  "start": 27.217,
+  "end": 27.592
+ },
+ {
+  "text": "gold",
+  "start": 27.606,
+  "end": 28.022
+ },
+ {
+  "text": "The",
+  "start": 28.425,
+  "end": 28.606
+ },
+ {
+  "text": "new",
+  "start": 28.619,
+  "end": 28.814
+ },
+ {
+  "text": "gold",
+  "start": 28.828,
+  "end": 29.147
+ },
+ {
+  "text": "spreads",
+  "start": 29.161,
+  "end": 29.536
+ },
+ {
+  "text": "into",
+  "start": 29.55,
+  "end": 29.703
+ },
+ {
+  "text": "space",
+  "start": 29.717,
+  "end": 30.356
+ },
+ {
+  "text": "mixing",
+  "start": 30.494,
+  "end": 30.869
+ },
+ {
+  "text": "into",
+  "start": 30.883,
+  "end": 31.064
+ },
+ {
+  "text": "dust",
+  "start": 31.078,
+  "end": 31.383
+ },
+ {
+  "text": "that",
+  "start": 31.397,
+  "end": 31.55
+ },
+ {
+  "text": "forms",
+  "start": 31.564,
+  "end": 32.064
+ },
+ {
+  "text": "new",
+  "start": 32.078,
+  "end": 32.3
+ },
+ {
+  "text": "planets",
+  "start": 32.314,
+  "end": 32.814
+ },
+ {
+  "text": "like",
+  "start": 32.828,
+  "end": 33.036
+ },
+ {
+  "text": "ours",
+  "start": 33.05,
+  "end": 33.425
+ },
+ {
+  "text": "Like",
+  "start": 33.828,
+  "end": 34.106
+ },
+ {
+  "text": "this",
+  "start": 34.119,
+  "end": 34.55
+ },
+ {
+  "text": "subscribe",
+  "start": 34.8,
+  "end": 35.383
+ },
+ {
+  "text": "and",
+  "start": 35.744,
+  "end": 35.842
+ },
+ {
+  "text": "tap",
+  "start": 35.856,
+  "end": 36.175
+ },
+ {
+  "text": "the",
+  "start": 36.189,
+  "end": 36.286
+ },
+ {
+  "text": "bell",
+  "start": 36.3,
+  "end": 36.592
+ },
+ {
+  "text": "so",
+  "start": 36.647,
+  "end": 36.786
+ },
+ {
+  "text": "you",
+  "start": 36.8,
+  "end": 36.925
+ },
+ {
+  "text": "never",
+  "start": 36.939,
+  "end": 37.217
+ },
+ {
+  "text": "miss",
+  "start": 37.231,
+  "end": 37.439
+ },
+ {
+  "text": "the",
+  "start": 37.453,
+  "end": 37.55
+ },
+ {
+  "text": "next",
+  "start": 37.564,
+  "end": 37.911
+ },
+ {
+  "text": "mystery",
+  "start": 37.925,
+  "end": 38.481
+ },
+ {
+  "text": "and",
+  "start": 38.772,
+  "end": 38.939
+ },
+ {
+  "text": "watch",
+  "start": 38.953,
+  "end": 39.203
+ },
+ {
+  "text": "the",
+  "start": 39.217,
+  "end": 39.328
+ },
+ {
+  "text": "full",
+  "start": 39.342,
+  "end": 39.689
+ },
+ {
+  "text": "video",
+  "start": 39.703,
+  "end": 40.147
+ },
+ {
+  "text": "through",
+  "start": 40.161,
+  "end": 40.328
+ },
+ {
+  "text": "the",
+  "start": 40.342,
+  "end": 40.467
+ },
+ {
+  "text": "link",
+  "start": 40.481,
+  "end": 40.786
+ },
+ {
+  "text": "in",
+  "start": 40.8,
+  "end": 40.869
+ },
+ {
+  "text": "the",
+  "start": 40.883,
+  "end": 40.967
+ },
+ {
+  "text": "description",
+  "start": 40.981,
+  "end": 41.592
+ },
+ {
+  "text": "Got",
+  "start": 42.1,
+  "end": 42.308
+ },
+ {
+  "text": "a",
+  "start": 42.322,
+  "end": 42.364
+ },
+ {
+  "text": "science",
+  "start": 42.378,
+  "end": 42.781
+ },
+ {
+  "text": "question",
+  "start": 42.794,
+  "end": 43.253
+ },
+ {
+  "text": "Ask",
+  "start": 43.661,
+  "end": 44.05
+ },
+ {
+  "text": "it",
+  "start": 44.064,
+  "end": 44.147
+ },
+ {
+  "text": "in",
+  "start": 44.161,
+  "end": 44.231
+ },
+ {
+  "text": "the",
+  "start": 44.244,
+  "end": 44.328
+ },
+ {
+  "text": "comments",
+  "start": 44.342,
+  "end": 45.022
+ },
+ {
+  "text": "That",
+  "start": 45.425,
+  "end": 45.703
+ },
+ {
+  "text": "echo",
+  "start": 45.717,
+  "end": 46.022
+ },
+ {
+  "text": "lives",
+  "start": 46.036,
+  "end": 46.342
+ },
+ {
+  "text": "in",
+  "start": 46.356,
+  "end": 46.467
+ },
+ {
+  "text": "every",
+  "start": 46.494,
+  "end": 46.744
+ },
+ {
+  "text": "gold",
+  "start": 46.758,
+  "end": 47.119
+ },
+ {
+  "text": "coin",
+  "start": 47.133,
+  "end": 47.467
+ },
+ {
+  "text": "you",
+  "start": 47.481,
+  "end": 47.592
+ },
+ {
+  "text": "hold",
+  "start": 47.606,
+  "end": 48.05
+ },
+ {
+  "text": "a",
+  "start": 48.369,
+  "end": 48.411
+ },
+ {
+  "text": "single",
+  "start": 48.425,
+  "end": 48.842
+ },
+ {
+  "text": "gold",
+  "start": 48.856,
+  "end": 49.161
+ },
+ {
+  "text": "coin",
+  "start": 49.175,
+  "end": 49.522
+ },
+ {
+  "text": "contains",
+  "start": 49.536,
+  "end": 50.064
+ },
+ {
+  "text": "the",
+  "start": 50.078,
+  "end": 50.175
+ },
+ {
+  "text": "echo",
+  "start": 50.189,
+  "end": 50.633
+ },
+ {
+  "text": "of",
+  "start": 50.647,
+  "end": 50.717
+ },
+ {
+  "text": "a",
+  "start": 50.731,
+  "end": 50.8
+ },
+ {
+  "text": "cosmic",
+  "start": 50.814,
+  "end": 51.3
+ },
+ {
+  "text": "explosion",
+  "start": 51.314,
+  "end": 51.967
+ }
+]

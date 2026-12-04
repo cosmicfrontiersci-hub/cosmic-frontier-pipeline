@@ -1,0 +1,90 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_nasa_7890338.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/7890338",
+  "credit": "MSFC"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_nasa_PIA21910.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA21910",
+  "credit": "JPL"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_px67139.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-67139/",
+  "credit": "Mikkehouse"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_nasa_0301103.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/0301103",
+  "credit": "MSFC"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_nasa_KSC-20170406-PH_FWM01_0115.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/KSC-20170406-PH_FWM01_0115",
+  "credit": "KSC"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_px139586.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-139586/",
+  "credit": "u_mdmi48kf0o"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_nasa_PIA18164.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA18164",
+  "credit": "JPL"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_nasa_PIA22089.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA22089",
+  "credit": "JPL"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_nasa_PIA04232.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA04232",
+  "credit": "NASA"
+ },
+ {
+  "shot": 10,
+  "file": "media/shot10_px222962.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-222962/",
+  "credit": "olenchic"
+ },
+ {
+  "shot": 11,
+  "file": "media/shot11_nasa_0400393.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/0400393",
+  "credit": "MSFC"
+ }
+]
