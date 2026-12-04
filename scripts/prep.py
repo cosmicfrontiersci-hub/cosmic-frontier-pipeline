@@ -131,6 +131,8 @@ def main(slug, fmt="short"):
     shots = json.loads((ep / "shots.json").read_text())
     media = {m["shot"]: ep / m["file"] for m in json.loads((ep / "media.json").read_text())}
     voice_len = probe_duration(ep / "voice.mp3")
+    if voice_len < words[-1]["end"] - 1.0:
+        raise SystemExit(f"voice.mp3 is {voice_len:.1f}s but the words run to {words[-1]['end']:.1f}s: the voice is cut off, not building")
     total = round(voice_len + TAIL, 2)
     times = shot_times(words, shots, total)
 

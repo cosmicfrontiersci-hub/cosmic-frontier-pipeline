@@ -18,6 +18,11 @@ def loudness(path):
     return float(j["input_i"]), float(j["input_tp"])
 
 
+def probe_dur(path):
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)], capture_output=True, text=True).stdout.strip()
+    return float(out) if out else 0.0
+
+
 def main(slug, small=False):
     ep = episode_dir(slug)
     final = ep / "final.mp4"
@@ -25,6 +30,10 @@ def main(slug, small=False):
          "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(final)])
     info = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration,size:stream=width,height,codec_name",
                                       "-of", "json", str(final)], capture_output=True, text=True).stdout)
+    want = min(probe_dur(ep / "render_video.mp4"), probe_dur(ep / "mix.wav"))
+    got = float(info["format"]["duration"])
+    if got < want - 1.5 or probe_dur(ep / "mix.wav") < probe_dur(ep / "render_video.mp4") - 1.5:
+        raise SystemExit(f"final.mp4 is {got:.1f}s but video is {probe_dur(ep / 'render_video.mp4'):.1f}s and audio {probe_dur(ep / 'mix.wav'):.1f}s: refusing to upload a cut video")
     i, tp = loudness(final)
     v = next(s for s in info["streams"] if s.get("width"))
     print(f"final.mp4: {v['width']}x{v['height']}, {float(info['format']['duration']):.2f}s, "
