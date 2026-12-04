@@ -1,0 +1,230 @@
+[
+ {
+  "id": 1,
+  "at": "What if a single",
+  "desc": "What if a single sheet of paper could turn into a tower, one fold at a time?",
+  "text": "What if a single sheet of paper could turn into a tower, one fold at a time?",
+  "queries": [
+   [
+    "pixabay_video",
+    "paper sheet"
+   ],
+   [
+    "pixabay_video",
+    "folded paper"
+   ]
+  ],
+  "pick": "px24242",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Every fold doubles the",
+  "desc": "Every fold doubles the thickness. Fold it once and you have two layers.",
+  "text": "Every fold doubles the thickness. Fold it once and you have two layers.",
+  "queries": [
+   [
+    "pixabay_video",
+    "paper layers"
+   ],
+   [
+    "pixabay_video",
+    "double thickness"
+   ]
+  ],
+  "pick": "px192937",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "Fold it again and",
+  "desc": "Fold it again and you have four.",
+  "text": "Fold it again and you have four.",
+  "queries": [
+   [
+    "pixabay_video",
+    "paper stack"
+   ],
+   [
+    "pixabay_video",
+    "folded layers"
+   ]
+  ],
+  "pick": "px159410",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Keep going, and the",
+  "desc": "Keep going, and the stack grows like a staircase with every step twice as tall a",
+  "text": "Keep going, and the stack grows like a staircase with every step twice as tall as the last.",
+  "queries": [
+   [
+    "pixabay_video",
+    "staircase galaxy"
+   ],
+   [
+    "pixabay_video",
+    "exponential growth nebula"
+   ],
+   [
+    "nasa_image",
+    "elliptical galaxy"
+   ],
+   [
+    "nasa_image",
+    "exponential growth nebula"
+   ]
+  ],
+  "pick": "nasa_PIA15427",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "That doubling is why",
+  "desc": "That doubling is why a normal sheet fights you after about seven or eight folds.",
+  "text": "That doubling is why a normal sheet fights you after about seven or eight folds.",
+  "queries": [
+   [
+    "pixabay_video",
+    "fold limit"
+   ],
+   [
+    "pixabay_video",
+    "paper strength"
+   ]
+  ],
+  "pick": "px184344",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "The paper gets thick,",
+  "desc": "The paper gets thick, the edges bunch up, and your fingers run out of leverage.",
+  "text": "The paper gets thick, the edges bunch up, and your fingers run out of leverage.",
+  "queries": [
+   [
+    "pixabay_video",
+    "paper edges"
+   ],
+   [
+    "pixabay_video",
+    "bunched paper"
+   ]
+  ],
+  "pick": "px186200",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "The world record is",
+  "desc": "The world record is twelve folds.",
+  "text": "The world record is twelve folds.",
+  "queries": [
+   [
+    "pixabay_video",
+    "record fold"
+   ],
+   [
+    "pixabay_video",
+    "twelve folds"
+   ]
+  ],
+  "pick": "px132253",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell, and watch the full video through the lin",
+  "text": "Like this, subscribe, and tap the bell, and watch the full video through the link in the description.",
+  "queries": [
+   [
+    "pixabay_video",
+    "cosmic spiral"
+   ],
+   [
+    "pixabay_video",
+    "galaxy arms"
+   ],
+   [
+    "nasa_image",
+    "cosmic spiral"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ]
+  ],
+  "pick": "nasa_PIA19330",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Have a question about",
+  "desc": "Have a question about this? Drop it in the comments.",
+  "text": "Have a question about this? Drop it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "question mark nebula"
+   ],
+   [
+    "pixabay_video",
+    "curiosity nebula"
+   ],
+   [
+    "nasa_image",
+    "question mark nebula"
+   ],
+   [
+    "nasa_image",
+    "pillars of creation"
+   ]
+  ],
+  "pick": "nasa_PIA25433",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "So the next time",
+  "desc": "So the next time you hold a plain sheet, remember what happens when you ask.",
+  "text": "So the next time you hold a plain sheet, remember what happens when you ask.",
+  "queries": [
+   [
+    "pixabay_video",
+    "plain sheet"
+   ],
+   [
+    "pixabay_video",
+    "paper in space"
+   ],
+   [
+    "nasa_image",
+    "paper in space"
+   ]
+  ],
+  "pick": "nasa_iss027e007901",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
