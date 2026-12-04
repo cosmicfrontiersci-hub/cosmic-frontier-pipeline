@@ -95,9 +95,10 @@
     "token_path": "secrets/token_cosmic_frontier.json",
     "scopes": [
       "https://www.googleapis.com/auth/youtube",
-      "https://www.googleapis.com/auth/youtube.force-ssl"
+      "https://www.googleapis.com/auth/youtube.force-ssl",
+      "https://www.googleapis.com/auth/yt-analytics.readonly"
     ],
-    "project": "frontier-science-api (own quota; app in Testing mode, sign-in lasts 7 days)",
+    "project": "frontier-science-api (own quota; app In production since 3 Dec 2026, so the sign-in no longer expires after 7 days)",
     "fallback_token_path": "secrets/token_shared_project.json",
     "fallback_project": "platinum-trees-431308-r8 (shared with the poetry channel)"
   },

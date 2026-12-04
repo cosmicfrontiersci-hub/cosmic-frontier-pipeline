@@ -126,6 +126,8 @@ def recipe_paths(slug):
 def main(kind, dry=False, do_push=True):
     py("youtube.py", "whoami")
     when = slot_time(kind)
+    if os.environ.get("PUBLISH_AT"):  # manual run for an extra/late slot, e.g. 2026-12-04T21:00:00Z
+        when = datetime.fromisoformat(os.environ["PUBLISH_AT"].replace("Z", "+00:00")).astimezone(KSA)
     publish_at = when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     print(f"slot {kind} -> {when:%a %d %b %H:%M} KSA ({publish_at})", flush=True)
     filled = already_filled(publish_at)

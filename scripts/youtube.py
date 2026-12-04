@@ -257,6 +257,8 @@ def build_body(slug, meta):
         if block:  # chapters go after the two paragraphs, before the hashtags
             parts = desc.rsplit("\n\n", 1)
             desc = (parts[0] + block + "\n\n" + parts[1]) if len(parts) == 2 and parts[1].startswith("#") else desc + block
+    desc = re.sub(r"#\s+(?=[A-Za-z0-9])", "#", desc)            # '# space' -> '#space' so hashtags are clickable
+    desc = re.sub(r"playlist\s*\?\s*list\s*=\s*", "playlist?list=", desc)  # a playlist link must have no spaces
     snippet = {"title": meta["title"][:100], "description": desc[:5000], "tags": meta["tags"],
                "categoryId": "28", "defaultLanguage": "en", "defaultAudioLanguage": "en"}
     status = {"privacyStatus": meta.get("privacy", "private"), "selfDeclaredMadeForKids": False,

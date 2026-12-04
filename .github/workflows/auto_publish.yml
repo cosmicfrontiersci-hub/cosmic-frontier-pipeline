@@ -36,6 +36,14 @@ on:
         description: "Build only, do not upload"
         type: boolean
         default: false
+      publish_at:
+        description: "Optional: publish time in UTC for a manual/late slot, e.g. 2026-12-04T21:00:00Z (KSA = UTC+3)"
+        required: false
+        default: ""
+      use_spare:
+        description: "Skip live script writing and use a banked spare script"
+        type: boolean
+        default: false
 
 permissions:
   contents: write   # commit episode recipes back to the repo
@@ -57,6 +65,8 @@ jobs:
       LONG_RENDERER: fast          # fast = FFmpeg (fits the free minutes); remotion = full Remotion render (~70+ min)
       RENDER_CONCURRENCY: "2"
       TZ: Asia/Riyadh
+      PUBLISH_AT: ${{ inputs.publish_at }}
+      USE_SPARE: ${{ inputs.use_spare }}
     steps:
       - name: Pick slot
         id: slot

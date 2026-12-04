@@ -54,7 +54,8 @@ def _model(p, client):
     return p["model"]
 
 
-def chat_json(system, user, max_tokens=4096, temperature=0.8, skip=()):
+def chat_json(system, user, max_tokens=4096, temperature=0.8, skip=(), plain=False):
+    """plain=True returns the raw text answer (no JSON mode, no parsing) - used for the long-form chapters."""
     errors = []
     first = os.environ.get("LLM_FIRST")  # e.g. spare-script jobs try the secondary model first to save the main model's daily budget
     for p in sorted(PROVIDERS, key=lambda q: q["name"] != first):
@@ -64,10 +65,13 @@ def chat_json(system, user, max_tokens=4096, temperature=0.8, skip=()):
         client = OpenAI(base_url=p["base_url"], api_key=key, timeout=180, max_retries=1,
                         default_headers=p.get("headers"))
         model = _model(p, client)
-        json_mode = p["json_mode"]
+        json_mode = p["json_mode"] and not plain
         for attempt in range(3):
             try:
                 kw = {"response_format": {"type": "json_object"}} if json_mode else {}
+                if "groq" in p["base_url"] and "gpt-oss" in model:
+                    # gpt-oss models think before answering and the hidden thinking eats max_tokens (that is where the empty replies came from)
+                    kw["extra_body"] = {"reasoning_effort": "low"}
                 wait = p.get("gap", 0) - (time.time() - _last_call.get(p["name"], 0))
                 if wait > 0:
                     time.sleep(wait)  # stay under the free per-minute limits
@@ -77,10 +81,15 @@ def chat_json(system, user, max_tokens=4096, temperature=0.8, skip=()):
                     messages=[{"role": "system", "content": system}, {"role": "user", "content": user}], **kw)
                 # GitHub Models (Actions token) answers with text/plain, so the SDK hands back the body as a str
                 content = r if isinstance(r, str) else (r.choices[0].message.content or "")
-                try:
-                    out = _parse(content)
-                except ValueError as pe:
-                    raise ValueError(f"unparseable reply {content[:150]!r}") from pe
+                if plain:
+                    out = re.sub(r"^```\w*\s*|\s*```$", "", content.strip()).strip()
+                    if len(out.split()) < 40:
+                        raise ValueError(f"reply too short {content[:100]!r}")
+                else:
+                    try:
+                        out = _parse(content)
+                    except ValueError as pe:
+                        raise ValueError(f"unparseable reply {content[:150]!r}") from pe
                 print(f"[llm] {p['name']} ({model}) ok", file=sys.stderr)
                 return out, p["name"]
             except Exception as e:  # rate limit, outage, bad JSON -> retry, then next provider

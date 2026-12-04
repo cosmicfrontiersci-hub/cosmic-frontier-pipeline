@@ -7,7 +7,7 @@ Writes episodes/<date>-<slug>/{script.txt, shots.json (with search queries), met
 Compilation: writes <comp>, <comp>-hook, <comp>-bridge1, <comp>-bridge2 and prints the compilation slug.
 Rules come from CLAUDE.md and docs/benchmark-research.md; every script gets an automatic fact-check pass.
 """
-import json, pathlib, re, sys, urllib.request, xml.etree.ElementTree as ET
+import os, json, pathlib, re, sys, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime
 from zoneinfo import ZoneInfo
 from common import CFG, EPISODES, ROOT, episode_dir
@@ -300,41 +300,41 @@ def ask(system, prompt, kind, schema_hint, tries=3, max_tokens=4096):
 
 
 def ask_long(system, prompt, options):
-    """Long-form in small steps (outline, then 6 sections of ~240 words): each request stays well under the free per-minute
-    token limits, so one long video no longer needs one huge request."""
+    """Long-form in small steps: one small outline request, then 4 chapter requests of about 350 words each, answered as PLAIN TEXT
+    (no JSON to break) with 5 s between calls. Every request stays far below the free per-minute token limits."""
+    import time
     outline_hint = ('{"title", "topic" (copy the chosen topic name exactly), "thumb_words" (2-4 words), "description_p1", "description_p2", '
                     '"hashtags", "tags" (15), "sections": [{"heading" (3-6 words), "covers" (one sentence: what this part explains and its twist)}] }')
-    data, prov = chat_json(system, prompt.split("Write a long-form")[0] + "\nPLAN a long-form explainer (8-10 minutes) in exactly 6 sections. "
-                           "Section 1 opens with the shock hook, sections 2-5 each open with a re-hook (a new twist, an unanswered question or a scale comparison), "
-                           "section 6 resolves everything and ends with the closing call to action.\n"
-                           + prompt[prompt.index("Build the whole video"):] + "\nReturn JSON with exactly these keys: " + outline_hint, max_tokens=2500)
+    data, prov = chat_json(system, prompt.split("Write a long-form")[0] + "\nPLAN a long-form explainer (8-10 minutes) in exactly 4 chapters. "
+                           "Chapter 1 opens with the shock hook, chapters 2-3 each open with a re-hook (a new twist, an unanswered question or a scale comparison), "
+                           "chapter 4 resolves everything and ends with the closing call to action.\n"
+                           + prompt[prompt.index("Build the whole video"):] + "\nReturn JSON with exactly these keys: " + outline_hint, max_tokens=3000)
     secs = data.get("sections", [])
-    if len(secs) != 6:
-        raise SystemExit(f"outline had {len(secs)} sections, need 6")
+    if len(secs) != 4:
+        raise SystemExit(f"outline had {len(secs)} chapters, need 4")
     topic = next((o for o in options if o["topic"] == data.get("topic")), options[0])
     facts = json.dumps(topic.get("facts", []))
     plan = "\n".join(f"{i + 1}. {x['heading']}: {x['covers']}" for i, x in enumerate(secs))
+    roles = ["Open with a shock hook in the very first sentence. Never say welcome back or in this video. About two thirds through, add a re-hook: a new twist or an unanswered question.",
+             "Start with a re-hook (a new twist or an unanswered question). After about four sentences add one short line asking viewers to like the video and subscribe so they never miss the next chapter of the story. About two thirds through, add another re-hook.",
+             "Start with a re-hook (a new twist or a scale comparison). About two thirds through, add one more unanswered question that the last chapter will resolve.",
+             "Resolve the story and tie it back to the opening. End with a closing line asking viewers to like, subscribe and tap the bell icon so they never miss the next chapter of the story, then one more line inviting questions in the comments."]
     texts, tail = [], ""
     for i, x in enumerate(secs):
-        role = ["Open with a shock hook in the very first sentence. Never say welcome back or in this video.",
-                "Start with a re-hook (a new twist or an unanswered question). After about three sentences add one short line asking viewers to like the video and subscribe.",
-                "Start with a re-hook (a new twist or an unanswered question).",
-                "Start with a re-hook (a new twist or an unanswered question).",
-                "Start with a re-hook (a new twist or a scale comparison).",
-                "Resolve the story and tie it back to the opening. End with a closing line asking viewers to like, subscribe and tap the bell icon so they never miss the next chapter of the story, then one more line inviting questions in the comments."][i]
+        if i:
+            time.sleep(5)
         for attempt in range(3):
-            d, _ = chat_json(system, (
+            t, _ = chat_json(system, (
                 f"Video: {data['title']}. Plan:\n{plan}\n\nVerified facts you may use: {facts}\n"
                 "You may add well-established textbook science explanations and everyday analogies, but every number, date, distance, mass or statistic must come from the verified facts.\n"
-                f"{'The previous section ended with: ' + tail if tail else ''}\n"
-                f"Write ONLY section {i + 1} of 6 ({x['heading']}): {x['covers']}. {role}\n"
-                "Length: 230 to 255 words. Spoken narration only, plain punctuation, no headings, no lists, no quotation marks, no parentheses.\n"
-                'Return JSON {"text": "<the narration>"}'), max_tokens=1800, temperature=0.7)
-            n = words(d.get("text", ""))
-            if 200 <= n <= 280:
+                f"{'The previous chapter ended with: ' + tail if tail else ''}\n"
+                f"Write ONLY chapter {i + 1} of 4 ({x['heading']}): {x['covers']}. {roles[i]}\n"
+                "Length: 340 to 380 words. Spoken narration only, plain punctuation, no headings, no lists, no quotation marks, no parentheses, no asterisks. "
+                "Reply with the narration text only."), max_tokens=2400, temperature=0.7, plain=True)
+            if 320 <= words(t) <= 400:
                 break
-        texts.append(d["text"].strip())
-        tail = " ".join(d["text"].split()[-30:])
+        texts.append(t.strip())
+        tail = " ".join(t.split()[-30:])
     script = " ".join(texts)
     data["script"] = script
     data["chapters"] = [{"title": x["heading"], "at": " ".join(texts[i].split()[:5])} for i, x in enumerate(secs)]
@@ -512,6 +512,8 @@ def make_video(kind, publish_at, date):
                    f"{forced['topic']} (copy the name exactly).\n")
     issues, base = [], prompt
     try:
+        if os.environ.get("USE_SPARE") == "true":  # manual run: skip live writing and take the banked, hand-checked script
+            raise SystemExit("USE_SPARE requested")
         for attempt in range(4):
             if fmt == "long":
                 data, prov = ask_long(STYLE, prompt, options)
