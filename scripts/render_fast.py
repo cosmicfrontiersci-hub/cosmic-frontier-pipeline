@@ -54,6 +54,21 @@ def captions_ass(words, W, H, path, cards=()):
     path.write_text("\n".join(lines))
 
 
+def probe_dur(path):
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)], capture_output=True, text=True).stdout.strip()
+    try:
+        return float(out)
+    except ValueError:
+        return 0.0
+
+
+def sh(cmd, what):
+    r = subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True)
+    if r.returncode:
+        raise SystemExit(f"{what} failed:\n{r.stderr[-1500:]}")
+    return r.stderr
+
+
 def main(slug):
     ep = episode_dir(slug)
     props = json.loads((ROOT / "remotion" / "public" / "ep" / "props.json").read_text())
@@ -61,23 +76,46 @@ def main(slug):
     pub = ROOT / "remotion" / "public"
     shots = props["shots"]
     total_frames = props["durationInFrames"]
-    # Frame-exact hard cuts via the concat demuxer (keeps memory flat even with 100+ shots and never drifts from the audio).
+    total = total_frames / fps
+    # 1) Normalise every shot to EXACTLY the frames it needs (hold the last frame if a clip is short), so the join below can never
+    #    stop early or drift from the audio, whatever the source clips look like.
     starts = [round(s["from"] * fps) for s in shots] + [total_frames]
+    norm = ep / "norm"
+    norm.mkdir(exist_ok=True)
     listing = ["ffconcat version 1.0"]
     for i, s in enumerate(shots):
         frames = starts[i + 1] - starts[i]
-        listing += [f"file '{pub / s['src']}'", f"outpoint {frames / fps:.6f}"]
+        src = pub / s["src"]
+        out = norm / f"n{i:03d}.mp4"
+        have = probe_dur(src)
+        if have < frames / fps - 0.05:
+            print(f"shot {i}: clip is {have:.2f}s but {frames / fps:.2f}s is needed -> holding the last frame", flush=True)
+        sh(["ffmpeg", "-y", "-i", str(src), "-vf", f"fps={fps},tpad=stop_mode=clone:stop_duration=30,setsar=1,format=yuv420p",
+            "-frames:v", str(frames), "-an", "-c:v", "libx264", "-preset", "ultrafast", "-crf", "16", "-g", str(fps), str(out)], f"normalising shot {i}")
+        got = probe_dur(out)
+        if got < frames / fps - 0.1:
+            raise SystemExit(f"shot {i} came out {got:.2f}s, needed {frames / fps:.2f}s")
+        listing.append(f"file '{out}'")
     concat = ep / "concat.txt"
     concat.write_text("\n".join(listing) + "\n")
-    total = total_frames / fps
+    base = ep / "base.mp4"
+    sh(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(concat), "-c", "copy", str(base)], "joining the shots")
+    got = probe_dur(base)
+    if abs(got - total) > 1.0:
+        raise SystemExit(f"joined video is {got:.1f}s but {total:.1f}s is needed: refusing to continue")
+    # 2) burn the captions
     ass = ep / "captions.ass"
     captions_ass(props["words"], W, H, ass, props.get("cards", []))
     fonts = ROOT / "remotion" / "public" / "fonts"
-    cmd = ["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(concat),
-           "-vf", f"fps={fps},trim=end_frame={total_frames},setpts=PTS-STARTPTS,ass={ass}:fontsdir={fonts}",
-           "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", str(ep / "render_video.mp4")]
-    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
-    print("render_video.mp4 written", f"({total:.1f}s, {len(shots)} shots)")
+    sh(["ffmpeg", "-y", "-i", str(base), "-vf", f"ass={ass}:fontsdir={fonts}",
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", str(ep / "render_video.mp4")], "burning captions")
+    got = probe_dur(ep / "render_video.mp4")
+    if abs(got - total) > 1.0:
+        raise SystemExit(f"render_video.mp4 is {got:.1f}s but {total:.1f}s is needed: refusing to continue")
+    for f in list(norm.glob("*.mp4")) + [base]:
+        f.unlink()
+    norm.rmdir()
+    print("render_video.mp4 written", f"({got:.1f}s, {len(shots)} shots)")
 
 
 if __name__ == "__main__":
