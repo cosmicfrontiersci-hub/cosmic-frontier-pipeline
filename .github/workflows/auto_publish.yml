@@ -31,13 +31,17 @@ on:
         required: true
         default: short0
         type: choice
-        options: [short0, short1, short2, long, compilation, trends, llmtest, spares]
+        options: [short0, short1, short2, long, compilation, trends, llmtest, spares, fix]
       dry_run:
         description: "Build only, do not upload"
         type: boolean
         default: false
       publish_at:
         description: "Optional: publish time in UTC for a manual/late slot, e.g. 2026-12-04T21:00:00Z (KSA = UTC+3)"
+        required: false
+        default: ""
+      unschedule_id:
+        description: "Optional: YouTube video id to take off its publish schedule (made private)"
         required: false
         default: ""
       use_spare:
@@ -132,6 +136,10 @@ jobs:
           git config user.name "cosmic-frontier-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+      - name: Unschedule a broken video
+        if: inputs.unschedule_id != ''
+        run: python3 scripts/youtube.py unschedule "${{ inputs.unschedule_id }}"
+
       - name: LLM provider self-test
         if: steps.slot.outputs.kind == 'llmtest'
         run: |
@@ -162,7 +170,7 @@ jobs:
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
 
       - name: Build and upload
-        if: steps.slot.outputs.kind != 'trends' && steps.slot.outputs.kind != 'llmtest' && steps.slot.outputs.kind != 'spares'
+        if: steps.slot.outputs.kind != 'trends' && steps.slot.outputs.kind != 'llmtest' && steps.slot.outputs.kind != 'spares' && steps.slot.outputs.kind != 'fix'
         run: |
           ARGS=""
           if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="--dry-run"; fi

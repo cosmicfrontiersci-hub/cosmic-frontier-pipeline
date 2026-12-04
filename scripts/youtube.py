@@ -380,6 +380,11 @@ if __name__ == "__main__":
         apply_pending()
     elif cmd == "thumb":
         guard(); print("set" if set_thumbnail(a[2], next(p for p in (episode_dir(a[1]) / "thumbnail.jpg", episode_dir(a[1]) / "thumbnail.png") if p.exists())) else "failed")
+    elif cmd == "unschedule":  # take a video off its publish schedule (stays private): youtube.py unschedule <video_id>
+        guard()
+        call("PUT", "videos", {"part": "status"}, {"id": a[1], "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False,
+                                                                           "embeddable": True, "publicStatsViewable": True}})
+        print(f"{a[1]} is private and no longer scheduled")
     elif cmd == "status":
         print(json.dumps(call("GET", "videos", {"part": "status,processingDetails,snippet", "id": a[1]}).get("items", []), indent=1))
     else:
