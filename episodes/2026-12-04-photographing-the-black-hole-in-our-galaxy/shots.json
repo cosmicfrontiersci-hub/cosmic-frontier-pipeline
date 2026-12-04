@@ -1,0 +1,2322 @@
+[
+ {
+  "id": 1,
+  "at": "There is a monster",
+  "desc": "There is a monster at the center of our galaxy, and we have actually photographe",
+  "text": "There is a monster at the center of our galaxy, and we have actually photographed its shadow.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Sagittarius A*"
+   ],
+   [
+    "pixabay_video",
+    "galactic center shadow"
+   ]
+  ],
+  "pick": "px67139",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Right now, as you",
+  "desc": "Right now, as you watch this, our whole Milky Way is circling a black hole with ",
+  "text": "Right now, as you watch this, our whole Milky Way is circling a black hole with about",
+  "queries": [
+   [
+    "pixabay_video",
+    "Milky Way rotation"
+   ],
+   [
+    "pixabay_video",
+    "galaxy spin"
+   ],
+   [
+    "nasa_image",
+    "Milky Way rotation"
+   ],
+   [
+    "nasa_image",
+    "hubble deep field"
+   ]
+  ],
+  "pick": "nasa_s66-45328",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "four million times the",
+  "desc": "four million times the mass of the Sun. It has a name, Sagittarius A star.",
+  "text": "four million times the mass of the Sun. It has a name, Sagittarius A star.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Sagittarius A* star"
+   ],
+   [
+    "pixabay_video",
+    "black hole mass"
+   ],
+   [
+    "nasa_image",
+    "Sagittarius A* star"
+   ],
+   [
+    "nasa_image",
+    "black hole mass"
+   ]
+  ],
+  "pick": "nasa_behemoth-black-hole-found-in-an-unlikely-place_26209716511_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "And it sits roughly",
+  "desc": "And it sits roughly twenty six thousand light-years from Earth. That distance ma",
+  "text": "And it sits roughly twenty six thousand light-years from Earth. That distance matters.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galactic center distance"
+   ],
+   [
+    "pixabay_video",
+    "26k light years"
+   ]
+  ],
+  "pick": "px139586",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "It means the light",
+  "desc": "It means the light in that famous picture left its home about twenty six thousan",
+  "text": "It means the light in that famous picture left its home about twenty six thousand years ago,",
+  "queries": [
+   [
+    "pixabay_video",
+    "light travel time"
+   ],
+   [
+    "pixabay_video",
+    "ancient photons"
+   ]
+  ],
+  "pick": "px222962",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "long before anyone wrote",
+  "desc": "long before anyone wrote a word.",
+  "text": "long before anyone wrote a word.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ancient light"
+   ],
+   [
+    "pixabay_video",
+    "cosmic history"
+   ],
+   [
+    "nasa_image",
+    "cosmic history"
+   ]
+  ],
+  "pick": "nasa_art002e010399",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "So how do you",
+  "desc": "So how do you take a picture of something that gives off no light at all?",
+  "text": "So how do you take a picture of something that gives off no light at all?",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole silhouette"
+   ],
+   [
+    "pixabay_video",
+    "event horizon shadow"
+   ],
+   [
+    "nasa_image",
+    "black hole silhouette"
+   ]
+  ],
+  "pick": "nasa_PIA07899",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "And how do you",
+  "desc": "And how do you weigh a thing you can never touch? Scientists did both.",
+  "text": "And how do you weigh a thing you can never touch? Scientists did both.",
+  "queries": [
+   [
+    "pixabay_video",
+    "weighing black hole"
+   ],
+   [
+    "pixabay_video",
+    "gravity lensing"
+   ],
+   [
+    "nasa_image",
+    "weighing black hole"
+   ]
+  ],
+  "pick": "nasa_0300607",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "The story starts with",
+  "desc": "The story starts with a trick that every kid already knows.",
+  "text": "The story starts with a trick that every kid already knows.",
+  "queries": [
+   [
+    "pixabay_video",
+    "kid trick science"
+   ],
+   [
+    "pixabay_video",
+    "simple experiment"
+   ]
+  ],
+  "pick": "px141412",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "If you want to",
+  "desc": "If you want to find the weight of something invisible, watch what it does to eve",
+  "text": "If you want to find the weight of something invisible, watch what it does to everything around it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "gravity effect"
+   ],
+   [
+    "pixabay_video",
+    "stellar motion"
+   ]
+  ],
+  "pick": "px277388",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ },
+ {
+  "id": 11,
+  "at": "Think of a playground",
+  "desc": "Think of a playground merry-go-round. A heavier merry-go-round drags harder on t",
+  "text": "Think of a playground merry-go-round. A heavier merry-go-round drags harder on the riders.",
+  "queries": [
+   [
+    "pixabay_video",
+    "merry-go-round"
+   ],
+   [
+    "pixabay_video",
+    "rotating platform"
+   ]
+  ],
+  "pick": "px65129",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 11
+ },
+ {
+  "id": 12,
+  "at": "A black hole works",
+  "desc": "A black hole works the same way, only with stars instead of kids.",
+  "text": "A black hole works the same way, only with stars instead of kids.",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole gravity"
+   ],
+   [
+    "pixabay_video",
+    "stellar orbit"
+   ],
+   [
+    "nasa_image",
+    "black hole gravity"
+   ]
+  ],
+  "pick": "nasa_PIA24129",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 12
+ },
+ {
+  "id": 13,
+  "at": "By the end of",
+  "desc": "By the end of this video, you will know how astronomers weighed our galaxy's hid",
+  "text": "By the end of this video, you will know how astronomers weighed our galaxy's hidden giant,",
+  "queries": [
+   [
+    "pixabay_video",
+    "weighing galaxy"
+   ],
+   [
+    "pixabay_video",
+    "mass measurement"
+   ],
+   [
+    "nasa_image",
+    "galaxy hubble"
+   ]
+  ],
+  "pick": "nasa_bedin1",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 13
+ },
+ {
+  "id": 14,
+  "at": "what its photograph really",
+  "desc": "what its photograph really shows, and whether we are in any danger.",
+  "text": "what its photograph really shows, and whether we are in any danger.",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole photograph"
+   ],
+   [
+    "pixabay_video",
+    "EHT image"
+   ],
+   [
+    "nasa_image",
+    "black hole photograph"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd1395",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 14
+ },
+ {
+  "id": 15,
+  "at": "But first, we need",
+  "desc": "But first, we need to talk about the strangest orbit in the galaxy.",
+  "text": "But first, we need to talk about the strangest orbit in the galaxy.",
+  "queries": [
+   [
+    "pixabay_video",
+    "danger from black hole"
+   ],
+   [
+    "pixabay_video",
+    "galactic safety"
+   ],
+   [
+    "nasa_image",
+    "danger from black hole"
+   ]
+  ],
+  "pick": "px43275",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 15
+ },
+ {
+  "id": 16,
+  "at": "Here is the first",
+  "desc": "Here is the first twist. Stars near the center of the Milky Way do not drift laz",
+  "text": "Here is the first twist. Stars near the center of the Milky Way do not drift lazily.",
+  "queries": [
+   [
+    "pixabay_video",
+    "strange orbit"
+   ],
+   [
+    "pixabay_video",
+    "stellar trajectories"
+   ]
+  ],
+  "pick": "px5169",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 16
+ },
+ {
+  "id": 17,
+  "at": "Some of the closest",
+  "desc": "Some of the closest ones whip around the center at thousands of kilometers every",
+  "text": "Some of the closest ones whip around the center at thousands of kilometers every second.",
+  "queries": [
+   [
+    "pixabay_video",
+    "central stars motion"
+   ],
+   [
+    "pixabay_video",
+    "galactic core stars"
+   ],
+   [
+    "nasa_image",
+    "central stars motion"
+   ],
+   [
+    "nasa_image",
+    "galactic core stars"
+   ]
+  ],
+  "pick": "nasa_PIA01318",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 17
+ },
+ {
+  "id": 18,
+  "at": "Imagine a car that",
+  "desc": "Imagine a car that crosses a whole country in a single second.",
+  "text": "Imagine a car that crosses a whole country in a single second.",
+  "queries": [
+   [
+    "pixabay_video",
+    "high speed stars"
+   ],
+   [
+    "pixabay_video",
+    "stellar velocities"
+   ],
+   [
+    "nasa_image",
+    "high speed stars"
+   ]
+  ],
+  "pick": "nasa_PIA20062",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 18
+ },
+ {
+  "id": 19,
+  "at": "That is the kind",
+  "desc": "That is the kind of speed we are talking about. Now ask yourself a simple questi",
+  "text": "That is the kind of speed we are talking about. Now ask yourself a simple question.",
+  "queries": [
+   [
+    "pixabay_video",
+    "speed analogy"
+   ],
+   [
+    "pixabay_video",
+    "fast travel"
+   ]
+  ],
+  "pick": "px201294",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 19
+ },
+ {
+  "id": 20,
+  "at": "What could possibly hold",
+  "desc": "What could possibly hold a star on such a wild path?",
+  "text": "What could possibly hold a star on such a wild path?",
+  "queries": [
+   [
+    "pixabay_video",
+    "star binding force"
+   ],
+   [
+    "pixabay_video",
+    "gravity pull"
+   ],
+   [
+    "nasa_image",
+    "star binding force"
+   ]
+  ],
+  "pick": "px223164",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 20
+ },
+ {
+  "id": 21,
+  "at": "A star will fly",
+  "desc": "A star will fly straight off into space unless something enormous pulls it back.",
+  "text": "A star will fly straight off into space unless something enormous pulls it back.",
+  "queries": [
+   [
+    "pixabay_video",
+    "star escape"
+   ],
+   [
+    "pixabay_video",
+    "gravitational hold"
+   ],
+   [
+    "nasa_image",
+    "star cluster"
+   ]
+  ],
+  "pick": "nasa_PIA13123",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 21
+ },
+ {
+  "id": 22,
+  "at": "Astronomers followed these stars",
+  "desc": "Astronomers followed these stars for years, plotting every loop on a chart.",
+  "text": "Astronomers followed these stars for years, plotting every loop on a chart.",
+  "queries": [
+   [
+    "pixabay_video",
+    "orbit tracking"
+   ],
+   [
+    "pixabay_video",
+    "stellar paths"
+   ]
+  ],
+  "pick": "px42691",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 22
+ },
+ {
+  "id": 23,
+  "at": "Then they did the",
+  "desc": "Then they did the math that Isaac Newton gave us.",
+  "text": "Then they did the math that Isaac Newton gave us.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Newtonian physics"
+   ],
+   [
+    "pixabay_video",
+    "gravity equations"
+   ]
+  ],
+  "pick": "px77460",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 23
+ },
+ {
+  "id": 24,
+  "at": "The faster a star",
+  "desc": "The faster a star moves and the tighter its orbit, the more mass must be pulling",
+  "text": "The faster a star moves and the tighter its orbit, the more mass must be pulling on it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "mass calculation"
+   ],
+   [
+    "pixabay_video",
+    "stellar dynamics"
+   ]
+  ],
+  "pick": "px191326",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 24
+ },
+ {
+  "id": 25,
+  "at": "When they added it",
+  "desc": "When they added it all up, the answer was about four million Suns.",
+  "text": "When they added it all up, the answer was about four million Suns.",
+  "queries": [
+   [
+    "pixabay_video",
+    "four million suns"
+   ],
+   [
+    "pixabay_video",
+    "mass estimate"
+   ]
+  ],
+  "pick": "px133518",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 25
+ },
+ {
+  "id": 26,
+  "at": "And all of that",
+  "desc": "And all of that mass is squeezed into a tiny region, with no glowing star in sig",
+  "text": "And all of that mass is squeezed into a tiny region, with no glowing star in sight.",
+  "queries": [
+   [
+    "pixabay_video",
+    "compact region"
+   ],
+   [
+    "pixabay_video",
+    "dense core"
+   ]
+  ],
+  "pick": "px223165",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 26
+ },
+ {
+  "id": 27,
+  "at": "Nothing we know can",
+  "desc": "Nothing we know can hide that much mass in that little space, except a black hol",
+  "text": "Nothing we know can hide that much mass in that little space, except a black hole.",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole existence"
+   ],
+   [
+    "pixabay_video",
+    "singularity evidence"
+   ],
+   [
+    "nasa_image",
+    "black hole existence"
+   ]
+  ],
+  "pick": "nasa_hubble-sees-elegant-spiral-hiding-a-hungry-monster_22037110968_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 27
+ },
+ {
+  "id": 28,
+  "at": "If you enjoy stories",
+  "desc": "If you enjoy stories like this, take a second to like the video and subscribe,",
+  "text": "If you enjoy stories like this, take a second to like the video and subscribe,",
+  "queries": [
+   [
+    "pixabay_video",
+    "like and subscribe"
+   ],
+   [
+    "pixabay_video",
+    "call to action"
+   ]
+  ],
+  "pick": "px130703",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 28
+ },
+ {
+  "id": 29,
+  "at": "so you never miss",
+  "desc": "so you never miss the next chapter of the story. Because the next part is even s",
+  "text": "so you never miss the next chapter of the story. Because the next part is even stranger.",
+  "queries": [
+   [
+    "pixabay_video",
+    "long term tracking"
+   ],
+   [
+    "pixabay_video",
+    "decade observations"
+   ]
+  ],
+  "pick": "px66121",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 29
+ },
+ {
+  "id": 30,
+  "at": "Astronomers have tracked these",
+  "desc": "Astronomers have tracked these stars for more than twenty years.",
+  "text": "Astronomers have tracked these stars for more than twenty years.",
+  "queries": [
+   [
+    "pixabay_video",
+    "full orbital loop"
+   ],
+   [
+    "pixabay_video",
+    "stellar orbit complete"
+   ]
+  ],
+  "pick": "px32023",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 30
+ },
+ {
+  "id": 31,
+  "at": "One of them even",
+  "desc": "One of them even completed a full loop, which let scientists test their math aga",
+  "text": "One of them even completed a full loop, which let scientists test their math against a real orbit.",
+  "queries": [
+   [
+    "pixabay_video",
+    "gravity prediction"
+   ],
+   [
+    "pixabay_video",
+    "orbit verification"
+   ]
+  ],
+  "pick": "px86063",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 31
+ },
+ {
+  "id": 32,
+  "at": "Every time, the star",
+  "desc": "Every time, the star followed the path that gravity predicts.",
+  "text": "Every time, the star followed the path that gravity predicts.",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet analogy"
+   ],
+   [
+    "pixabay_video",
+    "hidden sun"
+   ],
+   [
+    "nasa_image",
+    "venus surface"
+   ],
+   [
+    "nasa_image",
+    "solar eruption"
+   ]
+  ],
+  "pick": "nasa_S91-50687",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 32
+ },
+ {
+  "id": 33,
+  "at": "It is like watching",
+  "desc": "It is like watching a planet in a solar system we cannot see,",
+  "text": "It is like watching a planet in a solar system we cannot see,",
+  "queries": [
+   [
+    "pixabay_video",
+    "central sun mass"
+   ],
+   [
+    "pixabay_video",
+    "mass inference"
+   ],
+   [
+    "nasa_image",
+    "central sun mass"
+   ]
+  ],
+  "pick": "nasa_0301628",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 33
+ },
+ {
+  "id": 34,
+  "at": "and from its path,",
+  "desc": "and from its path, working out how heavy the sun in the middle must be.",
+  "text": "and from its path, working out how heavy the sun in the middle must be.",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole unseen"
+   ],
+   [
+    "pixabay_video",
+    "invisible object"
+   ],
+   [
+    "nasa_image",
+    "black hole unseen"
+   ]
+  ],
+  "pick": "px145577",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 34
+ },
+ {
+  "id": 35,
+  "at": "We still have not",
+  "desc": "We still have not seen the black hole itself.",
+  "text": "We still have not seen the black hole itself.",
+  "queries": [
+   [
+    "pixabay_video",
+    "photographing black hole"
+   ],
+   [
+    "pixabay_video",
+    "shadow imaging"
+   ],
+   [
+    "nasa_image",
+    "photographing black hole"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd1393",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 35
+ },
+ {
+  "id": 36,
+  "at": "So what does it",
+  "desc": "So what does it even mean to take a picture of a black hole?",
+  "text": "So what does it even mean to take a picture of a black hole?",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole darkness"
+   ],
+   [
+    "pixabay_video",
+    "no light emission"
+   ],
+   [
+    "nasa_image",
+    "black hole darkness"
+   ]
+  ],
+  "pick": "nasa_iss073e0982217",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 36
+ },
+ {
+  "id": 37,
+  "at": "Let us be honest.",
+  "desc": "Let us be honest. You cannot photograph black. A black hole itself sends out no ",
+  "text": "Let us be honest. You cannot photograph black. A black hole itself sends out no light.",
+  "queries": [
+   [
+    "pixabay_video",
+    "surrounding gas"
+   ],
+   [
+    "pixabay_video",
+    "accretion disk glow"
+   ]
+  ],
+  "pick": "px160398",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 37
+ },
+ {
+  "id": 38,
+  "at": "But it does not",
+  "desc": "But it does not sit in empty darkness either.",
+  "text": "But it does not sit in empty darkness either.",
+  "queries": [
+   [
+    "pixabay_video",
+    "black cat analogy"
+   ],
+   [
+    "pixabay_video",
+    "silhouette contrast"
+   ]
+  ],
+  "pick": "px224143",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 38
+ },
+ {
+  "id": 39,
+  "at": "Around it, gas and",
+  "desc": "Around it, gas and dust glow brightly as they swirl in.",
+  "text": "Around it, gas and dust glow brightly as they swirl in.",
+  "queries": [
+   [
+    "pixabay_video",
+    "outline detection"
+   ],
+   [
+    "pixabay_video",
+    "shadow edge"
+   ]
+  ],
+  "pick": "px139689",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 39
+ },
+ {
+  "id": 40,
+  "at": "Picture a black cat",
+  "desc": "Picture a black cat sitting in front of a bright white wall.",
+  "text": "Picture a black cat sitting in front of a bright white wall.",
+  "queries": [
+   [
+    "pixabay_video",
+    "shadow definition"
+   ],
+   [
+    "pixabay_video",
+    "event horizon outline"
+   ]
+  ],
+  "pick": "px170591",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 40
+ },
+ {
+  "id": 41,
+  "at": "You cannot see the",
+  "desc": "You cannot see the cat's fur, but you can see its outline, because the wall behi",
+  "text": "You cannot see the cat's fur, but you can see its outline, because the wall behind it is lit.",
+  "queries": [
+   [
+    "pixabay_video",
+    "event horizon"
+   ],
+   [
+    "pixabay_video",
+    "point of no return"
+   ]
+  ],
+  "pick": "px388221",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 41
+ },
+ {
+  "id": 42,
+  "at": "That outline is exactly",
+  "desc": "That outline is exactly what astronomers captured. The dark circle in the middle",
+  "text": "That outline is exactly what astronomers captured. The dark circle in the middle is called the shadow.",
+  "queries": [
+   [
+    "pixabay_video",
+    "donut on Moon"
+   ],
+   [
+    "pixabay_video",
+    "tiny target imaging"
+   ],
+   [
+    "nasa_image",
+    "donut on Moon"
+   ]
+  ],
+  "pick": "nasa_PIA18164",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 42
+ },
+ {
+  "id": 43,
+  "at": "It marks the place",
+  "desc": "It marks the place where the black hole's gravity bends and swallows light.",
+  "text": "It marks the place where the black hole's gravity bends and swallows light.",
+  "queries": [
+   [
+    "pixabay_video",
+    "global telescope array"
+   ],
+   [
+    "pixabay_video",
+    "interferometry network"
+   ],
+   [
+    "nasa_image",
+    "global telescope array"
+   ]
+  ],
+  "pick": "px42065",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 43
+ },
+ {
+  "id": 44,
+  "at": "The edge of no",
+  "desc": "The edge of no return is called the event horizon.",
+  "text": "The edge of no return is called the event horizon.",
+  "queries": [
+   [
+    "pixabay_video",
+    "virtual dish"
+   ],
+   [
+    "pixabay_video",
+    "planetary scale telescope"
+   ],
+   [
+    "nasa_image",
+    "planetary scale telescope"
+   ]
+  ],
+  "pick": "nasa_PIA22093",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 44
+ },
+ {
+  "id": 45,
+  "at": "Cross it, and not",
+  "desc": "Cross it, and not even light can climb back out. Here is the real puzzle.",
+  "text": "Cross it, and not even light can climb back out. Here is the real puzzle.",
+  "queries": [
+   [
+    "pixabay_video",
+    "image clarification"
+   ],
+   [
+    "pixabay_video",
+    "repeated emphasis"
+   ]
+  ],
+  "pick": "px67139",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 45
+ },
+ {
+  "id": 46,
+  "at": "From twenty six thousand",
+  "desc": "From twenty six thousand light-years away, photographing it is like trying to ph",
+  "text": "From twenty six thousand light-years away, photographing it is like trying to photograph a donut sitting on the Moon.",
+  "queries": [
+   [
+    "pixabay_video",
+    "glowing gas ring"
+   ],
+   [
+    "pixabay_video",
+    "accretion ring"
+   ]
+  ],
+  "pick": "px389925",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 46
+ },
+ {
+  "id": 47,
+  "at": "No single telescope on",
+  "desc": "No single telescope on Earth could possibly see it. So how did they do it?",
+  "text": "No single telescope on Earth could possibly see it. So how did they do it?",
+  "queries": [
+   [
+    "pixabay_video",
+    "dark central patch"
+   ],
+   [
+    "pixabay_video",
+    "shadow center"
+   ]
+  ],
+  "pick": "px139586",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 47
+ },
+ {
+  "id": 48,
+  "at": "Scientists did not build",
+  "desc": "Scientists did not build one giant telescope.",
+  "text": "Scientists did not build one giant telescope.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ring size"
+   ],
+   [
+    "pixabay_video",
+    "mass correlation"
+   ]
+  ],
+  "pick": "px176811",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 48
+ },
+ {
+  "id": 49,
+  "at": "They connected telescopes from",
+  "desc": "They connected telescopes from around the world into a single virtual dish as wi",
+  "text": "They connected telescopes from around the world into a single virtual dish as wide as our planet.",
+  "queries": [
+   [
+    "pixabay_video",
+    "mass agreement"
+   ],
+   [
+    "pixabay_video",
+    "measurement validation"
+   ]
+  ],
+  "pick": "px222962",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 49
+ },
+ {
+  "id": 50,
+  "at": "Let me say this",
+  "desc": "Let me say this again, because it is the heart of the story.",
+  "text": "Let me say this again, because it is the heart of the story.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Event Horizon Telescope"
+   ],
+   [
+    "pixabay_video",
+    "EHT network"
+   ],
+   [
+    "nasa_image",
+    "Event Horizon Telescope"
+   ]
+  ],
+  "pick": "nasa_PIA23122",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 50
+ },
+ {
+  "id": 51,
+  "at": "The picture does not",
+  "desc": "The picture does not show the black hole itself.",
+  "text": "The picture does not show the black hole itself.",
+  "queries": [
+   [
+    "pixabay_video",
+    "detective case"
+   ],
+   [
+    "pixabay_video",
+    "scientific investigation"
+   ]
+  ],
+  "pick": "px197488",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 51
+ },
+ {
+  "id": 52,
+  "at": "It shows the glowing",
+  "desc": "It shows the glowing gas that is trapped by its gravity, and the dark patch wher",
+  "text": "It shows the glowing gas that is trapped by its gravity, and the dark patch where light is lost.",
+  "queries": [
+   [
+    "pixabay_video",
+    "2022 black hole image"
+   ],
+   [
+    "pixabay_video",
+    "first shadow picture"
+   ],
+   [
+    "nasa_image",
+    "2022 black hole image"
+   ]
+  ],
+  "pick": "px140733",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 52
+ },
+ {
+  "id": 53,
+  "at": "Even so, the ring",
+  "desc": "Even so, the ring has a size that depends on the mass we already measured from t",
+  "text": "Even so, the ring has a size that depends on the mass we already measured from the stars.",
+  "queries": [
+   [
+    "pixabay_video",
+    "glowing ring"
+   ],
+   [
+    "pixabay_video",
+    "bright accretion"
+   ]
+  ],
+  "pick": "px49252",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 53
+ },
+ {
+  "id": 54,
+  "at": "When the two numbers",
+  "desc": "When the two numbers agreed, scientists knew they had it right.",
+  "text": "When the two numbers agreed, scientists knew they had it right.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Einstein gravity"
+   ],
+   [
+    "pixabay_video",
+    "general relativity"
+   ]
+  ],
+  "pick": "px280939",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 54
+ },
+ {
+  "id": 55,
+  "at": "That network is called",
+  "desc": "That network is called the Event Horizon Telescope.",
+  "text": "That network is called the Event Horizon Telescope.",
+  "queries": [
+   [
+    "pixabay_video",
+    "testing relativity"
+   ],
+   [
+    "pixabay_video",
+    "extreme gravity"
+   ]
+  ],
+  "pick": "px141483",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 55
+ },
+ {
+  "id": 56,
+  "at": "And this is where",
+  "desc": "And this is where the story turns into a real detective case.",
+  "text": "And this is where the story turns into a real detective case.",
+  "queries": [
+   [
+    "pixabay_video",
+    "picture match"
+   ],
+   [
+    "pixabay_video",
+    "theory confirmation"
+   ]
+  ],
+  "pick": "px210884",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 56
+ },
+ {
+  "id": 57,
+  "at": "The Event Horizon Telescope",
+  "desc": "The Event Horizon Telescope released the first image of the shadow of our own bl",
+  "text": "The Event Horizon Telescope released the first image of the shadow of our own black hole in",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole activity"
+   ],
+   [
+    "pixabay_video",
+    "variable accretion"
+   ],
+   [
+    "nasa_image",
+    "black hole activity"
+   ]
+  ],
+  "pick": "nasa_PIA18013",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 57
+ },
+ {
+  "id": 58,
+  "at": "twenty twenty two. It",
+  "desc": "twenty twenty two. It showed a glowing ring with a dark center, just like the th",
+  "text": "twenty twenty two. It showed a glowing ring with a dark center, just like the theory predicted.",
+  "queries": [
+   [
+    "pixabay_video",
+    "flickering gas"
+   ],
+   [
+    "pixabay_video",
+    "dynamic plasma"
+   ]
+  ],
+  "pick": "px388222",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 58
+ },
+ {
+  "id": 59,
+  "at": "Think about how remarkable",
+  "desc": "Think about how remarkable that is.",
+  "text": "Think about how remarkable that is.",
+  "queries": [
+   [
+    "pixabay_video",
+    "multiple exposures"
+   ],
+   [
+    "pixabay_video",
+    "data stacking"
+   ]
+  ],
+  "pick": "px220514",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 59
+ },
+ {
+  "id": 60,
+  "at": "Over a century ago,",
+  "desc": "Over a century ago, Albert Einstein described how gravity bends space and light.",
+  "text": "Over a century ago, Albert Einstein described how gravity bends space and light.",
+  "queries": [
+   [
+    "pixabay_video",
+    "panorama stitching"
+   ],
+   [
+    "pixabay_video",
+    "image synthesis"
+   ]
+  ],
+  "pick": "px201294",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 60
+ },
+ {
+  "id": 61,
+  "at": "Nobody could test the",
+  "desc": "Nobody could test the extreme version of his idea.",
+  "text": "Nobody could test the extreme version of his idea.",
+  "queries": [
+   [
+    "pixabay_video",
+    "human perception"
+   ],
+   [
+    "pixabay_video",
+    "visual limits"
+   ]
+  ],
+  "pick": "px223164",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 61
+ },
+ {
+  "id": 62,
+  "at": "Now we had a",
+  "desc": "Now we had a picture, and the picture matched.",
+  "text": "Now we had a picture, and the picture matched.",
+  "queries": [
+   [
+    "pixabay_video",
+    "faint signals"
+   ],
+   [
+    "pixabay_video",
+    "signal reconstruction"
+   ]
+  ],
+  "pick": "px31442",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 62
+ },
+ {
+  "id": 63,
+  "at": "But there was a",
+  "desc": "But there was a catch, and here is the new twist. Our black hole is not calm.",
+  "text": "But there was a catch, and here is the new twist. Our black hole is not calm.",
+  "queries": [
+   [
+    "pixabay_video",
+    "computer reconstruction"
+   ],
+   [
+    "pixabay_video",
+    "algorithm imaging"
+   ]
+  ],
+  "pick": "px142575",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 63
+ },
+ {
+  "id": 64,
+  "at": "The glowing gas around",
+  "desc": "The glowing gas around it flickers and changes, like a flame in the wind.",
+  "text": "The glowing gas around it flickers and changes, like a flame in the wind.",
+  "queries": [
+   [
+    "pixabay_video",
+    "team verification"
+   ],
+   [
+    "pixabay_video",
+    "peer review"
+   ]
+  ],
+  "pick": "px19641",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 64
+ },
+ {
+  "id": 65,
+  "at": "So the team could",
+  "desc": "So the team could not simply snap one photo.",
+  "text": "So the team could not simply snap one photo.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy survival"
+   ],
+   [
+    "pixabay_video",
+    "black hole influence"
+   ],
+   [
+    "nasa_image",
+    "hubble deep field"
+   ],
+   [
+    "nasa_image",
+    "black hole influence"
+   ]
+  ],
+  "pick": "nasa_8003548",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 65
+ },
+ {
+  "id": 66,
+  "at": "They gathered huge amounts",
+  "desc": "They gathered huge amounts of data and pieced the picture together,",
+  "text": "They gathered huge amounts of data and pieced the picture together,",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole myth"
+   ],
+   [
+    "pixabay_video",
+    "vacuum cleaner myth"
+   ],
+   [
+    "nasa_image",
+    "black hole myth"
+   ]
+  ],
+  "pick": "px43275",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 66
+ },
+ {
+  "id": 67,
+  "at": "the way you stitch",
+  "desc": "the way you stitch a panorama from many shots.",
+  "text": "the way you stitch a panorama from many shots.",
+  "queries": [
+   [
+    "pixabay_video",
+    "gravity far away"
+   ],
+   [
+    "pixabay_video",
+    "inverse square law"
+   ]
+  ],
+  "pick": "px133518",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 67
+ },
+ {
+  "id": 68,
+  "at": "Even then, no human",
+  "desc": "Even then, no human could look at it and say, there it is.",
+  "text": "Even then, no human could look at it and say, there it is.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Sun to black hole"
+   ],
+   [
+    "pixabay_video",
+    "mass equivalence"
+   ],
+   [
+    "nasa_image",
+    "Sun to black hole"
+   ]
+  ],
+  "pick": "nasa_behemoth-black-hole-found-in-an-unlikely-place_26209716511_o",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 68
+ },
+ {
+  "id": 69,
+  "at": "The signals were so",
+  "desc": "The signals were so faint that computers had to rebuild the image,",
+  "text": "The signals were so faint that computers had to rebuild the image,",
+  "queries": [
+   [
+    "pixabay_video",
+    "Earth orbit unchanged"
+   ],
+   [
+    "pixabay_video",
+    "stable trajectory"
+   ]
+  ],
+  "pick": "px1176",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 69
+ },
+ {
+  "id": 70,
+  "at": "and then other teams",
+  "desc": "and then other teams checked it again and again. So here is a question worth ask",
+  "text": "and then other teams checked it again and again. So here is a question worth asking.",
+  "queries": [
+   [
+    "pixabay_video",
+    "cold dark space"
+   ],
+   [
+    "pixabay_video",
+    "lack of sunlight"
+   ],
+   [
+    "nasa_image",
+    "cold dark space"
+   ]
+  ],
+  "pick": "nasa_PIA01937",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 70
+ },
+ {
+  "id": 71,
+  "at": "If our black hole",
+  "desc": "If our black hole is such a monster, why is the Milky Way still here?",
+  "text": "If our black hole is such a monster, why is the Milky Way still here?",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy scale"
+   ],
+   [
+    "pixabay_video",
+    "stellar distribution"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ]
+  ],
+  "pick": "nasa_PIA04210",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 71
+ },
+ {
+  "id": 72,
+  "at": "Why has it not",
+  "desc": "Why has it not eaten everything? Let us clear up the biggest myth about black ho",
+  "text": "Why has it not eaten everything? Let us clear up the biggest myth about black holes.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Milky Way orbit"
+   ],
+   [
+    "pixabay_video",
+    "solar system path"
+   ],
+   [
+    "nasa_image",
+    "Milky Way orbit"
+   ],
+   [
+    "nasa_image",
+    "solar system path"
+   ]
+  ],
+  "pick": "nasa_iss072e646033",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 72
+ },
+ {
+  "id": 73,
+  "at": "They are not cosmic",
+  "desc": "They are not cosmic vacuum cleaners.",
+  "text": "They are not cosmic vacuum cleaners.",
+  "queries": [
+   [
+    "pixabay_video",
+    "safe distance"
+   ],
+   [
+    "pixabay_video",
+    "26k light years"
+   ]
+  ],
+  "pick": "px223165",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 73
+ },
+ {
+  "id": 74,
+  "at": "Far away from a",
+  "desc": "Far away from a black hole, gravity works just like it does for any other object",
+  "text": "Far away from a black hole, gravity works just like it does for any other object with",
+  "queries": [
+   [
+    "pixabay_video",
+    "violent grip"
+   ],
+   [
+    "pixabay_video",
+    "nearby gravity"
+   ]
+  ],
+  "pick": "px130703",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 74
+ },
+ {
+  "id": 75,
+  "at": "the same mass. Imagine",
+  "desc": "the same mass. Imagine the Sun suddenly turned into a black hole with the same m",
+  "text": "the same mass. Imagine the Sun suddenly turned into a black hole with the same mass.",
+  "queries": [
+   [
+    "pixabay_video",
+    "fast moving stars"
+   ],
+   [
+    "pixabay_video",
+    "high velocity stars"
+   ],
+   [
+    "nasa_image",
+    "fast moving stars"
+   ],
+   [
+    "nasa_image",
+    "high velocity stars"
+   ]
+  ],
+  "pick": "nasa_0302062",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 75
+ },
+ {
+  "id": 76,
+  "at": "Earth would keep circling",
+  "desc": "Earth would keep circling in exactly the same orbit.",
+  "text": "Earth would keep circling in exactly the same orbit.",
+  "queries": [
+   [
+    "pixabay_video",
+    "distant stars calm"
+   ],
+   [
+    "pixabay_video",
+    "outer galaxy motion"
+   ],
+   [
+    "nasa_image",
+    "distant stars calm"
+   ],
+   [
+    "nasa_image",
+    "outer galaxy motion"
+   ]
+  ],
+  "pick": "nasa_0400392",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 76
+ },
+ {
+  "id": 77,
+  "at": "It would just get",
+  "desc": "It would just get very cold and very dark.",
+  "text": "It would just get very cold and very dark.",
+  "queries": [
+   [
+    "pixabay_video",
+    "tiny black hole"
+   ],
+   [
+    "pixabay_video",
+    "compact object"
+   ],
+   [
+    "nasa_image",
+    "tiny black hole"
+   ]
+  ],
+  "pick": "nasa_PIA23410",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 77
+ },
+ {
+  "id": 78,
+  "at": "Our galaxy is the",
+  "desc": "Our galaxy is the same story, on a bigger stage.",
+  "text": "Our galaxy is the same story, on a bigger stage.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy mass compare"
+   ],
+   [
+    "pixabay_video",
+    "stellar population"
+   ],
+   [
+    "nasa_image",
+    "galaxy mass compare"
+   ]
+  ],
+  "pick": "nasa_hubble-peers-at-a-distinctly-disorganized-dwarf-galaxy_25568403123_o",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 78
+ },
+ {
+  "id": 79,
+  "at": "The Sun, and all",
+  "desc": "The Sun, and all of us, are traveling around the center of the Milky Way at a sa",
+  "text": "The Sun, and all of us, are traveling around the center of the Milky Way at a safe distance.",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole impact"
+   ],
+   [
+    "pixabay_video",
+    "galaxy evolution"
+   ],
+   [
+    "nasa_image",
+    "black hole impact"
+   ],
+   [
+    "nasa_image",
+    "hubble deep field"
+   ]
+  ],
+  "pick": "px145577",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 79
+ },
+ {
+  "id": 80,
+  "at": "We are about twenty",
+  "desc": "We are about twenty six thousand light-years out, and that is far, far outside a",
+  "text": "We are about twenty six thousand light-years out, and that is far, far outside any danger zone.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy growth"
+   ],
+   [
+    "pixabay_video",
+    "central black hole"
+   ],
+   [
+    "nasa_image",
+    "andromeda galaxy"
+   ],
+   [
+    "nasa_image",
+    "central black hole"
+   ]
+  ],
+  "pick": "nasa_PIA08787",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 80
+ },
+ {
+  "id": 81,
+  "at": "The black hole only",
+  "desc": "The black hole only has a violent grip very close to itself.",
+  "text": "The black hole only has a violent grip very close to itself.",
+  "queries": [
+   [
+    "pixabay_video",
+    "summary"
+   ],
+   [
+    "pixabay_video",
+    "central black hole"
+   ],
+   [
+    "nasa_image",
+    "central black hole"
+   ]
+  ],
+  "pick": "nasa_PIA15806",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 81
+ },
+ {
+  "id": 82,
+  "at": "That is why stars",
+  "desc": "That is why stars near it move so fast, while stars far away barely notice it.",
+  "text": "That is why stars near it move so fast, while stars far away barely notice it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Sagittarius A* star"
+   ],
+   [
+    "pixabay_video",
+    "galactic nucleus"
+   ],
+   [
+    "nasa_image",
+    "Sagittarius A* star"
+   ]
+  ],
+  "pick": "px105851",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 82
+ },
+ {
+  "id": 83,
+  "at": "Now here is another",
+  "desc": "Now here is another surprise. The black hole is a tiny part of the galaxy.",
+  "text": "Now here is another surprise. The black hole is a tiny part of the galaxy.",
+  "queries": [
+   [
+    "pixabay_video",
+    "invisible black hole"
+   ],
+   [
+    "pixabay_video",
+    "undetectable core"
+   ],
+   [
+    "nasa_image",
+    "invisible black hole"
+   ]
+  ],
+  "pick": "nasa_KSC-99pp0771",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 83
+ },
+ {
+  "id": 84,
+  "at": "Its four million Suns",
+  "desc": "Its four million Suns of mass are nothing compared with the hundreds of billions",
+  "text": "Its four million Suns of mass are nothing compared with the hundreds of billions of stars around it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "star racing"
+   ],
+   [
+    "pixabay_video",
+    "high speed stars"
+   ],
+   [
+    "nasa_image",
+    "star cluster"
+   ],
+   [
+    "nasa_image",
+    "high speed stars"
+   ]
+  ],
+  "pick": "nasa_PIA13123",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 84
+ },
+ {
+  "id": 85,
+  "at": "And yet it still",
+  "desc": "And yet it still matters.",
+  "text": "And yet it still matters.",
+  "queries": [
+   [
+    "pixabay_video",
+    "weighing by dance"
+   ],
+   [
+    "pixabay_video",
+    "stellar dynamics"
+   ]
+  ],
+  "pick": "px170591",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 85
+ },
+ {
+  "id": 86,
+  "at": "Many astronomers think that",
+  "desc": "Many astronomers think that giant black holes help shape how galaxies grow and w",
+  "text": "Many astronomers think that giant black holes help shape how galaxies grow and what happens inside them.",
+  "queries": [
+   [
+    "pixabay_video",
+    "global telescope link"
+   ],
+   [
+    "pixabay_video",
+    "intercontinental array"
+   ],
+   [
+    "nasa_image",
+    "global telescope link"
+   ]
+  ],
+  "pick": "px42065",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 86
+ },
+ {
+  "id": 87,
+  "at": "We are still working",
+  "desc": "We are still working out how. So let us put it all together.",
+  "text": "We are still working out how. So let us put it all together.",
+  "queries": [
+   [
+    "pixabay_video",
+    "2022 shadow view"
+   ],
+   [
+    "pixabay_video",
+    "first image capture"
+   ]
+  ],
+  "pick": "px224143",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 87
+ },
+ {
+  "id": 88,
+  "at": "At the center of",
+  "desc": "At the center of our galaxy sits Sagittarius A star,",
+  "text": "At the center of our galaxy sits Sagittarius A star,",
+  "queries": [
+   [
+    "pixabay_video",
+    "photographing darkness"
+   ],
+   [
+    "pixabay_video",
+    "light distortion"
+   ]
+  ],
+  "pick": "px139586",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 88
+ },
+ {
+  "id": 89,
+  "at": "a black hole with",
+  "desc": "a black hole with about four million times the mass of the Sun.",
+  "text": "a black hole with about four million times the mass of the Sun.",
+  "queries": [
+   [
+    "pixabay_video",
+    "light around black hole"
+   ],
+   [
+    "pixabay_video",
+    "gravitational lensing"
+   ],
+   [
+    "nasa_image",
+    "light around black hole"
+   ]
+  ],
+  "pick": "nasa_0300607",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 89
+ },
+ {
+  "id": 90,
+  "at": "We could not see",
+  "desc": "We could not see it.",
+  "text": "We could not see it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "unseen important things"
+   ],
+   [
+    "pixabay_video",
+    "indirect observation"
+   ]
+  ],
+  "pick": "px66121",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 90
+ },
+ {
+  "id": 91,
+  "at": "So we watched the",
+  "desc": "So we watched the stars around it, stars racing at thousands of kilometers every",
+  "text": "So we watched the stars around it, stars racing at thousands of kilometers every second,",
+  "queries": [
+   [
+    "pixabay_video",
+    "brain tingle"
+   ],
+   [
+    "pixabay_video",
+    "engaging science"
+   ]
+  ],
+  "pick": "px141412",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 91
+ },
+ {
+  "id": 92,
+  "at": "and we weighed it",
+  "desc": "and we weighed it by their dance.",
+  "text": "and we weighed it by their dance.",
+  "queries": [
+   [
+    "pixabay_video",
+    "subscribe reminder"
+   ],
+   [
+    "pixabay_video",
+    "call to action"
+   ]
+  ],
+  "pick": "px222962",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 92
+ },
+ {
+  "id": 93,
+  "at": "Then we linked telescopes",
+  "desc": "Then we linked telescopes across our planet, and in twenty twenty two we saw its",
+  "text": "Then we linked telescopes across our planet, and in twenty twenty two we saw its shadow,",
+  "queries": [
+   [
+    "pixabay_video",
+    "viewer comments"
+   ],
+   [
+    "pixabay_video",
+    "question invitation"
+   ]
+  ],
+  "pick": "px139689",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 93
+ },
+ {
+  "id": 94,
+  "at": "a dark circle against",
+  "desc": "a dark circle against glowing gas, twenty six thousand light-years away. Remembe",
+  "text": "a dark circle against glowing gas, twenty six thousand light-years away. Remember that first question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "tangled particles"
+   ],
+   [
+    "pixabay_video",
+    "quantum communication"
+   ],
+   [
+    "nasa_image",
+    "tangled particles"
+   ]
+  ],
+  "pick": "nasa_PIA22449",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 94
+ },
+ {
+  "id": 95,
+  "at": "How do you photograph",
+  "desc": "How do you photograph something that gives off no light? You do not.",
+  "text": "How do you photograph something that gives off no light? You do not.",
+  "queries": [
+   [
+    "pixabay_video",
+    "speed limit beat"
+   ],
+   [
+    "pixabay_video",
+    "faster-than-light theory"
+   ]
+  ],
+  "pick": "px49252",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 95
+ },
+ {
+  "id": 96,
+  "at": "You photograph what it",
+  "desc": "You photograph what it does to the light around it.",
+  "text": "You photograph what it does to the light around it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy center monster"
+   ],
+   [
+    "pixabay_video",
+    "central black hole"
+   ],
+   [
+    "nasa_image",
+    "galaxy center monster"
+   ],
+   [
+    "nasa_image",
+    "central black hole"
+   ]
+  ],
+  "pick": "nasa_PIA19348",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 96
+ },
+ {
+  "id": 97,
+  "at": "And that idea might",
+  "desc": "And that idea might be the deepest lesson in astronomy.",
+  "text": "And that idea might be the deepest lesson in astronomy.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Milky Way circling"
+   ],
+   [
+    "pixabay_video",
+    "galactic rotation"
+   ],
+   [
+    "nasa_image",
+    "Milky Way circling"
+   ]
+  ],
+  "pick": "nasa_PIA24576",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 97
+ },
+ {
+  "id": 98,
+  "at": "Some of the most",
+  "desc": "Some of the most important things in the universe cannot be seen directly.",
+  "text": "Some of the most important things in the universe cannot be seen directly.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Sagittarius A mass"
+   ],
+   [
+    "pixabay_video",
+    "four million suns"
+   ]
+  ],
+  "pick": "px143016",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 98
+ },
+ {
+  "id": 99,
+  "at": "We learn about them",
+  "desc": "We learn about them by watching their effects.",
+  "text": "We learn about them by watching their effects.",
+  "queries": [
+   [
+    "pixabay_video",
+    "distance to center"
+   ],
+   [
+    "pixabay_video",
+    "26k light years"
+   ]
+  ],
+  "pick": "px210884",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 99
+ },
+ {
+  "id": 100,
+  "at": "If this video made",
+  "desc": "If this video made your brain tingle, like the video,",
+  "text": "If this video made your brain tingle, like the video,",
+  "queries": [
+   [
+    "pixabay_video",
+    "light travel time"
+   ],
+   [
+    "pixabay_video",
+    "ancient photons"
+   ]
+  ],
+  "pick": "px220514",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 100
+ },
+ {
+  "id": 101,
+  "at": "subscribe, and tap the",
+  "desc": "subscribe, and tap the bell icon so you never miss the next chapter of the story",
+  "text": "subscribe, and tap the bell icon so you never miss the next chapter of the story.",
+  "queries": [
+   [
+    "pixabay_video",
+    "no light object"
+   ],
+   [
+    "pixabay_video",
+    "black hole silhouette"
+   ],
+   [
+    "nasa_image",
+    "black hole silhouette"
+   ]
+  ],
+  "pick": "nasa_PIA07899",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 101
+ },
+ {
+  "id": 102,
+  "at": "And now we want",
+  "desc": "And now we want to hear from you. What would you like to know about black holes?",
+  "text": "And now we want to hear from you. What would you like to know about black holes?",
+  "queries": [
+   [
+    "pixabay_video",
+    "weighing invisible"
+   ],
+   [
+    "pixabay_video",
+    "gravity effects"
+   ]
+  ],
+  "pick": "px201294",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 102
+ },
+ {
+  "id": 103,
+  "at": "Ask your science question",
+  "desc": "Ask your science question in the comments, and we will answer it.",
+  "text": "Ask your science question in the comments, and we will answer it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "kid trick analogy"
+   ],
+   [
+    "pixabay_video",
+    "simple experiment"
+   ]
+  ],
+  "pick": "px11163",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 103
+ },
+ {
+  "id": 104,
+  "at": "And next time: what",
+  "desc": "And next time: what if tangled particles could whisper across space\u2014could we fin",
+  "text": "And next time: what if tangled particles could whisper across space\u2014could we finally beat the speed limit of communication?",
+  "queries": [
+   [
+    "pixabay_video",
+    "gravity drag"
+   ],
+   [
+    "pixabay_video",
+    "orbiting stars"
+   ],
+   [
+    "nasa_image",
+    "pleiades"
+   ]
+  ],
+  "pick": "nasa_PIA06339",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 104
+ }
+]
