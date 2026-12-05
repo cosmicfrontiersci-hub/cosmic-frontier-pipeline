@@ -1,0 +1,230 @@
+[
+ {
+  "id": 1,
+  "at": "A single coin of",
+  "desc": "A single coin of pennies sits on a table.",
+  "text": "A single coin of pennies sits on a table.",
+  "queries": [
+   [
+    "pixabay_video",
+    "penny"
+   ],
+   [
+    "pixabay_video",
+    "copper coin"
+   ]
+  ],
+  "pick": "px143016",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Imagine shooting one electron",
+  "desc": "Imagine shooting one electron at a screen through two tiny slits.",
+  "text": "Imagine shooting one electron at a screen through two tiny slits.",
+  "queries": [
+   [
+    "pixabay_video",
+    "electron beam"
+   ],
+   [
+    "pixabay_video",
+    "double slit"
+   ]
+  ],
+  "pick": "px12500",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "Each electron lands in",
+  "desc": "Each electron lands in a single spot, like a pin dropped on a board.",
+  "text": "Each electron lands in a single spot, like a pin dropped on a board.",
+  "queries": [
+   [
+    "pixabay_video",
+    "metal pin"
+   ],
+   [
+    "pixabay_video",
+    "pinboard"
+   ]
+  ],
+  "pick": "px131499",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "After thousands of shots",
+  "desc": "After thousands of shots the spots arrange themselves into a ripple of bright an",
+  "text": "After thousands of shots the spots arrange themselves into a ripple of bright and dark bands,",
+  "queries": [
+   [
+    "pixabay_video",
+    "interference pattern"
+   ],
+   [
+    "pixabay_video",
+    "diffraction fringes"
+   ]
+  ],
+  "pick": "px159048",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "the interference pattern that",
+  "desc": "the interference pattern that proves the electron behaves like a wave.",
+  "text": "the interference pattern that proves the electron behaves like a wave.",
+  "queries": [
+   [
+    "pixabay_video",
+    "quantum wave"
+   ],
+   [
+    "pixabay_video",
+    "wave particle duality"
+   ],
+   [
+    "nasa_image",
+    "wave particle duality"
+   ]
+  ],
+  "pick": "px110638",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "When a detector watches",
+  "desc": "When a detector watches which slit the electron uses,",
+  "text": "When a detector watches which slit the electron uses,",
+  "queries": [
+   [
+    "pixabay_video",
+    "particle detector"
+   ],
+   [
+    "pixabay_video",
+    "observation detector"
+   ],
+   [
+    "nasa_image",
+    "particle detector"
+   ]
+  ],
+  "pick": "nasa_iss075e0086247",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "the ripple vanishes and",
+  "desc": "the ripple vanishes and the spots spread out like a single\u2011slit shadow.",
+  "text": "the ripple vanishes and the spots spread out like a single\u2011slit shadow.",
+  "queries": [
+   [
+    "pixabay_video",
+    "single slit diffraction"
+   ],
+   [
+    "pixabay_video",
+    "shadow pattern"
+   ]
+  ],
+  "pick": "px92334",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "This experiment shows that",
+  "desc": "This experiment shows that particles can act as waves and that observation chang",
+  "text": "This experiment shows that particles can act as waves and that observation changes reality.",
+  "queries": [
+   [
+    "pixabay_video",
+    "quantum superposition"
+   ],
+   [
+    "pixabay_video",
+    "wave particle"
+   ],
+   [
+    "nasa_image",
+    "wave particle"
+   ]
+  ],
+  "pick": "nasa_PIA07960",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery.",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery.",
+  "queries": [
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "pixabay_video",
+    "spiral galaxy"
+   ],
+   [
+    "nasa_image",
+    "milky way infrared"
+   ],
+   [
+    "nasa_image",
+    "hubble deep field"
+   ]
+  ],
+  "pick": "nasa_PIA13932",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Got a science question?",
+  "desc": "Got a science question? Ask it in the comments. The double\u2011slit experiment.",
+  "text": "Got a science question? Ask it in the comments. The double\u2011slit experiment.",
+  "queries": [
+   [
+    "pixabay_video",
+    "star field"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "white dwarf"
+   ],
+   [
+    "nasa_image",
+    "orion nebula"
+   ]
+  ],
+  "pick": "nasa_PIA13448",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]

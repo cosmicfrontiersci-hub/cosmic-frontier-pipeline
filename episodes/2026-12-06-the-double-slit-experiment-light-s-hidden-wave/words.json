@@ -1,0 +1,612 @@
+[
+ {
+  "text": "A",
+  "start": 0.1,
+  "end": 0.281
+ },
+ {
+  "text": "single",
+  "start": 0.294,
+  "end": 0.669
+ },
+ {
+  "text": "coin",
+  "start": 0.683,
+  "end": 1.003
+ },
+ {
+  "text": "of",
+  "start": 1.017,
+  "end": 1.128
+ },
+ {
+  "text": "pennies",
+  "start": 1.142,
+  "end": 1.558
+ },
+ {
+  "text": "sits",
+  "start": 1.572,
+  "end": 1.85
+ },
+ {
+  "text": "on",
+  "start": 1.864,
+  "end": 1.961
+ },
+ {
+  "text": "a",
+  "start": 1.975,
+  "end": 2.031
+ },
+ {
+  "text": "table",
+  "start": 2.044,
+  "end": 2.461
+ },
+ {
+  "text": "Imagine",
+  "start": 2.869,
+  "end": 3.397
+ },
+ {
+  "text": "shooting",
+  "start": 3.411,
+  "end": 3.772
+ },
+ {
+  "text": "one",
+  "start": 3.786,
+  "end": 3.939
+ },
+ {
+  "text": "electron",
+  "start": 3.953,
+  "end": 4.536
+ },
+ {
+  "text": "at",
+  "start": 4.55,
+  "end": 4.661
+ },
+ {
+  "text": "a",
+  "start": 4.675,
+  "end": 4.731
+ },
+ {
+  "text": "screen",
+  "start": 4.744,
+  "end": 5.175
+ },
+ {
+  "text": "through",
+  "start": 5.189,
+  "end": 5.383
+ },
+ {
+  "text": "two",
+  "start": 5.397,
+  "end": 5.675
+ },
+ {
+  "text": "tiny",
+  "start": 5.689,
+  "end": 6.036
+ },
+ {
+  "text": "slits",
+  "start": 6.05,
+  "end": 6.619
+ },
+ {
+  "text": "Each",
+  "start": 7.022,
+  "end": 7.286
+ },
+ {
+  "text": "electron",
+  "start": 7.3,
+  "end": 7.883
+ },
+ {
+  "text": "lands",
+  "start": 7.897,
+  "end": 8.203
+ },
+ {
+  "text": "in",
+  "start": 8.217,
+  "end": 8.286
+ },
+ {
+  "text": "a",
+  "start": 8.3,
+  "end": 8.356
+ },
+ {
+  "text": "single",
+  "start": 8.369,
+  "end": 8.786
+ },
+ {
+  "text": "spot",
+  "start": 8.8,
+  "end": 9.217
+ },
+ {
+  "text": "like",
+  "start": 9.633,
+  "end": 9.786
+ },
+ {
+  "text": "a",
+  "start": 9.8,
+  "end": 9.856
+ },
+ {
+  "text": "pin",
+  "start": 9.869,
+  "end": 10.147
+ },
+ {
+  "text": "dropped",
+  "start": 10.161,
+  "end": 10.522
+ },
+ {
+  "text": "on",
+  "start": 10.536,
+  "end": 10.619
+ },
+ {
+  "text": "a",
+  "start": 10.633,
+  "end": 10.689
+ },
+ {
+  "text": "board",
+  "start": 10.703,
+  "end": 11.078
+ },
+ {
+  "text": "After",
+  "start": 11.481,
+  "end": 11.869
+ },
+ {
+  "text": "thousands",
+  "start": 11.883,
+  "end": 12.397
+ },
+ {
+  "text": "of",
+  "start": 12.411,
+  "end": 12.481
+ },
+ {
+  "text": "shots",
+  "start": 12.494,
+  "end": 12.911
+ },
+ {
+  "text": "the",
+  "start": 12.925,
+  "end": 13.022
+ },
+ {
+  "text": "spots",
+  "start": 13.036,
+  "end": 13.439
+ },
+ {
+  "text": "arrange",
+  "start": 13.453,
+  "end": 13.953
+ },
+ {
+  "text": "themselves",
+  "start": 13.967,
+  "end": 14.522
+ },
+ {
+  "text": "into",
+  "start": 14.536,
+  "end": 14.828
+ },
+ {
+  "text": "a",
+  "start": 14.842,
+  "end": 14.925
+ },
+ {
+  "text": "ripple",
+  "start": 14.939,
+  "end": 15.314
+ },
+ {
+  "text": "of",
+  "start": 15.328,
+  "end": 15.425
+ },
+ {
+  "text": "bright",
+  "start": 15.439,
+  "end": 15.869
+ },
+ {
+  "text": "and",
+  "start": 15.897,
+  "end": 15.994
+ },
+ {
+  "text": "dark",
+  "start": 16.008,
+  "end": 16.328
+ },
+ {
+  "text": "bands",
+  "start": 16.342,
+  "end": 16.828
+ },
+ {
+  "text": "the",
+  "start": 17.161,
+  "end": 17.258
+ },
+ {
+  "text": "interference",
+  "start": 17.272,
+  "end": 17.869
+ },
+ {
+  "text": "pattern",
+  "start": 17.883,
+  "end": 18.328
+ },
+ {
+  "text": "that",
+  "start": 18.342,
+  "end": 18.494
+ },
+ {
+  "text": "proves",
+  "start": 18.508,
+  "end": 18.897
+ },
+ {
+  "text": "the",
+  "start": 18.911,
+  "end": 18.994
+ },
+ {
+  "text": "electron",
+  "start": 19.008,
+  "end": 19.661
+ },
+ {
+  "text": "behaves",
+  "start": 19.675,
+  "end": 20.175
+ },
+ {
+  "text": "like",
+  "start": 20.189,
+  "end": 20.328
+ },
+ {
+  "text": "a",
+  "start": 20.342,
+  "end": 20.397
+ },
+ {
+  "text": "wave",
+  "start": 20.411,
+  "end": 20.856
+ },
+ {
+  "text": "When",
+  "start": 21.258,
+  "end": 21.481
+ },
+ {
+  "text": "a",
+  "start": 21.494,
+  "end": 21.536
+ },
+ {
+  "text": "detector",
+  "start": 21.55,
+  "end": 22.022
+ },
+ {
+  "text": "watches",
+  "start": 22.036,
+  "end": 22.494
+ },
+ {
+  "text": "which",
+  "start": 22.508,
+  "end": 22.703
+ },
+ {
+  "text": "slit",
+  "start": 22.717,
+  "end": 23.064
+ },
+ {
+  "text": "the",
+  "start": 23.078,
+  "end": 23.161
+ },
+ {
+  "text": "electron",
+  "start": 23.175,
+  "end": 23.786
+ },
+ {
+  "text": "uses",
+  "start": 23.8,
+  "end": 24.314
+ },
+ {
+  "text": "the",
+  "start": 24.494,
+  "end": 24.592
+ },
+ {
+  "text": "ripple",
+  "start": 24.606,
+  "end": 24.897
+ },
+ {
+  "text": "vanishes",
+  "start": 24.911,
+  "end": 25.633
+ },
+ {
+  "text": "and",
+  "start": 25.675,
+  "end": 25.8
+ },
+ {
+  "text": "the",
+  "start": 25.814,
+  "end": 25.883
+ },
+ {
+  "text": "spots",
+  "start": 25.897,
+  "end": 26.383
+ },
+ {
+  "text": "spread",
+  "start": 26.397,
+  "end": 26.786
+ },
+ {
+  "text": "out",
+  "start": 26.8,
+  "end": 26.994
+ },
+ {
+  "text": "like",
+  "start": 27.008,
+  "end": 27.175
+ },
+ {
+  "text": "a",
+  "start": 27.189,
+  "end": 27.244
+ },
+ {
+  "text": "single\u2011slit",
+  "start": 27.258,
+  "end": 28.036
+ },
+ {
+  "text": "shadow",
+  "start": 28.05,
+  "end": 28.578
+ },
+ {
+  "text": "This",
+  "start": 28.981,
+  "end": 29.258
+ },
+ {
+  "text": "experiment",
+  "start": 29.272,
+  "end": 29.883
+ },
+ {
+  "text": "shows",
+  "start": 29.897,
+  "end": 30.286
+ },
+ {
+  "text": "that",
+  "start": 30.3,
+  "end": 30.481
+ },
+ {
+  "text": "particles",
+  "start": 30.494,
+  "end": 31.092
+ },
+ {
+  "text": "can",
+  "start": 31.106,
+  "end": 31.314
+ },
+ {
+  "text": "act",
+  "start": 31.342,
+  "end": 31.619
+ },
+ {
+  "text": "as",
+  "start": 31.633,
+  "end": 31.758
+ },
+ {
+  "text": "waves",
+  "start": 31.772,
+  "end": 32.286
+ },
+ {
+  "text": "and",
+  "start": 32.369,
+  "end": 32.494
+ },
+ {
+  "text": "that",
+  "start": 32.508,
+  "end": 32.675
+ },
+ {
+  "text": "observation",
+  "start": 32.689,
+  "end": 33.467
+ },
+ {
+  "text": "changes",
+  "start": 33.481,
+  "end": 33.953
+ },
+ {
+  "text": "reality",
+  "start": 33.967,
+  "end": 34.592
+ },
+ {
+  "text": "Like",
+  "start": 35.116,
+  "end": 35.394
+ },
+ {
+  "text": "this",
+  "start": 35.408,
+  "end": 35.824
+ },
+ {
+  "text": "subscribe",
+  "start": 36.047,
+  "end": 36.616
+ },
+ {
+  "text": "and",
+  "start": 36.977,
+  "end": 37.074
+ },
+ {
+  "text": "tap",
+  "start": 37.088,
+  "end": 37.408
+ },
+ {
+  "text": "the",
+  "start": 37.422,
+  "end": 37.519
+ },
+ {
+  "text": "bell",
+  "start": 37.533,
+  "end": 37.81
+ },
+ {
+  "text": "so",
+  "start": 37.866,
+  "end": 37.991
+ },
+ {
+  "text": "you",
+  "start": 38.005,
+  "end": 38.13
+ },
+ {
+  "text": "never",
+  "start": 38.144,
+  "end": 38.422
+ },
+ {
+  "text": "miss",
+  "start": 38.435,
+  "end": 38.644
+ },
+ {
+  "text": "the",
+  "start": 38.658,
+  "end": 38.755
+ },
+ {
+  "text": "next",
+  "start": 38.769,
+  "end": 39.06
+ },
+ {
+  "text": "mystery",
+  "start": 39.074,
+  "end": 39.588
+ },
+ {
+  "text": "Got",
+  "start": 39.997,
+  "end": 40.205
+ },
+ {
+  "text": "a",
+  "start": 40.219,
+  "end": 40.26
+ },
+ {
+  "text": "science",
+  "start": 40.274,
+  "end": 40.677
+ },
+ {
+  "text": "question",
+  "start": 40.691,
+  "end": 41.149
+ },
+ {
+  "text": "Ask",
+  "start": 41.552,
+  "end": 41.941
+ },
+ {
+  "text": "it",
+  "start": 41.955,
+  "end": 42.038
+ },
+ {
+  "text": "in",
+  "start": 42.052,
+  "end": 42.122
+ },
+ {
+  "text": "the",
+  "start": 42.135,
+  "end": 42.219
+ },
+ {
+  "text": "comments",
+  "start": 42.233,
+  "end": 42.913
+ },
+ {
+  "text": "The",
+  "start": 43.316,
+  "end": 43.524
+ },
+ {
+  "text": "double\u2011slit",
+  "start": 43.538,
+  "end": 44.108
+ },
+ {
+  "text": "experiment",
+  "start": 44.122,
+  "end": 44.858
+ }
+]
