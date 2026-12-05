@@ -1,0 +1,647 @@
+[
+ {
+  "text": "A",
+  "start": 0.1,
+  "end": 0.294
+ },
+ {
+  "text": "cup",
+  "start": 0.308,
+  "end": 0.517
+ },
+ {
+  "text": "of",
+  "start": 0.531,
+  "end": 0.628
+ },
+ {
+  "text": "water",
+  "start": 0.642,
+  "end": 1.003
+ },
+ {
+  "text": "can",
+  "start": 1.017,
+  "end": 1.197
+ },
+ {
+  "text": "boil",
+  "start": 1.211,
+  "end": 1.628
+ },
+ {
+  "text": "and",
+  "start": 1.642,
+  "end": 1.739
+ },
+ {
+  "text": "freeze",
+  "start": 1.753,
+  "end": 2.169
+ },
+ {
+  "text": "at",
+  "start": 2.183,
+  "end": 2.253
+ },
+ {
+  "text": "the",
+  "start": 2.267,
+  "end": 2.35
+ },
+ {
+  "text": "same",
+  "start": 2.364,
+  "end": 2.697
+ },
+ {
+  "text": "time",
+  "start": 2.711,
+  "end": 3.1
+ },
+ {
+  "text": "This",
+  "start": 3.508,
+  "end": 3.8
+ },
+ {
+  "text": "happens",
+  "start": 3.814,
+  "end": 4.161
+ },
+ {
+  "text": "at",
+  "start": 4.175,
+  "end": 4.258
+ },
+ {
+  "text": "water\u2019s",
+  "start": 4.272,
+  "end": 4.717
+ },
+ {
+  "text": "triple",
+  "start": 4.731,
+  "end": 5.119
+ },
+ {
+  "text": "point",
+  "start": 5.133,
+  "end": 5.522
+ },
+ {
+  "text": "where",
+  "start": 5.536,
+  "end": 5.647
+ },
+ {
+  "text": "the",
+  "start": 5.661,
+  "end": 5.744
+ },
+ {
+  "text": "temperature",
+  "start": 5.758,
+  "end": 6.286
+ },
+ {
+  "text": "sits",
+  "start": 6.3,
+  "end": 6.633
+ },
+ {
+  "text": "at",
+  "start": 6.647,
+  "end": 6.744
+ },
+ {
+  "text": "about",
+  "start": 6.758,
+  "end": 7.05
+ },
+ {
+  "text": "zero",
+  "start": 7.064,
+  "end": 7.439
+ },
+ {
+  "text": "point",
+  "start": 7.453,
+  "end": 7.828
+ },
+ {
+  "text": "zero",
+  "start": 7.842,
+  "end": 8.203
+ },
+ {
+  "text": "one",
+  "start": 8.217,
+  "end": 8.397
+ },
+ {
+  "text": "degrees",
+  "start": 8.411,
+  "end": 8.856
+ },
+ {
+  "text": "Celsius",
+  "start": 8.869,
+  "end": 9.578
+ },
+ {
+  "text": "and",
+  "start": 9.606,
+  "end": 9.744
+ },
+ {
+  "text": "the",
+  "start": 9.758,
+  "end": 9.842
+ },
+ {
+  "text": "pressure",
+  "start": 9.856,
+  "end": 10.356
+ },
+ {
+  "text": "is",
+  "start": 10.369,
+  "end": 10.536
+ },
+ {
+  "text": "six",
+  "start": 10.55,
+  "end": 10.897
+ },
+ {
+  "text": "hundred",
+  "start": 10.911,
+  "end": 11.217
+ },
+ {
+  "text": "eleven",
+  "start": 11.231,
+  "end": 11.592
+ },
+ {
+  "text": "point",
+  "start": 11.606,
+  "end": 11.967
+ },
+ {
+  "text": "six",
+  "start": 11.981,
+  "end": 12.328
+ },
+ {
+  "text": "five",
+  "start": 12.342,
+  "end": 12.689
+ },
+ {
+  "text": "seven",
+  "start": 12.703,
+  "end": 13.05
+ },
+ {
+  "text": "pascals",
+  "start": 13.064,
+  "end": 13.883
+ },
+ {
+  "text": "At",
+  "start": 14.286,
+  "end": 14.494
+ },
+ {
+  "text": "this",
+  "start": 14.508,
+  "end": 14.675
+ },
+ {
+  "text": "spot",
+  "start": 14.689,
+  "end": 14.953
+ },
+ {
+  "text": "the",
+  "start": 14.967,
+  "end": 15.064
+ },
+ {
+  "text": "liquid",
+  "start": 15.078,
+  "end": 15.494
+ },
+ {
+  "text": "solid",
+  "start": 15.883,
+  "end": 16.328
+ },
+ {
+  "text": "and",
+  "start": 16.342,
+  "end": 16.425
+ },
+ {
+  "text": "vapor",
+  "start": 16.439,
+  "end": 16.869
+ },
+ {
+  "text": "phases",
+  "start": 16.883,
+  "end": 17.383
+ },
+ {
+  "text": "coexist",
+  "start": 17.397,
+  "end": 18.092
+ },
+ {
+  "text": "in",
+  "start": 18.106,
+  "end": 18.189
+ },
+ {
+  "text": "balance",
+  "start": 18.203,
+  "end": 18.814
+ },
+ {
+  "text": "Molecules",
+  "start": 19.217,
+  "end": 20.022
+ },
+ {
+  "text": "have",
+  "start": 20.036,
+  "end": 20.175
+ },
+ {
+  "text": "enough",
+  "start": 20.189,
+  "end": 20.564
+ },
+ {
+  "text": "energy",
+  "start": 20.592,
+  "end": 20.897
+ },
+ {
+  "text": "to",
+  "start": 20.911,
+  "end": 21.036
+ },
+ {
+  "text": "escape",
+  "start": 21.05,
+  "end": 21.606
+ },
+ {
+  "text": "as",
+  "start": 21.619,
+  "end": 21.703
+ },
+ {
+  "text": "steam",
+  "start": 21.717,
+  "end": 22.161
+ },
+ {
+  "text": "while",
+  "start": 22.175,
+  "end": 22.397
+ },
+ {
+  "text": "others",
+  "start": 22.411,
+  "end": 22.744
+ },
+ {
+  "text": "lock",
+  "start": 22.758,
+  "end": 23.064
+ },
+ {
+  "text": "into",
+  "start": 23.078,
+  "end": 23.286
+ },
+ {
+  "text": "an",
+  "start": 23.3,
+  "end": 23.411
+ },
+ {
+  "text": "ice",
+  "start": 23.425,
+  "end": 23.675
+ },
+ {
+  "text": "crystal",
+  "start": 23.689,
+  "end": 24.133
+ },
+ {
+  "text": "lattice",
+  "start": 24.147,
+  "end": 24.675
+ },
+ {
+  "text": "You",
+  "start": 25.078,
+  "end": 25.272
+ },
+ {
+  "text": "can",
+  "start": 25.286,
+  "end": 25.411
+ },
+ {
+  "text": "see",
+  "start": 25.425,
+  "end": 25.606
+ },
+ {
+  "text": "tiny",
+  "start": 25.619,
+  "end": 26.05
+ },
+ {
+  "text": "bubbles",
+  "start": 26.064,
+  "end": 26.481
+ },
+ {
+  "text": "rising",
+  "start": 26.494,
+  "end": 26.994
+ },
+ {
+  "text": "as",
+  "start": 27.008,
+  "end": 27.119
+ },
+ {
+  "text": "frost",
+  "start": 27.133,
+  "end": 27.578
+ },
+ {
+  "text": "forms",
+  "start": 27.592,
+  "end": 27.994
+ },
+ {
+  "text": "on",
+  "start": 28.008,
+  "end": 28.092
+ },
+ {
+  "text": "the",
+  "start": 28.106,
+  "end": 28.175
+ },
+ {
+  "text": "surface",
+  "start": 28.189,
+  "end": 28.842
+ },
+ {
+  "text": "Like",
+  "start": 29.244,
+  "end": 29.508
+ },
+ {
+  "text": "this",
+  "start": 29.522,
+  "end": 29.925
+ },
+ {
+  "text": "subscribe",
+  "start": 30.161,
+  "end": 30.758
+ },
+ {
+  "text": "and",
+  "start": 31.133,
+  "end": 31.231
+ },
+ {
+  "text": "tap",
+  "start": 31.244,
+  "end": 31.55
+ },
+ {
+  "text": "the",
+  "start": 31.564,
+  "end": 31.647
+ },
+ {
+  "text": "bell",
+  "start": 31.661,
+  "end": 31.967
+ },
+ {
+  "text": "so",
+  "start": 32.036,
+  "end": 32.161
+ },
+ {
+  "text": "you",
+  "start": 32.175,
+  "end": 32.3
+ },
+ {
+  "text": "never",
+  "start": 32.314,
+  "end": 32.564
+ },
+ {
+  "text": "miss",
+  "start": 32.578,
+  "end": 32.814
+ },
+ {
+  "text": "next",
+  "start": 32.828,
+  "end": 33.133
+ },
+ {
+  "text": "mystery",
+  "start": 33.147,
+  "end": 33.689
+ },
+ {
+  "text": "and",
+  "start": 33.981,
+  "end": 34.133
+ },
+ {
+  "text": "watch",
+  "start": 34.147,
+  "end": 34.397
+ },
+ {
+  "text": "full",
+  "start": 34.411,
+  "end": 34.717
+ },
+ {
+  "text": "video",
+  "start": 34.731,
+  "end": 35.189
+ },
+ {
+  "text": "through",
+  "start": 35.203,
+  "end": 35.356
+ },
+ {
+  "text": "the",
+  "start": 35.369,
+  "end": 35.481
+ },
+ {
+  "text": "link",
+  "start": 35.494,
+  "end": 35.772
+ },
+ {
+  "text": "in",
+  "start": 35.786,
+  "end": 35.856
+ },
+ {
+  "text": "description",
+  "start": 35.869,
+  "end": 36.481
+ },
+ {
+  "text": "Got",
+  "start": 36.988,
+  "end": 37.196
+ },
+ {
+  "text": "a",
+  "start": 37.21,
+  "end": 37.252
+ },
+ {
+  "text": "science",
+  "start": 37.266,
+  "end": 37.669
+ },
+ {
+  "text": "question",
+  "start": 37.682,
+  "end": 38.141
+ },
+ {
+  "text": "Ask",
+  "start": 38.549,
+  "end": 38.938
+ },
+ {
+  "text": "it",
+  "start": 38.952,
+  "end": 39.035
+ },
+ {
+  "text": "in",
+  "start": 39.049,
+  "end": 39.119
+ },
+ {
+  "text": "the",
+  "start": 39.132,
+  "end": 39.216
+ },
+ {
+  "text": "comments",
+  "start": 39.23,
+  "end": 39.91
+ },
+ {
+  "text": "Now",
+  "start": 40.313,
+  "end": 40.549
+ },
+ {
+  "text": "you",
+  "start": 40.563,
+  "end": 40.688
+ },
+ {
+  "text": "know",
+  "start": 40.702,
+  "end": 40.869
+ },
+ {
+  "text": "how",
+  "start": 40.882,
+  "end": 41.091
+ },
+ {
+  "text": "a",
+  "start": 41.105,
+  "end": 41.174
+ },
+ {
+  "text": "cup",
+  "start": 41.188,
+  "end": 41.424
+ },
+ {
+  "text": "of",
+  "start": 41.438,
+  "end": 41.521
+ },
+ {
+  "text": "water",
+  "start": 41.535,
+  "end": 41.882
+ },
+ {
+  "text": "can",
+  "start": 41.896,
+  "end": 42.063
+ },
+ {
+  "text": "boil",
+  "start": 42.077,
+  "end": 42.494
+ },
+ {
+  "text": "and",
+  "start": 42.507,
+  "end": 42.605
+ },
+ {
+  "text": "freeze",
+  "start": 42.619,
+  "end": 43.035
+ },
+ {
+  "text": "at",
+  "start": 43.049,
+  "end": 43.119
+ },
+ {
+  "text": "the",
+  "start": 43.132,
+  "end": 43.216
+ },
+ {
+  "text": "same",
+  "start": 43.23,
+  "end": 43.563
+ },
+ {
+  "text": "time",
+  "start": 43.577,
+  "end": 43.952
+ }
+]

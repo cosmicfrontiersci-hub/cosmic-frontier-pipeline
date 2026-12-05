@@ -1,0 +1,226 @@
+[
+ {
+  "id": 1,
+  "at": "A cup of water",
+  "desc": "A cup of water can boil and freeze at the same time.",
+  "text": "A cup of water can boil and freeze at the same time.",
+  "queries": [
+   [
+    "pixabay_video",
+    "boiling water"
+   ],
+   [
+    "pixabay_video",
+    "freezing water"
+   ]
+  ],
+  "pick": "px327639",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "This happens at water\u2019s",
+  "desc": "This happens at water\u2019s triple point where the temperature sits at about zero po",
+  "text": "This happens at water\u2019s triple point where the temperature sits at about zero point zero one",
+  "queries": [
+   [
+    "pixabay_video",
+    "triple point"
+   ],
+   [
+    "pixabay_video",
+    "phase diagram"
+   ]
+  ],
+  "pick": "px191253",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "degrees Celsius and the",
+  "desc": "degrees Celsius and the pressure is six hundred eleven point six five seven pasc",
+  "text": "degrees Celsius and the pressure is six hundred eleven point six five seven pascals.",
+  "queries": [
+   [
+    "pixabay_video",
+    "temperature 0.001\u00b0C"
+   ],
+   [
+    "pixabay_video",
+    "pressure 611.657 Pa"
+   ]
+  ],
+  "pick": "px160403",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "At this spot the",
+  "desc": "At this spot the liquid, solid and vapor phases coexist in balance.",
+  "text": "At this spot the liquid, solid and vapor phases coexist in balance.",
+  "queries": [
+   [
+    "pixabay_video",
+    "coexisting phases"
+   ],
+   [
+    "pixabay_video",
+    "liquid solid vapor"
+   ]
+  ],
+  "pick": "px197483",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Molecules have enough energy",
+  "desc": "Molecules have enough energy to escape as steam while others lock into an ice cr",
+  "text": "Molecules have enough energy to escape as steam while others lock into an ice crystal lattice.",
+  "queries": [
+   [
+    "pixabay_video",
+    "molecular motion"
+   ],
+   [
+    "pixabay_video",
+    "ice crystal lattice"
+   ]
+  ],
+  "pick": "px142698",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "You can see tiny",
+  "desc": "You can see tiny bubbles rising as frost forms on the surface.",
+  "text": "You can see tiny bubbles rising as frost forms on the surface.",
+  "queries": [
+   [
+    "pixabay_video",
+    "bubbles in liquid"
+   ],
+   [
+    "pixabay_video",
+    "frost formation"
+   ]
+  ],
+  "pick": "px104785",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula swirl"
+   ],
+   [
+    "pixabay_video",
+    "galaxy core"
+   ],
+   [
+    "nasa_image",
+    "nebula hubble"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ]
+  ],
+  "pick": "nasa_PIA07909",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch full video",
+  "desc": "and watch full video through the link in description. Got a science question?",
+  "text": "and watch full video through the link in description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "deep space view"
+   ],
+   [
+    "pixabay_video",
+    "cosmic background"
+   ],
+   [
+    "nasa_image",
+    "deep space view"
+   ],
+   [
+    "nasa_image",
+    "cosmic background"
+   ]
+  ],
+  "pick": "nasa_PIA18855",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments.",
+  "text": "Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "star field"
+   ],
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "nasa_image",
+    "red giant star"
+   ],
+   [
+    "nasa_image",
+    "milky way infrared"
+   ]
+  ],
+  "pick": "nasa_PIA12465",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Now you know how",
+  "desc": "Now you know how a cup of water can boil and freeze at the same time.",
+  "text": "Now you know how a cup of water can boil and freeze at the same time.",
+  "queries": [
+   [
+    "pixabay_video",
+    "water molecule animation"
+   ],
+   [
+    "pixabay_video",
+    "phase transition"
+   ]
+  ],
+  "pick": "px9789",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
