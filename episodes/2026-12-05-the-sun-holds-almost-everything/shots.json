@@ -1,0 +1,298 @@
+[
+ {
+  "id": 1,
+  "at": "The Sun holds almost",
+  "desc": "The Sun holds almost everything in our solar system.",
+  "text": "The Sun holds almost everything in our solar system.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Sun"
+   ],
+   [
+    "pixabay_video",
+    "solar system"
+   ],
+   [
+    "nasa_image",
+    "sun corona"
+   ],
+   [
+    "nasa_image",
+    "solar system"
+   ]
+  ],
+  "pick": "nasa_PIA14348",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Imagine a single ball",
+  "desc": "Imagine a single ball of fire that carries ninety nine point eight percent of al",
+  "text": "Imagine a single ball of fire that carries ninety nine point eight percent of all the",
+  "queries": [
+   [
+    "pixabay_video",
+    "Sun"
+   ],
+   [
+    "pixabay_video",
+    "stellar core"
+   ],
+   [
+    "nasa_image",
+    "solar eruption"
+   ]
+  ],
+  "pick": "nasa_s73-33788",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "mass out there.",
+  "desc": "mass out there.",
+  "text": "mass out there.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Sun"
+   ],
+   [
+    "pixabay_video",
+    "solar mass"
+   ],
+   [
+    "nasa_image",
+    "sunspot"
+   ],
+   [
+    "nasa_image",
+    "solar mass"
+   ]
+  ],
+  "pick": "nasa_PIA21836",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Its volume is so",
+  "desc": "Its volume is so huge that about one point three million Earths could fit inside",
+  "text": "Its volume is so huge that about one point three million Earths could fit inside it",
+  "queries": [
+   [
+    "pixabay_video",
+    "Sun"
+   ],
+   [
+    "pixabay_video",
+    "solar mass percentage"
+   ],
+   [
+    "nasa_image",
+    "solar dynamics observatory sun"
+   ],
+   [
+    "nasa_image",
+    "solar mass percentage"
+   ]
+  ],
+  "pick": "nasa_PIA21582",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "like marbles in a",
+  "desc": "like marbles in a giant bowl.",
+  "text": "like marbles in a giant bowl.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Sun"
+   ],
+   [
+    "pixabay_video",
+    "solar volume"
+   ],
+   [
+    "nasa_image",
+    "solar prominence"
+   ],
+   [
+    "nasa_image",
+    "solar volume"
+   ]
+  ],
+  "pick": "nasa_PIA11237",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Every planet, moon and",
+  "desc": "Every planet, moon and comet together add up to less than two percent of the tot",
+  "text": "Every planet, moon and comet together add up to less than two percent of the total weight.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Sun"
+   ],
+   [
+    "pixabay_video",
+    "solar interior"
+   ],
+   [
+    "nasa_image",
+    "solar flare"
+   ],
+   [
+    "nasa_image",
+    "solar interior"
+   ]
+  ],
+  "pick": "nasa_PIA21949",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Even Jupiter, the heavyweight",
+  "desc": "Even Jupiter, the heavyweight of the planets, contains most of that tiny remaind",
+  "text": "Even Jupiter, the heavyweight of the planets, contains most of that tiny remainder.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Earth"
+   ],
+   [
+    "pixabay_video",
+    "inside Sun scale"
+   ],
+   [
+    "nasa_image",
+    "inside Sun scale"
+   ]
+  ],
+  "pick": "nasa_PIA19826",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "Sun"
+   ],
+   [
+    "pixabay_video",
+    "planetary scale"
+   ],
+   [
+    "nasa_image",
+    "solar eruption"
+   ],
+   [
+    "nasa_image",
+    "jupiter hubble"
+   ]
+  ],
+  "pick": "nasa_hubble-captures-vivid-auroras-in-jupiters-atmosphere_28000029525_o",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "planets"
+   ],
+   [
+    "pixabay_video",
+    "solar mass distribution"
+   ],
+   [
+    "nasa_image",
+    "saturn rings"
+   ],
+   [
+    "nasa_image",
+    "solar mass distribution"
+   ]
+  ],
+  "pick": "nasa_PIA02241",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments.",
+  "text": "Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Jupiter"
+   ],
+   [
+    "pixabay_video",
+    "mass proportion"
+   ],
+   [
+    "nasa_image",
+    "Jupiter"
+   ]
+  ],
+  "pick": "nasa_PIA01527",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ },
+ {
+  "id": 11,
+  "at": "And that means the",
+  "desc": "And that means the Sun holds almost everything in our solar system.",
+  "text": "And that means the Sun holds almost everything in our solar system.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Sun"
+   ],
+   [
+    "pixabay_video",
+    "solar mass composition"
+   ],
+   [
+    "nasa_image",
+    "solar prominence"
+   ],
+   [
+    "nasa_image",
+    "solar mass composition"
+   ]
+  ],
+  "pick": "nasa_PIA18143",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 11
+ }
+]
