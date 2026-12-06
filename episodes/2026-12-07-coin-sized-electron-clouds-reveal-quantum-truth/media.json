@@ -1,0 +1,82 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_px257464.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-257464/",
+  "credit": "Luis_Humanoide"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_px118251.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-118251/",
+  "credit": "jodywhiteley"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_nasa_hubble-sees-an-aging-star-wave-goodbye_21866697898_o.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/hubble-sees-an-aging-star-wave-goodbye_21866697898_o",
+  "credit": "GSFC"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_px216794.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-216794/",
+  "credit": "olenchic"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_px388219.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-388219/",
+  "credit": "mirerek8"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_px15299.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-15299/",
+  "credit": "RPXStudio"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_nasa_s82e5471.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/s82e5471",
+  "credit": "JSC"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_nasa_PIA18850.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA18850",
+  "credit": "JPL"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_px139106.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-139106/",
+  "credit": "AiVreaSaStii"
+ },
+ {
+  "shot": 10,
+  "file": "media/shot10_px24072.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-24072/",
+  "credit": "vkhima"
+ }
+]

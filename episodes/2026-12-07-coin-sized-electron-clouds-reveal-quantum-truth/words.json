@@ -1,0 +1,642 @@
+[
+ {
+  "text": "A",
+  "start": 0.1,
+  "end": 0.294
+ },
+ {
+  "text": "single",
+  "start": 0.308,
+  "end": 0.725
+ },
+ {
+  "text": "copper",
+  "start": 0.739,
+  "end": 1.142
+ },
+ {
+  "text": "coin",
+  "start": 1.156,
+  "end": 1.503
+ },
+ {
+  "text": "holds",
+  "start": 1.517,
+  "end": 1.85
+ },
+ {
+  "text": "more",
+  "start": 1.864,
+  "end": 2.169
+ },
+ {
+  "text": "than",
+  "start": 2.183,
+  "end": 2.322
+ },
+ {
+  "text": "a",
+  "start": 2.336,
+  "end": 2.406
+ },
+ {
+  "text": "trillion",
+  "start": 2.419,
+  "end": 2.933
+ },
+ {
+  "text": "electron",
+  "start": 2.947,
+  "end": 3.558
+ },
+ {
+  "text": "clouds",
+  "start": 3.572,
+  "end": 4.072
+ },
+ {
+  "text": "swirling",
+  "start": 4.086,
+  "end": 4.6
+ },
+ {
+  "text": "inside",
+  "start": 4.614,
+  "end": 5.239
+ },
+ {
+  "text": "Inside",
+  "start": 5.647,
+  "end": 6.231
+ },
+ {
+  "text": "each",
+  "start": 6.244,
+  "end": 6.453
+ },
+ {
+  "text": "atom",
+  "start": 6.481,
+  "end": 6.772
+ },
+ {
+  "text": "the",
+  "start": 6.786,
+  "end": 6.869
+ },
+ {
+  "text": "nucleus",
+  "start": 6.883,
+  "end": 7.439
+ },
+ {
+  "text": "sits",
+  "start": 7.453,
+  "end": 7.717
+ },
+ {
+  "text": "like",
+  "start": 7.731,
+  "end": 7.883
+ },
+ {
+  "text": "a",
+  "start": 7.897,
+  "end": 7.953
+ },
+ {
+  "text": "sun",
+  "start": 7.967,
+  "end": 8.481
+ },
+ {
+  "text": "and",
+  "start": 8.661,
+  "end": 8.772
+ },
+ {
+  "text": "the",
+  "start": 8.786,
+  "end": 8.883
+ },
+ {
+  "text": "electrons",
+  "start": 8.897,
+  "end": 9.606
+ },
+ {
+  "text": "form",
+  "start": 9.619,
+  "end": 9.981
+ },
+ {
+  "text": "probability",
+  "start": 9.994,
+  "end": 10.744
+ },
+ {
+  "text": "clouds",
+  "start": 10.758,
+  "end": 11.175
+ },
+ {
+  "text": "called",
+  "start": 11.189,
+  "end": 11.606
+ },
+ {
+  "text": "orbitals",
+  "start": 11.633,
+  "end": 12.272
+ },
+ {
+  "text": "An",
+  "start": 12.675,
+  "end": 12.897
+ },
+ {
+  "text": "orbital",
+  "start": 12.911,
+  "end": 13.369
+ },
+ {
+  "text": "is",
+  "start": 13.383,
+  "end": 13.536
+ },
+ {
+  "text": "not",
+  "start": 13.55,
+  "end": 13.842
+ },
+ {
+  "text": "a",
+  "start": 13.856,
+  "end": 13.897
+ },
+ {
+  "text": "fixed",
+  "start": 13.911,
+  "end": 14.272
+ },
+ {
+  "text": "path",
+  "start": 14.286,
+  "end": 14.744
+ },
+ {
+  "text": "but",
+  "start": 14.758,
+  "end": 14.897
+ },
+ {
+  "text": "a",
+  "start": 14.911,
+  "end": 14.967
+ },
+ {
+  "text": "region",
+  "start": 14.981,
+  "end": 15.411
+ },
+ {
+  "text": "where",
+  "start": 15.425,
+  "end": 15.619
+ },
+ {
+  "text": "an",
+  "start": 15.633,
+  "end": 15.717
+ },
+ {
+  "text": "electron",
+  "start": 15.731,
+  "end": 16.3
+ },
+ {
+  "text": "is",
+  "start": 16.314,
+  "end": 16.467
+ },
+ {
+  "text": "likely",
+  "start": 16.481,
+  "end": 16.856
+ },
+ {
+  "text": "to",
+  "start": 16.869,
+  "end": 16.953
+ },
+ {
+  "text": "be",
+  "start": 16.967,
+  "end": 17.119
+ },
+ {
+  "text": "found",
+  "start": 17.133,
+  "end": 17.647
+ },
+ {
+  "text": "like",
+  "start": 18.064,
+  "end": 18.189
+ },
+ {
+  "text": "a",
+  "start": 18.203,
+  "end": 18.258
+ },
+ {
+  "text": "fog",
+  "start": 18.272,
+  "end": 18.758
+ },
+ {
+  "text": "Quantum",
+  "start": 19.161,
+  "end": 19.592
+ },
+ {
+  "text": "rules",
+  "start": 19.606,
+  "end": 19.911
+ },
+ {
+  "text": "stop",
+  "start": 19.925,
+  "end": 20.258
+ },
+ {
+  "text": "electrons",
+  "start": 20.272,
+  "end": 20.897
+ },
+ {
+  "text": "from",
+  "start": 20.911,
+  "end": 21.078
+ },
+ {
+  "text": "spiraling",
+  "start": 21.092,
+  "end": 21.731
+ },
+ {
+  "text": "into",
+  "start": 21.744,
+  "end": 21.925
+ },
+ {
+  "text": "the",
+  "start": 21.939,
+  "end": 22.022
+ },
+ {
+  "text": "nucleus",
+  "start": 22.036,
+  "end": 22.703
+ },
+ {
+  "text": "so",
+  "start": 22.939,
+  "end": 23.022
+ },
+ {
+  "text": "they",
+  "start": 23.036,
+  "end": 23.161
+ },
+ {
+  "text": "spread",
+  "start": 23.175,
+  "end": 23.536
+ },
+ {
+  "text": "out",
+  "start": 23.55,
+  "end": 23.717
+ },
+ {
+  "text": "into",
+  "start": 23.731,
+  "end": 23.883
+ },
+ {
+  "text": "these",
+  "start": 23.897,
+  "end": 24.119
+ },
+ {
+  "text": "clouds",
+  "start": 24.133,
+  "end": 24.758
+ },
+ {
+  "text": "This",
+  "start": 25.161,
+  "end": 25.439
+ },
+ {
+  "text": "cloud",
+  "start": 25.453,
+  "end": 25.8
+ },
+ {
+  "text": "picture",
+  "start": 25.814,
+  "end": 26.175
+ },
+ {
+  "text": "replaces",
+  "start": 26.189,
+  "end": 26.772
+ },
+ {
+  "text": "the",
+  "start": 26.786,
+  "end": 26.925
+ },
+ {
+  "text": "old",
+  "start": 26.939,
+  "end": 27.244
+ },
+ {
+  "text": "planet",
+  "start": 27.258,
+  "end": 27.689
+ },
+ {
+  "text": "model",
+  "start": 27.703,
+  "end": 28.05
+ },
+ {
+  "text": "taught",
+  "start": 28.064,
+  "end": 28.342
+ },
+ {
+  "text": "for",
+  "start": 28.356,
+  "end": 28.522
+ },
+ {
+  "text": "centuries",
+  "start": 28.536,
+  "end": 29.231
+ },
+ {
+  "text": "Like",
+  "start": 29.633,
+  "end": 29.911
+ },
+ {
+  "text": "this",
+  "start": 29.925,
+  "end": 30.356
+ },
+ {
+  "text": "subscribe",
+  "start": 30.606,
+  "end": 31.189
+ },
+ {
+  "text": "and",
+  "start": 31.55,
+  "end": 31.647
+ },
+ {
+  "text": "tap",
+  "start": 31.661,
+  "end": 31.981
+ },
+ {
+  "text": "the",
+  "start": 31.994,
+  "end": 32.092
+ },
+ {
+  "text": "bell",
+  "start": 32.106,
+  "end": 32.397
+ },
+ {
+  "text": "so",
+  "start": 32.453,
+  "end": 32.592
+ },
+ {
+  "text": "you",
+  "start": 32.606,
+  "end": 32.731
+ },
+ {
+  "text": "never",
+  "start": 32.744,
+  "end": 33.022
+ },
+ {
+  "text": "miss",
+  "start": 33.036,
+  "end": 33.244
+ },
+ {
+  "text": "the",
+  "start": 33.258,
+  "end": 33.356
+ },
+ {
+  "text": "next",
+  "start": 33.369,
+  "end": 33.717
+ },
+ {
+  "text": "mystery",
+  "start": 33.731,
+  "end": 34.286
+ },
+ {
+  "text": "and",
+  "start": 34.578,
+  "end": 34.744
+ },
+ {
+  "text": "watch",
+  "start": 34.758,
+  "end": 35.008
+ },
+ {
+  "text": "the",
+  "start": 35.022,
+  "end": 35.133
+ },
+ {
+  "text": "full",
+  "start": 35.147,
+  "end": 35.494
+ },
+ {
+  "text": "video",
+  "start": 35.508,
+  "end": 35.953
+ },
+ {
+  "text": "through",
+  "start": 35.967,
+  "end": 36.133
+ },
+ {
+  "text": "the",
+  "start": 36.147,
+  "end": 36.272
+ },
+ {
+  "text": "link",
+  "start": 36.286,
+  "end": 36.592
+ },
+ {
+  "text": "in",
+  "start": 36.606,
+  "end": 36.675
+ },
+ {
+  "text": "the",
+  "start": 36.689,
+  "end": 36.772
+ },
+ {
+  "text": "description",
+  "start": 36.786,
+  "end": 37.397
+ },
+ {
+  "text": "Got",
+  "start": 37.924,
+  "end": 38.132
+ },
+ {
+  "text": "a",
+  "start": 38.146,
+  "end": 38.188
+ },
+ {
+  "text": "science",
+  "start": 38.202,
+  "end": 38.605
+ },
+ {
+  "text": "question",
+  "start": 38.618,
+  "end": 39.077
+ },
+ {
+  "text": "Ask",
+  "start": 39.485,
+  "end": 39.874
+ },
+ {
+  "text": "it",
+  "start": 39.888,
+  "end": 39.971
+ },
+ {
+  "text": "in",
+  "start": 39.985,
+  "end": 40.055
+ },
+ {
+  "text": "the",
+  "start": 40.068,
+  "end": 40.152
+ },
+ {
+  "text": "comments",
+  "start": 40.166,
+  "end": 40.846
+ },
+ {
+  "text": "And",
+  "start": 41.249,
+  "end": 41.457
+ },
+ {
+  "text": "that",
+  "start": 41.471,
+  "end": 41.652
+ },
+ {
+  "text": "means",
+  "start": 41.666,
+  "end": 41.874
+ },
+ {
+  "text": "a",
+  "start": 41.888,
+  "end": 41.957
+ },
+ {
+  "text": "single",
+  "start": 41.971,
+  "end": 42.416
+ },
+ {
+  "text": "copper",
+  "start": 42.43,
+  "end": 42.846
+ },
+ {
+  "text": "coin",
+  "start": 42.86,
+  "end": 43.249
+ },
+ {
+  "text": "holds",
+  "start": 43.263,
+  "end": 43.624
+ },
+ {
+  "text": "more",
+  "start": 43.638,
+  "end": 43.957
+ },
+ {
+  "text": "than",
+  "start": 43.971,
+  "end": 44.11
+ },
+ {
+  "text": "a",
+  "start": 44.124,
+  "end": 44.193
+ },
+ {
+  "text": "trillion",
+  "start": 44.207,
+  "end": 44.721
+ },
+ {
+  "text": "electron",
+  "start": 44.735,
+  "end": 45.332
+ },
+ {
+  "text": "clouds",
+  "start": 45.346,
+  "end": 45.818
+ },
+ {
+  "text": "swirling",
+  "start": 45.832,
+  "end": 46.36
+ },
+ {
+  "text": "inside",
+  "start": 46.374,
+  "end": 46.999
+ }
+]

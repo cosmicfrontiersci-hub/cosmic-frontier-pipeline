@@ -1,0 +1,242 @@
+[
+ {
+  "id": 1,
+  "at": "A single copper coin",
+  "desc": "A single copper coin holds more than a trillion electron clouds swirling inside.",
+  "text": "A single copper coin holds more than a trillion electron clouds swirling inside.",
+  "queries": [
+   [
+    "pixabay_video",
+    "copper coin closeup"
+   ],
+   [
+    "pixabay_video",
+    "electron cloud illustration"
+   ]
+  ],
+  "pick": "px257464",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Inside each atom the",
+  "desc": "Inside each atom the nucleus sits like a sun and the electrons form probability ",
+  "text": "Inside each atom the nucleus sits like a sun and the electrons form probability clouds called orbitals.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atom nucleus sun"
+   ],
+   [
+    "pixabay_video",
+    "electron orbital diagram"
+   ],
+   [
+    "nasa_image",
+    "atom nucleus sun"
+   ]
+  ],
+  "pick": "px118251",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "An orbital is not",
+  "desc": "An orbital is not a fixed path but a region where an electron is likely to",
+  "text": "An orbital is not a fixed path but a region where an electron is likely to",
+  "queries": [
+   [
+    "pixabay_video",
+    "probability cloud nebula"
+   ],
+   [
+    "pixabay_video",
+    "quantum fog effect"
+   ],
+   [
+    "nasa_image",
+    "probability cloud nebula"
+   ]
+  ],
+  "pick": "nasa_hubble-sees-an-aging-star-wave-goodbye_21866697898_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "be found, like a",
+  "desc": "be found, like a fog.",
+  "text": "be found, like a fog.",
+  "queries": [
+   [
+    "pixabay_video",
+    "foggy nebula"
+   ],
+   [
+    "pixabay_video",
+    "diffuse gas cloud"
+   ],
+   [
+    "nasa_image",
+    "carina nebula webb"
+   ]
+  ],
+  "pick": "px216794",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Quantum rules stop electrons",
+  "desc": "Quantum rules stop electrons from spiraling into the nucleus, so they spread out",
+  "text": "Quantum rules stop electrons from spiraling into the nucleus, so they spread out into these clouds.",
+  "queries": [
+   [
+    "pixabay_video",
+    "quantum electron cloud"
+   ],
+   [
+    "pixabay_video",
+    "black hole accretion disc"
+   ],
+   [
+    "nasa_image",
+    "black hole accretion disc"
+   ]
+  ],
+  "pick": "px388219",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "This cloud picture replaces",
+  "desc": "This cloud picture replaces the old planet model taught for centuries.",
+  "text": "This cloud picture replaces the old planet model taught for centuries.",
+  "queries": [
+   [
+    "pixabay_video",
+    "planetary model diagram"
+   ],
+   [
+    "pixabay_video",
+    "solar system analogy"
+   ],
+   [
+    "nasa_image",
+    "planetary model diagram"
+   ],
+   [
+    "nasa_image",
+    "solar system analogy"
+   ]
+  ],
+  "pick": "px15299",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "space telescope view"
+   ],
+   [
+    "pixabay_video",
+    "galaxy background"
+   ],
+   [
+    "nasa_image",
+    "space telescope view"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ]
+  ],
+  "pick": "nasa_s82e5471",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "science illustration abstract"
+   ],
+   [
+    "pixabay_video",
+    "cosmic background"
+   ],
+   [
+    "nasa_image",
+    "cosmic background"
+   ]
+  ],
+  "pick": "nasa_PIA18850",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments.",
+  "text": "Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "comment section icon"
+   ],
+   [
+    "pixabay_video",
+    "question mark nebula"
+   ],
+   [
+    "nasa_image",
+    "question mark nebula"
+   ]
+  ],
+  "pick": "px139106",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "And that means a",
+  "desc": "And that means a single copper coin holds more than a trillion electron clouds s",
+  "text": "And that means a single copper coin holds more than a trillion electron clouds swirling inside.",
+  "queries": [
+   [
+    "pixabay_video",
+    "copper coin closeup"
+   ],
+   [
+    "pixabay_video",
+    "electron cloud illustration"
+   ]
+  ],
+  "pick": "px24072",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]

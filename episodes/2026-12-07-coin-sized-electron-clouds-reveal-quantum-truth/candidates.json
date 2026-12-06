@@ -1,0 +1,701 @@
+{
+ "1": [
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px257464",
+   "page": "https://pixabay.com/videos/id-257464/",
+   "url": "https://cdn.pixabay.com/video/2025/02/10/257464_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 23,
+   "thumb": "https://cdn.pixabay.com/video/2025/02/10/257464_large.jpg",
+   "credit": "Luis_Humanoide",
+   "tags": [
+    "armageddon",
+    "bang",
+    "big bang",
+    "blast",
+    "bomb",
+    "cosmic",
+    "cosmos",
+    "detonation",
+    "explode",
+    "explosion",
+    "explosive",
+    "nuclear",
+    "pop",
+    "space",
+    "supernova",
+    "universe"
+   ],
+   "pop": 4.005952286887383
+  },
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px118251",
+   "page": "https://pixabay.com/videos/id-118251/",
+   "url": "https://cdn.pixabay.com/video/2022/05/26/118251-714645538_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 25,
+   "thumb": "https://cdn.pixabay.com/video/2022/05/26/118251-714645538_large.jpg",
+   "credit": "jodywhiteley",
+   "tags": [
+    "cosmos",
+    "exploding",
+    "explosion",
+    "fire",
+    "nova",
+    "outer space",
+    "space",
+    "star",
+    "sun",
+    "supernova",
+    "universe"
+   ],
+   "pop": 3.7464785099300313
+  },
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px95415",
+   "page": "https://pixabay.com/videos/id-95415/",
+   "url": "https://cdn.pixabay.com/video/2021/11/10/95415-645704428_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 25,
+   "thumb": "https://cdn.pixabay.com/video/2021/11/10/95415-645704428_large.jpg",
+   "credit": "jodywhiteley",
+   "tags": [
+    "burst",
+    "cosmic",
+    "energy",
+    "exploding",
+    "explosion",
+    "nova",
+    "space",
+    "star",
+    "sun",
+    "supernova",
+    "universe"
+   ],
+   "pop": 3.552303109338354
+  },
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px139106",
+   "page": "https://pixabay.com/videos/id-139106/",
+   "url": "https://cdn.pixabay.com/video/2022/11/15/139106-771366016_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 6,
+   "thumb": "https://cdn.pixabay.com/video/2022/11/15/139106-771366016_large.jpg",
+   "credit": "AiVreaSaStii",
+   "tags": [
+    "aliens",
+    "asteroids",
+    "cosmos",
+    "nebula",
+    "nebula crab",
+    "space",
+    "universe"
+   ],
+   "pop": 3.999695887410839
+  }
+ ],
+ "2": [
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px118251",
+   "page": "https://pixabay.com/videos/id-118251/",
+   "url": "https://cdn.pixabay.com/video/2022/05/26/118251-714645538_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 25,
+   "thumb": "https://cdn.pixabay.com/video/2022/05/26/118251-714645538_large.jpg",
+   "credit": "jodywhiteley",
+   "tags": [
+    "cosmos",
+    "exploding",
+    "explosion",
+    "fire",
+    "nova",
+    "outer space",
+    "space",
+    "star",
+    "sun",
+    "supernova",
+    "universe"
+   ],
+   "pop": 3.7464785099300313
+  },
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px95415",
+   "page": "https://pixabay.com/videos/id-95415/",
+   "url": "https://cdn.pixabay.com/video/2021/11/10/95415-645704428_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 25,
+   "thumb": "https://cdn.pixabay.com/video/2021/11/10/95415-645704428_large.jpg",
+   "credit": "jodywhiteley",
+   "tags": [
+    "burst",
+    "cosmic",
+    "energy",
+    "exploding",
+    "explosion",
+    "nova",
+    "space",
+    "star",
+    "sun",
+    "supernova",
+    "universe"
+   ],
+   "pop": 3.552303109338354
+  },
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px139106",
+   "page": "https://pixabay.com/videos/id-139106/",
+   "url": "https://cdn.pixabay.com/video/2022/11/15/139106-771366016_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 6,
+   "thumb": "https://cdn.pixabay.com/video/2022/11/15/139106-771366016_large.jpg",
+   "credit": "AiVreaSaStii",
+   "tags": [
+    "aliens",
+    "asteroids",
+    "cosmos",
+    "nebula",
+    "nebula crab",
+    "space",
+    "universe"
+   ],
+   "pop": 3.999695887410839
+  }
+ ],
+ "3": [
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_hubble-sees-an-aging-star-wave-goodbye_21866697898_o",
+   "tags": [
+    "goodbye",
+    "waving"
+   ],
+   "page": "https://images.nasa.gov/details/hubble-sees-an-aging-star-wave-goodbye_21866697898_o",
+   "url": "https://images-assets.nasa.gov/image/hubble-sees-an-aging-star-wave-goodbye_21866697898_o/hubble-sees-an-aging-star-wave-goodbye_21866697898_o~orig.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/hubble-sees-an-aging-star-wave-goodbye_21866697898_o/hubble-sees-an-aging-star-wave-goodbye_21866697898_o~small.jpg",
+   "title": "Waving goodbye",
+   "credit": "GSFC"
+  }
+ ],
+ "4": [
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px216794",
+   "page": "https://pixabay.com/videos/id-216794/",
+   "url": "https://cdn.pixabay.com/video/2024/06/15/216794_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 30,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/15/216794_large.jpg",
+   "credit": "olenchic",
+   "tags": [
+    "asteroids",
+    "galaxy",
+    "nebula",
+    "space",
+    "stars",
+    "universe"
+   ],
+   "pop": 4.451341170597793
+  },
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px139106",
+   "page": "https://pixabay.com/videos/id-139106/",
+   "url": "https://cdn.pixabay.com/video/2022/11/15/139106-771366016_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 6,
+   "thumb": "https://cdn.pixabay.com/video/2022/11/15/139106-771366016_large.jpg",
+   "credit": "AiVreaSaStii",
+   "tags": [
+    "aliens",
+    "asteroids",
+    "cosmos",
+    "nebula",
+    "nebula crab",
+    "space",
+    "universe"
+   ],
+   "pop": 3.999695887410839
+  }
+ ],
+ "5": [
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px388219",
+   "page": "https://pixabay.com/videos/id-388219/",
+   "url": "https://cdn.pixabay.com/video/2026/11/10/388219_large.mp4",
+   "w": 3840,
+   "h": 2160,
+   "dur": 8,
+   "thumb": "https://cdn.pixabay.com/video/2026/11/10/388219_large.jpg",
+   "credit": "mirerek8",
+   "tags": [
+    "accretion disk",
+    "astronomy",
+    "black hole",
+    "cosmos",
+    "event horizon",
+    "gravity",
+    "interstellar",
+    "physics",
+    "plasma",
+    "relativistic",
+    "space dust",
+    "space-time",
+    "supermassive black hole"
+   ],
+   "pop": 1.3222192947339193
+  },
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px388222",
+   "page": "https://pixabay.com/videos/id-388222/",
+   "url": "https://cdn.pixabay.com/video/2026/11/10/388222_large.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 30,
+   "thumb": "https://cdn.pixabay.com/video/2026/11/10/388222_large.jpg",
+   "credit": "mirerek8",
+   "tags": [
+    "accretion disk",
+    "astronomy",
+    "black hole",
+    "cosmos",
+    "event horizon",
+    "fluid dynamics",
+    "gravity",
+    "interstellar",
+    "physics",
+    "plasma",
+    "relativistic",
+    "space dust",
+    "space-time",
+    "supermassive black hole",
+    "tidal forces"
+   ],
+   "pop": 1.6020599913279625
+  },
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px388213",
+   "page": "https://pixabay.com/videos/id-388213/",
+   "url": "https://cdn.pixabay.com/video/2026/11/10/388213_large.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 30,
+   "thumb": "https://cdn.pixabay.com/video/2026/11/10/388213_large.jpg",
+   "credit": "mirerek8",
+   "tags": [
+    "accretion disk",
+    "astronomy",
+    "black hole",
+    "cosmos",
+    "event horizon",
+    "gravity",
+    "interstellar",
+    "physics",
+    "plasma",
+    "space dust",
+    "space-time",
+    "streams of matter",
+    "supermassive black hole"
+   ],
+   "pop": 1.4313637641589874
+  }
+ ],
+ "6": [
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px15299",
+   "page": "https://pixabay.com/videos/id-15299/",
+   "url": "https://cdn.pixabay.com/video/2018/03/31/15299-262921851_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 14,
+   "thumb": "https://cdn.pixabay.com/video/2018/03/31/15299-262921851_large.jpg",
+   "credit": "RPXStudio",
+   "tags": [
+    "against light",
+    "astronomy",
+    "blue",
+    "earth",
+    "galaxy",
+    "globe",
+    "milky way",
+    "outer space",
+    "planet",
+    "planetary system",
+    "razante",
+    "solar flare",
+    "solar system",
+    "space",
+    "stars",
+    "sun",
+    "the globe",
+    "the sun in the space",
+    "universe",
+    "world"
+   ],
+   "pop": 5.038886299329354
+  },
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px10754",
+   "page": "https://pixabay.com/videos/id-10754/",
+   "url": "https://cdn.pixabay.com/video/2017/07/21/10754-226632896_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 8,
+   "thumb": "https://cdn.pixabay.com/video/2017/07/21/10754-226632896_large.jpg",
+   "credit": "manuelpetron0",
+   "tags": [
+    "planets",
+    "rings",
+    "saturn",
+    "solar system",
+    "space"
+   ],
+   "pop": 4.404166374048794
+  },
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px24858",
+   "page": "https://pixabay.com/videos/id-24858/",
+   "url": "https://cdn.pixabay.com/video/2019/06/30/24858-346096129_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 30,
+   "thumb": "https://cdn.pixabay.com/video/2019/06/30/24858-346096129_large.jpg",
+   "credit": "Mikkehouse",
+   "tags": [
+    "cosmos",
+    "planet jupiter",
+    "solar system",
+    "space",
+    "star",
+    "universe"
+   ],
+   "pop": 4.331407049219782
+  },
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px161333",
+   "page": "https://pixabay.com/videos/id-161333/",
+   "url": "https://cdn.pixabay.com/video/2023/05/02/161333-823146694_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 20,
+   "thumb": "https://cdn.pixabay.com/video/2023/05/02/161333-823146694_large.jpg",
+   "credit": "UniverseUnique",
+   "tags": [
+    "our solar system",
+    "planet",
+    "saturn",
+    "saturn ring",
+    "saturn rings",
+    "solar system",
+    "space",
+    "universe"
+   ],
+   "pop": 4.319813684538678
+  },
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px55982",
+   "page": "https://pixabay.com/videos/id-55982/",
+   "url": "https://cdn.pixabay.com/video/2020/11/09/55982-478348899_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 25,
+   "thumb": "https://cdn.pixabay.com/video/2020/11/09/55982-478348899_large.jpg",
+   "credit": "Sachingh",
+   "tags": [
+    "astronomy",
+    "galaxy",
+    "jupiter",
+    "planet",
+    "science",
+    "solar system",
+    "space",
+    "universe"
+   ],
+   "pop": 4.2615721191144775
+  }
+ ],
+ "7": [
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_s82e5471",
+   "tags": [
+    "day",
+    "flight",
+    "hst",
+    "hubble",
+    "of",
+    "on",
+    "space",
+    "survey",
+    "telescope",
+    "the",
+    "views"
+   ],
+   "page": "https://images.nasa.gov/details/s82e5471",
+   "url": "https://images-assets.nasa.gov/image/s82e5471/s82e5471~large.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/s82e5471/s82e5471~small.jpg",
+   "title": "HST,survey views of the Hubble Space Telescope on Flight Day 5",
+   "credit": "JSC"
+  },
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA10392",
+   "tags": [
+    "a",
+    "galaxies",
+    "ngc",
+    "of",
+    "pair",
+    "spiral"
+   ],
+   "page": "https://images.nasa.gov/details/PIA10392",
+   "url": "https://images-assets.nasa.gov/image/PIA10392/PIA10392~large.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA10392/PIA10392~small.jpg",
+   "title": "NGC 6090 - a Pair of Spiral Galaxies",
+   "credit": "JPL"
+  },
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA14098",
+   "tags": [
+    "from",
+    "galaxy",
+    "menagerie",
+    "the",
+    "wise"
+   ],
+   "page": "https://images.nasa.gov/details/PIA14098",
+   "url": "https://images-assets.nasa.gov/image/PIA14098/PIA14098~large.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA14098/PIA14098~small.jpg",
+   "title": "The Galaxy Menagerie from WISE",
+   "credit": "JPL"
+  },
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA04924",
+   "tags": [
+    "galaxy",
+    "ngc"
+   ],
+   "page": "https://images.nasa.gov/details/PIA04924",
+   "url": "https://images-assets.nasa.gov/image/PIA04924/PIA04924~orig.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA04924/PIA04924~small.jpg",
+   "title": "Galaxy NGC 300",
+   "credit": "JPL"
+  },
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA08646",
+   "tags": [
+    "from",
+    "galaxy",
+    "hunter",
+    "scoop",
+    "triple"
+   ],
+   "page": "https://images.nasa.gov/details/PIA08646",
+   "url": "https://images-assets.nasa.gov/image/PIA08646/PIA08646~orig.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA08646/PIA08646~small.jpg",
+   "title": "Triple Scoop from Galaxy Hunter",
+   "credit": "JPL"
+  }
+ ],
+ "8": [
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA18850",
+   "tags": [
+    "cosmic",
+    "icebergs",
+    "measuring",
+    "of",
+    "the",
+    "tip"
+   ],
+   "page": "https://images.nasa.gov/details/PIA18850",
+   "url": "https://images-assets.nasa.gov/image/PIA18850/PIA18850~large.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA18850/PIA18850~small.jpg",
+   "title": "Measuring the Tip of Cosmic Icebergs",
+   "credit": "JPL"
+  },
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA18854",
+   "tags": [
+    "galaxies",
+    "masking",
+    "out"
+   ],
+   "page": "https://images.nasa.gov/details/PIA18854",
+   "url": "https://images-assets.nasa.gov/image/PIA18854/PIA18854~orig.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA18854/PIA18854~small.jpg",
+   "title": "Masking Out Galaxies",
+   "credit": "JPL"
+  },
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA18849",
+   "tags": [
+    "light",
+    "matching",
+    "of",
+    "patterns"
+   ],
+   "page": "https://images.nasa.gov/details/PIA18849",
+   "url": "https://images-assets.nasa.gov/image/PIA18849/PIA18849~orig.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA18849/PIA18849~small.jpg",
+   "title": "Matching Patterns of Light",
+   "credit": "JPL"
+  },
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_KSC-01pp1030",
+   "tags": [
+    "ksc",
+    "pp"
+   ],
+   "page": "https://images.nasa.gov/details/KSC-01pp1030",
+   "url": "https://images-assets.nasa.gov/image/KSC-01pp1030/KSC-01pp1030~large.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/KSC-01pp1030/KSC-01pp1030~small.jpg",
+   "title": "KSC-01pp1030",
+   "credit": "KSC"
+  },
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_KSC-2009-5393",
+   "tags": [
+    "ksc"
+   ],
+   "page": "https://images.nasa.gov/details/KSC-2009-5393",
+   "url": "https://images-assets.nasa.gov/image/KSC-2009-5393/KSC-2009-5393~large.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/KSC-2009-5393/KSC-2009-5393~small.jpg",
+   "title": "KSC-2009-5393",
+   "credit": "KSC"
+  }
+ ],
+ "9": [
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px139106",
+   "page": "https://pixabay.com/videos/id-139106/",
+   "url": "https://cdn.pixabay.com/video/2022/11/15/139106-771366016_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 6,
+   "thumb": "https://cdn.pixabay.com/video/2022/11/15/139106-771366016_large.jpg",
+   "credit": "AiVreaSaStii",
+   "tags": [
+    "aliens",
+    "asteroids",
+    "cosmos",
+    "nebula",
+    "nebula crab",
+    "space",
+    "universe"
+   ],
+   "pop": 3.999695887410839
+  }
+ ],
+ "10": [
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px24072",
+   "page": "https://pixabay.com/videos/id-24072/",
+   "url": "https://cdn.pixabay.com/video/2019/05/30/24072-339549370_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 10,
+   "thumb": "https://cdn.pixabay.com/video/2019/05/30/24072-339549370_large.jpg",
+   "credit": "vkhima",
+   "tags": [
+    "continents",
+    "earth",
+    "environment",
+    "from space",
+    "globe",
+    "indian",
+    "planet"
+   ],
+   "pop": 4.09694475517694
+  },
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px95415",
+   "page": "https://pixabay.com/videos/id-95415/",
+   "url": "https://cdn.pixabay.com/video/2021/11/10/95415-645704428_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 25,
+   "thumb": "https://cdn.pixabay.com/video/2021/11/10/95415-645704428_large.jpg",
+   "credit": "jodywhiteley",
+   "tags": [
+    "burst",
+    "cosmic",
+    "energy",
+    "exploding",
+    "explosion",
+    "nova",
+    "space",
+    "star",
+    "sun",
+    "supernova",
+    "universe"
+   ],
+   "pop": 3.552303109338354
+  }
+ ]
+}
