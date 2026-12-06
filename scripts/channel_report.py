@@ -25,7 +25,7 @@ def rows(res):
 
 
 def main():
-    ch = yt.guard()
+    ch = yt.guard(); ch["statistics"] = yt.call("GET", "channels", {"part": "statistics", "id": yt.CFG["channel_id"]})["items"][0]["statistics"]
     pl = ch["contentDetails"]["relatedPlaylists"]["uploads"]
     ids, tok = [], None
     while len(ids) < 150:
@@ -45,8 +45,7 @@ def main():
     end = datetime.now(timezone.utc).date().isoformat()
     base = {"ids": "channel==MINE", "startDate": start, "endDate": end}
     per = {}
-    for metrics in ("views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained",
-                    "videoThumbnailImpressions,videoThumbnailImpressionsClickRate"):
+    for metrics in ("views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained,likes",):
         res = analytics({**base, "metrics": metrics, "dimensions": "video", "sort": "-" + metrics.split(",")[0], "maxResults": 200})
         if "error" in res:
             per.setdefault("_errors", []).append(res["error"])
@@ -54,7 +53,7 @@ def main():
         for r in rows(res):
             per.setdefault(r["video"], {}).update(r)
     traffic = analytics({**base, "metrics": "views,estimatedMinutesWatched", "dimensions": "insightTrafficSourceType", "sort": "-views"})
-    total = analytics({**base, "metrics": "views,estimatedMinutesWatched,subscribersGained,subscribersLost,videoThumbnailImpressions,videoThumbnailImpressionsClickRate"})
+    total = analytics({**base, "metrics": "views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained,subscribersLost"})
     ep = {}
     for st in EPISODES.glob("*/status.json"):
         s = json.loads(st.read_text())
@@ -67,13 +66,12 @@ def main():
         out += ["Channel totals in the window: " + json.dumps(rows(total)[0] if rows(total) else {}), ""]
     else:
         out += ["Channel totals error: " + total["error"], ""]
-    out += ["## Videos", "", "| Video | Fmt | Privacy | Views | Likes | Impr. | CTR % | Avg view % | Avg sec | Subs |", "|---|---|---|---|---|---|---|---|---|---|"]
+    out += ["## Videos", "", "| Video | Fmt | Privacy | Views | Likes | Avg view % | Avg sec | Subs |", "|---|---|---|---|---|---|---|---|"]
     for v in sorted(vids, key=lambda v: -int(v["statistics"].get("viewCount", 0))):
         a = per.get(v["id"], {})
         dur = yt.iso_seconds(v["contentDetails"]["duration"])
         fmt = "short" if dur <= 61 else "long"
         out.append(f"| {v['snippet']['title'][:48]} | {fmt} {dur}s | {v['status']['privacyStatus']} | {v['statistics'].get('viewCount', 0)} | {v['statistics'].get('likeCount', 0)} | "
-                   f"{a.get('videoThumbnailImpressions', '-')} | {round(a['videoThumbnailImpressionsClickRate'], 2) if 'videoThumbnailImpressionsClickRate' in a else '-'} | "
                    f"{round(a['averageViewPercentage'], 1) if 'averageViewPercentage' in a else '-'} | {round(a['averageViewDuration']) if 'averageViewDuration' in a else '-'} | {a.get('subscribersGained', '-')} |")
     out += ["", "## Traffic sources (views)", ""]
     out += [f"- {r['insightTrafficSourceType']}: {r['views']}" for r in rows(traffic)] if "error" not in traffic else [traffic["error"]]
