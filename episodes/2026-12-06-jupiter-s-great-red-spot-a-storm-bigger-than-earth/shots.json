@@ -1,0 +1,306 @@
+[
+ {
+  "id": 1,
+  "at": "Picture a coffee mug",
+  "desc": "Picture a coffee mug that could hold planet inside.",
+  "text": "Picture a coffee mug that could hold planet inside.",
+  "queries": [
+   [
+    "pixabay_video",
+    "coffee mug"
+   ],
+   [
+    "pixabay_video",
+    "planet inside"
+   ],
+   [
+    "nasa_image",
+    "jupiter hubble"
+   ]
+  ],
+  "pick": "nasa_PIA01540",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Inside that mug sits",
+  "desc": "Inside that mug sits Jupiter's Great Red Spot,",
+  "text": "Inside that mug sits Jupiter's Great Red Spot,",
+  "queries": [
+   [
+    "pixabay_video",
+    "Jupiter Great Red Spot"
+   ],
+   [
+    "pixabay_video",
+    "Jupiter storm"
+   ],
+   [
+    "nasa_image",
+    "Jupiter Great Red Spot"
+   ],
+   [
+    "nasa_image",
+    "Jupiter storm"
+   ]
+  ],
+  "pick": "nasa_PIA21985",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "a storm wider than",
+  "desc": "a storm wider than Earth that has raged for over one hundred fifty years.",
+  "text": "a storm wider than Earth that has raged for over one hundred fifty years.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Jupiter storm size"
+   ],
+   [
+    "pixabay_video",
+    "Earth from space"
+   ],
+   [
+    "nasa_image",
+    "Jupiter storm size"
+   ],
+   [
+    "nasa_image",
+    "Earth from space"
+   ]
+  ],
+  "pick": "nasa_PIA10224",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Its winds speed past",
+  "desc": "Its winds speed past four hundred kilometers per hour, whipping clouds like a to",
+  "text": "Its winds speed past four hundred kilometers per hour, whipping clouds like a tornado on steroids.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Jupiter clouds"
+   ],
+   [
+    "pixabay_video",
+    "Tornado Nebula"
+   ],
+   [
+    "nasa_image",
+    "Jupiter clouds"
+   ],
+   [
+    "nasa_image",
+    "carina nebula webb"
+   ]
+  ],
+  "pick": "nasa_PIA09339",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "The storm is shrinking,",
+  "desc": "The storm is shrinking, now about one point three times Earth's width,",
+  "text": "The storm is shrinking, now about one point three times Earth's width,",
+  "queries": [
+   [
+    "pixabay_video",
+    "Jupiter storm shrinking"
+   ],
+   [
+    "pixabay_video",
+    "planetary atmosphere"
+   ],
+   [
+    "nasa_image",
+    "Jupiter storm shrinking"
+   ],
+   [
+    "nasa_image",
+    "neptune"
+   ]
+  ],
+  "pick": "nasa_JPL-PIA23436",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "but it still dominates",
+  "desc": "but it still dominates the planet's atmosphere.",
+  "text": "but it still dominates the planet's atmosphere.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Jupiter atmosphere"
+   ],
+   [
+    "pixabay_video",
+    "planetary vortex"
+   ],
+   [
+    "nasa_image",
+    "Jupiter atmosphere"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ]
+  ],
+  "pick": "nasa_PIA23809",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like a whirlpool in",
+  "desc": "Like a whirlpool in a boiling pot, the Red Spot keeps changing shape while the r",
+  "text": "Like a whirlpool in a boiling pot, the Red Spot keeps changing shape while the rest",
+  "queries": [
+   [
+    "pixabay_video",
+    "Whirlpool Galaxy"
+   ],
+   [
+    "pixabay_video",
+    "boiling pot nebula"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ],
+   [
+    "nasa_image",
+    "boiling pot nebula"
+   ]
+  ],
+  "pick": "nasa_PIA20064",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "of Jupiter spins at",
+  "desc": "of Jupiter spins at beat.",
+  "text": "of Jupiter spins at beat.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Jupiter rotation"
+   ],
+   [
+    "pixabay_video",
+    "spinning planet"
+   ],
+   [
+    "nasa_image",
+    "Jupiter rotation"
+   ],
+   [
+    "nasa_image",
+    "jupiter hubble"
+   ]
+  ],
+  "pick": "nasa_PIA00011",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Like this, subscribe and",
+  "desc": "Like this, subscribe and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "Bell Nebula"
+   ],
+   [
+    "pixabay_video",
+    "starburst nebula"
+   ],
+   [
+    "nasa_image",
+    "pillars of creation"
+   ],
+   [
+    "nasa_image",
+    "pillars of creation"
+   ]
+  ],
+  "pick": "nasa_PIA24577",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "Milky Way"
+   ],
+   [
+    "pixabay_video",
+    "deep space"
+   ],
+   [
+    "nasa_image",
+    "milky way spitzer"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ]
+  ],
+  "pick": "nasa_PIA03653",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ },
+ {
+  "id": 11,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. A single storm on Jupiter is wider than Earth.",
+  "text": "Ask it in the comments. A single storm on Jupiter is wider than Earth.",
+  "queries": [
+   [
+    "pixabay_video",
+    "cosmic microwave background"
+   ],
+   [
+    "pixabay_video",
+    "star field"
+   ],
+   [
+    "nasa_image",
+    "cosmic microwave background"
+   ],
+   [
+    "nasa_image",
+    "globular cluster"
+   ]
+  ],
+  "pick": "nasa_KSC01pd1176",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 11
+ }
+]
