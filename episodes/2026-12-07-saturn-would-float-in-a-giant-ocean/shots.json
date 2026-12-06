@@ -1,0 +1,254 @@
+[
+ {
+  "id": 1,
+  "at": "Imagine a planet so",
+  "desc": "Imagine a planet so light it could float on water. Drop a marble in water.",
+  "text": "Imagine a planet so light it could float on water. Drop a marble in water.",
+  "queries": [
+   [
+    "pixabay_video",
+    "marble water"
+   ],
+   [
+    "pixabay_video",
+    "floating planet"
+   ],
+   [
+    "nasa_image",
+    "jupiter hubble"
+   ]
+  ],
+  "pick": "nasa_PIA17007",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "The marble sinks because",
+  "desc": "The marble sinks because it is denser than liquid.",
+  "text": "The marble sinks because it is denser than liquid.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sinking marble"
+   ],
+   [
+    "pixabay_video",
+    "dense object"
+   ]
+  ],
+  "pick": "px2348",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "Now think of Saturn,",
+  "desc": "Now think of Saturn, a giant ball of hydrogen and helium.",
+  "text": "Now think of Saturn, a giant ball of hydrogen and helium.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Saturn planet"
+   ],
+   [
+    "pixabay_video",
+    "hydrogen helium"
+   ],
+   [
+    "nasa_image",
+    "mars surface"
+   ]
+  ],
+  "pick": "nasa_PIA03817",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Its average density is",
+  "desc": "Its average density is about seven tenths of a gram per cubic centimeter,",
+  "text": "Its average density is about seven tenths of a gram per cubic centimeter,",
+  "queries": [
+   [
+    "pixabay_video",
+    "Saturn density"
+   ],
+   [
+    "pixabay_video",
+    "planet density"
+   ],
+   [
+    "nasa_image",
+    "Saturn density"
+   ],
+   [
+    "nasa_image",
+    "venus surface"
+   ]
+  ],
+  "pick": "nasa_S91-50687",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "less than water\u2019s one",
+  "desc": "less than water\u2019s one gram per cubic centimeter.",
+  "text": "less than water\u2019s one gram per cubic centimeter.",
+  "queries": [
+   [
+    "pixabay_video",
+    "water density"
+   ],
+   [
+    "pixabay_video",
+    "planet vs water"
+   ],
+   [
+    "nasa_image",
+    "planet vs water"
+   ]
+  ],
+  "pick": "px143017",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "That means if you",
+  "desc": "That means if you placed Saturn in a huge ocean it would bob like a cork.",
+  "text": "That means if you placed Saturn in a huge ocean it would bob like a cork.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Saturn ocean"
+   ],
+   [
+    "pixabay_video",
+    "cork floating"
+   ],
+   [
+    "nasa_image",
+    "Saturn ocean"
+   ]
+  ],
+  "pick": "nasa_PIA18071",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Saturn is about nine",
+  "desc": "Saturn is about nine times wider than Earth, yet it would still ride the surface",
+  "text": "Saturn is about nine times wider than Earth, yet it would still ride the surface.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Saturn size Earth"
+   ],
+   [
+    "pixabay_video",
+    "planet size comparison"
+   ],
+   [
+    "nasa_image",
+    "Saturn size Earth"
+   ],
+   [
+    "nasa_image",
+    "planet size comparison"
+   ]
+  ],
+  "pick": "nasa_6519204",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ]
+  ],
+  "pick": "nasa_PIA14417",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "and watch full video",
+  "desc": "and watch full video through link in description. Got a science question?",
+  "text": "and watch full video through link in description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "telescope"
+   ],
+   [
+    "pixabay_video",
+    "space lab"
+   ],
+   [
+    "nasa_image",
+    "telescope"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ]
+  ],
+  "pick": "nasa_PIA26147",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Ask it in comments.",
+  "desc": "Ask it in comments. Imagine a planet so light it could float on water.",
+  "text": "Ask it in comments. Imagine a planet so light it could float on water.",
+  "queries": [
+   [
+    "pixabay_video",
+    "floating planet"
+   ],
+   [
+    "pixabay_video",
+    "marble water"
+   ],
+   [
+    "nasa_image",
+    "mars surface"
+   ]
+  ],
+  "pick": "nasa_PIA22228",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]

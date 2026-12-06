@@ -1,0 +1,632 @@
+[
+ {
+  "text": "Imagine",
+  "start": 0.1,
+  "end": 0.669
+ },
+ {
+  "text": "a",
+  "start": 0.683,
+  "end": 0.753
+ },
+ {
+  "text": "planet",
+  "start": 0.767,
+  "end": 1.197
+ },
+ {
+  "text": "so",
+  "start": 1.225,
+  "end": 1.503
+ },
+ {
+  "text": "light",
+  "start": 1.517,
+  "end": 1.781
+ },
+ {
+  "text": "it",
+  "start": 1.794,
+  "end": 1.864
+ },
+ {
+  "text": "could",
+  "start": 1.878,
+  "end": 2.017
+ },
+ {
+  "text": "float",
+  "start": 2.031,
+  "end": 2.433
+ },
+ {
+  "text": "on",
+  "start": 2.447,
+  "end": 2.586
+ },
+ {
+  "text": "water",
+  "start": 2.6,
+  "end": 3.003
+ },
+ {
+  "text": "Drop",
+  "start": 3.411,
+  "end": 3.731
+ },
+ {
+  "text": "a",
+  "start": 3.744,
+  "end": 3.786
+ },
+ {
+  "text": "marble",
+  "start": 3.8,
+  "end": 4.231
+ },
+ {
+  "text": "in",
+  "start": 4.244,
+  "end": 4.356
+ },
+ {
+  "text": "water",
+  "start": 4.369,
+  "end": 4.8
+ },
+ {
+  "text": "The",
+  "start": 5.203,
+  "end": 5.383
+ },
+ {
+  "text": "marble",
+  "start": 5.397,
+  "end": 5.8
+ },
+ {
+  "text": "sinks",
+  "start": 5.814,
+  "end": 6.203
+ },
+ {
+  "text": "because",
+  "start": 6.217,
+  "end": 6.536
+ },
+ {
+  "text": "it",
+  "start": 6.55,
+  "end": 6.647
+ },
+ {
+  "text": "is",
+  "start": 6.661,
+  "end": 6.772
+ },
+ {
+  "text": "denser",
+  "start": 6.8,
+  "end": 7.189
+ },
+ {
+  "text": "than",
+  "start": 7.203,
+  "end": 7.356
+ },
+ {
+  "text": "liquid",
+  "start": 7.369,
+  "end": 7.731
+ },
+ {
+  "text": "Now",
+  "start": 8.133,
+  "end": 8.411
+ },
+ {
+  "text": "think",
+  "start": 8.425,
+  "end": 8.675
+ },
+ {
+  "text": "of",
+  "start": 8.689,
+  "end": 8.786
+ },
+ {
+  "text": "Saturn",
+  "start": 8.8,
+  "end": 9.328
+ },
+ {
+  "text": "a",
+  "start": 9.633,
+  "end": 9.647
+ },
+ {
+  "text": "giant",
+  "start": 9.661,
+  "end": 10.078
+ },
+ {
+  "text": "ball",
+  "start": 10.092,
+  "end": 10.328
+ },
+ {
+  "text": "of",
+  "start": 10.342,
+  "end": 10.425
+ },
+ {
+  "text": "hydrogen",
+  "start": 10.439,
+  "end": 11.119
+ },
+ {
+  "text": "and",
+  "start": 11.189,
+  "end": 11.314
+ },
+ {
+  "text": "helium",
+  "start": 11.328,
+  "end": 11.8
+ },
+ {
+  "text": "Its",
+  "start": 12.203,
+  "end": 12.439
+ },
+ {
+  "text": "average",
+  "start": 12.453,
+  "end": 12.856
+ },
+ {
+  "text": "density",
+  "start": 12.869,
+  "end": 13.467
+ },
+ {
+  "text": "is",
+  "start": 13.481,
+  "end": 13.619
+ },
+ {
+  "text": "about",
+  "start": 13.633,
+  "end": 13.897
+ },
+ {
+  "text": "seven",
+  "start": 13.911,
+  "end": 14.342
+ },
+ {
+  "text": "tenths",
+  "start": 14.356,
+  "end": 14.731
+ },
+ {
+  "text": "of",
+  "start": 14.744,
+  "end": 14.828
+ },
+ {
+  "text": "a",
+  "start": 14.842,
+  "end": 14.925
+ },
+ {
+  "text": "gram",
+  "start": 14.939,
+  "end": 15.314
+ },
+ {
+  "text": "per",
+  "start": 15.328,
+  "end": 15.508
+ },
+ {
+  "text": "cubic",
+  "start": 15.522,
+  "end": 15.869
+ },
+ {
+  "text": "centimeter",
+  "start": 15.883,
+  "end": 16.494
+ },
+ {
+  "text": "less",
+  "start": 16.897,
+  "end": 17.078
+ },
+ {
+  "text": "than",
+  "start": 17.092,
+  "end": 17.258
+ },
+ {
+  "text": "water\u2019s",
+  "start": 17.272,
+  "end": 17.703
+ },
+ {
+  "text": "one",
+  "start": 17.717,
+  "end": 17.981
+ },
+ {
+  "text": "gram",
+  "start": 17.994,
+  "end": 18.369
+ },
+ {
+  "text": "per",
+  "start": 18.383,
+  "end": 18.578
+ },
+ {
+  "text": "cubic",
+  "start": 18.592,
+  "end": 18.925
+ },
+ {
+  "text": "centimeter",
+  "start": 18.939,
+  "end": 19.619
+ },
+ {
+  "text": "That",
+  "start": 20.022,
+  "end": 20.272
+ },
+ {
+  "text": "means",
+  "start": 20.286,
+  "end": 20.494
+ },
+ {
+  "text": "if",
+  "start": 20.508,
+  "end": 20.606
+ },
+ {
+  "text": "you",
+  "start": 20.619,
+  "end": 20.703
+ },
+ {
+  "text": "placed",
+  "start": 20.717,
+  "end": 21.078
+ },
+ {
+  "text": "Saturn",
+  "start": 21.092,
+  "end": 21.494
+ },
+ {
+  "text": "in",
+  "start": 21.508,
+  "end": 21.619
+ },
+ {
+  "text": "a",
+  "start": 21.633,
+  "end": 21.675
+ },
+ {
+  "text": "huge",
+  "start": 21.689,
+  "end": 22.231
+ },
+ {
+  "text": "ocean",
+  "start": 22.272,
+  "end": 22.606
+ },
+ {
+  "text": "it",
+  "start": 22.619,
+  "end": 22.703
+ },
+ {
+  "text": "would",
+  "start": 22.717,
+  "end": 22.814
+ },
+ {
+  "text": "bob",
+  "start": 22.828,
+  "end": 23.161
+ },
+ {
+  "text": "like",
+  "start": 23.175,
+  "end": 23.342
+ },
+ {
+  "text": "a",
+  "start": 23.356,
+  "end": 23.411
+ },
+ {
+  "text": "cork",
+  "start": 23.425,
+  "end": 23.828
+ },
+ {
+  "text": "Saturn",
+  "start": 24.231,
+  "end": 24.772
+ },
+ {
+  "text": "is",
+  "start": 24.8,
+  "end": 24.967
+ },
+ {
+  "text": "about",
+  "start": 24.981,
+  "end": 25.272
+ },
+ {
+  "text": "nine",
+  "start": 25.286,
+  "end": 25.606
+ },
+ {
+  "text": "times",
+  "start": 25.619,
+  "end": 26.008
+ },
+ {
+  "text": "wider",
+  "start": 26.022,
+  "end": 26.411
+ },
+ {
+  "text": "than",
+  "start": 26.425,
+  "end": 26.592
+ },
+ {
+  "text": "Earth",
+  "start": 26.606,
+  "end": 26.925
+ },
+ {
+  "text": "yet",
+  "start": 27.189,
+  "end": 27.3
+ },
+ {
+  "text": "it",
+  "start": 27.314,
+  "end": 27.383
+ },
+ {
+  "text": "would",
+  "start": 27.397,
+  "end": 27.494
+ },
+ {
+  "text": "still",
+  "start": 27.508,
+  "end": 27.842
+ },
+ {
+  "text": "ride",
+  "start": 27.856,
+  "end": 28.119
+ },
+ {
+  "text": "the",
+  "start": 28.133,
+  "end": 28.203
+ },
+ {
+  "text": "surface",
+  "start": 28.217,
+  "end": 28.856
+ },
+ {
+  "text": "Like",
+  "start": 29.258,
+  "end": 29.522
+ },
+ {
+  "text": "this",
+  "start": 29.536,
+  "end": 29.953
+ },
+ {
+  "text": "subscribe",
+  "start": 30.203,
+  "end": 30.786
+ },
+ {
+  "text": "and",
+  "start": 31.147,
+  "end": 31.244
+ },
+ {
+  "text": "tap",
+  "start": 31.258,
+  "end": 31.564
+ },
+ {
+  "text": "the",
+  "start": 31.578,
+  "end": 31.661
+ },
+ {
+  "text": "bell",
+  "start": 31.675,
+  "end": 31.939
+ },
+ {
+  "text": "so",
+  "start": 32.022,
+  "end": 32.147
+ },
+ {
+  "text": "you",
+  "start": 32.161,
+  "end": 32.286
+ },
+ {
+  "text": "never",
+  "start": 32.3,
+  "end": 32.55
+ },
+ {
+  "text": "miss",
+  "start": 32.564,
+  "end": 32.8
+ },
+ {
+  "text": "next",
+  "start": 32.814,
+  "end": 33.119
+ },
+ {
+  "text": "mystery",
+  "start": 33.133,
+  "end": 33.675
+ },
+ {
+  "text": "and",
+  "start": 33.967,
+  "end": 34.119
+ },
+ {
+  "text": "watch",
+  "start": 34.133,
+  "end": 34.383
+ },
+ {
+  "text": "full",
+  "start": 34.397,
+  "end": 34.689
+ },
+ {
+  "text": "video",
+  "start": 34.703,
+  "end": 35.133
+ },
+ {
+  "text": "through",
+  "start": 35.147,
+  "end": 35.397
+ },
+ {
+  "text": "link",
+  "start": 35.411,
+  "end": 35.689
+ },
+ {
+  "text": "in",
+  "start": 35.703,
+  "end": 35.772
+ },
+ {
+  "text": "description",
+  "start": 35.786,
+  "end": 36.411
+ },
+ {
+  "text": "Got",
+  "start": 36.94,
+  "end": 37.148
+ },
+ {
+  "text": "a",
+  "start": 37.162,
+  "end": 37.204
+ },
+ {
+  "text": "science",
+  "start": 37.218,
+  "end": 37.621
+ },
+ {
+  "text": "question",
+  "start": 37.634,
+  "end": 38.093
+ },
+ {
+  "text": "Ask",
+  "start": 38.501,
+  "end": 38.862
+ },
+ {
+  "text": "it",
+  "start": 38.876,
+  "end": 38.959
+ },
+ {
+  "text": "in",
+  "start": 38.973,
+  "end": 39.071
+ },
+ {
+  "text": "comments",
+  "start": 39.084,
+  "end": 39.779
+ },
+ {
+  "text": "Imagine",
+  "start": 40.182,
+  "end": 40.751
+ },
+ {
+  "text": "a",
+  "start": 40.765,
+  "end": 40.834
+ },
+ {
+  "text": "planet",
+  "start": 40.848,
+  "end": 41.279
+ },
+ {
+  "text": "so",
+  "start": 41.307,
+  "end": 41.584
+ },
+ {
+  "text": "light",
+  "start": 41.598,
+  "end": 41.862
+ },
+ {
+  "text": "it",
+  "start": 41.876,
+  "end": 41.946
+ },
+ {
+  "text": "could",
+  "start": 41.959,
+  "end": 42.098
+ },
+ {
+  "text": "float",
+  "start": 42.112,
+  "end": 42.515
+ },
+ {
+  "text": "on",
+  "start": 42.529,
+  "end": 42.668
+ },
+ {
+  "text": "water",
+  "start": 42.682,
+  "end": 43.084
+ }
+]
