@@ -1,0 +1,627 @@
+[
+ {
+  "text": "A",
+  "start": 0.1,
+  "end": 0.267
+ },
+ {
+  "text": "metal",
+  "start": 0.281,
+  "end": 0.6
+ },
+ {
+  "text": "spoon",
+  "start": 0.614,
+  "end": 0.989
+ },
+ {
+  "text": "feels",
+  "start": 1.003,
+  "end": 1.35
+ },
+ {
+  "text": "colder",
+  "start": 1.364,
+  "end": 1.85
+ },
+ {
+  "text": "than",
+  "start": 1.864,
+  "end": 1.989
+ },
+ {
+  "text": "a",
+  "start": 2.003,
+  "end": 2.072
+ },
+ {
+  "text": "wooden",
+  "start": 2.086,
+  "end": 2.406
+ },
+ {
+  "text": "one",
+  "start": 2.419,
+  "end": 2.697
+ },
+ {
+  "text": "even",
+  "start": 2.725,
+  "end": 3.017
+ },
+ {
+  "text": "when",
+  "start": 3.031,
+  "end": 3.156
+ },
+ {
+  "text": "they",
+  "start": 3.169,
+  "end": 3.253
+ },
+ {
+  "text": "share",
+  "start": 3.267,
+  "end": 3.614
+ },
+ {
+  "text": "the",
+  "start": 3.628,
+  "end": 3.697
+ },
+ {
+  "text": "same",
+  "start": 3.711,
+  "end": 4.031
+ },
+ {
+  "text": "temperature",
+  "start": 4.044,
+  "end": 4.683
+ },
+ {
+  "text": "Imagine",
+  "start": 5.092,
+  "end": 5.661
+ },
+ {
+  "text": "holding",
+  "start": 5.675,
+  "end": 6.036
+ },
+ {
+  "text": "a",
+  "start": 6.05,
+  "end": 6.106
+ },
+ {
+  "text": "smooth",
+  "start": 6.119,
+  "end": 6.55
+ },
+ {
+  "text": "steel",
+  "start": 6.564,
+  "end": 6.897
+ },
+ {
+  "text": "spoon",
+  "start": 6.911,
+  "end": 7.425
+ },
+ {
+  "text": "and",
+  "start": 7.508,
+  "end": 7.633
+ },
+ {
+  "text": "a",
+  "start": 7.647,
+  "end": 7.689
+ },
+ {
+  "text": "rough",
+  "start": 7.703,
+  "end": 8.008
+ },
+ {
+  "text": "wooden",
+  "start": 8.022,
+  "end": 8.286
+ },
+ {
+  "text": "spoon",
+  "start": 8.3,
+  "end": 8.758
+ },
+ {
+  "text": "both",
+  "start": 9.106,
+  "end": 9.356
+ },
+ {
+  "text": "at",
+  "start": 9.369,
+  "end": 9.508
+ },
+ {
+  "text": "room",
+  "start": 9.522,
+  "end": 9.717
+ },
+ {
+  "text": "temperature",
+  "start": 9.731,
+  "end": 10.369
+ },
+ {
+  "text": "When",
+  "start": 10.772,
+  "end": 10.981
+ },
+ {
+  "text": "you",
+  "start": 10.994,
+  "end": 11.064
+ },
+ {
+  "text": "touch",
+  "start": 11.078,
+  "end": 11.328
+ },
+ {
+  "text": "the",
+  "start": 11.342,
+  "end": 11.439
+ },
+ {
+  "text": "metal",
+  "start": 11.453,
+  "end": 11.828
+ },
+ {
+  "text": "heat",
+  "start": 12.231,
+  "end": 12.439
+ },
+ {
+  "text": "leaves",
+  "start": 12.453,
+  "end": 12.703
+ },
+ {
+  "text": "your",
+  "start": 12.717,
+  "end": 12.828
+ },
+ {
+  "text": "hand",
+  "start": 12.842,
+  "end": 13.161
+ },
+ {
+  "text": "faster",
+  "start": 13.175,
+  "end": 13.744
+ },
+ {
+  "text": "because",
+  "start": 13.758,
+  "end": 14.092
+ },
+ {
+  "text": "metal",
+  "start": 14.106,
+  "end": 14.494
+ },
+ {
+  "text": "conducts",
+  "start": 14.508,
+  "end": 14.981
+ },
+ {
+  "text": "heat",
+  "start": 14.994,
+  "end": 15.147
+ },
+ {
+  "text": "away",
+  "start": 15.161,
+  "end": 15.508
+ },
+ {
+  "text": "The",
+  "start": 15.911,
+  "end": 16.092
+ },
+ {
+  "text": "wood",
+  "start": 16.106,
+  "end": 16.217
+ },
+ {
+  "text": "keeps",
+  "start": 16.231,
+  "end": 16.508
+ },
+ {
+  "text": "heat",
+  "start": 16.522,
+  "end": 16.731
+ },
+ {
+  "text": "in",
+  "start": 16.744,
+  "end": 16.967
+ },
+ {
+  "text": "so",
+  "start": 17.3,
+  "end": 17.439
+ },
+ {
+  "text": "your",
+  "start": 17.453,
+  "end": 17.606
+ },
+ {
+  "text": "hand",
+  "start": 17.619,
+  "end": 17.897
+ },
+ {
+  "text": "stays",
+  "start": 17.911,
+  "end": 18.217
+ },
+ {
+  "text": "warmer",
+  "start": 18.231,
+  "end": 18.675
+ },
+ {
+  "text": "That\u2019s",
+  "start": 19.078,
+  "end": 19.356
+ },
+ {
+  "text": "why",
+  "start": 19.369,
+  "end": 19.508
+ },
+ {
+  "text": "a",
+  "start": 19.522,
+  "end": 19.592
+ },
+ {
+  "text": "cold",
+  "start": 19.606,
+  "end": 19.967
+ },
+ {
+  "text": "cup",
+  "start": 19.981,
+  "end": 20.231
+ },
+ {
+  "text": "of",
+  "start": 20.244,
+  "end": 20.356
+ },
+ {
+  "text": "coffee",
+  "start": 20.369,
+  "end": 20.8
+ },
+ {
+  "text": "feels",
+  "start": 20.814,
+  "end": 21.175
+ },
+ {
+  "text": "chillier",
+  "start": 21.189,
+  "end": 21.758
+ },
+ {
+  "text": "when",
+  "start": 21.772,
+  "end": 21.883
+ },
+ {
+  "text": "you",
+  "start": 21.897,
+  "end": 21.981
+ },
+ {
+  "text": "hold",
+  "start": 21.994,
+  "end": 22.3
+ },
+ {
+  "text": "the",
+  "start": 22.314,
+  "end": 22.383
+ },
+ {
+  "text": "metal",
+  "start": 22.397,
+  "end": 22.744
+ },
+ {
+  "text": "mug",
+  "start": 22.758,
+  "end": 23.119
+ },
+ {
+  "text": "versus",
+  "start": 23.133,
+  "end": 23.606
+ },
+ {
+  "text": "the",
+  "start": 23.619,
+  "end": 23.717
+ },
+ {
+  "text": "wooden",
+  "start": 23.731,
+  "end": 24.05
+ },
+ {
+  "text": "cup",
+  "start": 24.064,
+  "end": 24.467
+ },
+ {
+  "text": "Like",
+  "start": 24.869,
+  "end": 25.147
+ },
+ {
+  "text": "this",
+  "start": 25.161,
+  "end": 25.592
+ },
+ {
+  "text": "subscribe",
+  "start": 25.842,
+  "end": 26.425
+ },
+ {
+  "text": "and",
+  "start": 26.786,
+  "end": 26.883
+ },
+ {
+  "text": "tap",
+  "start": 26.897,
+  "end": 27.217
+ },
+ {
+  "text": "the",
+  "start": 27.231,
+  "end": 27.328
+ },
+ {
+  "text": "bell",
+  "start": 27.342,
+  "end": 27.633
+ },
+ {
+  "text": "so",
+  "start": 27.689,
+  "end": 27.828
+ },
+ {
+  "text": "you",
+  "start": 27.842,
+  "end": 27.967
+ },
+ {
+  "text": "never",
+  "start": 27.981,
+  "end": 28.258
+ },
+ {
+  "text": "miss",
+  "start": 28.272,
+  "end": 28.481
+ },
+ {
+  "text": "the",
+  "start": 28.494,
+  "end": 28.592
+ },
+ {
+  "text": "next",
+  "start": 28.606,
+  "end": 28.953
+ },
+ {
+  "text": "mystery",
+  "start": 28.967,
+  "end": 29.522
+ },
+ {
+  "text": "and",
+  "start": 29.814,
+  "end": 29.981
+ },
+ {
+  "text": "watch",
+  "start": 29.994,
+  "end": 30.244
+ },
+ {
+  "text": "the",
+  "start": 30.258,
+  "end": 30.369
+ },
+ {
+  "text": "full",
+  "start": 30.383,
+  "end": 30.731
+ },
+ {
+  "text": "video",
+  "start": 30.744,
+  "end": 31.189
+ },
+ {
+  "text": "through",
+  "start": 31.203,
+  "end": 31.369
+ },
+ {
+  "text": "the",
+  "start": 31.383,
+  "end": 31.508
+ },
+ {
+  "text": "link",
+  "start": 31.522,
+  "end": 31.828
+ },
+ {
+  "text": "in",
+  "start": 31.842,
+  "end": 31.911
+ },
+ {
+  "text": "the",
+  "start": 31.925,
+  "end": 32.008
+ },
+ {
+  "text": "description",
+  "start": 32.022,
+  "end": 32.633
+ },
+ {
+  "text": "Got",
+  "start": 33.036,
+  "end": 33.244
+ },
+ {
+  "text": "a",
+  "start": 33.258,
+  "end": 33.3
+ },
+ {
+  "text": "science",
+  "start": 33.314,
+  "end": 33.717
+ },
+ {
+  "text": "question",
+  "start": 33.731,
+  "end": 34.189
+ },
+ {
+  "text": "Ask",
+  "start": 34.592,
+  "end": 34.981
+ },
+ {
+  "text": "it",
+  "start": 34.994,
+  "end": 35.078
+ },
+ {
+  "text": "in",
+  "start": 35.092,
+  "end": 35.161
+ },
+ {
+  "text": "the",
+  "start": 35.175,
+  "end": 35.258
+ },
+ {
+  "text": "comments",
+  "start": 35.272,
+  "end": 35.953
+ },
+ {
+  "text": "A",
+  "start": 36.46,
+  "end": 36.627
+ },
+ {
+  "text": "metal",
+  "start": 36.641,
+  "end": 36.96
+ },
+ {
+  "text": "spoon",
+  "start": 36.974,
+  "end": 37.349
+ },
+ {
+  "text": "feels",
+  "start": 37.363,
+  "end": 37.71
+ },
+ {
+  "text": "colder",
+  "start": 37.724,
+  "end": 38.21
+ },
+ {
+  "text": "than",
+  "start": 38.224,
+  "end": 38.349
+ },
+ {
+  "text": "a",
+  "start": 38.363,
+  "end": 38.432
+ },
+ {
+  "text": "wooden",
+  "start": 38.446,
+  "end": 38.766
+ },
+ {
+  "text": "one",
+  "start": 38.779,
+  "end": 39.057
+ },
+ {
+  "text": "even",
+  "start": 39.085,
+  "end": 39.377
+ },
+ {
+  "text": "when",
+  "start": 39.391,
+  "end": 39.516
+ },
+ {
+  "text": "they",
+  "start": 39.529,
+  "end": 39.613
+ },
+ {
+  "text": "share",
+  "start": 39.627,
+  "end": 39.974
+ },
+ {
+  "text": "the",
+  "start": 39.988,
+  "end": 40.057
+ },
+ {
+  "text": "same",
+  "start": 40.071,
+  "end": 40.391
+ },
+ {
+  "text": "temperature",
+  "start": 40.404,
+  "end": 41.043
+ }
+]

@@ -1,0 +1,226 @@
+[
+ {
+  "id": 1,
+  "at": "A metal spoon feels",
+  "desc": "A metal spoon feels colder than a wooden one even when they share the same tempe",
+  "text": "A metal spoon feels colder than a wooden one even when they share the same temperature.",
+  "queries": [
+   [
+    "pixabay_video",
+    "metal spoon"
+   ],
+   [
+    "pixabay_video",
+    "wooden spoon"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Imagine holding a smooth",
+  "desc": "Imagine holding a smooth steel spoon and a rough wooden spoon, both at room temp",
+  "text": "Imagine holding a smooth steel spoon and a rough wooden spoon, both at room temperature.",
+  "queries": [
+   [
+    "pixabay_video",
+    "steel spoon"
+   ],
+   [
+    "pixabay_video",
+    "wood texture"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "When you touch the",
+  "desc": "When you touch the metal, heat leaves your hand faster because metal conducts he",
+  "text": "When you touch the metal, heat leaves your hand faster because metal conducts heat away.",
+  "queries": [
+   [
+    "pixabay_video",
+    "thermal conduction"
+   ],
+   [
+    "pixabay_video",
+    "heat flow"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "The wood keeps heat",
+  "desc": "The wood keeps heat in, so your hand stays warmer.",
+  "text": "The wood keeps heat in, so your hand stays warmer.",
+  "queries": [
+   [
+    "pixabay_video",
+    "insulation wood"
+   ],
+   [
+    "pixabay_video",
+    "heat retention"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "That\u2019s why a cold",
+  "desc": "That\u2019s why a cold cup of coffee feels chillier when you hold the metal mug versu",
+  "text": "That\u2019s why a cold cup of coffee feels chillier when you hold the metal mug versus",
+  "queries": [
+   [
+    "pixabay_video",
+    "metal mug"
+   ],
+   [
+    "pixabay_video",
+    "wooden cup"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "the wooden cup.",
+  "desc": "the wooden cup.",
+  "text": "the wooden cup.",
+  "queries": [
+   [
+    "pixabay_video",
+    "metal cup"
+   ],
+   [
+    "pixabay_video",
+    "wood cup"
+   ]
+  ],
+  "pick": "nasa_PIA20695",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "nebula hubble"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ]
+  ],
+  "pick": "nasa_PIA04225",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "star field"
+   ],
+   [
+    "pixabay_video",
+    "cosmic background"
+   ],
+   [
+    "nasa_image",
+    "star forming region"
+   ],
+   [
+    "nasa_image",
+    "cosmic background"
+   ]
+  ],
+  "pick": "nasa_PIA04223",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments.",
+  "text": "Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "asteroid"
+   ],
+   [
+    "pixabay_video",
+    "planetary surface"
+   ],
+   [
+    "nasa_image",
+    "asteroid"
+   ],
+   [
+    "nasa_image",
+    "saturn rings"
+   ]
+  ],
+  "pick": "nasa_PIA09210",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "A metal spoon feels",
+  "desc": "A metal spoon feels colder than a wooden one even when they share the same tempe",
+  "text": "A metal spoon feels colder than a wooden one even when they share the same temperature.",
+  "queries": [
+   [
+    "pixabay_video",
+    "metal spoon"
+   ],
+   [
+    "pixabay_video",
+    "wooden spoon"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
