@@ -129,12 +129,24 @@
           "theme": "Space, Black Holes & Cosmology Deep Dive",
           "playlist": "space"
         },
+        "Tue": {
+          "theme": "Planets, Stars & the Solar System Deep Dive",
+          "playlist": "space"
+        },
         "Wed": {
           "theme": "Quantum Physics, Time & Universe Paradoxes",
           "playlist": "quantum"
         },
+        "Thu": {
+          "theme": "Quantum Physics, Atoms & Light Explained",
+          "playlist": "quantum"
+        },
         "Fri": {
           "theme": "Everyday Physics & Chemistry Breakdowns (\"What Happens If\")",
+          "playlist": "everyday"
+        },
+        "Sat": {
+          "theme": "Everyday Science Mysteries (\"Why\" and \"What If\")",
           "playlist": "everyday"
         }
       }

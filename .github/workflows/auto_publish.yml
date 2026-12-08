@@ -13,14 +13,14 @@ on:
     - cron: "17 12 * * *"
     - cron: "17 17 * * *"
     - cron: "47 21 * * *"
-    - cron: "7 11 * * 1,3,5"
+    - cron: "7 11 * * 1-6"
     - cron: "7 10 * * 0"
     - cron: "37 8 * * 6"
     # rescue runs: the same slot again, but they build only if the slot is still empty on YouTube
     - cron: "12 13 * * *"
     - cron: "12 18 * * *"
     - cron: "42 22 * * *"
-    - cron: "37 12 * * 1,3,5"
+    - cron: "37 12 * * 1-6"
     - cron: "37 11 * * 0"
     # daily top-up of the spare-script bank (06:07 KSA)
     - cron: "7 3 * * *"
@@ -79,13 +79,13 @@ jobs:
             "17 12 * * *") K=short0 ;;
             "17 17 * * *") K=short1 ;;
             "47 21 * * *") K=short2 ;;
-            "7 11 * * 1,3,5") K=long ;;
+            "7 11 * * 1-6") K=long ;;
             "7 10 * * 0") K=compilation ;;
             "37 8 * * 6") K=trends ;;
             "12 13 * * *") K=short0 ;;
             "12 18 * * *") K=short1 ;;
             "42 22 * * *") K=short2 ;;
-            "37 12 * * 1,3,5") K=long ;;
+            "37 12 * * 1-6") K=long ;;
             "37 11 * * 0") K=compilation ;;
             "7 3 * * *") K=spares ;;
             *) K="${{ inputs.kind }}" ;;
