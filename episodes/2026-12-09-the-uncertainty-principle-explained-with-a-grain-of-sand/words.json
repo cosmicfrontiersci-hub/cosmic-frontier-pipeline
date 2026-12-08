@@ -1,0 +1,622 @@
+[
+ {
+  "text": "A",
+  "start": 0.1,
+  "end": 0.281
+ },
+ {
+  "text": "single",
+  "start": 0.294,
+  "end": 0.697
+ },
+ {
+  "text": "grain",
+  "start": 0.711,
+  "end": 0.975
+ },
+ {
+  "text": "of",
+  "start": 0.989,
+  "end": 1.086
+ },
+ {
+  "text": "sand",
+  "start": 1.1,
+  "end": 1.544
+ },
+ {
+  "text": "can",
+  "start": 1.572,
+  "end": 1.725
+ },
+ {
+  "text": "hide",
+  "start": 1.739,
+  "end": 2.072
+ },
+ {
+  "text": "the",
+  "start": 2.086,
+  "end": 2.156
+ },
+ {
+  "text": "universe's",
+  "start": 2.169,
+  "end": 2.906
+ },
+ {
+  "text": "biggest",
+  "start": 2.933,
+  "end": 3.308
+ },
+ {
+  "text": "secret",
+  "start": 3.322,
+  "end": 3.794
+ },
+ {
+  "text": "Imagine",
+  "start": 4.203,
+  "end": 4.758
+ },
+ {
+  "text": "trying",
+  "start": 4.772,
+  "end": 5.092
+ },
+ {
+  "text": "to",
+  "start": 5.106,
+  "end": 5.175
+ },
+ {
+  "text": "locate",
+  "start": 5.189,
+  "end": 5.661
+ },
+ {
+  "text": "that",
+  "start": 5.675,
+  "end": 5.842
+ },
+ {
+  "text": "grain",
+  "start": 5.856,
+  "end": 6.383
+ },
+ {
+  "text": "while",
+  "start": 6.397,
+  "end": 6.564
+ },
+ {
+  "text": "feeling",
+  "start": 6.578,
+  "end": 6.994
+ },
+ {
+  "text": "how",
+  "start": 7.008,
+  "end": 7.231
+ },
+ {
+  "text": "fast",
+  "start": 7.244,
+  "end": 7.647
+ },
+ {
+  "text": "it",
+  "start": 7.661,
+  "end": 7.731
+ },
+ {
+  "text": "trembles",
+  "start": 7.744,
+  "end": 8.203
+ },
+ {
+  "text": "on",
+  "start": 8.217,
+  "end": 8.328
+ },
+ {
+  "text": "a",
+  "start": 8.342,
+  "end": 8.383
+ },
+ {
+  "text": "table",
+  "start": 8.397,
+  "end": 8.856
+ },
+ {
+  "text": "The",
+  "start": 9.258,
+  "end": 9.494
+ },
+ {
+  "text": "uncertainty",
+  "start": 9.508,
+  "end": 10.092
+ },
+ {
+  "text": "principle",
+  "start": 10.106,
+  "end": 10.661
+ },
+ {
+  "text": "tells",
+  "start": 10.675,
+  "end": 10.994
+ },
+ {
+  "text": "us",
+  "start": 11.008,
+  "end": 11.175
+ },
+ {
+  "text": "you",
+  "start": 11.189,
+  "end": 11.3
+ },
+ {
+  "text": "cannot",
+  "start": 11.314,
+  "end": 11.772
+ },
+ {
+  "text": "know",
+  "start": 11.786,
+  "end": 12.008
+ },
+ {
+  "text": "both",
+  "start": 12.022,
+  "end": 12.314
+ },
+ {
+  "text": "the",
+  "start": 12.328,
+  "end": 12.397
+ },
+ {
+  "text": "exact",
+  "start": 12.411,
+  "end": 12.939
+ },
+ {
+  "text": "position",
+  "start": 12.953,
+  "end": 13.606
+ },
+ {
+  "text": "and",
+  "start": 13.647,
+  "end": 13.8
+ },
+ {
+  "text": "exact",
+  "start": 13.814,
+  "end": 14.314
+ },
+ {
+  "text": "momentum",
+  "start": 14.328,
+  "end": 14.786
+ },
+ {
+  "text": "of",
+  "start": 14.8,
+  "end": 14.869
+ },
+ {
+  "text": "a",
+  "start": 14.883,
+  "end": 14.967
+ },
+ {
+  "text": "particle",
+  "start": 14.981,
+  "end": 15.592
+ },
+ {
+  "text": "at",
+  "start": 15.606,
+  "end": 15.689
+ },
+ {
+  "text": "the",
+  "start": 15.703,
+  "end": 15.772
+ },
+ {
+  "text": "same",
+  "start": 15.786,
+  "end": 16.106
+ },
+ {
+  "text": "time",
+  "start": 16.119,
+  "end": 16.522
+ },
+ {
+  "text": "Heisenberg",
+  "start": 16.925,
+  "end": 17.661
+ },
+ {
+  "text": "wrote",
+  "start": 17.675,
+  "end": 17.939
+ },
+ {
+  "text": "it",
+  "start": 17.953,
+  "end": 18.036
+ },
+ {
+  "text": "in",
+  "start": 18.05,
+  "end": 18.161
+ },
+ {
+  "text": "nineteen",
+  "start": 18.175,
+  "end": 18.703
+ },
+ {
+  "text": "twenty",
+  "start": 18.717,
+  "end": 18.994
+ },
+ {
+  "text": "seven",
+  "start": 19.008,
+  "end": 19.467
+ },
+ {
+  "text": "and",
+  "start": 19.675,
+  "end": 19.786
+ },
+ {
+  "text": "it",
+  "start": 19.8,
+  "end": 19.897
+ },
+ {
+  "text": "is",
+  "start": 19.911,
+  "end": 19.994
+ },
+ {
+  "text": "not",
+  "start": 20.008,
+  "end": 20.272
+ },
+ {
+  "text": "a",
+  "start": 20.286,
+  "end": 20.342
+ },
+ {
+  "text": "flaw",
+  "start": 20.356,
+  "end": 20.814
+ },
+ {
+  "text": "in",
+  "start": 20.828,
+  "end": 20.953
+ },
+ {
+  "text": "our",
+  "start": 20.967,
+  "end": 21.078
+ },
+ {
+  "text": "tools",
+  "start": 21.092,
+  "end": 21.508
+ },
+ {
+  "text": "but",
+  "start": 21.522,
+  "end": 21.689
+ },
+ {
+  "text": "a",
+  "start": 21.703,
+  "end": 21.772
+ },
+ {
+  "text": "built\u2011in",
+  "start": 21.814,
+  "end": 22.161
+ },
+ {
+  "text": "fuzziness",
+  "start": 22.175,
+  "end": 22.772
+ },
+ {
+  "text": "of",
+  "start": 22.786,
+  "end": 22.869
+ },
+ {
+  "text": "nature",
+  "start": 22.883,
+  "end": 23.425
+ },
+ {
+  "text": "Like",
+  "start": 23.828,
+  "end": 24.106
+ },
+ {
+  "text": "this",
+  "start": 24.119,
+  "end": 24.564
+ },
+ {
+  "text": "like",
+  "start": 24.772,
+  "end": 25.078
+ },
+ {
+  "text": "subscribe",
+  "start": 25.314,
+  "end": 25.869
+ },
+ {
+  "text": "and",
+  "start": 25.897,
+  "end": 26.008
+ },
+ {
+  "text": "tap",
+  "start": 26.022,
+  "end": 26.383
+ },
+ {
+  "text": "bell",
+  "start": 26.397,
+  "end": 26.675
+ },
+ {
+  "text": "so",
+  "start": 26.731,
+  "end": 26.883
+ },
+ {
+  "text": "you",
+  "start": 26.897,
+  "end": 27.036
+ },
+ {
+  "text": "never",
+  "start": 27.05,
+  "end": 27.3
+ },
+ {
+  "text": "miss",
+  "start": 27.314,
+  "end": 27.55
+ },
+ {
+  "text": "next",
+  "start": 27.564,
+  "end": 27.856
+ },
+ {
+  "text": "mystery",
+  "start": 27.869,
+  "end": 28.383
+ },
+ {
+  "text": "Think",
+  "start": 28.786,
+  "end": 29.106
+ },
+ {
+  "text": "of",
+  "start": 29.119,
+  "end": 29.189
+ },
+ {
+  "text": "a",
+  "start": 29.203,
+  "end": 29.286
+ },
+ {
+  "text": "flashlight",
+  "start": 29.3,
+  "end": 29.994
+ },
+ {
+  "text": "the",
+  "start": 30.328,
+  "end": 30.425
+ },
+ {
+  "text": "tighter",
+  "start": 30.439,
+  "end": 30.772
+ },
+ {
+  "text": "you",
+  "start": 30.786,
+  "end": 30.911
+ },
+ {
+  "text": "focus",
+  "start": 30.925,
+  "end": 31.564
+ },
+ {
+  "text": "the",
+  "start": 31.689,
+  "end": 31.772
+ },
+ {
+  "text": "more",
+  "start": 31.786,
+  "end": 31.994
+ },
+ {
+  "text": "it",
+  "start": 32.008,
+  "end": 32.092
+ },
+ {
+  "text": "spreads",
+  "start": 32.106,
+  "end": 32.675
+ },
+ {
+  "text": "hiding",
+  "start": 33.036,
+  "end": 33.328
+ },
+ {
+  "text": "details",
+  "start": 33.342,
+  "end": 33.911
+ },
+ {
+  "text": "just",
+  "start": 33.925,
+  "end": 34.161
+ },
+ {
+  "text": "like",
+  "start": 34.175,
+  "end": 34.314
+ },
+ {
+  "text": "position",
+  "start": 34.328,
+  "end": 34.883
+ },
+ {
+  "text": "and",
+  "start": 34.897,
+  "end": 35.008
+ },
+ {
+  "text": "speed",
+  "start": 35.022,
+  "end": 35.369
+ },
+ {
+  "text": "hide",
+  "start": 35.383,
+  "end": 35.661
+ },
+ {
+  "text": "each",
+  "start": 35.675,
+  "end": 35.842
+ },
+ {
+  "text": "other",
+  "start": 35.856,
+  "end": 36.217
+ },
+ {
+  "text": "Got",
+  "start": 36.724,
+  "end": 36.932
+ },
+ {
+  "text": "a",
+  "start": 36.946,
+  "end": 36.988
+ },
+ {
+  "text": "science",
+  "start": 37.002,
+  "end": 37.405
+ },
+ {
+  "text": "question",
+  "start": 37.418,
+  "end": 37.877
+ },
+ {
+  "text": "Ask",
+  "start": 38.285,
+  "end": 38.674
+ },
+ {
+  "text": "it",
+  "start": 38.688,
+  "end": 38.771
+ },
+ {
+  "text": "in",
+  "start": 38.785,
+  "end": 38.855
+ },
+ {
+  "text": "the",
+  "start": 38.868,
+  "end": 38.952
+ },
+ {
+  "text": "comments",
+  "start": 38.966,
+  "end": 39.646
+ },
+ {
+  "text": "And",
+  "start": 40.049,
+  "end": 40.257
+ },
+ {
+  "text": "that",
+  "start": 40.271,
+  "end": 40.396
+ },
+ {
+  "text": "hidden",
+  "start": 40.41,
+  "end": 40.716
+ },
+ {
+  "text": "secret",
+  "start": 40.73,
+  "end": 41.23
+ },
+ {
+  "text": "lives",
+  "start": 41.243,
+  "end": 41.521
+ },
+ {
+  "text": "in",
+  "start": 41.535,
+  "end": 41.674
+ },
+ {
+  "text": "every",
+  "start": 41.771,
+  "end": 42.035
+ },
+ {
+  "text": "grain",
+  "start": 42.049,
+  "end": 42.368
+ },
+ {
+  "text": "of",
+  "start": 42.382,
+  "end": 42.466
+ },
+ {
+  "text": "sand",
+  "start": 42.48,
+  "end": 43.007
+ }
+]

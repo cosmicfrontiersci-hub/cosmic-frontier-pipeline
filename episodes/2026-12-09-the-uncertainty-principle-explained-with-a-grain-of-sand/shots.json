@@ -1,0 +1,254 @@
+[
+ {
+  "id": 1,
+  "at": "A single grain of",
+  "desc": "A single grain of sand can hide the universe's biggest secret.",
+  "text": "A single grain of sand can hide the universe's biggest secret.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sand grain"
+   ],
+   [
+    "pixabay_video",
+    "microscope sand"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Imagine trying to locate",
+  "desc": "Imagine trying to locate that grain while feeling how fast it trembles on a tabl",
+  "text": "Imagine trying to locate that grain while feeling how fast it trembles on a table.",
+  "queries": [
+   [
+    "pixabay_video",
+    "vibrating surface"
+   ],
+   [
+    "pixabay_video",
+    "shaking table"
+   ]
+  ],
+  "pick": "px188509",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "The uncertainty principle tells",
+  "desc": "The uncertainty principle tells us you cannot know both the exact position and e",
+  "text": "The uncertainty principle tells us you cannot know both the exact position and exact momentum of",
+  "queries": [
+   [
+    "pixabay_video",
+    "quantum particle"
+   ],
+   [
+    "pixabay_video",
+    "particle physics"
+   ],
+   [
+    "nasa_image",
+    "quantum particle"
+   ],
+   [
+    "nasa_image",
+    "particle physics"
+   ]
+  ],
+  "pick": "nasa_PIA25260",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "a particle at the",
+  "desc": "a particle at the same time.",
+  "text": "a particle at the same time.",
+  "queries": [
+   [
+    "pixabay_video",
+    "quantum momentum"
+   ],
+   [
+    "pixabay_video",
+    "wave particle"
+   ],
+   [
+    "nasa_image",
+    "wave particle"
+   ]
+  ],
+  "pick": "nasa_PIA17212",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Heisenberg wrote it in",
+  "desc": "Heisenberg wrote it in nineteen twenty seven and it is not a flaw in our tools",
+  "text": "Heisenberg wrote it in nineteen twenty seven and it is not a flaw in our tools",
+  "queries": [
+   [
+    "pixabay_video",
+    "quantum uncertainty"
+   ],
+   [
+    "pixabay_video",
+    "uncertainty principle diagram"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "but a built\u2011in fuzziness",
+  "desc": "but a built\u2011in fuzziness of nature.",
+  "text": "but a built\u2011in fuzziness of nature.",
+  "queries": [
+   [
+    "pixabay_video",
+    "quantum fuzziness"
+   ],
+   [
+    "pixabay_video",
+    "quantum foam"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, like, subscribe",
+  "desc": "Like this, like, subscribe and tap bell so you never miss next mystery.",
+  "text": "Like this, like, subscribe and tap bell so you never miss next mystery.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy swirl"
+   ],
+   [
+    "pixabay_video",
+    "deep space background"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ],
+   [
+    "nasa_image",
+    "deep space background"
+   ]
+  ],
+  "pick": "nasa_PIA10392",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Think of a flashlight:",
+  "desc": "Think of a flashlight: the tighter you focus,",
+  "text": "Think of a flashlight: the tighter you focus,",
+  "queries": [
+   [
+    "pixabay_video",
+    "laser beam"
+   ],
+   [
+    "pixabay_video",
+    "light diffraction"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "the more it spreads,",
+  "desc": "the more it spreads, hiding details just like position and speed hide each other",
+  "text": "the more it spreads, hiding details just like position and speed hide each other.",
+  "queries": [
+   [
+    "pixabay_video",
+    "diffraction pattern"
+   ],
+   [
+    "pixabay_video",
+    "blurred nebula"
+   ],
+   [
+    "nasa_image",
+    "pillars of creation"
+   ]
+  ],
+  "pick": "nasa_PIA04200",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Got a science question?",
+  "desc": "Got a science question? Ask it in the comments.",
+  "text": "Got a science question? Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "cosmic question"
+   ],
+   [
+    "pixabay_video",
+    "question mark nebula"
+   ],
+   [
+    "nasa_image",
+    "cosmic question"
+   ],
+   [
+    "nasa_image",
+    "question mark nebula"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd0768",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ },
+ {
+  "id": 11,
+  "at": "And that hidden secret",
+  "desc": "And that hidden secret lives in every grain of sand.",
+  "text": "And that hidden secret lives in every grain of sand.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sand microscope"
+   ],
+   [
+    "pixabay_video",
+    "quantum sand"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 11
+ }
+]
