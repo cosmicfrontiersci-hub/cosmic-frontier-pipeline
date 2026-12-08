@@ -1,0 +1,262 @@
+[
+ {
+  "id": 1,
+  "at": "A single gold\u2011coated mirror",
+  "desc": "A single gold\u2011coated mirror segment on the James Webb telescope can capture the ",
+  "text": "A single gold\u2011coated mirror segment on the James Webb telescope can capture the faint glow of",
+  "queries": [
+   [
+    "pixabay_video",
+    "gold coated mirror"
+   ],
+   [
+    "pixabay_video",
+    "JWST segment"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "galaxies born over thirteen",
+  "desc": "galaxies born over thirteen billion years ago.",
+  "text": "galaxies born over thirteen billion years ago.",
+  "queries": [
+   [
+    "pixabay_video",
+    "distant galaxies"
+   ],
+   [
+    "pixabay_video",
+    "early universe"
+   ],
+   [
+    "nasa_image",
+    "hubble deep field"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ]
+  ],
+  "pick": "nasa_PIA16465",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "The mirror spans six",
+  "desc": "The mirror spans six point five meters and is made of eighteen hexagonal pieces ",
+  "text": "The mirror spans six point five meters and is made of eighteen hexagonal pieces about one",
+  "queries": [
+   [
+    "pixabay_video",
+    "hexagonal mirror"
+   ],
+   [
+    "pixabay_video",
+    "JWST mirror segment"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "point three meters across.",
+  "desc": "point three meters across.",
+  "text": "point three meters across.",
+  "queries": [
+   [
+    "pixabay_video",
+    "six point five meter"
+   ],
+   [
+    "pixabay_video",
+    "mirror size"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Each piece is polished",
+  "desc": "Each piece is polished and gilded to reflect infrared light that passes through ",
+  "text": "Each piece is polished and gilded to reflect infrared light that passes through dust.",
+  "queries": [
+   [
+    "pixabay_video",
+    "infrared reflection"
+   ],
+   [
+    "pixabay_video",
+    "gold polished surface"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Webb orbits one point",
+  "desc": "Webb orbits one point five million kilometers from Earth at L2,",
+  "text": "Webb orbits one point five million kilometers from Earth at L2,",
+  "queries": [
+   [
+    "pixabay_video",
+    "L2 orbit"
+   ],
+   [
+    "pixabay_video",
+    "space telescope orbit"
+   ],
+   [
+    "nasa_image",
+    "space telescope orbit"
+   ]
+  ],
+  "pick": "nasa_sts061-57-021",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "giving it a clear",
+  "desc": "giving it a clear view of the universe.",
+  "text": "giving it a clear view of the universe.",
+  "queries": [
+   [
+    "pixabay_video",
+    "clear view space"
+   ],
+   [
+    "pixabay_video",
+    "deep space view"
+   ],
+   [
+    "nasa_image",
+    "clear view space"
+   ],
+   [
+    "nasa_image",
+    "deep space view"
+   ]
+  ],
+  "pick": "nasa_S89-41404",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "stars background"
+   ],
+   [
+    "pixabay_video",
+    "galaxy field"
+   ],
+   [
+    "nasa_image",
+    "star forming region"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ]
+  ],
+  "pick": "nasa_PIA14105",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "and watch full video",
+  "desc": "and watch full video in the description. Got a science question? Ask it in the c",
+  "text": "and watch full video in the description. Got a science question? Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "science question"
+   ],
+   [
+    "pixabay_video",
+    "space curiosity"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ]
+  ],
+  "pick": "nasa_PIA22314",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "A single gold\u2011coated mirror",
+  "desc": "A single gold\u2011coated mirror segment on the James Webb telescope can capture the ",
+  "text": "A single gold\u2011coated mirror segment on the James Webb telescope can capture the faint glow of",
+  "queries": [
+   [
+    "pixabay_video",
+    "gold coated mirror"
+   ],
+   [
+    "pixabay_video",
+    "JWST segment"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ },
+ {
+  "id": 11,
+  "at": "galaxies born over thirteen",
+  "desc": "galaxies born over thirteen billion years ago.",
+  "text": "galaxies born over thirteen billion years ago.",
+  "queries": [
+   [
+    "pixabay_video",
+    "distant galaxies"
+   ],
+   [
+    "pixabay_video",
+    "early universe"
+   ],
+   [
+    "nasa_image",
+    "elliptical galaxy"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ]
+  ],
+  "pick": "nasa_hubble-peers-through-the-elliptical-haze_23409704522_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 11
+ }
+]
