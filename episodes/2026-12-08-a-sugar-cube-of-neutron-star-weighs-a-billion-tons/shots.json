@@ -1,0 +1,2394 @@
+[
+ {
+  "id": 1,
+  "at": "Imagine a single sugar",
+  "desc": "Imagine a single sugar cube that weighs about a billion tons. Not a billion poun",
+  "text": "Imagine a single sugar cube that weighs about a billion tons. Not a billion pounds.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sugar cube"
+   ],
+   [
+    "pixabay_video",
+    "neutron star density"
+   ],
+   [
+    "nasa_image",
+    "neutron star density"
+   ]
+  ],
+  "pick": "nasa_9905485",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "A billion tons. That",
+  "desc": "A billion tons. That is the weight of a sugar cube sized piece of a neutron star",
+  "text": "A billion tons. That is the weight of a sugar cube sized piece of a neutron star,",
+  "queries": [
+   [
+    "pixabay_video",
+    "neutron star mass"
+   ],
+   [
+    "pixabay_video",
+    "billion tons"
+   ],
+   [
+    "nasa_image",
+    "neutron star mass"
+   ]
+  ],
+  "pick": "nasa_deml241",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "if you could somehow",
+  "desc": "if you could somehow bring it to Earth. And the whole star is even more extreme.",
+  "text": "if you could somehow bring it to Earth. And the whole star is even more extreme.",
+  "queries": [
+   [
+    "pixabay_video",
+    "neutron star Earth"
+   ],
+   [
+    "pixabay_video",
+    "space illustration"
+   ],
+   [
+    "nasa_image",
+    "neutron star Earth"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ]
+  ],
+  "pick": "nasa_PIA01320",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "A neutron star packs",
+  "desc": "A neutron star packs more than the entire mass of our Sun into a ball only about",
+  "text": "A neutron star packs more than the entire mass of our Sun into a ball only about",
+  "queries": [
+   [
+    "pixabay_video",
+    "neutron star size"
+   ],
+   [
+    "pixabay_video",
+    "20 km diameter"
+   ],
+   [
+    "nasa_image",
+    "neutron star size"
+   ]
+  ],
+  "pick": "px211787",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "twenty kilometers across. That",
+  "desc": "twenty kilometers across. That is roughly the width of a big city.",
+  "text": "twenty kilometers across. That is roughly the width of a big city.",
+  "queries": [
+   [
+    "pixabay_video",
+    "city scale"
+   ],
+   [
+    "pixabay_video",
+    "neutron star"
+   ],
+   [
+    "nasa_image",
+    "stellar nursery"
+   ]
+  ],
+  "pick": "nasa_30dor",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "So how can something",
+  "desc": "So how can something that small be that heavy? Where does matter get squeezed th",
+  "text": "So how can something that small be that heavy? Where does matter get squeezed this hard?",
+  "queries": [
+   [
+    "pixabay_video",
+    "matter compression"
+   ],
+   [
+    "pixabay_video",
+    "dense matter"
+   ]
+  ],
+  "pick": "px77460",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "And what would happen",
+  "desc": "And what would happen if you got anywhere near one?",
+  "text": "And what would happen if you got anywhere near one?",
+  "queries": [
+   [
+    "pixabay_video",
+    "neutron star proximity"
+   ],
+   [
+    "pixabay_video",
+    "gravity field"
+   ],
+   [
+    "nasa_image",
+    "neutron star proximity"
+   ]
+  ],
+  "pick": "px5",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Today we are going",
+  "desc": "Today we are going to the most extreme solid object in the universe.",
+  "text": "Today we are going to the most extreme solid object in the universe.",
+  "queries": [
+   [
+    "pixabay_video",
+    "extreme solid"
+   ],
+   [
+    "pixabay_video",
+    "neutron star surface"
+   ],
+   [
+    "nasa_image",
+    "neutron star surface"
+   ]
+  ],
+  "pick": "px141483",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "We will find out",
+  "desc": "We will find out how ordinary atoms can be crushed,",
+  "text": "We will find out how ordinary atoms can be crushed,",
+  "queries": [
+   [
+    "pixabay_video",
+    "atom crushing"
+   ],
+   [
+    "pixabay_video",
+    "nuclear density"
+   ],
+   [
+    "nasa_image",
+    "atom crushing"
+   ]
+  ],
+  "pick": "nasa_PIA26309",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "what a neutron star",
+  "desc": "what a neutron star is really made of,",
+  "text": "what a neutron star is really made of,",
+  "queries": [
+   [
+    "pixabay_video",
+    "neutron star composition"
+   ],
+   [
+    "pixabay_video",
+    "neutron core"
+   ],
+   [
+    "nasa_image",
+    "neutron star composition"
+   ]
+  ],
+  "pick": "nasa_GSFC_20160531_NICER_04702",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ },
+ {
+  "id": 11,
+  "at": "and why some of",
+  "desc": "and why some of them spin faster than a kitchen blender.",
+  "text": "and why some of them spin faster than a kitchen blender.",
+  "queries": [
+   [
+    "pixabay_video",
+    "fast spinning star"
+   ],
+   [
+    "pixabay_video",
+    "pulsar rotation"
+   ],
+   [
+    "nasa_image",
+    "fast spinning star"
+   ],
+   [
+    "nasa_image",
+    "pulsar rotation"
+   ]
+  ],
+  "pick": "nasa_PIA21418",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 11
+ },
+ {
+  "id": 12,
+  "at": "But first, we need",
+  "desc": "But first, we need to understand something strange about you and me.",
+  "text": "But first, we need to understand something strange about you and me.",
+  "queries": [
+   [
+    "pixabay_video",
+    "empty space atoms"
+   ],
+   [
+    "pixabay_video",
+    "atomic void"
+   ],
+   [
+    "nasa_image",
+    "empty space atoms"
+   ],
+   [
+    "nasa_image",
+    "atomic void"
+   ]
+  ],
+  "pick": "nasa_9804666",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 12
+ },
+ {
+  "id": 13,
+  "at": "Right now, you are",
+  "desc": "Right now, you are almost entirely made of empty space. Here is how big that rea",
+  "text": "Right now, you are almost entirely made of empty space. Here is how big that really is.",
+  "queries": [
+   [
+    "pixabay_video",
+    "empty space human"
+   ],
+   [
+    "pixabay_video",
+    "atom interior"
+   ],
+   [
+    "nasa_image",
+    "empty space human"
+   ],
+   [
+    "nasa_image",
+    "atom interior"
+   ]
+  ],
+  "pick": "nasa_PIA24497",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 13
+ },
+ {
+  "id": 14,
+  "at": "The Sun is wide",
+  "desc": "The Sun is wide enough to swallow more than a million Earths.",
+  "text": "The Sun is wide enough to swallow more than a million Earths.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sun scale"
+   ],
+   [
+    "pixabay_video",
+    "million Earths"
+   ],
+   [
+    "nasa_image",
+    "solar eruption"
+   ]
+  ],
+  "pick": "nasa_PIA21202",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 14
+ },
+ {
+  "id": 15,
+  "at": "A neutron star holds",
+  "desc": "A neutron star holds more mass than that whole Sun,",
+  "text": "A neutron star holds more mass than that whole Sun,",
+  "queries": [
+   [
+    "pixabay_video",
+    "neutron star vs sun"
+   ],
+   [
+    "pixabay_video",
+    "mass comparison"
+   ],
+   [
+    "nasa_image",
+    "neutron star vs sun"
+   ]
+  ],
+  "pick": "px102076",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 15
+ },
+ {
+  "id": 16,
+  "at": "yet it fits inside",
+  "desc": "yet it fits inside a ball you could cross by car in about fifteen minutes.",
+  "text": "yet it fits inside a ball you could cross by car in about fifteen minutes.",
+  "queries": [
+   [
+    "pixabay_video",
+    "neutron star travel"
+   ],
+   [
+    "pixabay_video",
+    "15 minute crossing"
+   ],
+   [
+    "nasa_image",
+    "neutron star travel"
+   ]
+  ],
+  "pick": "px186198",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 16
+ },
+ {
+  "id": 17,
+  "at": "And the material is",
+  "desc": "And the material is so tightly packed that every sugar cube of it weighs about a",
+  "text": "And the material is so tightly packed that every sugar cube of it weighs about a billion tons.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sugar cube weight"
+   ],
+   [
+    "pixabay_video",
+    "billion tons"
+   ]
+  ],
+  "pick": "px95415",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 17
+ },
+ {
+  "id": 18,
+  "at": "And that single fact",
+  "desc": "And that single fact is the key to the whole story. Here is the first twist.",
+  "text": "And that single fact is the key to the whole story. Here is the first twist.",
+  "queries": [
+   [
+    "pixabay_video",
+    "key fact"
+   ],
+   [
+    "pixabay_video",
+    "neutron star density"
+   ],
+   [
+    "nasa_image",
+    "neutron star density"
+   ]
+  ],
+  "pick": "nasa_0200010",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 18
+ },
+ {
+  "id": 19,
+  "at": "Every atom is mostly",
+  "desc": "Every atom is mostly empty. Picture a pea sitting in the middle of a huge stadiu",
+  "text": "Every atom is mostly empty. Picture a pea sitting in the middle of a huge stadium.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atom empty"
+   ],
+   [
+    "pixabay_video",
+    "stadium analogy"
+   ],
+   [
+    "nasa_image",
+    "atom empty"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 19
+ },
+ {
+  "id": 20,
+  "at": "That pea is the",
+  "desc": "That pea is the nucleus.",
+  "text": "That pea is the nucleus.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atomic nucleus"
+   ],
+   [
+    "pixabay_video",
+    "pea analogy"
+   ],
+   [
+    "nasa_image",
+    "atomic nucleus"
+   ]
+  ],
+  "pick": "nasa_hubble-view-of-a-galaxy-resembling-an-atomic-nucleus_23054747873_o",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 20
+ },
+ {
+  "id": 21,
+  "at": "The stadium is the",
+  "desc": "The stadium is the rest of the atom, and the electrons buzz far out in the stand",
+  "text": "The stadium is the rest of the atom, and the electrons buzz far out in the stands.",
+  "queries": [
+   [
+    "pixabay_video",
+    "electron cloud"
+   ],
+   [
+    "pixabay_video",
+    "stadium stands"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 21
+ },
+ {
+  "id": 22,
+  "at": "Everything solid you have",
+  "desc": "Everything solid you have ever touched, your phone, a rock, your own hand, is mo",
+  "text": "Everything solid you have ever touched, your phone, a rock, your own hand, is mostly that empty stadium.",
+  "queries": [
+   [
+    "pixabay_video",
+    "solid matter"
+   ],
+   [
+    "pixabay_video",
+    "atomic empty space"
+   ],
+   [
+    "nasa_image",
+    "atomic empty space"
+   ]
+  ],
+  "pick": "px210886",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 22
+ },
+ {
+  "id": 23,
+  "at": "Then why does a",
+  "desc": "Then why does a table feel hard?",
+  "text": "Then why does a table feel hard?",
+  "queries": [
+   [
+    "pixabay_video",
+    "hard surface"
+   ],
+   [
+    "pixabay_video",
+    "electron repulsion"
+   ]
+  ],
+  "pick": "px184345",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 23
+ },
+ {
+  "id": 24,
+  "at": "Because electrons push each",
+  "desc": "Because electrons push each other away and refuse to be squeezed together.",
+  "text": "Because electrons push each other away and refuse to be squeezed together.",
+  "queries": [
+   [
+    "pixabay_video",
+    "electron pressure"
+   ],
+   [
+    "pixabay_video",
+    "matter hardness"
+   ]
+  ],
+  "pick": "px77462",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 24
+ },
+ {
+  "id": 25,
+  "at": "So what happens if",
+  "desc": "So what happens if something squeezes with truly unimaginable force?",
+  "text": "So what happens if something squeezes with truly unimaginable force?",
+  "queries": [
+   [
+    "pixabay_video",
+    "unimaginable force"
+   ],
+   [
+    "pixabay_video",
+    "extreme pressure"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 25
+ },
+ {
+  "id": 26,
+  "at": "If you enjoy a",
+  "desc": "If you enjoy a good science mystery, take a second to like the video and subscri",
+  "text": "If you enjoy a good science mystery, take a second to like the video and subscribe,",
+  "queries": [
+   [
+    "pixabay_video",
+    "like subscribe"
+   ],
+   [
+    "pixabay_video",
+    "call to action"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 26
+ },
+ {
+  "id": 27,
+  "at": "so you never miss",
+  "desc": "so you never miss the next chapter of the story. Now back to the squeeze.",
+  "text": "so you never miss the next chapter of the story. Now back to the squeeze.",
+  "queries": [
+   [
+    "pixabay_video",
+    "gravity vs pressure"
+   ],
+   [
+    "pixabay_video",
+    "stellar balance"
+   ]
+  ],
+  "pick": "px37783",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 27
+ },
+ {
+  "id": 28,
+  "at": "Inside a normal star",
+  "desc": "Inside a normal star like our Sun, gravity pulls everything inward, while heat a",
+  "text": "Inside a normal star like our Sun, gravity pulls everything inward, while heat and pressure push outward.",
+  "queries": [
+   [
+    "pixabay_video",
+    "stellar tug of war"
+   ],
+   [
+    "pixabay_video",
+    "gravity pressure"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 28
+ },
+ {
+  "id": 29,
+  "at": "The two forces balance.",
+  "desc": "The two forces balance. It is a tug of war that lasts for billions of years.",
+  "text": "The two forces balance. It is a tug of war that lasts for billions of years.",
+  "queries": [
+   [
+    "pixabay_video",
+    "thought experiment"
+   ],
+   [
+    "pixabay_video",
+    "space removal"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ]
+  ],
+  "pick": "nasa_PIA04238",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 29
+ },
+ {
+  "id": 30,
+  "at": "But that balance cannot",
+  "desc": "But that balance cannot last forever. Let us try a thought experiment.",
+  "text": "But that balance cannot last forever. Let us try a thought experiment.",
+  "queries": [
+   [
+    "pixabay_video",
+    "remove empty space"
+   ],
+   [
+    "pixabay_video",
+    "human compression"
+   ],
+   [
+    "nasa_image",
+    "remove empty space"
+   ]
+  ],
+  "pick": "nasa_05pd2028",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 30
+ },
+ {
+  "id": 31,
+  "at": "If you could remove",
+  "desc": "If you could remove all the empty space from the atoms of every person on Earth,",
+  "text": "If you could remove all the empty space from the atoms of every person on Earth,",
+  "queries": [
+   [
+    "pixabay_video",
+    "human sugar cube"
+   ],
+   [
+    "pixabay_video",
+    "mass compression"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 31
+ },
+ {
+  "id": 32,
+  "at": "all of humanity would",
+  "desc": "all of humanity would fit into something about the size of a sugar cube or two.",
+  "text": "all of humanity would fit into something about the size of a sugar cube or two.",
+  "queries": [
+   [
+    "pixabay_video",
+    "gravity extreme"
+   ],
+   [
+    "pixabay_video",
+    "mass removal"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 32
+ },
+ {
+  "id": 33,
+  "at": "That is what extreme",
+  "desc": "That is what extreme gravity can do. It is not magic.",
+  "text": "That is what extreme gravity can do. It is not magic.",
+  "queries": [
+   [
+    "pixabay_video",
+    "fuel exhaustion"
+   ],
+   [
+    "pixabay_video",
+    "stellar collapse"
+   ]
+  ],
+  "pick": "px7558",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 33
+ },
+ {
+  "id": 34,
+  "at": "It is the same",
+  "desc": "It is the same atoms we know, with the empty space taken out.",
+  "text": "It is the same atoms we know, with the empty space taken out.",
+  "queries": [
+   [
+    "pixabay_video",
+    "supernova core"
+   ],
+   [
+    "pixabay_video",
+    "massive star collapse"
+   ],
+   [
+    "nasa_image",
+    "cassiopeia a"
+   ],
+   [
+    "nasa_image",
+    "massive star collapse"
+   ]
+  ],
+  "pick": "nasa_PIA03519",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 34
+ },
+ {
+  "id": 35,
+  "at": "When fuel runs low,",
+  "desc": "When fuel runs low, the pushing stops, and gravity gets ready to win.",
+  "text": "When fuel runs low, the pushing stops, and gravity gets ready to win.",
+  "queries": [
+   [
+    "pixabay_video",
+    "massive star death"
+   ],
+   [
+    "pixabay_video",
+    "supernova explosion"
+   ],
+   [
+    "nasa_image",
+    "massive star death"
+   ],
+   [
+    "nasa_image",
+    "supernova 1987a"
+   ]
+  ],
+  "pick": "nasa_PIA05517",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 35
+ },
+ {
+  "id": 36,
+  "at": "Neutron stars form when",
+  "desc": "Neutron stars form when the core of a massive star collapses in a supernova.",
+  "text": "Neutron stars form when the core of a massive star collapses in a supernova.",
+  "queries": [
+   [
+    "pixabay_video",
+    "core collapse"
+   ],
+   [
+    "pixabay_video",
+    "building collapse analogy"
+   ]
+  ],
+  "pick": "px21494",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 36
+ },
+ {
+  "id": 37,
+  "at": "Think about what that",
+  "desc": "Think about what that means. A star many times heavier than our Sun runs out of ",
+  "text": "Think about what that means. A star many times heavier than our Sun runs out of fuel.",
+  "queries": [
+   [
+    "pixabay_video",
+    "outer layers blast"
+   ],
+   [
+    "pixabay_video",
+    "supernova ejecta"
+   ],
+   [
+    "nasa_image",
+    "crab nebula"
+   ]
+  ],
+  "pick": "nasa_9905980",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 37
+ },
+ {
+  "id": 38,
+  "at": "In a fraction of",
+  "desc": "In a fraction of a second, its core falls inward, like a building whose supports",
+  "text": "In a fraction of a second, its core falls inward, like a building whose supports vanish.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy outshine"
+   ],
+   [
+    "pixabay_video",
+    "supernova brightness"
+   ],
+   [
+    "nasa_image",
+    "andromeda galaxy"
+   ],
+   [
+    "nasa_image",
+    "cassiopeia a"
+   ]
+  ],
+  "pick": "nasa_PIA26276",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 38
+ },
+ {
+  "id": 39,
+  "at": "The outer layers bounce",
+  "desc": "The outer layers bounce off and blast into space,",
+  "text": "The outer layers bounce off and blast into space,",
+  "queries": [
+   [
+    "pixabay_video",
+    "crushed core"
+   ],
+   [
+    "pixabay_video",
+    "neutron star remnant"
+   ],
+   [
+    "nasa_image",
+    "neutron star remnant"
+   ]
+  ],
+  "pick": "nasa_PIA22569",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 39
+ },
+ {
+  "id": 40,
+  "at": "in an explosion that",
+  "desc": "in an explosion that can outshine an entire galaxy for a short time.",
+  "text": "in an explosion that can outshine an entire galaxy for a short time.",
+  "queries": [
+   [
+    "pixabay_video",
+    "electron to proton"
+   ],
+   [
+    "pixabay_video",
+    "neutron formation"
+   ]
+  ],
+  "pick": "px98111",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 40
+ },
+ {
+  "id": 41,
+  "at": "And what remains is",
+  "desc": "And what remains is the crushed core.",
+  "text": "And what remains is the crushed core.",
+  "queries": [
+   [
+    "pixabay_video",
+    "neutron packing"
+   ],
+   [
+    "pixabay_video",
+    "dense core"
+   ]
+  ],
+  "pick": "px208281",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 41
+ },
+ {
+  "id": 42,
+  "at": "During the collapse, gravity",
+  "desc": "During the collapse, gravity is so strong that it forces electrons into protons.",
+  "text": "During the collapse, gravity is so strong that it forces electrons into protons.",
+  "queries": [
+   [
+    "pixabay_video",
+    "stadium disappears"
+   ],
+   [
+    "pixabay_video",
+    "atomic collapse"
+   ],
+   [
+    "nasa_image",
+    "atomic collapse"
+   ]
+  ],
+  "pick": "px184061",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 42
+ },
+ {
+  "id": 43,
+  "at": "The result is neutrons,",
+  "desc": "The result is neutrons, one after another, packed together almost touching. The ",
+  "text": "The result is neutrons, one after another, packed together almost touching. The stadium disappears.",
+  "queries": [
+   [
+    "pixabay_video",
+    "neutron pea"
+   ],
+   [
+    "pixabay_video",
+    "nuclear core"
+   ]
+  ],
+  "pick": "px287760",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 43
+ },
+ {
+  "id": 44,
+  "at": "The pea is all",
+  "desc": "The pea is all that is left. Now ask yourself, what would stop this crushing?",
+  "text": "The pea is all that is left. Now ask yourself, what would stop this crushing?",
+  "queries": [
+   [
+    "pixabay_video",
+    "quantum pressure"
+   ],
+   [
+    "pixabay_video",
+    "neutron degeneracy"
+   ]
+  ],
+  "pick": "px287770",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 44
+ },
+ {
+  "id": 45,
+  "at": "In the end, neutrons",
+  "desc": "In the end, neutrons also refuse to be squeezed into the same place.",
+  "text": "In the end, neutrons also refuse to be squeezed into the same place.",
+  "queries": [
+   [
+    "pixabay_video",
+    "quantum rule"
+   ],
+   [
+    "pixabay_video",
+    "neutron star support"
+   ],
+   [
+    "nasa_image",
+    "neutron star support"
+   ]
+  ],
+  "pick": "nasa_0102089",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 45
+ },
+ {
+  "id": 46,
+  "at": "That stubborn rule of",
+  "desc": "That stubborn rule of quantum physics holds the star up.",
+  "text": "That stubborn rule of quantum physics holds the star up.",
+  "queries": [
+   [
+    "pixabay_video",
+    "giant nucleus"
+   ],
+   [
+    "pixabay_video",
+    "city sized nucleus"
+   ]
+  ],
+  "pick": "px42705",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 46
+ },
+ {
+  "id": 47,
+  "at": "A neutron star is",
+  "desc": "A neutron star is basically one gigantic atomic nucleus, as wide as a city.",
+  "text": "A neutron star is basically one gigantic atomic nucleus, as wide as a city.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sugar cube neutron"
+   ],
+   [
+    "pixabay_video",
+    "billion tons"
+   ]
+  ],
+  "pick": "px211787",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 47
+ },
+ {
+  "id": 48,
+  "at": "And a cube of",
+  "desc": "And a cube of it, the size of a sugar cube, weighs about a billion tons.",
+  "text": "And a cube of it, the size of a sugar cube, weighs about a billion tons.",
+  "queries": [
+   [
+    "pixabay_video",
+    "universe impact"
+   ],
+   [
+    "pixabay_video",
+    "neutron star explosion"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ],
+   [
+    "nasa_image",
+    "neutron star explosion"
+   ]
+  ],
+  "pick": "nasa_deml241",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 48
+ },
+ {
+  "id": 49,
+  "at": "Why does this matter",
+  "desc": "Why does this matter for the whole universe?",
+  "text": "Why does this matter for the whole universe?",
+  "queries": [
+   [
+    "pixabay_video",
+    "stellar nucleosynthesis"
+   ],
+   [
+    "pixabay_video",
+    "calcium iron creation"
+   ]
+  ],
+  "pick": "px5228",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 49
+ },
+ {
+  "id": 50,
+  "at": "Because the explosion that",
+  "desc": "Because the explosion that makes a neutron star also scatters elements into spac",
+  "text": "Because the explosion that makes a neutron star also scatters elements into space.",
+  "queries": [
+   [
+    "pixabay_video",
+    "stellar dust"
+   ],
+   [
+    "pixabay_video",
+    "cosmic dust origin"
+   ],
+   [
+    "nasa_image",
+    "cosmic dust origin"
+   ]
+  ],
+  "pick": "nasa_PIA26702",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 50
+ },
+ {
+  "id": 51,
+  "at": "The calcium in your",
+  "desc": "The calcium in your bones and the iron in your blood were made inside stars and ",
+  "text": "The calcium in your bones and the iron in your blood were made inside stars and spread",
+  "queries": [
+   [
+    "pixabay_video",
+    "solid vs neutron"
+   ],
+   [
+    "pixabay_video",
+    "density comparison"
+   ]
+  ],
+  "pick": "px5",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 51
+ },
+ {
+  "id": 52,
+  "at": "by explosions like this.",
+  "desc": "by explosions like this. In a very real way, you are the leftover dust of dying ",
+  "text": "by explosions like this. In a very real way, you are the leftover dust of dying stars,",
+  "queries": [
+   [
+    "pixabay_video",
+    "near neutron star"
+   ],
+   [
+    "pixabay_video",
+    "gravity lensing"
+   ],
+   [
+    "nasa_image",
+    "near neutron star"
+   ]
+  ],
+  "pick": "nasa_PIA21418",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 52
+ },
+ {
+  "id": 53,
+  "at": "and the neutron star",
+  "desc": "and the neutron star is the core that stayed behind.",
+  "text": "and the neutron star is the core that stayed behind.",
+  "queries": [
+   [
+    "pixabay_video",
+    "light bending"
+   ],
+   [
+    "pixabay_video",
+    "gravitational lens"
+   ]
+  ],
+  "pick": "px141475",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 53
+ },
+ {
+  "id": 54,
+  "at": "Everything we thought was",
+  "desc": "Everything we thought was solid is nothing compared with this. Now the story get",
+  "text": "Everything we thought was solid is nothing compared with this. Now the story gets wilder.",
+  "queries": [
+   [
+    "pixabay_video",
+    "backside view"
+   ],
+   [
+    "pixabay_video",
+    "gravitational lensing"
+   ]
+  ],
+  "pick": "px24824",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 54
+ },
+ {
+  "id": 55,
+  "at": "What would happen if",
+  "desc": "What would happen if you could stand near a neutron star? Not on it.",
+  "text": "What would happen if you could stand near a neutron star? Not on it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "tidal forces"
+   ],
+   [
+    "pixabay_video",
+    "spaghettification"
+   ]
+  ],
+  "pick": "px388222",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 55
+ },
+ {
+  "id": 56,
+  "at": "Near it. Gravity there",
+  "desc": "Near it. Gravity there is so strong that it changes how light moves.",
+  "text": "Near it. Gravity there is so strong that it changes how light moves.",
+  "queries": [
+   [
+    "pixabay_video",
+    "quiet neutron star"
+   ],
+   [
+    "pixabay_video",
+    "dark star"
+   ],
+   [
+    "nasa_image",
+    "quiet neutron star"
+   ],
+   [
+    "nasa_image",
+    "star cluster"
+   ]
+  ],
+  "pick": "nasa_hubble-uncovering-the-secrets-of-the-quintuplet-cluster_19779352405_o",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 56
+ },
+ {
+  "id": 57,
+  "at": "Space itself is bent",
+  "desc": "Space itself is bent around the star, so light that leaves the surface gets curv",
+  "text": "Space itself is bent around the star, so light that leaves the surface gets curved.",
+  "queries": [
+   [
+    "pixabay_video",
+    "spinning neutron"
+   ],
+   [
+    "pixabay_video",
+    "fast pulsar"
+   ],
+   [
+    "nasa_image",
+    "fast pulsar"
+   ]
+  ],
+  "pick": "px129936",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 57
+ },
+ {
+  "id": 58,
+  "at": "If you were looking",
+  "desc": "If you were looking at it, you could even see parts of the back side.",
+  "text": "If you were looking at it, you could even see parts of the back side.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice skater analogy"
+   ],
+   [
+    "pixabay_video",
+    "angular momentum"
+   ]
+  ],
+  "pick": "px186198",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 58
+ },
+ {
+  "id": 59,
+  "at": "And the pull would",
+  "desc": "And the pull would be far too strong for any living thing.",
+  "text": "And the pull would be far too strong for any living thing.",
+  "queries": [
+   [
+    "pixabay_video",
+    "spin up collapse"
+   ],
+   [
+    "pixabay_video",
+    "conservation of angular momentum"
+   ]
+  ],
+  "pick": "px95415",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 59
+ },
+ {
+  "id": 60,
+  "at": "Tidal forces would stretch",
+  "desc": "Tidal forces would stretch you, long before you got close. Here is a better ques",
+  "text": "Tidal forces would stretch you, long before you got close. Here is a better question.",
+  "queries": [
+   [
+    "pixabay_video",
+    "hundreds per second"
+   ],
+   [
+    "pixabay_video",
+    "rapid pulsar"
+   ],
+   [
+    "nasa_image",
+    "rapid pulsar"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 60
+ },
+ {
+  "id": 61,
+  "at": "Are neutron stars just",
+  "desc": "Are neutron stars just sitting there, quiet and dark? No.",
+  "text": "Are neutron stars just sitting there, quiet and dark? No.",
+  "queries": [
+   [
+    "pixabay_video",
+    "magnetic field"
+   ],
+   [
+    "pixabay_video",
+    "strong magnetosphere"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 61
+ },
+ {
+  "id": 62,
+  "at": "Many of them spin,",
+  "desc": "Many of them spin, and spin very fast.",
+  "text": "Many of them spin, and spin very fast.",
+  "queries": [
+   [
+    "pixabay_video",
+    "magnetism spin"
+   ],
+   [
+    "pixabay_video",
+    "pulsar emission"
+   ],
+   [
+    "nasa_image",
+    "pulsar emission"
+   ]
+  ],
+  "pick": "nasa_7995528",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 62
+ },
+ {
+  "id": 63,
+  "at": "Remember the ice skater",
+  "desc": "Remember the ice skater who pulls in her arms and speeds up?",
+  "text": "Remember the ice skater who pulls in her arms and speeds up?",
+  "queries": [
+   [
+    "pixabay_video",
+    "beautiful signal"
+   ],
+   [
+    "pixabay_video",
+    "pulsar beam"
+   ],
+   [
+    "nasa_image",
+    "pulsar beam"
+   ]
+  ],
+  "pick": "nasa_0300232",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 63
+ },
+ {
+  "id": 64,
+  "at": "When a huge star",
+  "desc": "When a huge star collapses into a ball twenty kilometers wide, its spin speeds u",
+  "text": "When a huge star collapses into a ball twenty kilometers wide, its spin speeds up for the same reason.",
+  "queries": [
+   [
+    "pixabay_video",
+    "smooth surface"
+   ],
+   [
+    "pixabay_video",
+    "neutron star crust"
+   ],
+   [
+    "nasa_image",
+    "neutron star crust"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 64
+ },
+ {
+  "id": 65,
+  "at": "Some neutron stars rotate",
+  "desc": "Some neutron stars rotate hundreds of times every second. Their magnetic fields ",
+  "text": "Some neutron stars rotate hundreds of times every second. Their magnetic fields are also enormously strong.",
+  "queries": [
+   [
+    "pixabay_video",
+    "magnetic strength"
+   ],
+   [
+    "pixabay_video",
+    "extreme magnetism"
+   ]
+  ],
+  "pick": "px141483",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 65
+ },
+ {
+  "id": 66,
+  "at": "And these two facts,",
+  "desc": "And these two facts, fast spin and strong magnetism,",
+  "text": "And these two facts, fast spin and strong magnetism,",
+  "queries": [
+   [
+    "pixabay_video",
+    "astronomer distance"
+   ],
+   [
+    "pixabay_video",
+    "remote observation"
+   ]
+  ],
+  "pick": "px109164",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 66
+ },
+ {
+  "id": 67,
+  "at": "create one of the",
+  "desc": "create one of the most beautiful signals in all of space. There is even more.",
+  "text": "create one of the most beautiful signals in all of space. There is even more.",
+  "queries": [
+   [
+    "pixabay_video",
+    "pulsar lighthouse"
+   ],
+   [
+    "pixabay_video",
+    "pulsar beam"
+   ],
+   [
+    "nasa_image",
+    "pulsar lighthouse"
+   ],
+   [
+    "nasa_image",
+    "pulsar beam"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 67
+ },
+ {
+  "id": 68,
+  "at": "Because of the enormous",
+  "desc": "Because of the enormous gravity, the surface of a neutron star is incredibly smo",
+  "text": "Because of the enormous gravity, the surface of a neutron star is incredibly smooth.",
+  "queries": [
+   [
+    "pixabay_video",
+    "lighthouse analogy"
+   ],
+   [
+    "pixabay_video",
+    "pulsar sweep"
+   ],
+   [
+    "nasa_image",
+    "pulsar sweep"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 68
+ },
+ {
+  "id": 69,
+  "at": "Any bump would be",
+  "desc": "Any bump would be pulled flat almost at once.",
+  "text": "Any bump would be pulled flat almost at once.",
+  "queries": [
+   [
+    "pixabay_video",
+    "pulsar flash"
+   ],
+   [
+    "pixabay_video",
+    "radio pulse"
+   ],
+   [
+    "nasa_image",
+    "pulsar flash"
+   ],
+   [
+    "nasa_image",
+    "radio pulse"
+   ]
+  ],
+  "pick": "nasa_9601926",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 69
+ },
+ {
+  "id": 70,
+  "at": "And its magnetic field",
+  "desc": "And its magnetic field is far stronger than any magnet we can build on Earth.",
+  "text": "And its magnetic field is far stronger than any magnet we can build on Earth.",
+  "queries": [
+   [
+    "pixabay_video",
+    "pulsar discovery"
+   ],
+   [
+    "pixabay_video",
+    "first pulsar"
+   ],
+   [
+    "nasa_image",
+    "pulsar discovery"
+   ],
+   [
+    "nasa_image",
+    "first pulsar"
+   ]
+  ],
+  "pick": "nasa_9127922",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 70
+ },
+ {
+  "id": 71,
+  "at": "Of course, nobody could",
+  "desc": "Of course, nobody could ever stand there, and that is exactly why astronomers lo",
+  "text": "Of course, nobody could ever stand there, and that is exactly why astronomers love studying it from a distance.",
+  "queries": [
+   [
+    "pixabay_video",
+    "green men joke"
+   ],
+   [
+    "pixabay_video",
+    "SETI humor"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 71
+ },
+ {
+  "id": 72,
+  "at": "A signal that astronomers",
+  "desc": "A signal that astronomers first thought might be aliens. Picture a lighthouse on",
+  "text": "A signal that astronomers first thought might be aliens. Picture a lighthouse on a dark coast.",
+  "queries": [
+   [
+    "pixabay_video",
+    "natural clock"
+   ],
+   [
+    "pixabay_video",
+    "pulsar timing"
+   ],
+   [
+    "nasa_image",
+    "pulsar timing"
+   ]
+  ],
+  "pick": "nasa_8000110",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 72
+ },
+ {
+  "id": 73,
+  "at": "The lamp turns, and",
+  "desc": "The lamp turns, and every time the beam sweeps past your ship, you see a flash.",
+  "text": "The lamp turns, and every time the beam sweeps past your ship, you see a flash.",
+  "queries": [
+   [
+    "pixabay_video",
+    "cosmic clock"
+   ],
+   [
+    "pixabay_video",
+    "precision timing"
+   ],
+   [
+    "nasa_image",
+    "cosmic clock"
+   ]
+  ],
+  "pick": "px39",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 73
+ },
+ {
+  "id": 74,
+  "at": "A pulsar is a",
+  "desc": "A pulsar is a neutron star that does the same thing, only far faster.",
+  "text": "A pulsar is a neutron star that does the same thing, only far faster.",
+  "queries": [
+   [
+    "pixabay_video",
+    "gravity test"
+   ],
+   [
+    "pixabay_video",
+    "Einstein test"
+   ]
+  ],
+  "pick": "px53946",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 74
+ },
+ {
+  "id": 75,
+  "at": "Its strong magnetic field",
+  "desc": "Its strong magnetic field channels beams of radiation out of its poles.",
+  "text": "Its strong magnetic field channels beams of radiation out of its poles.",
+  "queries": [
+   [
+    "pixabay_video",
+    "universe lesson"
+   ],
+   [
+    "pixabay_video",
+    "cosmic insight"
+   ],
+   [
+    "nasa_image",
+    "cosmic microwave background"
+   ],
+   [
+    "nasa_image",
+    "cosmic insight"
+   ]
+  ],
+  "pick": "nasa_01pp1175",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 75
+ },
+ {
+  "id": 76,
+  "at": "As the star spins,",
+  "desc": "As the star spins, those beams sweep across space.",
+  "text": "As the star spins, those beams sweep across space.",
+  "queries": [
+   [
+    "pixabay_video",
+    "pulsar network"
+   ],
+   [
+    "pixabay_video",
+    "pulsar array"
+   ],
+   [
+    "nasa_image",
+    "pulsar network"
+   ],
+   [
+    "nasa_image",
+    "pulsar array"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd0769",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 76
+ },
+ {
+  "id": 77,
+  "at": "If one of them",
+  "desc": "If one of them happens to point at Earth, our telescopes catch a flash on every ",
+  "text": "If one of them happens to point at Earth, our telescopes catch a flash on every turn.",
+  "queries": [
+   [
+    "pixabay_video",
+    "gravitational waves"
+   ],
+   [
+    "pixabay_video",
+    "pulsar timing array"
+   ],
+   [
+    "nasa_image",
+    "pulsar timing array"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 77
+ },
+ {
+  "id": 78,
+  "at": "When astronomers first found",
+  "desc": "When astronomers first found such a regular pulse, nobody knew what could keep t",
+  "text": "When astronomers first found such a regular pulse, nobody knew what could keep time so perfectly.",
+  "queries": [
+   [
+    "pixabay_video",
+    "vibration detection"
+   ],
+   [
+    "pixabay_video",
+    "space ripples"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 78
+ },
+ {
+  "id": 79,
+  "at": "For a while, they",
+  "desc": "For a while, they even joked about little green men.",
+  "text": "For a while, they even joked about little green men.",
+  "queries": [
+   [
+    "pixabay_video",
+    "pulse timing"
+   ],
+   [
+    "pixabay_video",
+    "arrival variation"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 79
+ },
+ {
+  "id": 80,
+  "at": "Soon they understood that",
+  "desc": "Soon they understood that it was a natural clock made of crushed matter.",
+  "text": "Soon they understood that it was a natural clock made of crushed matter.",
+  "queries": [
+   [
+    "pixabay_video",
+    "neutron star birth"
+   ],
+   [
+    "pixabay_video",
+    "supernova remnant"
+   ],
+   [
+    "nasa_image",
+    "neutron star birth"
+   ],
+   [
+    "nasa_image",
+    "supernova remnant"
+   ]
+  ],
+  "pick": "nasa_PIA22569",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 80
+ },
+ {
+  "id": 81,
+  "at": "And some pulsars keep",
+  "desc": "And some pulsars keep time so well that scientists compare them with the best cl",
+  "text": "And some pulsars keep time so well that scientists compare them with the best clocks on Earth.",
+  "queries": [
+   [
+    "pixabay_video",
+    "gravity crush"
+   ],
+   [
+    "pixabay_video",
+    "atomic collapse"
+   ],
+   [
+    "nasa_image",
+    "atomic collapse"
+   ]
+  ],
+  "pick": "px7558",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 81
+ },
+ {
+  "id": 82,
+  "at": "They can use these",
+  "desc": "They can use these cosmic clocks to study gravity itself. Think about that.",
+  "text": "They can use these cosmic clocks to study gravity itself. Think about that.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sun mass neutron"
+   ],
+   [
+    "pixabay_video",
+    "20 km star"
+   ],
+   [
+    "nasa_image",
+    "sun mass neutron"
+   ],
+   [
+    "nasa_image",
+    "20 km star"
+   ]
+  ],
+  "pick": "nasa_jsc2020e012432",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 82
+ },
+ {
+  "id": 83,
+  "at": "The remains of an",
+  "desc": "The remains of an exploded star are now one of our best tools to test Einstein.",
+  "text": "The remains of an exploded star are now one of our best tools to test Einstein.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sugar cube again"
+   ],
+   [
+    "pixabay_video",
+    "billion tons"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 83
+ },
+ {
+  "id": 84,
+  "at": "So what does all",
+  "desc": "So what does all this tell us about the universe?",
+  "text": "So what does all this tell us about the universe?",
+  "queries": [
+   [
+    "pixabay_video",
+    "pea stadium recap"
+   ],
+   [
+    "pixabay_video",
+    "atomic analogy"
+   ],
+   [
+    "nasa_image",
+    "atomic analogy"
+   ]
+  ],
+  "pick": "px184061",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 84
+ },
+ {
+  "id": 85,
+  "at": "Since pulsars are so",
+  "desc": "Since pulsars are so regular, astronomers have built a kind of cosmic network fr",
+  "text": "Since pulsars are so regular, astronomers have built a kind of cosmic network from them.",
+  "queries": [
+   [
+    "pixabay_video",
+    "peanut touching"
+   ],
+   [
+    "pixabay_video",
+    "neutron packing"
+   ]
+  ],
+  "pick": "px208281",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 85
+ },
+ {
+  "id": 86,
+  "at": "By timing many pulsars",
+  "desc": "By timing many pulsars at once, scientists search for tiny ripples in space itse",
+  "text": "By timing many pulsars at once, scientists search for tiny ripples in space itself, called gravitational waves.",
+  "queries": [
+   [
+    "pixabay_video",
+    "density meaning"
+   ],
+   [
+    "pixabay_video",
+    "mass per volume"
+   ]
+  ],
+  "pick": "nasa_PIA20695",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 86
+ },
+ {
+  "id": 87,
+  "at": "It is like listening",
+  "desc": "It is like listening for the faintest vibration on a drum by watching many tiny ",
+  "text": "It is like listening for the faintest vibration on a drum by watching many tiny dancers all",
+  "queries": [
+   [
+    "pixabay_video",
+    "ordinary matter"
+   ],
+   [
+    "pixabay_video",
+    "empty space"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_potw1903a",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 87
+ },
+ {
+  "id": 88,
+  "at": "across the floor. Each",
+  "desc": "across the floor. Each pulse that arrives a little early or late is a clue.",
+  "text": "across the floor. Each pulse that arrives a little early or late is a clue.",
+  "queries": [
+   [
+    "pixabay_video",
+    "squeeze matter"
+   ],
+   [
+    "pixabay_video",
+    "extreme compression"
+   ]
+  ],
+  "pick": "px77460",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 88
+ },
+ {
+  "id": 89,
+  "at": "Let us put it",
+  "desc": "Let us put it together. A neutron star starts as the core of a massive star.",
+  "text": "Let us put it together. A neutron star starts as the core of a massive star.",
+  "queries": [
+   [
+    "pixabay_video",
+    "mind blown"
+   ],
+   [
+    "pixabay_video",
+    "call to action"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 89
+ },
+ {
+  "id": 90,
+  "at": "It collapses in a",
+  "desc": "It collapses in a supernova, and gravity crushes atoms until only neutrons remai",
+  "text": "It collapses in a supernova, and gravity crushes atoms until only neutrons remain.",
+  "queries": [
+   [
+    "pixabay_video",
+    "like button"
+   ],
+   [
+    "pixabay_video",
+    "engagement prompt"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 90
+ },
+ {
+  "id": 91,
+  "at": "The result packs more",
+  "desc": "The result packs more than the Sun's mass into a ball about twenty kilometers ac",
+  "text": "The result packs more than the Sun's mass into a ball about twenty kilometers across.",
+  "queries": [
+   [
+    "pixabay_video",
+    "subscribe reminder"
+   ],
+   [
+    "pixabay_video",
+    "channel growth"
+   ]
+  ],
+  "pick": "nasa_PIA04922",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 91
+ },
+ {
+  "id": 92,
+  "at": "A sugar cube of",
+  "desc": "A sugar cube of it would weigh about a billion tons on Earth.",
+  "text": "A sugar cube of it would weigh about a billion tons on Earth.",
+  "queries": [
+   [
+    "pixabay_video",
+    "extreme object"
+   ],
+   [
+    "pixabay_video",
+    "most extreme"
+   ]
+  ],
+  "pick": "px5",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 92
+ },
+ {
+  "id": 93,
+  "at": "Remember the pea in",
+  "desc": "Remember the pea in the stadium?",
+  "text": "Remember the pea in the stadium?",
+  "queries": [
+   [
+    "pixabay_video",
+    "science question"
+   ],
+   [
+    "pixabay_video",
+    "viewer query"
+   ]
+  ],
+  "pick": "px186363",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 93
+ },
+ {
+  "id": 94,
+  "at": "In a neutron star,",
+  "desc": "In a neutron star, the stadium is gone, and every pea is touching.",
+  "text": "In a neutron star, the stadium is gone, and every pea is touching.",
+  "queries": [
+   [
+    "pixabay_video",
+    "future topic"
+   ],
+   [
+    "pixabay_video",
+    "communication speed"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 94
+ },
+ {
+  "id": 95,
+  "at": "That is what density",
+  "desc": "That is what density really means. And the lesson goes beyond one star.",
+  "text": "That is what density really means. And the lesson goes beyond one star.",
+  "queries": [
+   [
+    "pixabay_video",
+    "particle whisper"
+   ],
+   [
+    "pixabay_video",
+    "quantum entanglement"
+   ],
+   [
+    "nasa_image",
+    "particle whisper"
+   ]
+  ],
+  "pick": "nasa_PIA20695",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 95
+ },
+ {
+  "id": 96,
+  "at": "Ordinary matter, the stuff",
+  "desc": "Ordinary matter, the stuff of tables, phones and people, is mostly empty space.",
+  "text": "Ordinary matter, the stuff of tables, phones and people, is mostly empty space.",
+  "queries": [
+   [
+    "pixabay_video",
+    "speed limit"
+   ],
+   [
+    "pixabay_video",
+    "light speed barrier"
+   ]
+  ],
+  "pick": "nasa_PIA04924",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 96
+ },
+ {
+  "id": 97,
+  "at": "The universe can squeeze",
+  "desc": "The universe can squeeze it into forms that sound impossible, and they are real.",
+  "text": "The universe can squeeze it into forms that sound impossible, and they are real.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ],
+   [
+    "nasa_image",
+    "pleiades"
+   ]
+  ],
+  "pick": "nasa_webb_first_deep_field",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 97
+ },
+ {
+  "id": 98,
+  "at": "If this video blew",
+  "desc": "If this video blew your mind, like it,",
+  "text": "If this video blew your mind, like it,",
+  "queries": [
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ],
+   [
+    "nasa_image",
+    "star cluster"
+   ]
+  ],
+  "pick": "nasa_hubble-uncovering-the-secrets-of-the-quintuplet-cluster_19779352405_o",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 98
+ },
+ {
+  "id": 99,
+  "at": "subscribe, and tap the",
+  "desc": "subscribe, and tap the bell icon so you never miss the next chapter of the story",
+  "text": "subscribe, and tap the bell icon so you never miss the next chapter of the story.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ],
+   [
+    "nasa_image",
+    "star forming region"
+   ]
+  ],
+  "pick": "nasa_PIA04238",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 99
+ },
+ {
+  "id": 100,
+  "at": "And now it is",
+  "desc": "And now it is your turn.",
+  "text": "And now it is your turn.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ],
+   [
+    "nasa_image",
+    "red giant star"
+   ]
+  ],
+  "pick": "nasa_PIA23121",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 100
+ },
+ {
+  "id": 101,
+  "at": "What is the most",
+  "desc": "What is the most extreme object in the universe you want to understand?",
+  "text": "What is the most extreme object in the universe you want to understand?",
+  "queries": [
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ],
+   [
+    "nasa_image",
+    "white dwarf"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd2322",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 101
+ },
+ {
+  "id": 102,
+  "at": "Ask your science question",
+  "desc": "Ask your science question in the comments, and we will answer it.",
+  "text": "Ask your science question in the comments, and we will answer it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ],
+   [
+    "nasa_image",
+    "globular cluster"
+   ]
+  ],
+  "pick": "nasa_potw1844a",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 102
+ },
+ {
+  "id": 103,
+  "at": "And next time: what",
+  "desc": "And next time: what if tangled particles could whisper across space\u2014could we fin",
+  "text": "And next time: what if tangled particles could whisper across space\u2014could we finally beat the speed limit of communication?",
+  "queries": [
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ],
+   [
+    "nasa_image",
+    "stellar nursery"
+   ]
+  ],
+  "pick": "nasa_30dor",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 103
+ }
+]
