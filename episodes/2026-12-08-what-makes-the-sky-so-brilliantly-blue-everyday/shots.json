@@ -1,0 +1,202 @@
+[
+ {
+  "id": 1,
+  "at": "The sky is actually",
+  "desc": "The sky is actually a giant light filter, not a paint job.",
+  "text": "The sky is actually a giant light filter, not a paint job.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Rayleigh scattering"
+   ],
+   [
+    "pixabay_video",
+    "blue sky"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Take a glass of",
+  "desc": "Take a glass of water and shine a flashlight through it.",
+  "text": "Take a glass of water and shine a flashlight through it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "water prism"
+   ],
+   [
+    "pixabay_video",
+    "flashlight through water"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "The water\u2019s tiny molecules",
+  "desc": "The water\u2019s tiny molecules jiggle and bounce the short blue colors more than the",
+  "text": "The water\u2019s tiny molecules jiggle and bounce the short blue colors more than the long red ones.",
+  "queries": [
+   [
+    "pixabay_video",
+    "molecular vibration"
+   ],
+   [
+    "pixabay_video",
+    "blue light scattering"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "In the atmosphere the",
+  "desc": "In the atmosphere the same tiny air molecules do the same trick,",
+  "text": "In the atmosphere the same tiny air molecules do the same trick,",
+  "queries": [
+   [
+    "pixabay_video",
+    "air molecules"
+   ],
+   [
+    "pixabay_video",
+    "atmospheric scattering"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "scattering blue light in",
+  "desc": "scattering blue light in every direction while red slips straight through.",
+  "text": "scattering blue light in every direction while red slips straight through.",
+  "queries": [
+   [
+    "pixabay_video",
+    "blue light scattering"
+   ],
+   [
+    "pixabay_video",
+    "red light transmission"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "That scattered blue fills",
+  "desc": "That scattered blue fills our eyes and makes the dome above us look blue.",
+  "text": "That scattered blue fills our eyes and makes the dome above us look blue.",
+  "queries": [
+   [
+    "pixabay_video",
+    "blue sky view"
+   ],
+   [
+    "pixabay_video",
+    "atmospheric blue"
+   ]
+  ],
+  "pick": "nasa_PIA20695",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "subscribe animation"
+   ],
+   [
+    "pixabay_video",
+    "notification bell icon"
+   ]
+  ],
+  "pick": "nasa_PIA04922",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "video thumbnail"
+   ],
+   [
+    "pixabay_video",
+    "science video link"
+   ]
+  ],
+  "pick": "nasa_PIA04924",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments.",
+  "text": "Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "comment section"
+   ],
+   [
+    "pixabay_video",
+    "question box"
+   ]
+  ],
+  "pick": "nasa_astronomers-set-a-new-galaxy-distance-record_17389972462_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "And that is why",
+  "desc": "And that is why the sky is actually a giant light filter, not a paint job.",
+  "text": "And that is why the sky is actually a giant light filter, not a paint job.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Rayleigh scattering"
+   ],
+   [
+    "pixabay_video",
+    "sky filter"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
