@@ -1,0 +1,627 @@
+[
+ {
+  "text": "A",
+  "start": 0.1,
+  "end": 0.308
+ },
+ {
+  "text": "coin",
+  "start": 0.322,
+  "end": 0.656
+ },
+ {
+  "text": "sits",
+  "start": 0.669,
+  "end": 0.989
+ },
+ {
+  "text": "on",
+  "start": 1.003,
+  "end": 1.114
+ },
+ {
+  "text": "a",
+  "start": 1.128,
+  "end": 1.197
+ },
+ {
+  "text": "table",
+  "start": 1.211,
+  "end": 1.711
+ },
+ {
+  "text": "and",
+  "start": 1.725,
+  "end": 1.822
+ },
+ {
+  "text": "flips",
+  "start": 1.836,
+  "end": 2.225
+ },
+ {
+  "text": "between",
+  "start": 2.239,
+  "end": 2.628
+ },
+ {
+  "text": "heads",
+  "start": 2.642,
+  "end": 2.906
+ },
+ {
+  "text": "and",
+  "start": 2.919,
+  "end": 3.017
+ },
+ {
+  "text": "tails",
+  "start": 3.031,
+  "end": 3.6
+ },
+ {
+  "text": "In",
+  "start": 4.008,
+  "end": 4.203
+ },
+ {
+  "text": "quantum",
+  "start": 4.217,
+  "end": 4.606
+ },
+ {
+  "text": "physics",
+  "start": 4.619,
+  "end": 5.008
+ },
+ {
+  "text": "a",
+  "start": 5.022,
+  "end": 5.078
+ },
+ {
+  "text": "qubit",
+  "start": 5.092,
+  "end": 5.494
+ },
+ {
+  "text": "does",
+  "start": 5.508,
+  "end": 5.689
+ },
+ {
+  "text": "the",
+  "start": 5.703,
+  "end": 5.786
+ },
+ {
+  "text": "same",
+  "start": 5.8,
+  "end": 6.244
+ },
+ {
+  "text": "but",
+  "start": 6.564,
+  "end": 6.717
+ },
+ {
+  "text": "it",
+  "start": 6.731,
+  "end": 6.814
+ },
+ {
+  "text": "can",
+  "start": 6.828,
+  "end": 7.064
+ },
+ {
+  "text": "be",
+  "start": 7.078,
+  "end": 7.203
+ },
+ {
+  "text": "heads",
+  "start": 7.217,
+  "end": 7.522
+ },
+ {
+  "text": "and",
+  "start": 7.536,
+  "end": 7.661
+ },
+ {
+  "text": "tails",
+  "start": 7.675,
+  "end": 8.022
+ },
+ {
+  "text": "at",
+  "start": 8.036,
+  "end": 8.133
+ },
+ {
+  "text": "once",
+  "start": 8.147,
+  "end": 8.411
+ },
+ {
+  "text": "until",
+  "start": 8.425,
+  "end": 8.731
+ },
+ {
+  "text": "someone",
+  "start": 8.744,
+  "end": 9.133
+ },
+ {
+  "text": "looks",
+  "start": 9.147,
+  "end": 9.592
+ },
+ {
+  "text": "The",
+  "start": 9.994,
+  "end": 10.217
+ },
+ {
+  "text": "superposition",
+  "start": 10.231,
+  "end": 11.078
+ },
+ {
+  "text": "lets",
+  "start": 11.106,
+  "end": 11.328
+ },
+ {
+  "text": "a",
+  "start": 11.342,
+  "end": 11.397
+ },
+ {
+  "text": "quantum",
+  "start": 11.411,
+  "end": 11.883
+ },
+ {
+  "text": "computer",
+  "start": 11.897,
+  "end": 12.383
+ },
+ {
+  "text": "juggle",
+  "start": 12.397,
+  "end": 12.758
+ },
+ {
+  "text": "many",
+  "start": 12.786,
+  "end": 13.133
+ },
+ {
+  "text": "possibilities",
+  "start": 13.147,
+  "end": 14.036
+ },
+ {
+  "text": "in",
+  "start": 14.05,
+  "end": 14.133
+ },
+ {
+  "text": "one",
+  "start": 14.147,
+  "end": 14.356
+ },
+ {
+  "text": "go",
+  "start": 14.369,
+  "end": 14.717
+ },
+ {
+  "text": "When",
+  "start": 15.119,
+  "end": 15.342
+ },
+ {
+  "text": "we",
+  "start": 15.356,
+  "end": 15.439
+ },
+ {
+  "text": "measure",
+  "start": 15.453,
+  "end": 15.897
+ },
+ {
+  "text": "the",
+  "start": 16.119,
+  "end": 16.217
+ },
+ {
+  "text": "qubit",
+  "start": 16.231,
+  "end": 16.578
+ },
+ {
+  "text": "collapses",
+  "start": 16.592,
+  "end": 17.231
+ },
+ {
+  "text": "into",
+  "start": 17.244,
+  "end": 17.439
+ },
+ {
+  "text": "either",
+  "start": 17.481,
+  "end": 17.814
+ },
+ {
+  "text": "heads",
+  "start": 17.828,
+  "end": 18.203
+ },
+ {
+  "text": "or",
+  "start": 18.231,
+  "end": 18.328
+ },
+ {
+  "text": "tails",
+  "start": 18.342,
+  "end": 18.842
+ },
+ {
+  "text": "like",
+  "start": 19.05,
+  "end": 19.161
+ },
+ {
+  "text": "the",
+  "start": 19.175,
+  "end": 19.272
+ },
+ {
+  "text": "coin",
+  "start": 19.286,
+  "end": 19.717
+ },
+ {
+  "text": "landing",
+  "start": 19.731,
+  "end": 20.092
+ },
+ {
+  "text": "after",
+  "start": 20.106,
+  "end": 20.439
+ },
+ {
+  "text": "a",
+  "start": 20.453,
+  "end": 20.494
+ },
+ {
+  "text": "flip",
+  "start": 20.508,
+  "end": 20.953
+ },
+ {
+  "text": "Many",
+  "start": 21.356,
+  "end": 21.703
+ },
+ {
+  "text": "today\u2019s",
+  "start": 21.717,
+  "end": 22.05
+ },
+ {
+  "text": "machines",
+  "start": 22.064,
+  "end": 22.508
+ },
+ {
+  "text": "must",
+  "start": 22.522,
+  "end": 22.772
+ },
+ {
+  "text": "be",
+  "start": 22.786,
+  "end": 22.897
+ },
+ {
+  "text": "chilled",
+  "start": 22.911,
+  "end": 23.3
+ },
+ {
+  "text": "near",
+  "start": 23.314,
+  "end": 23.55
+ },
+ {
+  "text": "absolute",
+  "start": 23.564,
+  "end": 24.119
+ },
+ {
+  "text": "zero",
+  "start": 24.133,
+  "end": 24.522
+ },
+ {
+  "text": "to",
+  "start": 24.536,
+  "end": 24.633
+ },
+ {
+  "text": "keep",
+  "start": 24.647,
+  "end": 24.883
+ },
+ {
+  "text": "the",
+  "start": 24.897,
+  "end": 24.994
+ },
+ {
+  "text": "qubits",
+  "start": 25.008,
+  "end": 25.383
+ },
+ {
+  "text": "quiet",
+  "start": 25.397,
+  "end": 25.883
+ },
+ {
+  "text": "Like",
+  "start": 26.286,
+  "end": 26.55
+ },
+ {
+  "text": "a",
+  "start": 26.564,
+  "end": 26.633
+ },
+ {
+  "text": "coin",
+  "start": 26.647,
+  "end": 26.981
+ },
+ {
+  "text": "that",
+  "start": 26.994,
+  "end": 27.161
+ },
+ {
+  "text": "never",
+  "start": 27.175,
+  "end": 27.481
+ },
+ {
+  "text": "settles",
+  "start": 27.494,
+  "end": 28.119
+ },
+ {
+  "text": "the",
+  "start": 28.328,
+  "end": 28.453
+ },
+ {
+  "text": "qubit\u2019s",
+  "start": 28.467,
+  "end": 28.897
+ },
+ {
+  "text": "mystery",
+  "start": 28.911,
+  "end": 29.453
+ },
+ {
+  "text": "fuels",
+  "start": 29.467,
+  "end": 29.953
+ },
+ {
+  "text": "the",
+  "start": 29.967,
+  "end": 30.064
+ },
+ {
+  "text": "race",
+  "start": 30.078,
+  "end": 30.383
+ },
+ {
+  "text": "to",
+  "start": 30.397,
+  "end": 30.494
+ },
+ {
+  "text": "build",
+  "start": 30.508,
+  "end": 30.8
+ },
+ {
+  "text": "faster",
+  "start": 30.814,
+  "end": 31.342
+ },
+ {
+  "text": "computers",
+  "start": 31.356,
+  "end": 32.036
+ },
+ {
+  "text": "Like",
+  "start": 32.439,
+  "end": 32.717
+ },
+ {
+  "text": "this",
+  "start": 32.731,
+  "end": 33.147
+ },
+ {
+  "text": "subscribe",
+  "start": 33.369,
+  "end": 33.953
+ },
+ {
+  "text": "tap",
+  "start": 34.272,
+  "end": 34.55
+ },
+ {
+  "text": "the",
+  "start": 34.564,
+  "end": 34.661
+ },
+ {
+  "text": "bell",
+  "start": 34.675,
+  "end": 34.967
+ },
+ {
+  "text": "and",
+  "start": 35.328,
+  "end": 35.425
+ },
+ {
+  "text": "never",
+  "start": 35.439,
+  "end": 35.703
+ },
+ {
+  "text": "miss",
+  "start": 35.717,
+  "end": 35.897
+ },
+ {
+  "text": "the",
+  "start": 35.911,
+  "end": 36.008
+ },
+ {
+  "text": "next",
+  "start": 36.022,
+  "end": 36.314
+ },
+ {
+  "text": "mystery",
+  "start": 36.328,
+  "end": 36.828
+ },
+ {
+  "text": "Got",
+  "start": 37.348,
+  "end": 37.556
+ },
+ {
+  "text": "a",
+  "start": 37.57,
+  "end": 37.612
+ },
+ {
+  "text": "science",
+  "start": 37.626,
+  "end": 38.029
+ },
+ {
+  "text": "question",
+  "start": 38.042,
+  "end": 38.501
+ },
+ {
+  "text": "Ask",
+  "start": 38.909,
+  "end": 39.298
+ },
+ {
+  "text": "it",
+  "start": 39.312,
+  "end": 39.395
+ },
+ {
+  "text": "in",
+  "start": 39.409,
+  "end": 39.479
+ },
+ {
+  "text": "the",
+  "start": 39.492,
+  "end": 39.576
+ },
+ {
+  "text": "comments",
+  "start": 39.59,
+  "end": 40.27
+ },
+ {
+  "text": "A",
+  "start": 40.673,
+  "end": 40.881
+ },
+ {
+  "text": "coin",
+  "start": 40.895,
+  "end": 41.229
+ },
+ {
+  "text": "sits",
+  "start": 41.242,
+  "end": 41.562
+ },
+ {
+  "text": "on",
+  "start": 41.576,
+  "end": 41.687
+ },
+ {
+  "text": "a",
+  "start": 41.701,
+  "end": 41.77
+ },
+ {
+  "text": "table",
+  "start": 41.784,
+  "end": 42.284
+ },
+ {
+  "text": "and",
+  "start": 42.298,
+  "end": 42.395
+ },
+ {
+  "text": "flips",
+  "start": 42.409,
+  "end": 42.798
+ },
+ {
+  "text": "between",
+  "start": 42.812,
+  "end": 43.201
+ },
+ {
+  "text": "heads",
+  "start": 43.215,
+  "end": 43.479
+ },
+ {
+  "text": "and",
+  "start": 43.492,
+  "end": 43.59
+ },
+ {
+  "text": "tails",
+  "start": 43.604,
+  "end": 44.173
+ }
+]
