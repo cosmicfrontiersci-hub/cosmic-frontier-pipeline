@@ -335,11 +335,30 @@ def auto(slug, fmt="short"):
         pool = good
         if not pool:  # fall back to safe generic footage (same strict filters)
             for q in ("space stars", "galaxy", "nebula", "milky way", "planet", "black hole", "supernova", "earth from space"):
-                cache.setdefault(("pixabay_video", q), pixabay_search(q))
+                if ("pixabay_video", q) not in cache:
+                    try:
+                        cache[("pixabay_video", q)] = pixabay_search(q)
+                    except Exception:
+                        cache[("pixabay_video", q)] = []
                 pool += [(score(c, q, dur), c) for c in cache[("pixabay_video", q)] if c["id"] not in used and shot_no - here.get(c["id"], -99) > 40 and sane(c)]
                 if len(pool) >= 3:
                     break
             pool.sort(key=lambda x: -x[0])
+        if not pool:  # second fallback: generic NASA imagery, and clips used in recent episodes are allowed again
+            for src, q in [("nasa_image", x) for x in ("galaxy", "nebula", "star", "planet", "black hole", "earth", "sun")] + \
+                          [("pixabay_video", x) for x in ("space stars", "galaxy", "nebula", "planet", "earth from space", "science")]:
+                try:
+                    cache.setdefault((src, q), pixabay_search(q) if src == "pixabay_video" else nasa_image(q))
+                except Exception:
+                    cache[(src, q)] = []
+                pool += [(score(c, q, dur), c) for c in cache[(src, q)] if shot_no - here.get(c["id"], -99) > 8 and count.get(c["id"], 0) < 4 and sane(c)]
+                if len(pool) >= 3:
+                    break
+            pool.sort(key=lambda x: -x[0])
+        if not pool and cands_out:  # last resort: keep the previous shot's footage rather than losing the whole video
+            prev = next(reversed(cands_out.values()))
+            pool = [(0, prev[0])]
+            print(f"  no footage found for shot {s['id']}; reusing the previous shot's clip", flush=True)
         if not pool:
             raise SystemExit(f"No usable footage for shot {s['id']} ({s['queries']})")
         best = vision_pick(pool, s, title) or pool[0][1]
