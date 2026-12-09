@@ -1,0 +1,218 @@
+[
+ {
+  "id": 1,
+  "at": "What if the heat",
+  "desc": "What if the heat inside your lunch came from tiny dancing water molecules?",
+  "text": "What if the heat inside your lunch came from tiny dancing water molecules?",
+  "queries": [
+   [
+    "pixabay_video",
+    "water molecule"
+   ],
+   [
+    "pixabay_video",
+    "microwave heating"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "In a microwave oven,",
+  "desc": "In a microwave oven, waves at two point four five gigahertz hit the food.",
+  "text": "In a microwave oven, waves at two point four five gigahertz hit the food.",
+  "queries": [
+   [
+    "pixabay_video",
+    "microwave oven"
+   ],
+   [
+    "pixabay_video",
+    "2.45 GHz"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "Those waves make water",
+  "desc": "Those waves make water molecules twist back and forth billions of times each sec",
+  "text": "Those waves make water molecules twist back and forth billions of times each second.",
+  "queries": [
+   [
+    "pixabay_video",
+    "molecular vibration"
+   ],
+   [
+    "pixabay_video",
+    "infrared spectrum"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Each twist creates friction",
+  "desc": "Each twist creates friction and turns into heat that spreads through the dish.",
+  "text": "Each twist creates friction and turns into heat that spreads through the dish.",
+  "queries": [
+   [
+    "pixabay_video",
+    "thermal friction"
+   ],
+   [
+    "pixabay_video",
+    "heat transfer"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Because water is everywhere",
+  "desc": "Because water is everywhere in most foods, the energy gathers where moisture liv",
+  "text": "Because water is everywhere in most foods, the energy gathers where moisture lives,",
+  "queries": [
+   [
+    "pixabay_video",
+    "moisture content"
+   ],
+   [
+    "pixabay_video",
+    "food water"
+   ]
+  ],
+  "pick": "px79874",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "which is why a",
+  "desc": "which is why a bowl of soup warms faster than a dry cracker.",
+  "text": "which is why a bowl of soup warms faster than a dry cracker.",
+  "queries": [
+   [
+    "pixabay_video",
+    "soup steam"
+   ],
+   [
+    "pixabay_video",
+    "dry cracker"
+   ]
+  ],
+  "pick": "px2642",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula swirl"
+   ],
+   [
+    "pixabay_video",
+    "galaxy rotation"
+   ],
+   [
+    "nasa_image",
+    "nebula hubble"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ]
+  ],
+  "pick": "nasa_PIA04249",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "space telescope"
+   ],
+   [
+    "pixabay_video",
+    "deep field"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ]
+  ],
+  "pick": "px176723",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments.",
+  "text": "Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "cosmic background"
+   ],
+   [
+    "pixabay_video",
+    "radiation"
+   ],
+   [
+    "nasa_image",
+    "cosmic background"
+   ]
+  ],
+  "pick": "nasa_KSC-01pp1030",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "What if the heat",
+  "desc": "What if the heat inside your lunch came from tiny dancing water molecules?",
+  "text": "What if the heat inside your lunch came from tiny dancing water molecules?",
+  "queries": [
+   [
+    "pixabay_video",
+    "water molecule"
+   ],
+   [
+    "pixabay_video",
+    "microwave heating"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
