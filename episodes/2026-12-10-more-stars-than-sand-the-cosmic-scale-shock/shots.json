@@ -1,0 +1,254 @@
+[
+ {
+  "id": 1,
+  "at": "There are more stars",
+  "desc": "There are more stars in the observable universe than grains of sand on all Earth",
+  "text": "There are more stars in the observable universe than grains of sand on all Earth\u2019s beaches.",
+  "queries": [
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "pixabay_video",
+    "sand grains"
+   ],
+   [
+    "nasa_image",
+    "star forming region"
+   ]
+  ],
+  "pick": "nasa_PIA11046",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Imagine a single grain",
+  "desc": "Imagine a single grain of sand, tiny and countless,",
+  "text": "Imagine a single grain of sand, tiny and countless,",
+  "queries": [
+   [
+    "pixabay_video",
+    "grain of sand"
+   ],
+   [
+    "pixabay_video",
+    "close-up"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "yet the cosmos holds",
+  "desc": "yet the cosmos holds about ten thousand billion billion stars.",
+  "text": "yet the cosmos holds about ten thousand billion billion stars.",
+  "queries": [
+   [
+    "pixabay_video",
+    "observable universe"
+   ],
+   [
+    "pixabay_video",
+    "star field"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ],
+   [
+    "nasa_image",
+    "white dwarf"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd2339",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "The Milky Way alone",
+  "desc": "The Milky Way alone hosts between one hundred and four hundred billion suns.",
+  "text": "The Milky Way alone hosts between one hundred and four hundred billion suns.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Milky Way galaxy"
+   ],
+   [
+    "pixabay_video",
+    "spiral arms"
+   ],
+   [
+    "nasa_image",
+    "Milky Way galaxy"
+   ]
+  ],
+  "pick": "nasa_KSC-2009-1127",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "If you could line",
+  "desc": "If you could line up every star, they would stretch far beyond the edge of our",
+  "text": "If you could line up every star, they would stretch far beyond the edge of our",
+  "queries": [
+   [
+    "pixabay_video",
+    "star line"
+   ],
+   [
+    "pixabay_video",
+    "galaxy edge"
+   ],
+   [
+    "nasa_image",
+    "stellar nursery"
+   ],
+   [
+    "nasa_image",
+    "colliding galaxies"
+   ]
+  ],
+  "pick": "nasa_PIA16883",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "galaxy, dwarfing any beach.",
+  "desc": "galaxy, dwarfing any beach. This mind\u2011bending comparison shows how vast space tr",
+  "text": "galaxy, dwarfing any beach. This mind\u2011bending comparison shows how vast space truly is.",
+  "queries": [
+   [
+    "pixabay_video",
+    "cosmic scale"
+   ],
+   [
+    "pixabay_video",
+    "vast space"
+   ],
+   [
+    "nasa_image",
+    "cosmic scale"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd2333",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "telescope"
+   ],
+   [
+    "pixabay_video",
+    "space observation"
+   ],
+   [
+    "nasa_image",
+    "telescope"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_8664956",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "space video"
+   ],
+   [
+    "pixabay_video",
+    "astronomy footage"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments.",
+  "text": "Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "science question"
+   ],
+   [
+    "pixabay_video",
+    "space illustration"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ]
+  ],
+  "pick": "nasa_PIA13430",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "There are more stars",
+  "desc": "There are more stars in the observable universe than grains of sand on all Earth",
+  "text": "There are more stars in the observable universe than grains of sand on all Earth\u2019s beaches.",
+  "queries": [
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "pixabay_video",
+    "sand grains"
+   ],
+   [
+    "nasa_image",
+    "white dwarf"
+   ]
+  ],
+  "pick": "nasa_PIA09220",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
