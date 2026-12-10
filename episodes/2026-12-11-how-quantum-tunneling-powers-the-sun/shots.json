@@ -1,0 +1,230 @@
+[
+ {
+  "id": 1,
+  "at": "A tiny proton in",
+  "desc": "A tiny proton in the Sun\u2019s heart feels a wall of electric repulsion.",
+  "text": "A tiny proton in the Sun\u2019s heart feels a wall of electric repulsion.",
+  "queries": [
+   [
+    "pixabay_video",
+    "solar core"
+   ],
+   [
+    "pixabay_video",
+    "proton"
+   ],
+   [
+    "nasa_image",
+    "solar core"
+   ]
+  ],
+  "pick": "nasa_KSC-20170801-PH_KLS01_0218",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "It can\u2019t climb over,",
+  "desc": "It can\u2019t climb over, it has no energy to do so classically.",
+  "text": "It can\u2019t climb over, it has no energy to do so classically.",
+  "queries": [
+   [
+    "pixabay_video",
+    "solar plasma"
+   ],
+   [
+    "pixabay_video",
+    "energy barrier"
+   ],
+   [
+    "nasa_image",
+    "solar plasma"
+   ]
+  ],
+  "pick": "nasa_PIA21632",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "Yet it slips through",
+  "desc": "Yet it slips through the wall like a ghost slipping through a fence.",
+  "text": "Yet it slips through the wall like a ghost slipping through a fence.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "solar magnetic field"
+   ],
+   [
+    "nasa_image",
+    "orion nebula"
+   ],
+   [
+    "nasa_image",
+    "solar magnetic field"
+   ]
+  ],
+  "pick": "nasa_PIA10380",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "That is quantum tunneling",
+  "desc": "That is quantum tunneling and it lets fusion happen at about fifteen million deg",
+  "text": "That is quantum tunneling and it lets fusion happen at about fifteen million degrees.",
+  "queries": [
+   [
+    "pixabay_video",
+    "fusion reaction"
+   ],
+   [
+    "pixabay_video",
+    "sun fusion"
+   ],
+   [
+    "nasa_image",
+    "solar dynamics observatory sun"
+   ]
+  ],
+  "pick": "nasa_PIA21461",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Without tunneling the core",
+  "desc": "Without tunneling the core would need temperatures of around ten billion degrees",
+  "text": "Without tunneling the core would need temperatures of around ten billion degrees and the Sun would never shine.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sun interior"
+   ],
+   [
+    "pixabay_video",
+    "stellar furnace"
+   ],
+   [
+    "nasa_image",
+    "solar prominence"
+   ]
+  ],
+  "pick": "nasa_PIA21768",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Every second the Sun",
+  "desc": "Every second the Sun fuses about six hundred million tons of hydrogen into heliu",
+  "text": "Every second the Sun fuses about six hundred million tons of hydrogen into helium.",
+  "queries": [
+   [
+    "pixabay_video",
+    "hydrogen to helium"
+   ],
+   [
+    "pixabay_video",
+    "sun fusion"
+   ],
+   [
+    "nasa_image",
+    "solar flare"
+   ]
+  ],
+  "pick": "nasa_0300802",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "telescope"
+   ],
+   [
+    "pixabay_video",
+    "satellite"
+   ],
+   [
+    "nasa_image",
+    "telescope"
+   ]
+  ],
+  "pick": "nasa_PIA11796",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "pixabay_video",
+    "space telescope"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ]
+  ],
+  "pick": "nasa_PIA13192",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. How quantum tunneling powers the Sun",
+  "text": "Ask it in the comments. How quantum tunneling powers the Sun",
+  "queries": [
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "pixabay_video",
+    "star field"
+   ],
+   [
+    "nasa_image",
+    "milky way infrared"
+   ],
+   [
+    "nasa_image",
+    "red giant star"
+   ]
+  ],
+  "pick": "nasa_PIA15481",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ }
+]

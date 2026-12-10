@@ -1,0 +1,622 @@
+[
+ {
+  "text": "A",
+  "start": 0.1,
+  "end": 0.294
+ },
+ {
+  "text": "tiny",
+  "start": 0.308,
+  "end": 0.628
+ },
+ {
+  "text": "proton",
+  "start": 0.642,
+  "end": 1.197
+ },
+ {
+  "text": "in",
+  "start": 1.211,
+  "end": 1.281
+ },
+ {
+  "text": "the",
+  "start": 1.294,
+  "end": 1.392
+ },
+ {
+  "text": "Sun\u2019s",
+  "start": 1.406,
+  "end": 1.753
+ },
+ {
+  "text": "heart",
+  "start": 1.767,
+  "end": 2.086
+ },
+ {
+  "text": "feels",
+  "start": 2.1,
+  "end": 2.447
+ },
+ {
+  "text": "a",
+  "start": 2.461,
+  "end": 2.531
+ },
+ {
+  "text": "wall",
+  "start": 2.544,
+  "end": 2.989
+ },
+ {
+  "text": "of",
+  "start": 3.003,
+  "end": 3.072
+ },
+ {
+  "text": "electric",
+  "start": 3.086,
+  "end": 3.517
+ },
+ {
+  "text": "repulsion",
+  "start": 3.531,
+  "end": 4.1
+ },
+ {
+  "text": "It",
+  "start": 4.508,
+  "end": 4.731
+ },
+ {
+  "text": "can\u2019t",
+  "start": 4.744,
+  "end": 4.994
+ },
+ {
+  "text": "climb",
+  "start": 5.008,
+  "end": 5.383
+ },
+ {
+  "text": "over",
+  "start": 5.397,
+  "end": 5.744
+ },
+ {
+  "text": "it",
+  "start": 6.036,
+  "end": 6.092
+ },
+ {
+  "text": "has",
+  "start": 6.106,
+  "end": 6.272
+ },
+ {
+  "text": "no",
+  "start": 6.286,
+  "end": 6.578
+ },
+ {
+  "text": "energy",
+  "start": 6.592,
+  "end": 6.883
+ },
+ {
+  "text": "to",
+  "start": 6.897,
+  "end": 6.981
+ },
+ {
+  "text": "do",
+  "start": 6.994,
+  "end": 7.231
+ },
+ {
+  "text": "so",
+  "start": 7.244,
+  "end": 7.467
+ },
+ {
+  "text": "classically",
+  "start": 7.481,
+  "end": 8.175
+ },
+ {
+  "text": "Yet",
+  "start": 8.578,
+  "end": 8.8
+ },
+ {
+  "text": "it",
+  "start": 8.814,
+  "end": 8.897
+ },
+ {
+  "text": "slips",
+  "start": 8.911,
+  "end": 9.286
+ },
+ {
+  "text": "through",
+  "start": 9.3,
+  "end": 9.411
+ },
+ {
+  "text": "the",
+  "start": 9.425,
+  "end": 9.522
+ },
+ {
+  "text": "wall",
+  "start": 9.536,
+  "end": 9.856
+ },
+ {
+  "text": "like",
+  "start": 9.869,
+  "end": 10.022
+ },
+ {
+  "text": "a",
+  "start": 10.036,
+  "end": 10.092
+ },
+ {
+  "text": "ghost",
+  "start": 10.106,
+  "end": 10.439
+ },
+ {
+  "text": "slipping",
+  "start": 10.453,
+  "end": 10.828
+ },
+ {
+  "text": "through",
+  "start": 10.842,
+  "end": 11.008
+ },
+ {
+  "text": "a",
+  "start": 11.022,
+  "end": 11.078
+ },
+ {
+  "text": "fence",
+  "start": 11.092,
+  "end": 11.633
+ },
+ {
+  "text": "That",
+  "start": 12.036,
+  "end": 12.258
+ },
+ {
+  "text": "is",
+  "start": 12.272,
+  "end": 12.356
+ },
+ {
+  "text": "quantum",
+  "start": 12.369,
+  "end": 12.744
+ },
+ {
+  "text": "tunneling",
+  "start": 12.758,
+  "end": 13.328
+ },
+ {
+  "text": "and",
+  "start": 13.508,
+  "end": 13.606
+ },
+ {
+  "text": "it",
+  "start": 13.619,
+  "end": 13.717
+ },
+ {
+  "text": "lets",
+  "start": 13.731,
+  "end": 13.911
+ },
+ {
+  "text": "fusion",
+  "start": 13.925,
+  "end": 14.314
+ },
+ {
+  "text": "happen",
+  "start": 14.328,
+  "end": 14.717
+ },
+ {
+  "text": "at",
+  "start": 14.731,
+  "end": 14.828
+ },
+ {
+  "text": "about",
+  "start": 14.842,
+  "end": 15.092
+ },
+ {
+  "text": "fifteen",
+  "start": 15.106,
+  "end": 15.675
+ },
+ {
+  "text": "million",
+  "start": 15.689,
+  "end": 16.064
+ },
+ {
+  "text": "degrees",
+  "start": 16.078,
+  "end": 16.731
+ },
+ {
+  "text": "Without",
+  "start": 17.133,
+  "end": 17.606
+ },
+ {
+  "text": "tunneling",
+  "start": 17.619,
+  "end": 18.05
+ },
+ {
+  "text": "the",
+  "start": 18.064,
+  "end": 18.175
+ },
+ {
+  "text": "core",
+  "start": 18.189,
+  "end": 18.508
+ },
+ {
+  "text": "would",
+  "start": 18.522,
+  "end": 18.703
+ },
+ {
+  "text": "need",
+  "start": 18.717,
+  "end": 18.939
+ },
+ {
+  "text": "temperatures",
+  "start": 18.953,
+  "end": 19.661
+ },
+ {
+  "text": "of",
+  "start": 19.675,
+  "end": 19.758
+ },
+ {
+  "text": "around",
+  "start": 19.772,
+  "end": 20.119
+ },
+ {
+  "text": "ten",
+  "start": 20.133,
+  "end": 20.439
+ },
+ {
+  "text": "billion",
+  "start": 20.453,
+  "end": 20.828
+ },
+ {
+  "text": "degrees",
+  "start": 20.842,
+  "end": 21.508
+ },
+ {
+  "text": "and",
+  "start": 21.619,
+  "end": 21.731
+ },
+ {
+  "text": "the",
+  "start": 21.744,
+  "end": 21.814
+ },
+ {
+  "text": "Sun",
+  "start": 21.828,
+  "end": 22.133
+ },
+ {
+  "text": "would",
+  "start": 22.147,
+  "end": 22.286
+ },
+ {
+  "text": "never",
+  "start": 22.3,
+  "end": 22.592
+ },
+ {
+  "text": "shine",
+  "start": 22.606,
+  "end": 23.05
+ },
+ {
+  "text": "Every",
+  "start": 23.453,
+  "end": 23.842
+ },
+ {
+  "text": "second",
+  "start": 23.856,
+  "end": 24.272
+ },
+ {
+  "text": "the",
+  "start": 24.286,
+  "end": 24.356
+ },
+ {
+  "text": "Sun",
+  "start": 24.369,
+  "end": 24.675
+ },
+ {
+  "text": "fuses",
+  "start": 24.689,
+  "end": 25.189
+ },
+ {
+  "text": "about",
+  "start": 25.217,
+  "end": 25.508
+ },
+ {
+  "text": "six",
+  "start": 25.522,
+  "end": 25.883
+ },
+ {
+  "text": "hundred",
+  "start": 25.897,
+  "end": 26.231
+ },
+ {
+  "text": "million",
+  "start": 26.244,
+  "end": 26.647
+ },
+ {
+  "text": "tons",
+  "start": 26.661,
+  "end": 26.953
+ },
+ {
+  "text": "of",
+  "start": 26.967,
+  "end": 27.05
+ },
+ {
+  "text": "hydrogen",
+  "start": 27.064,
+  "end": 27.689
+ },
+ {
+  "text": "into",
+  "start": 27.731,
+  "end": 27.897
+ },
+ {
+  "text": "helium",
+  "start": 27.911,
+  "end": 28.369
+ },
+ {
+  "text": "Like",
+  "start": 28.876,
+  "end": 29.154
+ },
+ {
+  "text": "this",
+  "start": 29.168,
+  "end": 29.598
+ },
+ {
+  "text": "subscribe",
+  "start": 29.848,
+  "end": 30.432
+ },
+ {
+  "text": "and",
+  "start": 30.793,
+  "end": 30.89
+ },
+ {
+  "text": "tap",
+  "start": 30.904,
+  "end": 31.223
+ },
+ {
+  "text": "the",
+  "start": 31.237,
+  "end": 31.334
+ },
+ {
+  "text": "bell",
+  "start": 31.348,
+  "end": 31.64
+ },
+ {
+  "text": "so",
+  "start": 31.695,
+  "end": 31.834
+ },
+ {
+  "text": "you",
+  "start": 31.848,
+  "end": 31.973
+ },
+ {
+  "text": "never",
+  "start": 31.987,
+  "end": 32.265
+ },
+ {
+  "text": "miss",
+  "start": 32.279,
+  "end": 32.487
+ },
+ {
+  "text": "the",
+  "start": 32.501,
+  "end": 32.598
+ },
+ {
+  "text": "next",
+  "start": 32.612,
+  "end": 32.959
+ },
+ {
+  "text": "mystery",
+  "start": 32.973,
+  "end": 33.529
+ },
+ {
+  "text": "and",
+  "start": 33.82,
+  "end": 33.987
+ },
+ {
+  "text": "watch",
+  "start": 34.001,
+  "end": 34.251
+ },
+ {
+  "text": "the",
+  "start": 34.265,
+  "end": 34.376
+ },
+ {
+  "text": "full",
+  "start": 34.39,
+  "end": 34.737
+ },
+ {
+  "text": "video",
+  "start": 34.751,
+  "end": 35.195
+ },
+ {
+  "text": "through",
+  "start": 35.209,
+  "end": 35.376
+ },
+ {
+  "text": "the",
+  "start": 35.39,
+  "end": 35.515
+ },
+ {
+  "text": "link",
+  "start": 35.529,
+  "end": 35.834
+ },
+ {
+  "text": "in",
+  "start": 35.848,
+  "end": 35.918
+ },
+ {
+  "text": "the",
+  "start": 35.932,
+  "end": 36.015
+ },
+ {
+  "text": "description",
+  "start": 36.029,
+  "end": 36.64
+ },
+ {
+  "text": "Got",
+  "start": 37.048,
+  "end": 37.257
+ },
+ {
+  "text": "a",
+  "start": 37.27,
+  "end": 37.312
+ },
+ {
+  "text": "science",
+  "start": 37.326,
+  "end": 37.729
+ },
+ {
+  "text": "question",
+  "start": 37.743,
+  "end": 38.201
+ },
+ {
+  "text": "Ask",
+  "start": 38.604,
+  "end": 38.993
+ },
+ {
+  "text": "it",
+  "start": 39.007,
+  "end": 39.09
+ },
+ {
+  "text": "in",
+  "start": 39.104,
+  "end": 39.173
+ },
+ {
+  "text": "the",
+  "start": 39.187,
+  "end": 39.27
+ },
+ {
+  "text": "comments",
+  "start": 39.284,
+  "end": 39.965
+ },
+ {
+  "text": "How",
+  "start": 40.368,
+  "end": 40.59
+ },
+ {
+  "text": "quantum",
+  "start": 40.604,
+  "end": 40.993
+ },
+ {
+  "text": "tunneling",
+  "start": 41.007,
+  "end": 41.409
+ },
+ {
+  "text": "powers",
+  "start": 41.423,
+  "end": 41.812
+ },
+ {
+  "text": "the",
+  "start": 41.826,
+  "end": 41.909
+ },
+ {
+  "text": "Sun",
+  "start": 41.923,
+  "end": 42.326
+ }
+]
