@@ -1,0 +1,270 @@
+[
+ {
+  "id": 1,
+  "at": "A single rotation on",
+  "desc": "A single rotation on Venus takes longer than it takes to orbit the Sun.",
+  "text": "A single rotation on Venus takes longer than it takes to orbit the Sun.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Venus rotation"
+   ],
+   [
+    "pixabay_video",
+    "Venus orbit"
+   ],
+   [
+    "nasa_image",
+    "Venus rotation"
+   ],
+   [
+    "nasa_image",
+    "Venus orbit"
+   ]
+  ],
+  "pick": "nasa_PIA00260",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Imagine a planet that",
+  "desc": "Imagine a planet that spins once every two hundred and forty three Earth days bu",
+  "text": "Imagine a planet that spins once every two hundred and forty three Earth days but races",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet spin"
+   ],
+   [
+    "pixabay_video",
+    "orbital period"
+   ],
+   [
+    "nasa_image",
+    "saturn rings"
+   ]
+  ],
+  "pick": "nasa_PIA11142",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "around the Sun in",
+  "desc": "around the Sun in just two hundred and twenty five Earth days.",
+  "text": "around the Sun in just two hundred and twenty five Earth days.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Venus day"
+   ],
+   [
+    "pixabay_video",
+    "Venus year"
+   ],
+   [
+    "nasa_image",
+    "Venus day"
+   ],
+   [
+    "nasa_image",
+    "Venus year"
+   ]
+  ],
+  "pick": "nasa_PIA23791",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "That slow spin is",
+  "desc": "That slow spin is called retrograde rotation because Venus turns opposite to mos",
+  "text": "That slow spin is called retrograde rotation because Venus turns opposite to most planets.",
+  "queries": [
+   [
+    "pixabay_video",
+    "retrograde rotation"
+   ],
+   [
+    "pixabay_video",
+    "Venus retrograde"
+   ],
+   [
+    "nasa_image",
+    "Venus retrograde"
+   ]
+  ],
+  "pick": "px42692",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Its surface sizzles at",
+  "desc": "Its surface sizzles at four hundred and sixty five degrees Celsius.",
+  "text": "Its surface sizzles at four hundred and sixty five degrees Celsius.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Venus surface heat"
+   ],
+   [
+    "pixabay_video",
+    "hot planet"
+   ],
+   [
+    "nasa_image",
+    "Venus surface heat"
+   ],
+   [
+    "nasa_image",
+    "neptune"
+   ]
+  ],
+  "pick": "nasa_GRC-2019-C-09958",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "The backward spin makes",
+  "desc": "The backward spin makes the Sun rise in the west and set in the east.",
+  "text": "The backward spin makes the Sun rise in the west and set in the east.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Sunrise west"
+   ],
+   [
+    "pixabay_video",
+    "Venus sunrise"
+   ],
+   [
+    "nasa_image",
+    "solar flare"
+   ]
+  ],
+  "pick": "nasa_s74-21921",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "spiral nebula"
+   ],
+   [
+    "pixabay_video",
+    "galaxy rotation"
+   ],
+   [
+    "nasa_image",
+    "nebula hubble"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ]
+  ],
+  "pick": "nasa_9700431",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "telescope view"
+   ],
+   [
+    "pixabay_video",
+    "space archive"
+   ],
+   [
+    "nasa_image",
+    "telescope view"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ]
+  ],
+  "pick": "nasa_PIA25628",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments.",
+  "text": "Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "cosmic question"
+   ],
+   [
+    "pixabay_video",
+    "star cluster"
+   ],
+   [
+    "nasa_image",
+    "cosmic question"
+   ],
+   [
+    "nasa_image",
+    "red giant star"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd0770",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "A single rotation on",
+  "desc": "A single rotation on Venus takes longer than it takes to orbit the Sun.",
+  "text": "A single rotation on Venus takes longer than it takes to orbit the Sun.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Venus day length"
+   ],
+   [
+    "pixabay_video",
+    "Venus year length"
+   ],
+   [
+    "nasa_image",
+    "Venus day length"
+   ],
+   [
+    "nasa_image",
+    "Venus year length"
+   ]
+  ],
+  "pick": "px223489",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]

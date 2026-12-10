@@ -1,0 +1,652 @@
+[
+ {
+  "text": "A",
+  "start": 0.1,
+  "end": 0.281
+ },
+ {
+  "text": "single",
+  "start": 0.294,
+  "end": 0.711
+ },
+ {
+  "text": "rotation",
+  "start": 0.725,
+  "end": 1.322
+ },
+ {
+  "text": "on",
+  "start": 1.336,
+  "end": 1.475
+ },
+ {
+  "text": "Venus",
+  "start": 1.489,
+  "end": 1.947
+ },
+ {
+  "text": "takes",
+  "start": 1.961,
+  "end": 2.294
+ },
+ {
+  "text": "longer",
+  "start": 2.308,
+  "end": 2.781
+ },
+ {
+  "text": "than",
+  "start": 2.794,
+  "end": 2.919
+ },
+ {
+  "text": "it",
+  "start": 2.933,
+  "end": 3.017
+ },
+ {
+  "text": "takes",
+  "start": 3.031,
+  "end": 3.308
+ },
+ {
+  "text": "to",
+  "start": 3.322,
+  "end": 3.447
+ },
+ {
+  "text": "orbit",
+  "start": 3.461,
+  "end": 3.836
+ },
+ {
+  "text": "the",
+  "start": 3.85,
+  "end": 3.947
+ },
+ {
+  "text": "Sun.",
+  "start": 3.961,
+  "end": 4.239
+ },
+ {
+  "text": "Imagine",
+  "start": 4.253,
+  "end": 4.725
+ },
+ {
+  "text": "a",
+  "start": 4.739,
+  "end": 4.794
+ },
+ {
+  "text": "planet",
+  "start": 4.808,
+  "end": 5.294
+ },
+ {
+  "text": "that",
+  "start": 5.308,
+  "end": 5.447
+ },
+ {
+  "text": "spins",
+  "start": 5.461,
+  "end": 5.892
+ },
+ {
+  "text": "once",
+  "start": 5.906,
+  "end": 6.183
+ },
+ {
+  "text": "every",
+  "start": 6.197,
+  "end": 6.447
+ },
+ {
+  "text": "two",
+  "start": 6.461,
+  "end": 6.739
+ },
+ {
+  "text": "hundred",
+  "start": 6.753,
+  "end": 7.156
+ },
+ {
+  "text": "and",
+  "start": 7.169,
+  "end": 7.253
+ },
+ {
+  "text": "forty",
+  "start": 7.267,
+  "end": 7.656
+ },
+ {
+  "text": "three",
+  "start": 7.669,
+  "end": 8.017
+ },
+ {
+  "text": "Earth",
+  "start": 8.031,
+  "end": 8.308
+ },
+ {
+  "text": "days",
+  "start": 8.322,
+  "end": 8.725
+ },
+ {
+  "text": "but",
+  "start": 8.822,
+  "end": 9.031
+ },
+ {
+  "text": "races",
+  "start": 9.044,
+  "end": 9.433
+ },
+ {
+  "text": "around",
+  "start": 9.447,
+  "end": 9.753
+ },
+ {
+  "text": "the",
+  "start": 9.767,
+  "end": 9.822
+ },
+ {
+  "text": "Sun",
+  "start": 9.836,
+  "end": 10.128
+ },
+ {
+  "text": "in",
+  "start": 10.142,
+  "end": 10.225
+ },
+ {
+  "text": "just",
+  "start": 10.239,
+  "end": 10.517
+ },
+ {
+  "text": "two",
+  "start": 10.531,
+  "end": 10.711
+ },
+ {
+  "text": "hundred",
+  "start": 10.725,
+  "end": 11.142
+ },
+ {
+  "text": "and",
+  "start": 11.156,
+  "end": 11.253
+ },
+ {
+  "text": "twenty",
+  "start": 11.267,
+  "end": 11.6
+ },
+ {
+  "text": "five",
+  "start": 11.614,
+  "end": 11.975
+ },
+ {
+  "text": "Earth",
+  "start": 11.989,
+  "end": 12.211
+ },
+ {
+  "text": "days",
+  "start": 12.225,
+  "end": 12.683
+ },
+ {
+  "text": "That",
+  "start": 13.092,
+  "end": 13.342
+ },
+ {
+  "text": "slow",
+  "start": 13.356,
+  "end": 13.647
+ },
+ {
+  "text": "spin",
+  "start": 13.661,
+  "end": 14.064
+ },
+ {
+  "text": "is",
+  "start": 14.078,
+  "end": 14.217
+ },
+ {
+  "text": "called",
+  "start": 14.231,
+  "end": 14.606
+ },
+ {
+  "text": "retrograde",
+  "start": 14.633,
+  "end": 15.342
+ },
+ {
+  "text": "rotation",
+  "start": 15.356,
+  "end": 16.008
+ },
+ {
+  "text": "because",
+  "start": 16.022,
+  "end": 16.425
+ },
+ {
+  "text": "Venus",
+  "start": 16.439,
+  "end": 16.939
+ },
+ {
+  "text": "turns",
+  "start": 16.953,
+  "end": 17.356
+ },
+ {
+  "text": "opposite",
+  "start": 17.369,
+  "end": 17.925
+ },
+ {
+  "text": "to",
+  "start": 17.939,
+  "end": 18.036
+ },
+ {
+  "text": "most",
+  "start": 18.05,
+  "end": 18.369
+ },
+ {
+  "text": "planets",
+  "start": 18.383,
+  "end": 18.953
+ },
+ {
+  "text": "Its",
+  "start": 19.356,
+  "end": 19.619
+ },
+ {
+  "text": "surface",
+  "start": 19.633,
+  "end": 20.078
+ },
+ {
+  "text": "sizzles",
+  "start": 20.092,
+  "end": 20.481
+ },
+ {
+  "text": "at",
+  "start": 20.494,
+  "end": 20.592
+ },
+ {
+  "text": "four",
+  "start": 20.606,
+  "end": 20.939
+ },
+ {
+  "text": "hundred",
+  "start": 20.953,
+  "end": 21.314
+ },
+ {
+  "text": "and",
+  "start": 21.328,
+  "end": 21.411
+ },
+ {
+  "text": "sixty",
+  "start": 21.425,
+  "end": 21.897
+ },
+ {
+  "text": "five",
+  "start": 21.911,
+  "end": 22.244
+ },
+ {
+  "text": "degrees",
+  "start": 22.258,
+  "end": 22.731
+ },
+ {
+  "text": "Celsius",
+  "start": 22.744,
+  "end": 23.467
+ },
+ {
+  "text": "The",
+  "start": 23.869,
+  "end": 24.078
+ },
+ {
+  "text": "backward",
+  "start": 24.092,
+  "end": 24.494
+ },
+ {
+  "text": "spin",
+  "start": 24.508,
+  "end": 24.883
+ },
+ {
+  "text": "makes",
+  "start": 24.897,
+  "end": 25.147
+ },
+ {
+  "text": "the",
+  "start": 25.161,
+  "end": 25.272
+ },
+ {
+  "text": "Sun",
+  "start": 25.286,
+  "end": 25.619
+ },
+ {
+  "text": "rise",
+  "start": 25.633,
+  "end": 25.953
+ },
+ {
+  "text": "in",
+  "start": 25.967,
+  "end": 26.022
+ },
+ {
+  "text": "the",
+  "start": 26.036,
+  "end": 26.147
+ },
+ {
+  "text": "west",
+  "start": 26.161,
+  "end": 26.564
+ },
+ {
+  "text": "and",
+  "start": 26.619,
+  "end": 26.731
+ },
+ {
+  "text": "set",
+  "start": 26.744,
+  "end": 27.022
+ },
+ {
+  "text": "in",
+  "start": 27.036,
+  "end": 27.106
+ },
+ {
+  "text": "the",
+  "start": 27.119,
+  "end": 27.203
+ },
+ {
+  "text": "east",
+  "start": 27.217,
+  "end": 27.619
+ },
+ {
+  "text": "Like",
+  "start": 28.022,
+  "end": 28.3
+ },
+ {
+  "text": "this",
+  "start": 28.314,
+  "end": 28.744
+ },
+ {
+  "text": "subscribe",
+  "start": 28.994,
+  "end": 29.578
+ },
+ {
+  "text": "and",
+  "start": 29.939,
+  "end": 30.036
+ },
+ {
+  "text": "tap",
+  "start": 30.05,
+  "end": 30.369
+ },
+ {
+  "text": "the",
+  "start": 30.383,
+  "end": 30.481
+ },
+ {
+  "text": "bell",
+  "start": 30.494,
+  "end": 30.786
+ },
+ {
+  "text": "so",
+  "start": 30.842,
+  "end": 30.981
+ },
+ {
+  "text": "you",
+  "start": 30.994,
+  "end": 31.119
+ },
+ {
+  "text": "never",
+  "start": 31.133,
+  "end": 31.411
+ },
+ {
+  "text": "miss",
+  "start": 31.425,
+  "end": 31.633
+ },
+ {
+  "text": "the",
+  "start": 31.647,
+  "end": 31.744
+ },
+ {
+  "text": "next",
+  "start": 31.758,
+  "end": 32.106
+ },
+ {
+  "text": "mystery",
+  "start": 32.119,
+  "end": 32.675
+ },
+ {
+  "text": "and",
+  "start": 32.967,
+  "end": 33.133
+ },
+ {
+  "text": "watch",
+  "start": 33.147,
+  "end": 33.397
+ },
+ {
+  "text": "the",
+  "start": 33.411,
+  "end": 33.522
+ },
+ {
+  "text": "full",
+  "start": 33.536,
+  "end": 33.883
+ },
+ {
+  "text": "video",
+  "start": 33.897,
+  "end": 34.342
+ },
+ {
+  "text": "through",
+  "start": 34.356,
+  "end": 34.522
+ },
+ {
+  "text": "the",
+  "start": 34.536,
+  "end": 34.661
+ },
+ {
+  "text": "link",
+  "start": 34.675,
+  "end": 34.981
+ },
+ {
+  "text": "in",
+  "start": 34.994,
+  "end": 35.064
+ },
+ {
+  "text": "the",
+  "start": 35.078,
+  "end": 35.161
+ },
+ {
+  "text": "description",
+  "start": 35.175,
+  "end": 35.786
+ },
+ {
+  "text": "Got",
+  "start": 36.292,
+  "end": 36.5
+ },
+ {
+  "text": "a",
+  "start": 36.514,
+  "end": 36.556
+ },
+ {
+  "text": "science",
+  "start": 36.57,
+  "end": 36.973
+ },
+ {
+  "text": "question",
+  "start": 36.986,
+  "end": 37.445
+ },
+ {
+  "text": "Ask",
+  "start": 37.853,
+  "end": 38.242
+ },
+ {
+  "text": "it",
+  "start": 38.256,
+  "end": 38.339
+ },
+ {
+  "text": "in",
+  "start": 38.353,
+  "end": 38.423
+ },
+ {
+  "text": "the",
+  "start": 38.436,
+  "end": 38.52
+ },
+ {
+  "text": "comments",
+  "start": 38.534,
+  "end": 39.214
+ },
+ {
+  "text": "A",
+  "start": 39.617,
+  "end": 39.798
+ },
+ {
+  "text": "single",
+  "start": 39.811,
+  "end": 40.186
+ },
+ {
+  "text": "rotation",
+  "start": 40.2,
+  "end": 40.811
+ },
+ {
+  "text": "on",
+  "start": 40.825,
+  "end": 40.936
+ },
+ {
+  "text": "Venus",
+  "start": 40.95,
+  "end": 41.409
+ },
+ {
+  "text": "takes",
+  "start": 41.423,
+  "end": 41.756
+ },
+ {
+  "text": "longer",
+  "start": 41.77,
+  "end": 42.228
+ },
+ {
+  "text": "than",
+  "start": 42.242,
+  "end": 42.367
+ },
+ {
+  "text": "it",
+  "start": 42.381,
+  "end": 42.478
+ },
+ {
+  "text": "takes",
+  "start": 42.492,
+  "end": 42.798
+ },
+ {
+  "text": "to",
+  "start": 42.811,
+  "end": 42.936
+ },
+ {
+  "text": "orbit",
+  "start": 42.95,
+  "end": 43.256
+ },
+ {
+  "text": "the",
+  "start": 43.27,
+  "end": 43.353
+ },
+ {
+  "text": "Sun",
+  "start": 43.367,
+  "end": 43.798
+ }
+]
