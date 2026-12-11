@@ -1,0 +1,652 @@
+[
+ {
+  "text": "What",
+  "start": 0.1,
+  "end": 0.336
+ },
+ {
+  "text": "if",
+  "start": 0.35,
+  "end": 0.447
+ },
+ {
+  "text": "a",
+  "start": 0.461,
+  "end": 0.517
+ },
+ {
+  "text": "single",
+  "start": 0.531,
+  "end": 0.947
+ },
+ {
+  "text": "day",
+  "start": 0.961,
+  "end": 1.211
+ },
+ {
+  "text": "on",
+  "start": 1.225,
+  "end": 1.336
+ },
+ {
+  "text": "the",
+  "start": 1.35,
+  "end": 1.489
+ },
+ {
+  "text": "International",
+  "start": 1.517,
+  "end": 2.253
+ },
+ {
+  "text": "Space",
+  "start": 2.267,
+  "end": 2.669
+ },
+ {
+  "text": "Station",
+  "start": 2.683,
+  "end": 3.142
+ },
+ {
+  "text": "could",
+  "start": 3.267,
+  "end": 3.447
+ },
+ {
+  "text": "shave",
+  "start": 3.461,
+  "end": 3.711
+ },
+ {
+  "text": "a",
+  "start": 3.725,
+  "end": 3.808
+ },
+ {
+  "text": "few",
+  "start": 3.822,
+  "end": 4.1
+ },
+ {
+  "text": "milliseconds",
+  "start": 4.114,
+  "end": 4.808
+ },
+ {
+  "text": "off",
+  "start": 4.822,
+  "end": 4.989
+ },
+ {
+  "text": "your",
+  "start": 5.003,
+  "end": 5.142
+ },
+ {
+  "text": "life",
+  "start": 5.156,
+  "end": 5.586
+ },
+ {
+  "text": "Picture",
+  "start": 5.994,
+  "end": 6.425
+ },
+ {
+  "text": "a",
+  "start": 6.439,
+  "end": 6.494
+ },
+ {
+  "text": "silver",
+  "start": 6.508,
+  "end": 6.953
+ },
+ {
+  "text": "coin",
+  "start": 6.967,
+  "end": 7.369
+ },
+ {
+  "text": "on",
+  "start": 7.383,
+  "end": 7.494
+ },
+ {
+  "text": "a",
+  "start": 7.508,
+  "end": 7.564
+ },
+ {
+  "text": "spinning",
+  "start": 7.578,
+  "end": 7.967
+ },
+ {
+  "text": "carousel",
+  "start": 7.981,
+  "end": 8.633
+ },
+ {
+  "text": "The",
+  "start": 9.036,
+  "end": 9.244
+ },
+ {
+  "text": "coin",
+  "start": 9.258,
+  "end": 9.55
+ },
+ {
+  "text": "itself",
+  "start": 9.564,
+  "end": 9.925
+ },
+ {
+  "text": "feels",
+  "start": 9.939,
+  "end": 10.286
+ },
+ {
+  "text": "nothing",
+  "start": 10.3,
+  "end": 10.814
+ },
+ {
+  "text": "but",
+  "start": 11.133,
+  "end": 11.258
+ },
+ {
+  "text": "the",
+  "start": 11.272,
+  "end": 11.369
+ },
+ {
+  "text": "carousel\u2019s",
+  "start": 11.383,
+  "end": 12.064
+ },
+ {
+  "text": "speed",
+  "start": 12.078,
+  "end": 12.481
+ },
+ {
+  "text": "drags",
+  "start": 12.494,
+  "end": 12.883
+ },
+ {
+  "text": "on",
+  "start": 12.897,
+  "end": 13.092
+ },
+ {
+  "text": "time",
+  "start": 13.106,
+  "end": 13.55
+ },
+ {
+  "text": "On",
+  "start": 13.953,
+  "end": 14.161
+ },
+ {
+  "text": "the",
+  "start": 14.175,
+  "end": 14.272
+ },
+ {
+  "text": "ISS",
+  "start": 14.286,
+  "end": 14.911
+ },
+ {
+  "text": "the",
+  "start": 14.925,
+  "end": 15.05
+ },
+ {
+  "text": "speed",
+  "start": 15.064,
+  "end": 15.411
+ },
+ {
+  "text": "effect",
+  "start": 15.425,
+  "end": 15.8
+ },
+ {
+  "text": "outweighs",
+  "start": 15.828,
+  "end": 16.217
+ },
+ {
+  "text": "the",
+  "start": 16.231,
+  "end": 16.328
+ },
+ {
+  "text": "weaker",
+  "start": 16.342,
+  "end": 16.689
+ },
+ {
+  "text": "gravity",
+  "start": 16.703,
+  "end": 17.231
+ },
+ {
+  "text": "so",
+  "start": 17.633,
+  "end": 17.814
+ },
+ {
+  "text": "astronauts",
+  "start": 17.828,
+  "end": 18.453
+ },
+ {
+  "text": "age",
+  "start": 18.494,
+  "end": 18.8
+ },
+ {
+  "text": "slightly",
+  "start": 18.814,
+  "end": 19.272
+ },
+ {
+  "text": "slower",
+  "start": 19.286,
+  "end": 19.828
+ },
+ {
+  "text": "After",
+  "start": 20.231,
+  "end": 20.578
+ },
+ {
+  "text": "six",
+  "start": 20.592,
+  "end": 20.939
+ },
+ {
+  "text": "months",
+  "start": 20.953,
+  "end": 21.244
+ },
+ {
+  "text": "in",
+  "start": 21.258,
+  "end": 21.383
+ },
+ {
+  "text": "orbit",
+  "start": 21.397,
+  "end": 21.786
+ },
+ {
+  "text": "they",
+  "start": 21.8,
+  "end": 21.897
+ },
+ {
+  "text": "are",
+  "start": 21.911,
+  "end": 21.994
+ },
+ {
+  "text": "a",
+  "start": 22.008,
+  "end": 22.064
+ },
+ {
+  "text": "few",
+  "start": 22.078,
+  "end": 22.439
+ },
+ {
+  "text": "milliseconds",
+  "start": 22.453,
+  "end": 23.161
+ },
+ {
+  "text": "younger",
+  "start": 23.175,
+  "end": 23.606
+ },
+ {
+  "text": "than",
+  "start": 23.619,
+  "end": 23.758
+ },
+ {
+  "text": "they",
+  "start": 23.772,
+  "end": 23.856
+ },
+ {
+  "text": "would",
+  "start": 23.869,
+  "end": 24.008
+ },
+ {
+  "text": "be",
+  "start": 24.022,
+  "end": 24.189
+ },
+ {
+  "text": "on",
+  "start": 24.203,
+  "end": 24.383
+ },
+ {
+  "text": "Earth",
+  "start": 24.397,
+  "end": 24.8
+ },
+ {
+  "text": "That",
+  "start": 25.203,
+  "end": 25.439
+ },
+ {
+  "text": "tiny",
+  "start": 25.453,
+  "end": 25.856
+ },
+ {
+  "text": "difference",
+  "start": 25.869,
+  "end": 26.314
+ },
+ {
+  "text": "is",
+  "start": 26.328,
+  "end": 26.453
+ },
+ {
+  "text": "measurable",
+  "start": 26.467,
+  "end": 27.092
+ },
+ {
+  "text": "with",
+  "start": 27.119,
+  "end": 27.258
+ },
+ {
+  "text": "precise",
+  "start": 27.272,
+  "end": 27.814
+ },
+ {
+  "text": "clocks",
+  "start": 27.828,
+  "end": 28.439
+ },
+ {
+  "text": "Like",
+  "start": 28.842,
+  "end": 29.119
+ },
+ {
+  "text": "this",
+  "start": 29.133,
+  "end": 29.564
+ },
+ {
+  "text": "subscribe",
+  "start": 29.814,
+  "end": 30.397
+ },
+ {
+  "text": "and",
+  "start": 30.758,
+  "end": 30.856
+ },
+ {
+  "text": "tap",
+  "start": 30.869,
+  "end": 31.189
+ },
+ {
+  "text": "the",
+  "start": 31.203,
+  "end": 31.3
+ },
+ {
+  "text": "bell",
+  "start": 31.314,
+  "end": 31.606
+ },
+ {
+  "text": "so",
+  "start": 31.661,
+  "end": 31.8
+ },
+ {
+  "text": "you",
+  "start": 31.814,
+  "end": 31.939
+ },
+ {
+  "text": "never",
+  "start": 31.953,
+  "end": 32.231
+ },
+ {
+  "text": "miss",
+  "start": 32.244,
+  "end": 32.453
+ },
+ {
+  "text": "the",
+  "start": 32.467,
+  "end": 32.564
+ },
+ {
+  "text": "next",
+  "start": 32.578,
+  "end": 32.925
+ },
+ {
+  "text": "mystery",
+  "start": 32.939,
+  "end": 33.494
+ },
+ {
+  "text": "and",
+  "start": 33.786,
+  "end": 33.953
+ },
+ {
+  "text": "watch",
+  "start": 33.967,
+  "end": 34.217
+ },
+ {
+  "text": "the",
+  "start": 34.231,
+  "end": 34.342
+ },
+ {
+  "text": "full",
+  "start": 34.356,
+  "end": 34.703
+ },
+ {
+  "text": "video",
+  "start": 34.717,
+  "end": 35.161
+ },
+ {
+  "text": "through",
+  "start": 35.175,
+  "end": 35.342
+ },
+ {
+  "text": "the",
+  "start": 35.356,
+  "end": 35.481
+ },
+ {
+  "text": "link",
+  "start": 35.494,
+  "end": 35.8
+ },
+ {
+  "text": "in",
+  "start": 35.814,
+  "end": 35.883
+ },
+ {
+  "text": "the",
+  "start": 35.897,
+  "end": 35.981
+ },
+ {
+  "text": "description",
+  "start": 35.994,
+  "end": 36.606
+ },
+ {
+  "text": "Got",
+  "start": 37.132,
+  "end": 37.34
+ },
+ {
+  "text": "a",
+  "start": 37.354,
+  "end": 37.396
+ },
+ {
+  "text": "science",
+  "start": 37.41,
+  "end": 37.813
+ },
+ {
+  "text": "question",
+  "start": 37.826,
+  "end": 38.285
+ },
+ {
+  "text": "Ask",
+  "start": 38.693,
+  "end": 39.082
+ },
+ {
+  "text": "it",
+  "start": 39.096,
+  "end": 39.179
+ },
+ {
+  "text": "in",
+  "start": 39.193,
+  "end": 39.263
+ },
+ {
+  "text": "the",
+  "start": 39.276,
+  "end": 39.36
+ },
+ {
+  "text": "comments",
+  "start": 39.374,
+  "end": 40.054
+ },
+ {
+  "text": "What",
+  "start": 40.457,
+  "end": 40.693
+ },
+ {
+  "text": "if",
+  "start": 40.707,
+  "end": 40.804
+ },
+ {
+  "text": "a",
+  "start": 40.818,
+  "end": 40.874
+ },
+ {
+  "text": "single",
+  "start": 40.888,
+  "end": 41.304
+ },
+ {
+  "text": "day",
+  "start": 41.318,
+  "end": 41.568
+ },
+ {
+  "text": "on",
+  "start": 41.582,
+  "end": 41.693
+ },
+ {
+  "text": "the",
+  "start": 41.707,
+  "end": 41.846
+ },
+ {
+  "text": "International",
+  "start": 41.874,
+  "end": 42.61
+ },
+ {
+  "text": "Space",
+  "start": 42.624,
+  "end": 43.026
+ },
+ {
+  "text": "Station",
+  "start": 43.04,
+  "end": 43.499
+ },
+ {
+  "text": "could",
+  "start": 43.624,
+  "end": 43.804
+ },
+ {
+  "text": "shave",
+  "start": 43.818,
+  "end": 44.068
+ },
+ {
+  "text": "a",
+  "start": 44.082,
+  "end": 44.165
+ },
+ {
+  "text": "few",
+  "start": 44.179,
+  "end": 44.457
+ },
+ {
+  "text": "milliseconds",
+  "start": 44.471,
+  "end": 45.165
+ },
+ {
+  "text": "off",
+  "start": 45.179,
+  "end": 45.346
+ },
+ {
+  "text": "your",
+  "start": 45.36,
+  "end": 45.499
+ },
+ {
+  "text": "life",
+  "start": 45.513,
+  "end": 45.943
+ }
+]

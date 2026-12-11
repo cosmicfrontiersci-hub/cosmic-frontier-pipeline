@@ -1,0 +1,226 @@
+[
+ {
+  "id": 1,
+  "at": "What if a single",
+  "desc": "What if a single day on the International Space Station could shave a few millis",
+  "text": "What if a single day on the International Space Station could shave a few milliseconds off your life?",
+  "queries": [
+   [
+    "pixabay_video",
+    "International Space Station"
+   ],
+   [
+    "pixabay_video",
+    "low Earth orbit"
+   ],
+   [
+    "nasa_image",
+    "International Space Station"
+   ]
+  ],
+  "pick": "px154424",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Picture a silver coin",
+  "desc": "Picture a silver coin on a spinning carousel.",
+  "text": "Picture a silver coin on a spinning carousel.",
+  "queries": [
+   [
+    "pixabay_video",
+    "silver coin"
+   ],
+   [
+    "pixabay_video",
+    "spinning carousel"
+   ]
+  ],
+  "pick": "px91679",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "The coin itself feels",
+  "desc": "The coin itself feels nothing, but the carousel\u2019s speed drags on time.",
+  "text": "The coin itself feels nothing, but the carousel\u2019s speed drags on time.",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin"
+   ],
+   [
+    "pixabay_video",
+    "time dilation"
+   ]
+  ],
+  "pick": "px91678",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "On the ISS the",
+  "desc": "On the ISS the speed effect outweighs the weaker gravity, so astronauts age slig",
+  "text": "On the ISS the speed effect outweighs the weaker gravity, so astronauts age slightly slower.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ISS speed"
+   ],
+   [
+    "pixabay_video",
+    "gravity difference"
+   ]
+  ],
+  "pick": "px191325",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "After six months in",
+  "desc": "After six months in orbit they are a few milliseconds younger than they would be",
+  "text": "After six months in orbit they are a few milliseconds younger than they would be on Earth.",
+  "queries": [
+   [
+    "pixabay_video",
+    "orbiting astronaut"
+   ],
+   [
+    "pixabay_video",
+    "time dilation"
+   ]
+  ],
+  "pick": "px229467",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "That tiny difference is",
+  "desc": "That tiny difference is measurable with precise clocks.",
+  "text": "That tiny difference is measurable with precise clocks.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atomic clock"
+   ],
+   [
+    "pixabay_video",
+    "precise measurement"
+   ],
+   [
+    "nasa_image",
+    "atomic clock"
+   ]
+  ],
+  "pick": "nasa_0100120",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "cosmic background"
+   ],
+   [
+    "nasa_image",
+    "nebula hubble"
+   ],
+   [
+    "nasa_image",
+    "cosmic background"
+   ]
+  ],
+  "pick": "nasa_0302063",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "space video"
+   ],
+   [
+    "pixabay_video",
+    "science illustration"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ]
+  ],
+  "pick": "px51466",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments.",
+  "text": "Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "comment section"
+   ],
+   [
+    "pixabay_video",
+    "question mark"
+   ]
+  ],
+  "pick": "px217751",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "What if a single",
+  "desc": "What if a single day on the International Space Station could shave a few millis",
+  "text": "What if a single day on the International Space Station could shave a few milliseconds off your life?",
+  "queries": [
+   [
+    "pixabay_video",
+    "International Space Station"
+   ],
+   [
+    "pixabay_video",
+    "low Earth orbit"
+   ],
+   [
+    "nasa_image",
+    "International Space Station"
+   ]
+  ],
+  "pick": "px103054",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
