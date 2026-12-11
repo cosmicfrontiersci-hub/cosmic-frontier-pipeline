@@ -1,0 +1,652 @@
+[
+ {
+  "text": "What",
+  "start": 0.1,
+  "end": 0.336
+ },
+ {
+  "text": "if",
+  "start": 0.35,
+  "end": 0.447
+ },
+ {
+  "text": "a",
+  "start": 0.461,
+  "end": 0.517
+ },
+ {
+  "text": "penny",
+  "start": 0.531,
+  "end": 0.892
+ },
+ {
+  "text": "dropped",
+  "start": 0.906,
+  "end": 1.267
+ },
+ {
+  "text": "from",
+  "start": 1.281,
+  "end": 1.419
+ },
+ {
+  "text": "a",
+  "start": 1.433,
+  "end": 1.503
+ },
+ {
+  "text": "skyscraper",
+  "start": 1.517,
+  "end": 2.336
+ },
+ {
+  "text": "could",
+  "start": 2.35,
+  "end": 2.517
+ },
+ {
+  "text": "kill",
+  "start": 2.531,
+  "end": 2.85
+ },
+ {
+  "text": "you",
+  "start": 2.864,
+  "end": 3.086
+ },
+ {
+  "text": "Imagine",
+  "start": 3.494,
+  "end": 4.064
+ },
+ {
+  "text": "a",
+  "start": 4.078,
+  "end": 4.133
+ },
+ {
+  "text": "copper",
+  "start": 4.147,
+  "end": 4.578
+ },
+ {
+  "text": "coin",
+  "start": 4.592,
+  "end": 4.925
+ },
+ {
+  "text": "released",
+  "start": 4.939,
+  "end": 5.342
+ },
+ {
+  "text": "from",
+  "start": 5.356,
+  "end": 5.508
+ },
+ {
+  "text": "the",
+  "start": 5.522,
+  "end": 5.647
+ },
+ {
+  "text": "roof",
+  "start": 5.661,
+  "end": 5.967
+ },
+ {
+  "text": "of",
+  "start": 5.981,
+  "end": 6.05
+ },
+ {
+  "text": "a",
+  "start": 6.064,
+  "end": 6.133
+ },
+ {
+  "text": "tall",
+  "start": 6.147,
+  "end": 6.439
+ },
+ {
+  "text": "building",
+  "start": 6.453,
+  "end": 6.856
+ },
+ {
+  "text": "As",
+  "start": 7.258,
+  "end": 7.508
+ },
+ {
+  "text": "it",
+  "start": 7.522,
+  "end": 7.606
+ },
+ {
+  "text": "falls",
+  "start": 7.619,
+  "end": 7.967
+ },
+ {
+  "text": "it",
+  "start": 7.981,
+  "end": 8.078
+ },
+ {
+  "text": "spins",
+  "start": 8.092,
+  "end": 8.55
+ },
+ {
+  "text": "and",
+  "start": 8.564,
+  "end": 8.689
+ },
+ {
+  "text": "air",
+  "start": 8.703,
+  "end": 8.911
+ },
+ {
+  "text": "pushes",
+  "start": 8.925,
+  "end": 9.314
+ },
+ {
+  "text": "against",
+  "start": 9.328,
+  "end": 9.744
+ },
+ {
+  "text": "it",
+  "start": 9.758,
+  "end": 9.869
+ },
+ {
+  "text": "until",
+  "start": 9.939,
+  "end": 10.231
+ },
+ {
+  "text": "it",
+  "start": 10.244,
+  "end": 10.397
+ },
+ {
+  "text": "reaches",
+  "start": 10.411,
+  "end": 10.772
+ },
+ {
+  "text": "a",
+  "start": 10.786,
+  "end": 10.842
+ },
+ {
+  "text": "steady",
+  "start": 10.856,
+  "end": 11.258
+ },
+ {
+  "text": "speed",
+  "start": 11.272,
+  "end": 11.689
+ },
+ {
+  "text": "called",
+  "start": 11.703,
+  "end": 12.036
+ },
+ {
+  "text": "terminal",
+  "start": 12.05,
+  "end": 12.536
+ },
+ {
+  "text": "velocity",
+  "start": 12.55,
+  "end": 13.231
+ },
+ {
+  "text": "For",
+  "start": 13.633,
+  "end": 13.897
+ },
+ {
+  "text": "a",
+  "start": 13.911,
+  "end": 13.967
+ },
+ {
+  "text": "penny",
+  "start": 13.981,
+  "end": 14.314
+ },
+ {
+  "text": "that",
+  "start": 14.328,
+  "end": 14.467
+ },
+ {
+  "text": "speed",
+  "start": 14.481,
+  "end": 14.897
+ },
+ {
+  "text": "settles",
+  "start": 14.911,
+  "end": 15.342
+ },
+ {
+  "text": "between",
+  "start": 15.356,
+  "end": 15.814
+ },
+ {
+  "text": "forty",
+  "start": 15.828,
+  "end": 16.411
+ },
+ {
+  "text": "and",
+  "start": 16.494,
+  "end": 16.633
+ },
+ {
+  "text": "eighty",
+  "start": 16.661,
+  "end": 16.897
+ },
+ {
+  "text": "kilometers",
+  "start": 16.911,
+  "end": 17.564
+ },
+ {
+  "text": "per",
+  "start": 17.578,
+  "end": 17.8
+ },
+ {
+  "text": "hour",
+  "start": 17.814,
+  "end": 18.189
+ },
+ {
+  "text": "fast",
+  "start": 18.633,
+  "end": 18.953
+ },
+ {
+  "text": "enough",
+  "start": 18.967,
+  "end": 19.189
+ },
+ {
+  "text": "to",
+  "start": 19.203,
+  "end": 19.3
+ },
+ {
+  "text": "sting",
+  "start": 19.314,
+  "end": 19.828
+ },
+ {
+  "text": "but",
+  "start": 19.883,
+  "end": 20.036
+ },
+ {
+  "text": "far",
+  "start": 20.05,
+  "end": 20.383
+ },
+ {
+  "text": "too",
+  "start": 20.397,
+  "end": 20.647
+ },
+ {
+  "text": "slow",
+  "start": 20.661,
+  "end": 20.967
+ },
+ {
+  "text": "to",
+  "start": 20.981,
+  "end": 21.078
+ },
+ {
+  "text": "be",
+  "start": 21.092,
+  "end": 21.258
+ },
+ {
+  "text": "lethal",
+  "start": 21.272,
+  "end": 21.744
+ },
+ {
+  "text": "The",
+  "start": 22.147,
+  "end": 22.369
+ },
+ {
+  "text": "thin",
+  "start": 22.383,
+  "end": 22.703
+ },
+ {
+  "text": "edges",
+  "start": 22.717,
+  "end": 23.119
+ },
+ {
+  "text": "and",
+  "start": 23.133,
+  "end": 23.231
+ },
+ {
+  "text": "low",
+  "start": 23.244,
+  "end": 23.453
+ },
+ {
+  "text": "mass",
+  "start": 23.467,
+  "end": 23.814
+ },
+ {
+  "text": "keep",
+  "start": 23.828,
+  "end": 24.05
+ },
+ {
+  "text": "the",
+  "start": 24.064,
+  "end": 24.147
+ },
+ {
+  "text": "drag",
+  "start": 24.161,
+  "end": 24.536
+ },
+ {
+  "text": "high",
+  "start": 24.55,
+  "end": 24.953
+ },
+ {
+  "text": "so",
+  "start": 25.383,
+  "end": 25.494
+ },
+ {
+  "text": "it",
+  "start": 25.508,
+  "end": 25.619
+ },
+ {
+  "text": "never",
+  "start": 25.633,
+  "end": 25.925
+ },
+ {
+  "text": "accelerates",
+  "start": 25.939,
+  "end": 26.661
+ },
+ {
+  "text": "like",
+  "start": 26.675,
+  "end": 26.828
+ },
+ {
+  "text": "a",
+  "start": 26.842,
+  "end": 26.883
+ },
+ {
+  "text": "stone",
+  "start": 26.897,
+  "end": 27.397
+ },
+ {
+  "text": "Like",
+  "start": 27.8,
+  "end": 28.092
+ },
+ {
+  "text": "this",
+  "start": 28.106,
+  "end": 28.536
+ },
+ {
+  "text": "like",
+  "start": 28.606,
+  "end": 28.744
+ },
+ {
+  "text": "that",
+  "start": 28.758,
+  "end": 29.036
+ },
+ {
+  "text": "the",
+  "start": 29.328,
+  "end": 29.425
+ },
+ {
+  "text": "physics",
+  "start": 29.439,
+  "end": 29.856
+ },
+ {
+  "text": "stays",
+  "start": 29.869,
+  "end": 30.231
+ },
+ {
+  "text": "the",
+  "start": 30.244,
+  "end": 30.342
+ },
+ {
+  "text": "same",
+  "start": 30.356,
+  "end": 30.661
+ },
+ {
+  "text": "no",
+  "start": 30.675,
+  "end": 30.842
+ },
+ {
+  "text": "matter",
+  "start": 30.856,
+  "end": 31.203
+ },
+ {
+  "text": "the",
+  "start": 31.217,
+  "end": 31.286
+ },
+ {
+  "text": "height",
+  "start": 31.3,
+  "end": 31.717
+ },
+ {
+  "text": "Like",
+  "start": 32.119,
+  "end": 32.397
+ },
+ {
+  "text": "this",
+  "start": 32.411,
+  "end": 32.828
+ },
+ {
+  "text": "subscribe",
+  "start": 33.05,
+  "end": 33.619
+ },
+ {
+  "text": "and",
+  "start": 33.981,
+  "end": 34.078
+ },
+ {
+  "text": "tap",
+  "start": 34.092,
+  "end": 34.411
+ },
+ {
+  "text": "the",
+  "start": 34.425,
+  "end": 34.522
+ },
+ {
+  "text": "bell",
+  "start": 34.536,
+  "end": 34.814
+ },
+ {
+  "text": "so",
+  "start": 34.869,
+  "end": 34.994
+ },
+ {
+  "text": "you",
+  "start": 35.008,
+  "end": 35.133
+ },
+ {
+  "text": "never",
+  "start": 35.147,
+  "end": 35.425
+ },
+ {
+  "text": "miss",
+  "start": 35.439,
+  "end": 35.647
+ },
+ {
+  "text": "the",
+  "start": 35.661,
+  "end": 35.758
+ },
+ {
+  "text": "next",
+  "start": 35.772,
+  "end": 36.064
+ },
+ {
+  "text": "mystery",
+  "start": 36.078,
+  "end": 36.592
+ },
+ {
+  "text": "Got",
+  "start": 37.108,
+  "end": 37.316
+ },
+ {
+  "text": "a",
+  "start": 37.33,
+  "end": 37.372
+ },
+ {
+  "text": "science",
+  "start": 37.386,
+  "end": 37.789
+ },
+ {
+  "text": "question",
+  "start": 37.802,
+  "end": 38.261
+ },
+ {
+  "text": "Ask",
+  "start": 38.669,
+  "end": 39.058
+ },
+ {
+  "text": "it",
+  "start": 39.072,
+  "end": 39.155
+ },
+ {
+  "text": "in",
+  "start": 39.169,
+  "end": 39.239
+ },
+ {
+  "text": "the",
+  "start": 39.252,
+  "end": 39.336
+ },
+ {
+  "text": "comments",
+  "start": 39.35,
+  "end": 40.03
+ },
+ {
+  "text": "What",
+  "start": 40.433,
+  "end": 40.669
+ },
+ {
+  "text": "if",
+  "start": 40.683,
+  "end": 40.78
+ },
+ {
+  "text": "a",
+  "start": 40.794,
+  "end": 40.85
+ },
+ {
+  "text": "penny",
+  "start": 40.864,
+  "end": 41.225
+ },
+ {
+  "text": "dropped",
+  "start": 41.239,
+  "end": 41.6
+ },
+ {
+  "text": "from",
+  "start": 41.614,
+  "end": 41.752
+ },
+ {
+  "text": "a",
+  "start": 41.766,
+  "end": 41.836
+ },
+ {
+  "text": "skyscraper",
+  "start": 41.85,
+  "end": 42.669
+ },
+ {
+  "text": "could",
+  "start": 42.683,
+  "end": 42.85
+ },
+ {
+  "text": "kill",
+  "start": 42.864,
+  "end": 43.183
+ },
+ {
+  "text": "you",
+  "start": 43.197,
+  "end": 43.419
+ }
+]

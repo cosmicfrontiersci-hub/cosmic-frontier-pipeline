@@ -1,0 +1,218 @@
+[
+ {
+  "id": 1,
+  "at": "What if a penny",
+  "desc": "What if a penny dropped from a skyscraper could kill you?",
+  "text": "What if a penny dropped from a skyscraper could kill you?",
+  "queries": [
+   [
+    "pixabay_video",
+    "copper penny"
+   ],
+   [
+    "pixabay_video",
+    "falling meteor"
+   ]
+  ],
+  "pick": "px165646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Imagine a copper coin",
+  "desc": "Imagine a copper coin released from the roof of a tall building.",
+  "text": "Imagine a copper coin released from the roof of a tall building.",
+  "queries": [
+   [
+    "pixabay_video",
+    "copper coin"
+   ],
+   [
+    "pixabay_video",
+    "orbiting satellite"
+   ]
+  ],
+  "pick": "px68559",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "As it falls it",
+  "desc": "As it falls it spins and air pushes against it until it reaches a steady speed",
+  "text": "As it falls it spins and air pushes against it until it reaches a steady speed",
+  "queries": [
+   [
+    "pixabay_video",
+    "spinning coin"
+   ],
+   [
+    "pixabay_video",
+    "air turbulence"
+   ]
+  ],
+  "pick": "px175735",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "called terminal velocity. For",
+  "desc": "called terminal velocity. For a penny that speed settles between forty and eight",
+  "text": "called terminal velocity. For a penny that speed settles between forty and eighty kilometers per hour,",
+  "queries": [
+   [
+    "pixabay_video",
+    "terminal velocity"
+   ],
+   [
+    "pixabay_video",
+    "stellar wind"
+   ]
+  ],
+  "pick": "px140728",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "fast enough to sting",
+  "desc": "fast enough to sting but far too slow to be lethal.",
+  "text": "fast enough to sting but far too slow to be lethal.",
+  "queries": [
+   [
+    "pixabay_video",
+    "high speed impact"
+   ],
+   [
+    "pixabay_video",
+    "meteorite splash"
+   ]
+  ],
+  "pick": "px127578",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "The thin edges and",
+  "desc": "The thin edges and low mass keep the drag high, so it never accelerates like a s",
+  "text": "The thin edges and low mass keep the drag high, so it never accelerates like a stone.",
+  "queries": [
+   [
+    "pixabay_video",
+    "drag force"
+   ],
+   [
+    "pixabay_video",
+    "nebula dust"
+   ],
+   [
+    "nasa_image",
+    "crab nebula"
+   ]
+  ],
+  "pick": "nasa_8000103",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, like that,",
+  "desc": "Like this, like that, the physics stays the same no matter the height.",
+  "text": "Like this, like that, the physics stays the same no matter the height.",
+  "queries": [
+   [
+    "pixabay_video",
+    "gravity field"
+   ],
+   [
+    "pixabay_video",
+    "galaxy rotation"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ]
+  ],
+  "pick": "nasa_PIA14403",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery.",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery.",
+  "queries": [
+   [
+    "pixabay_video",
+    "subscribe button"
+   ],
+   [
+    "pixabay_video",
+    "cosmic background"
+   ],
+   [
+    "nasa_image",
+    "cosmic background"
+   ]
+  ],
+  "pick": "nasa_KSC-2009-5393",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Got a science question?",
+  "desc": "Got a science question? Ask it in the comments.",
+  "text": "Got a science question? Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "science question"
+   ],
+   [
+    "pixabay_video",
+    "question mark nebula"
+   ],
+   [
+    "nasa_image",
+    "question mark nebula"
+   ]
+  ],
+  "pick": "px22313",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "What if a penny",
+  "desc": "What if a penny dropped from a skyscraper could kill you?",
+  "text": "What if a penny dropped from a skyscraper could kill you?",
+  "queries": [
+   [
+    "pixabay_video",
+    "lethal penny"
+   ],
+   [
+    "pixabay_video",
+    "impact crater"
+   ]
+  ],
+  "pick": "px44276",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
