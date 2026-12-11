@@ -1,0 +1,230 @@
+[
+ {
+  "id": 1,
+  "at": "Imagine a single drop",
+  "desc": "Imagine a single drop of soap wiping out the grease on a pizza slice in seconds.",
+  "text": "Imagine a single drop of soap wiping out the grease on a pizza slice in seconds.",
+  "queries": [
+   [
+    "pixabay_video",
+    "soap drop"
+   ],
+   [
+    "pixabay_video",
+    "pizza slice"
+   ]
+  ],
+  "pick": "px28531",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Soap molecules have a",
+  "desc": "Soap molecules have a water\u2011loving head and an oil\u2011loving tail.",
+  "text": "Soap molecules have a water\u2011loving head and an oil\u2011loving tail.",
+  "queries": [
+   [
+    "pixabay_video",
+    "soap molecule"
+   ],
+   [
+    "pixabay_video",
+    "micelle structure"
+   ]
+  ],
+  "pick": "px141478",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "When you add soap,",
+  "desc": "When you add soap, the tails slip into the grease while the heads stay in the wa",
+  "text": "When you add soap, the tails slip into the grease while the heads stay in the water.",
+  "queries": [
+   [
+    "pixabay_video",
+    "oil tail"
+   ],
+   [
+    "pixabay_video",
+    "water head"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "This creates tiny bridges",
+  "desc": "This creates tiny bridges that pull the grease into the water,",
+  "text": "This creates tiny bridges that pull the grease into the water,",
+  "queries": [
+   [
+    "pixabay_video",
+    "micelle bridge"
+   ],
+   [
+    "pixabay_video",
+    "grease emulsion"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "turning it into a",
+  "desc": "turning it into a milky cloud that rinses away.",
+  "text": "turning it into a milky cloud that rinses away.",
+  "queries": [
+   [
+    "pixabay_video",
+    "milky cloud"
+   ],
+   [
+    "pixabay_video",
+    "emulsion particles"
+   ],
+   [
+    "nasa_image",
+    "emulsion particles"
+   ]
+  ],
+  "pick": "nasa_s66-05515",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "It works at room",
+  "desc": "It works at room temperature and needs no heat.",
+  "text": "It works at room temperature and needs no heat.",
+  "queries": [
+   [
+    "pixabay_video",
+    "room temperature"
+   ],
+   [
+    "pixabay_video",
+    "thermal equilibrium"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula swirl"
+   ],
+   [
+    "pixabay_video",
+    "galaxy arms"
+   ],
+   [
+    "nasa_image",
+    "nebula hubble"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ]
+  ],
+  "pick": "nasa_0300724",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "cosmic background"
+   ],
+   [
+    "pixabay_video",
+    "deep space"
+   ],
+   [
+    "nasa_image",
+    "cosmic background"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ]
+  ],
+  "pick": "nasa_KSC-01pp1029",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments.",
+  "text": "Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "star field"
+   ],
+   [
+    "pixabay_video",
+    "galaxy cluster"
+   ],
+   [
+    "nasa_image",
+    "red giant star"
+   ],
+   [
+    "nasa_image",
+    "hubble deep field"
+   ]
+  ],
+  "pick": "nasa_27403698983_e4b085480f_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Imagine a single drop",
+  "desc": "Imagine a single drop of soap wiping out the grease on a pizza slice in seconds.",
+  "text": "Imagine a single drop of soap wiping out the grease on a pizza slice in seconds.",
+  "queries": [
+   [
+    "pixabay_video",
+    "soap drop"
+   ],
+   [
+    "pixabay_video",
+    "pizza slice"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]

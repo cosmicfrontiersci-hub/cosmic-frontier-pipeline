@@ -1,0 +1,612 @@
+[
+ {
+  "text": "Imagine",
+  "start": 0.1,
+  "end": 0.669
+ },
+ {
+  "text": "a",
+  "start": 0.683,
+  "end": 0.739
+ },
+ {
+  "text": "single",
+  "start": 0.753,
+  "end": 1.169
+ },
+ {
+  "text": "drop",
+  "start": 1.183,
+  "end": 1.503
+ },
+ {
+  "text": "of",
+  "start": 1.517,
+  "end": 1.614
+ },
+ {
+  "text": "soap",
+  "start": 1.628,
+  "end": 1.989
+ },
+ {
+  "text": "wiping",
+  "start": 2.017,
+  "end": 2.447
+ },
+ {
+  "text": "out",
+  "start": 2.461,
+  "end": 2.6
+ },
+ {
+  "text": "the",
+  "start": 2.614,
+  "end": 2.711
+ },
+ {
+  "text": "grease",
+  "start": 2.725,
+  "end": 3.086
+ },
+ {
+  "text": "on",
+  "start": 3.1,
+  "end": 3.239
+ },
+ {
+  "text": "a",
+  "start": 3.253,
+  "end": 3.308
+ },
+ {
+  "text": "pizza",
+  "start": 3.322,
+  "end": 3.767
+ },
+ {
+  "text": "slice",
+  "start": 3.781,
+  "end": 4.225
+ },
+ {
+  "text": "in",
+  "start": 4.239,
+  "end": 4.336
+ },
+ {
+  "text": "seconds",
+  "start": 4.35,
+  "end": 5.003
+ },
+ {
+  "text": "Soap",
+  "start": 5.411,
+  "end": 5.786
+ },
+ {
+  "text": "molecules",
+  "start": 5.8,
+  "end": 6.397
+ },
+ {
+  "text": "have",
+  "start": 6.411,
+  "end": 6.536
+ },
+ {
+  "text": "a",
+  "start": 6.55,
+  "end": 6.633
+ },
+ {
+  "text": "water\u2011loving",
+  "start": 6.647,
+  "end": 7.342
+ },
+ {
+  "text": "head",
+  "start": 7.356,
+  "end": 7.731
+ },
+ {
+  "text": "and",
+  "start": 7.758,
+  "end": 7.897
+ },
+ {
+  "text": "an",
+  "start": 7.911,
+  "end": 7.994
+ },
+ {
+  "text": "oil\u2011loving",
+  "start": 8.008,
+  "end": 8.578
+ },
+ {
+  "text": "tail",
+  "start": 8.592,
+  "end": 8.953
+ },
+ {
+  "text": "When",
+  "start": 9.356,
+  "end": 9.606
+ },
+ {
+  "text": "you",
+  "start": 9.619,
+  "end": 9.731
+ },
+ {
+  "text": "add",
+  "start": 9.744,
+  "end": 9.869
+ },
+ {
+  "text": "soap",
+  "start": 9.883,
+  "end": 10.286
+ },
+ {
+  "text": "the",
+  "start": 10.55,
+  "end": 10.661
+ },
+ {
+  "text": "tails",
+  "start": 10.675,
+  "end": 10.994
+ },
+ {
+  "text": "slip",
+  "start": 11.008,
+  "end": 11.328
+ },
+ {
+  "text": "into",
+  "start": 11.342,
+  "end": 11.522
+ },
+ {
+  "text": "the",
+  "start": 11.536,
+  "end": 11.647
+ },
+ {
+  "text": "grease",
+  "start": 11.661,
+  "end": 12.078
+ },
+ {
+  "text": "while",
+  "start": 12.092,
+  "end": 12.244
+ },
+ {
+  "text": "the",
+  "start": 12.258,
+  "end": 12.328
+ },
+ {
+  "text": "heads",
+  "start": 12.342,
+  "end": 12.647
+ },
+ {
+  "text": "stay",
+  "start": 12.661,
+  "end": 12.911
+ },
+ {
+  "text": "in",
+  "start": 12.925,
+  "end": 13.022
+ },
+ {
+  "text": "the",
+  "start": 13.036,
+  "end": 13.133
+ },
+ {
+  "text": "water",
+  "start": 13.147,
+  "end": 13.564
+ },
+ {
+  "text": "This",
+  "start": 13.967,
+  "end": 14.258
+ },
+ {
+  "text": "creates",
+  "start": 14.272,
+  "end": 14.675
+ },
+ {
+  "text": "tiny",
+  "start": 14.689,
+  "end": 15.119
+ },
+ {
+  "text": "bridges",
+  "start": 15.133,
+  "end": 15.564
+ },
+ {
+  "text": "that",
+  "start": 15.578,
+  "end": 15.731
+ },
+ {
+  "text": "pull",
+  "start": 15.744,
+  "end": 16.036
+ },
+ {
+  "text": "the",
+  "start": 16.05,
+  "end": 16.147
+ },
+ {
+  "text": "grease",
+  "start": 16.161,
+  "end": 16.55
+ },
+ {
+  "text": "into",
+  "start": 16.564,
+  "end": 16.731
+ },
+ {
+  "text": "the",
+  "start": 16.744,
+  "end": 16.856
+ },
+ {
+  "text": "water",
+  "start": 16.869,
+  "end": 17.328
+ },
+ {
+  "text": "turning",
+  "start": 17.731,
+  "end": 18.106
+ },
+ {
+  "text": "it",
+  "start": 18.119,
+  "end": 18.189
+ },
+ {
+  "text": "into",
+  "start": 18.203,
+  "end": 18.467
+ },
+ {
+  "text": "a",
+  "start": 18.481,
+  "end": 18.564
+ },
+ {
+  "text": "milky",
+  "start": 18.578,
+  "end": 18.981
+ },
+ {
+  "text": "cloud",
+  "start": 18.994,
+  "end": 19.439
+ },
+ {
+  "text": "that",
+  "start": 19.453,
+  "end": 19.619
+ },
+ {
+  "text": "rinses",
+  "start": 19.633,
+  "end": 19.939
+ },
+ {
+  "text": "away",
+  "start": 19.953,
+  "end": 20.314
+ },
+ {
+  "text": "It",
+  "start": 20.717,
+  "end": 20.911
+ },
+ {
+  "text": "works",
+  "start": 20.925,
+  "end": 21.231
+ },
+ {
+  "text": "at",
+  "start": 21.244,
+  "end": 21.397
+ },
+ {
+  "text": "room",
+  "start": 21.411,
+  "end": 21.647
+ },
+ {
+  "text": "temperature",
+  "start": 21.661,
+  "end": 22.3
+ },
+ {
+  "text": "and",
+  "start": 22.453,
+  "end": 22.564
+ },
+ {
+  "text": "needs",
+  "start": 22.578,
+  "end": 22.897
+ },
+ {
+  "text": "no",
+  "start": 22.911,
+  "end": 23.106
+ },
+ {
+  "text": "heat",
+  "start": 23.119,
+  "end": 23.606
+ },
+ {
+  "text": "Like",
+  "start": 24.008,
+  "end": 24.286
+ },
+ {
+  "text": "this",
+  "start": 24.3,
+  "end": 24.731
+ },
+ {
+  "text": "subscribe",
+  "start": 24.981,
+  "end": 25.564
+ },
+ {
+  "text": "and",
+  "start": 25.925,
+  "end": 26.022
+ },
+ {
+  "text": "tap",
+  "start": 26.036,
+  "end": 26.356
+ },
+ {
+  "text": "the",
+  "start": 26.369,
+  "end": 26.467
+ },
+ {
+  "text": "bell",
+  "start": 26.481,
+  "end": 26.772
+ },
+ {
+  "text": "so",
+  "start": 26.828,
+  "end": 26.967
+ },
+ {
+  "text": "you",
+  "start": 26.981,
+  "end": 27.106
+ },
+ {
+  "text": "never",
+  "start": 27.119,
+  "end": 27.397
+ },
+ {
+  "text": "miss",
+  "start": 27.411,
+  "end": 27.619
+ },
+ {
+  "text": "the",
+  "start": 27.633,
+  "end": 27.731
+ },
+ {
+  "text": "next",
+  "start": 27.744,
+  "end": 28.092
+ },
+ {
+  "text": "mystery",
+  "start": 28.106,
+  "end": 28.661
+ },
+ {
+  "text": "and",
+  "start": 28.953,
+  "end": 29.119
+ },
+ {
+  "text": "watch",
+  "start": 29.133,
+  "end": 29.383
+ },
+ {
+  "text": "the",
+  "start": 29.397,
+  "end": 29.508
+ },
+ {
+  "text": "full",
+  "start": 29.522,
+  "end": 29.869
+ },
+ {
+  "text": "video",
+  "start": 29.883,
+  "end": 30.328
+ },
+ {
+  "text": "through",
+  "start": 30.342,
+  "end": 30.508
+ },
+ {
+  "text": "the",
+  "start": 30.522,
+  "end": 30.647
+ },
+ {
+  "text": "link",
+  "start": 30.661,
+  "end": 30.967
+ },
+ {
+  "text": "in",
+  "start": 30.981,
+  "end": 31.05
+ },
+ {
+  "text": "the",
+  "start": 31.064,
+  "end": 31.147
+ },
+ {
+  "text": "description",
+  "start": 31.161,
+  "end": 31.772
+ },
+ {
+  "text": "Got",
+  "start": 32.175,
+  "end": 32.383
+ },
+ {
+  "text": "a",
+  "start": 32.397,
+  "end": 32.439
+ },
+ {
+  "text": "science",
+  "start": 32.453,
+  "end": 32.856
+ },
+ {
+  "text": "question",
+  "start": 32.869,
+  "end": 33.328
+ },
+ {
+  "text": "Ask",
+  "start": 33.731,
+  "end": 34.119
+ },
+ {
+  "text": "it",
+  "start": 34.133,
+  "end": 34.217
+ },
+ {
+  "text": "in",
+  "start": 34.231,
+  "end": 34.3
+ },
+ {
+  "text": "the",
+  "start": 34.314,
+  "end": 34.397
+ },
+ {
+  "text": "comments",
+  "start": 34.411,
+  "end": 35.092
+ },
+ {
+  "text": "Imagine",
+  "start": 35.62,
+  "end": 36.189
+ },
+ {
+  "text": "a",
+  "start": 36.203,
+  "end": 36.259
+ },
+ {
+  "text": "single",
+  "start": 36.273,
+  "end": 36.689
+ },
+ {
+  "text": "drop",
+  "start": 36.703,
+  "end": 37.023
+ },
+ {
+  "text": "of",
+  "start": 37.037,
+  "end": 37.134
+ },
+ {
+  "text": "soap",
+  "start": 37.148,
+  "end": 37.509
+ },
+ {
+  "text": "wiping",
+  "start": 37.537,
+  "end": 37.967
+ },
+ {
+  "text": "out",
+  "start": 37.981,
+  "end": 38.12
+ },
+ {
+  "text": "the",
+  "start": 38.134,
+  "end": 38.231
+ },
+ {
+  "text": "grease",
+  "start": 38.245,
+  "end": 38.606
+ },
+ {
+  "text": "on",
+  "start": 38.62,
+  "end": 38.759
+ },
+ {
+  "text": "a",
+  "start": 38.773,
+  "end": 38.828
+ },
+ {
+  "text": "pizza",
+  "start": 38.842,
+  "end": 39.287
+ },
+ {
+  "text": "slice",
+  "start": 39.301,
+  "end": 39.745
+ },
+ {
+  "text": "in",
+  "start": 39.759,
+  "end": 39.856
+ },
+ {
+  "text": "seconds",
+  "start": 39.87,
+  "end": 40.523
+ }
+]
