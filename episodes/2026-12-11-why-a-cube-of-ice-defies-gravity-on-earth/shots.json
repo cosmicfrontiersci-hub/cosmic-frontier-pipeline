@@ -1,0 +1,2302 @@
+[
+ {
+  "id": 1,
+  "at": "A single ice cube",
+  "desc": "A single ice cube can float on water even though it is made of the same material",
+  "text": "A single ice cube can float on water even though it is made of the same material,",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice cube"
+   ],
+   [
+    "pixabay_video",
+    "floating ice"
+   ]
+  ],
+  "pick": "px79637",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "and that fact flips",
+  "desc": "and that fact flips our everyday intuition about solids and liquids.",
+  "text": "and that fact flips our everyday intuition about solids and liquids.",
+  "queries": [
+   [
+    "pixabay_video",
+    "density paradox"
+   ],
+   [
+    "pixabay_video",
+    "water density"
+   ]
+  ],
+  "pick": "px41298",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "Take a fresh cube",
+  "desc": "Take a fresh cube from your freezer, place it gently in a glass of water,",
+  "text": "Take a fresh cube from your freezer, place it gently in a glass of water,",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice cube water"
+   ],
+   [
+    "pixabay_video",
+    "glass of water"
+   ]
+  ],
+  "pick": "px209424",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "and watch it bob",
+  "desc": "and watch it bob at the surface as if it were lighter than air.",
+  "text": "and watch it bob at the surface as if it were lighter than air.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice bobbing"
+   ],
+   [
+    "pixabay_video",
+    "floating cube"
+   ]
+  ],
+  "pick": "px71702",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "The paradox lies in",
+  "desc": "The paradox lies in the way water molecules arrange themselves when they freeze.",
+  "text": "The paradox lies in the way water molecules arrange themselves when they freeze.",
+  "queries": [
+   [
+    "pixabay_video",
+    "molecular lattice"
+   ],
+   [
+    "pixabay_video",
+    "crystalline ice"
+   ]
+  ],
+  "pick": "px230131",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "In liquid form each",
+  "desc": "In liquid form each molecule is constantly moving,",
+  "text": "In liquid form each molecule is constantly moving,",
+  "queries": [
+   [
+    "pixabay_video",
+    "water molecules"
+   ],
+   [
+    "pixabay_video",
+    "liquid water"
+   ]
+  ],
+  "pick": "px73552",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "forming a shifting network",
+  "desc": "forming a shifting network that allows them to slip past one another.",
+  "text": "forming a shifting network that allows them to slip past one another.",
+  "queries": [
+   [
+    "pixabay_video",
+    "molecular network"
+   ],
+   [
+    "pixabay_video",
+    "fluid dynamics"
+   ]
+  ],
+  "pick": "px213484",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "When the temperature drops",
+  "desc": "When the temperature drops below the freezing point, the molecules lock into a c",
+  "text": "When the temperature drops below the freezing point, the molecules lock into a crystalline lattice.",
+  "queries": [
+   [
+    "pixabay_video",
+    "crystalline lattice"
+   ],
+   [
+    "pixabay_video",
+    "ice crystal"
+   ]
+  ],
+  "pick": "px3147",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Imagine a crowd of",
+  "desc": "Imagine a crowd of people in a hallway who suddenly line up in a rigid formation",
+  "text": "Imagine a crowd of people in a hallway who suddenly line up in a rigid formation; they",
+  "queries": [
+   [
+    "pixabay_video",
+    "crowd hallway"
+   ],
+   [
+    "pixabay_video",
+    "ordered formation"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "occupy more space than",
+  "desc": "occupy more space than when they were jostling freely.",
+  "text": "occupy more space than when they were jostling freely.",
+  "queries": [
+   [
+    "pixabay_video",
+    "expanding lattice"
+   ],
+   [
+    "pixabay_video",
+    "space between molecules"
+   ],
+   [
+    "nasa_image",
+    "space between molecules"
+   ]
+  ],
+  "pick": "nasa_PIA01748",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ },
+ {
+  "id": 11,
+  "at": "This orderly pattern creates",
+  "desc": "This orderly pattern creates tiny gaps between the molecules, expanding the over",
+  "text": "This orderly pattern creates tiny gaps between the molecules, expanding the overall volume.",
+  "queries": [
+   [
+    "pixabay_video",
+    "molecular gaps"
+   ],
+   [
+    "pixabay_video",
+    "ice expansion"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 11
+ },
+ {
+  "id": 12,
+  "at": "Because the mass of",
+  "desc": "Because the mass of the water does not change, the increase in volume means the ",
+  "text": "Because the mass of the water does not change, the increase in volume means the density drops.",
+  "queries": [
+   [
+    "pixabay_video",
+    "density drop"
+   ],
+   [
+    "pixabay_video",
+    "ice less dense"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 12
+ },
+ {
+  "id": 13,
+  "at": "Ice ends up about",
+  "desc": "Ice ends up about nine percent less dense than liquid water, which is why it ris",
+  "text": "Ice ends up about nine percent less dense than liquid water, which is why it rises instead of sinking.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice floating"
+   ],
+   [
+    "pixabay_video",
+    "ice buoyancy"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 13
+ },
+ {
+  "id": 14,
+  "at": "The density difference is",
+  "desc": "The density difference is not a trivial detail; it is the reason a lake can free",
+  "text": "The density difference is not a trivial detail; it is the reason a lake can freeze from",
+  "queries": [
+   [
+    "pixabay_video",
+    "lake freezing"
+   ],
+   [
+    "pixabay_video",
+    "surface ice"
+   ]
+  ],
+  "pick": "px72299",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 14
+ },
+ {
+  "id": 15,
+  "at": "the top down while",
+  "desc": "the top down while the water below remains liquid, preserving life beneath the i",
+  "text": "the top down while the water below remains liquid, preserving life beneath the icy skin.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice sinking"
+   ],
+   [
+    "pixabay_video",
+    "dense ice"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 15
+ },
+ {
+  "id": 16,
+  "at": "If ice were denser",
+  "desc": "If ice were denser than water, frozen lakes would sink,",
+  "text": "If ice were denser than water, frozen lakes would sink,",
+  "queries": [
+   [
+    "pixabay_video",
+    "ecosystem balance"
+   ],
+   [
+    "pixabay_video",
+    "ice impact"
+   ]
+  ],
+  "pick": "nasa_PIA20695",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 16
+ },
+ {
+  "id": 17,
+  "at": "mixing the cold water",
+  "desc": "mixing the cold water throughout the depths and likely turning entire bodies of ",
+  "text": "mixing the cold water throughout the depths and likely turning entire bodies of water solid in winter.",
+  "queries": [
+   [
+    "pixabay_video",
+    "temperature density"
+   ],
+   [
+    "pixabay_video",
+    "four degrees water"
+   ]
+  ],
+  "pick": "nasa_PIA04922",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 17
+ },
+ {
+  "id": 18,
+  "at": "The simple act of",
+  "desc": "The simple act of a cube floating hints at a delicate balance that has shaped ec",
+  "text": "The simple act of a cube floating hints at a delicate balance that has shaped ecosystems for",
+  "queries": [
+   [
+    "pixabay_video",
+    "density maximum"
+   ],
+   [
+    "pixabay_video",
+    "water density peak"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 18
+ },
+ {
+  "id": 19,
+  "at": "billions of years. Now",
+  "desc": "billions of years. Now think about the next step.",
+  "text": "billions of years. Now think about the next step.",
+  "queries": [
+   [
+    "pixabay_video",
+    "hidden forces"
+   ],
+   [
+    "pixabay_video",
+    "molecular forces"
+   ]
+  ],
+  "pick": "nasa_PIA04924",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 19
+ },
+ {
+  "id": 20,
+  "at": "Why does water reach",
+  "desc": "Why does water reach its highest density not at the freezing point but at a slig",
+  "text": "Why does water reach its highest density not at the freezing point but at a slightly warmer",
+  "queries": [
+   [
+    "pixabay_video",
+    "water behavior"
+   ],
+   [
+    "pixabay_video",
+    "unique liquid"
+   ]
+  ],
+  "pick": "px22728",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 20
+ },
+ {
+  "id": 21,
+  "at": "temperature of four degrees",
+  "desc": "temperature of four degrees Celsius?",
+  "text": "temperature of four degrees Celsius?",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet climate"
+   ],
+   [
+    "pixabay_video",
+    "ice climate impact"
+   ],
+   [
+    "nasa_image",
+    "exoplanet"
+   ]
+  ],
+  "pick": "nasa_ACD20-0044-003",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 21
+ },
+ {
+  "id": 22,
+  "at": "What hidden forces cause",
+  "desc": "What hidden forces cause this subtle shift, and how does it lock ice in place on",
+  "text": "What hidden forces cause this subtle shift, and how does it lock ice in place on the surface?",
+  "queries": [
+   [
+    "pixabay_video",
+    "water molecule"
+   ],
+   [
+    "pixabay_video",
+    "V shaped molecule"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 22
+ },
+ {
+  "id": 23,
+  "at": "The answer lies in",
+  "desc": "The answer lies in the next chapter, where we explore the sweet spot that makes ",
+  "text": "The answer lies in the next chapter, where we explore the sweet spot that makes water behave",
+  "queries": [
+   [
+    "pixabay_video",
+    "hydrogen bond"
+   ],
+   [
+    "pixabay_video",
+    "molecular magnet"
+   ]
+  ],
+  "pick": "px18573",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 23
+ },
+ {
+  "id": 24,
+  "at": "unlike any other common",
+  "desc": "unlike any other common liquid.",
+  "text": "unlike any other common liquid.",
+  "queries": [
+   [
+    "pixabay_video",
+    "bond breaking"
+   ],
+   [
+    "pixabay_video",
+    "dynamic bonds"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 24
+ },
+ {
+  "id": 25,
+  "at": "What if the tiny",
+  "desc": "What if the tiny gaps between water molecules held the secret to a whole planet\u2019",
+  "text": "What if the tiny gaps between water molecules held the secret to a whole planet\u2019s climate The",
+  "queries": [
+   [
+    "pixabay_video",
+    "molecular crowd"
+   ],
+   [
+    "pixabay_video",
+    "shifting molecules"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 25
+ },
+ {
+  "id": 26,
+  "at": "answer lies in the",
+  "desc": "answer lies in the way each molecule locks into place when it freezes Imagine a ",
+  "text": "answer lies in the way each molecule locks into place when it freezes Imagine a single water",
+  "queries": [
+   [
+    "pixabay_video",
+    "solidification"
+   ],
+   [
+    "pixabay_video",
+    "ice formation"
+   ]
+  ],
+  "pick": "px14372",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 26
+ },
+ {
+  "id": 27,
+  "at": "molecule as a tiny",
+  "desc": "molecule as a tiny V shaped magnet with a positive side and a negative side The ",
+  "text": "molecule as a tiny V shaped magnet with a positive side and a negative side The negative",
+  "queries": [
+   [
+    "pixabay_video",
+    "honeycomb lattice"
+   ],
+   [
+    "pixabay_video",
+    "crystal honeycomb"
+   ]
+  ],
+  "pick": "px150875",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 27
+ },
+ {
+  "id": 28,
+  "at": "side of one molecule",
+  "desc": "side of one molecule is drawn to the positive side of its neighbor forming a bon",
+  "text": "side of one molecule is drawn to the positive side of its neighbor forming a bond that",
+  "queries": [
+   [
+    "pixabay_video",
+    "molecular arms"
+   ],
+   [
+    "pixabay_video",
+    "tetrahedral bonding"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 28
+ },
+ {
+  "id": 29,
+  "at": "is both strong and",
+  "desc": "is both strong and directional When the water is liquid those bonds constantly b",
+  "text": "is both strong and directional When the water is liquid those bonds constantly break and reform like",
+  "queries": [
+   [
+    "pixabay_video",
+    "ordered grid"
+   ],
+   [
+    "pixabay_video",
+    "molecular spacing"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 29
+ },
+ {
+  "id": 30,
+  "at": "a bustling crowd constantly",
+  "desc": "a bustling crowd constantly shifting positions This allows the molecules to slid",
+  "text": "a bustling crowd constantly shifting positions This allows the molecules to slide past each other and pack",
+  "queries": [
+   [
+    "pixabay_video",
+    "empty space"
+   ],
+   [
+    "pixabay_video",
+    "ice voids"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ]
+  ],
+  "pick": "nasa_PIA20695",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 30
+ },
+ {
+  "id": 31,
+  "at": "tightly together When the",
+  "desc": "tightly together When the temperature drops and the water begins to solidify the",
+  "text": "tightly together When the temperature drops and the water begins to solidify the molecules stop their frantic",
+  "queries": [
+   [
+    "pixabay_video",
+    "crowded subway"
+   ],
+   [
+    "pixabay_video",
+    "expanding crowd"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 31
+ },
+ {
+  "id": 32,
+  "at": "dance They arrange themselves",
+  "desc": "dance They arrange themselves into a crystal lattice that looks like a three dim",
+  "text": "dance They arrange themselves into a crystal lattice that looks like a three dimensional honeycomb Each molecule",
+  "queries": [
+   [
+    "pixabay_video",
+    "volume increase"
+   ],
+   [
+    "pixabay_video",
+    "expanding ice"
+   ]
+  ],
+  "pick": "nasa_PIA04922",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 32
+ },
+ {
+  "id": 33,
+  "at": "holds a fixed position",
+  "desc": "holds a fixed position and points its arms toward four others The geometry of th",
+  "text": "holds a fixed position and points its arms toward four others The geometry of this lattice forces",
+  "queries": [
+   [
+    "pixabay_video",
+    "mass unchanged"
+   ],
+   [
+    "pixabay_video",
+    "constant mass"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 33
+ },
+ {
+  "id": 34,
+  "at": "each molecule to sit",
+  "desc": "each molecule to sit a little farther apart than it does in the liquid state It ",
+  "text": "each molecule to sit a little farther apart than it does in the liquid state It is",
+  "queries": [
+   [
+    "pixabay_video",
+    "density rarity"
+   ],
+   [
+    "pixabay_video",
+    "rare density"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 34
+ },
+ {
+  "id": 35,
+  "at": "as if the crowd",
+  "desc": "as if the crowd suddenly formed a orderly grid with extra space between each per",
+  "text": "as if the crowd suddenly formed a orderly grid with extra space between each person The result",
+  "queries": [
+   [
+    "pixabay_video",
+    "common substances"
+   ],
+   [
+    "pixabay_video",
+    "liquid freezing"
+   ]
+  ],
+  "pick": "nasa_PIA04924",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 35
+ },
+ {
+  "id": 36,
+  "at": "is a structure that",
+  "desc": "is a structure that contains about nine percent more empty space than the liquid",
+  "text": "is a structure that contains about nine percent more empty space than the liquid form This extra",
+  "queries": [
+   [
+    "pixabay_video",
+    "video peek"
+   ],
+   [
+    "pixabay_video",
+    "science preview"
+   ]
+  ],
+  "pick": "nasa_astronomers-set-a-new-galaxy-distance-record_17389972462_o",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 36
+ },
+ {
+  "id": 37,
+  "at": "space is why a",
+  "desc": "space is why a block of ice will float on water Think of a crowded subway car",
+  "text": "space is why a block of ice will float on water Think of a crowded subway car",
+  "queries": [
+   [
+    "pixabay_video",
+    "subscribe reminder"
+   ],
+   [
+    "pixabay_video",
+    "channel callout"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 37
+ },
+ {
+  "id": 38,
+  "at": "that suddenly empties out",
+  "desc": "that suddenly empties out and the passengers spread out to maintain personal spa",
+  "text": "that suddenly empties out and the passengers spread out to maintain personal space The total volume increases",
+  "queries": [
+   [
+    "pixabay_video",
+    "expansion matters"
+   ],
+   [
+    "pixabay_video",
+    "ice insulation"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 38
+ },
+ {
+  "id": 39,
+  "at": "even though the number",
+  "desc": "even though the number of people stays the same The same principle applies to wa",
+  "text": "even though the number of people stays the same The same principle applies to water turning into",
+  "queries": [
+   [
+    "pixabay_video",
+    "floating lid"
+   ],
+   [
+    "pixabay_video",
+    "ice cover"
+   ]
+  ],
+  "pick": "nasa_PIA20695",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 39
+ },
+ {
+  "id": 40,
+  "at": "ice The mass does",
+  "desc": "ice The mass does not change,",
+  "text": "ice The mass does not change,",
+  "queries": [
+   [
+    "pixabay_video",
+    "life beneath"
+   ],
+   [
+    "pixabay_video",
+    "under ice life"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 40
+ },
+ {
+  "id": 41,
+  "at": "but the volume expands,",
+  "desc": "but the volume expands, making the solid less dense than the liquid It is a rare",
+  "text": "but the volume expands, making the solid less dense than the liquid It is a rare property",
+  "queries": [
+   [
+    "pixabay_video",
+    "temperature sweetspot"
+   ],
+   [
+    "pixabay_video",
+    "four degree lock"
+   ]
+  ],
+  "pick": "nasa_PIA04922",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 41
+ },
+ {
+  "id": 42,
+  "at": "among common substances; most",
+  "desc": "among common substances; most liquids become denser when they freeze If you enjo",
+  "text": "among common substances; most liquids become denser when they freeze If you enjoyed this peek into the",
+  "queries": [
+   [
+    "pixabay_video",
+    "ecosystem shaping"
+   ],
+   [
+    "pixabay_video",
+    "climate influence"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 42
+ },
+ {
+  "id": 43,
+  "at": "hidden order of frozen",
+  "desc": "hidden order of frozen water,",
+  "text": "hidden order of frozen water,",
+  "queries": [
+   [
+    "pixabay_video",
+    "glass cooling"
+   ],
+   [
+    "pixabay_video",
+    "water cooling"
+   ]
+  ],
+  "pick": "px185447",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 43
+ },
+ {
+  "id": 44,
+  "at": "please like the video",
+  "desc": "please like the video and subscribe so you never miss the next chapter Now consi",
+  "text": "please like the video and subscribe so you never miss the next chapter Now consider why this",
+  "queries": [
+   [
+    "pixabay_video",
+    "heavier water"
+   ],
+   [
+    "pixabay_video",
+    "density increase"
+   ]
+  ],
+  "pick": "px41298",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 44
+ },
+ {
+  "id": 45,
+  "at": "tiny expansion matters for",
+  "desc": "tiny expansion matters for the oceans and the atmosphere The floating ice acts l",
+  "text": "tiny expansion matters for the oceans and the atmosphere The floating ice acts like an insulating lid",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice caps"
+   ],
+   [
+    "pixabay_video",
+    "floating ice"
+   ]
+  ],
+  "pick": "px71702",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 45
+ },
+ {
+  "id": 46,
+  "at": "that protects the water",
+  "desc": "that protects the water below from freezing solid,",
+  "text": "that protects the water below from freezing solid,",
+  "queries": [
+   [
+    "pixabay_video",
+    "molecule dance"
+   ],
+   [
+    "pixabay_video",
+    "molecular motion"
+   ]
+  ],
+  "pick": "px230131",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 46
+ },
+ {
+  "id": 47,
+  "at": "allowing life to thrive",
+  "desc": "allowing life to thrive beneath the surface The next chapter will reveal how the",
+  "text": "allowing life to thrive beneath the surface The next chapter will reveal how the sweet spot at",
+  "queries": [
+   [
+    "pixabay_video",
+    "hydrogen pair"
+   ],
+   [
+    "pixabay_video",
+    "water molecule"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 47
+ },
+ {
+  "id": 48,
+  "at": "four degrees Celsius locks",
+  "desc": "four degrees Celsius locks this whole system in place, shaping ecosystems from t",
+  "text": "four degrees Celsius locks this whole system in place, shaping ecosystems from the poles to the tropics.",
+  "queries": [
+   [
+    "pixabay_video",
+    "warm molecules"
+   ],
+   [
+    "pixabay_video",
+    "thermal motion"
+   ]
+  ],
+  "pick": "px213484",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 48
+ },
+ {
+  "id": 49,
+  "at": "Stay tuned.",
+  "desc": "Stay tuned.",
+  "text": "Stay tuned.",
+  "queries": [
+   [
+    "pixabay_video",
+    "cooling pack"
+   ],
+   [
+    "pixabay_video",
+    "dense water"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 49
+ },
+ {
+  "id": 50,
+  "at": "Imagine a glass of",
+  "desc": "Imagine a glass of water cooling down and suddenly feeling heavier at exactly fo",
+  "text": "Imagine a glass of water cooling down and suddenly feeling heavier at exactly four degrees Celsius then",
+  "queries": [
+   [
+    "pixabay_video",
+    "compact crowd"
+   ],
+   [
+    "pixabay_video",
+    "tight packing"
+   ]
+  ],
+  "pick": "nasa_PIA20695",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 50
+ },
+ {
+  "id": 51,
+  "at": "lightening as it approaches",
+  "desc": "lightening as it approaches freezing.",
+  "text": "lightening as it approaches freezing.",
+  "queries": [
+   [
+    "pixabay_video",
+    "maximum density"
+   ],
+   [
+    "pixabay_video",
+    "density peak"
+   ]
+  ],
+  "pick": "nasa_PIA04922",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 51
+ },
+ {
+  "id": 52,
+  "at": "That tiny temperature point",
+  "desc": "That tiny temperature point holds the secret to why ice caps float like giant li",
+  "text": "That tiny temperature point holds the secret to why ice caps float like giant lids on the planet.",
+  "queries": [
+   [
+    "pixabay_video",
+    "surprising cooling"
+   ],
+   [
+    "pixabay_video",
+    "density reversal"
+   ]
+  ],
+  "pick": "nasa_PIA04924",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 52
+ },
+ {
+  "id": 53,
+  "at": "To understand it we",
+  "desc": "To understand it we have to peek inside the water molecule dance floor.",
+  "text": "To understand it we have to peek inside the water molecule dance floor.",
+  "queries": [
+   [
+    "pixabay_video",
+    "hydrogen hooks"
+   ],
+   [
+    "pixabay_video",
+    "bonding hooks"
+   ]
+  ],
+  "pick": "nasa_astronomers-set-a-new-galaxy-distance-record_17389972462_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 53
+ },
+ {
+  "id": 54,
+  "at": "Each molecule is a",
+  "desc": "Each molecule is a tiny V shaped pair of hydrogen atoms bonded to an oxygen atom",
+  "text": "Each molecule is a tiny V shaped pair of hydrogen atoms bonded to an oxygen atom.",
+  "queries": [
+   [
+    "pixabay_video",
+    "open lattice"
+   ],
+   [
+    "pixabay_video",
+    "honeycomb structure"
+   ]
+  ],
+  "pick": "nasa_PIA12174",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 54
+ },
+ {
+  "id": 55,
+  "at": "When water is warm",
+  "desc": "When water is warm the molecules zip around, bumping into each other, and they c",
+  "text": "When water is warm the molecules zip around, bumping into each other, and they can tuck themselves close together.",
+  "queries": [
+   [
+    "pixabay_video",
+    "empty pockets"
+   ],
+   [
+    "pixabay_video",
+    "ice voids"
+   ]
+  ],
+  "pick": "nasa_PIA17246",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 55
+ },
+ {
+  "id": 56,
+  "at": "As the temperature drops",
+  "desc": "As the temperature drops toward four degrees Celsius the motion slows just enoug",
+  "text": "As the temperature drops toward four degrees Celsius the motion slows just enough that the molecules can",
+  "queries": [
+   [
+    "pixabay_video",
+    "expanding subway"
+   ],
+   [
+    "pixabay_video",
+    "expanding crowd"
+   ]
+  ],
+  "pick": "nasa_PIA07911",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 56
+ },
+ {
+  "id": 57,
+  "at": "settle into a tighter",
+  "desc": "settle into a tighter packing arrangement.",
+  "text": "settle into a tighter packing arrangement.",
+  "queries": [
+   [
+    "pixabay_video",
+    "buoyant block"
+   ],
+   [
+    "pixabay_video",
+    "floating ice"
+   ]
+  ],
+  "pick": "nasa_PIA08787",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 57
+ },
+ {
+  "id": 58,
+  "at": "Think of a crowded",
+  "desc": "Think of a crowded subway car that becomes more compact when the passengers stop",
+  "text": "Think of a crowded subway car that becomes more compact when the passengers stop shoving and line up neatly.",
+  "queries": [
+   [
+    "pixabay_video",
+    "natural barrier"
+   ],
+   [
+    "pixabay_video",
+    "ice lid"
+   ]
+  ],
+  "pick": "nasa_PIA14090",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 58
+ },
+ {
+  "id": 59,
+  "at": "At that sweet spot",
+  "desc": "At that sweet spot the water reaches its maximum density, meaning a given volume",
+  "text": "At that sweet spot the water reaches its maximum density, meaning a given volume contains the most mass possible.",
+  "queries": [
+   [
+    "pixabay_video",
+    "lake mixing"
+   ],
+   [
+    "pixabay_video",
+    "nutrient mixing"
+   ]
+  ],
+  "pick": "nasa_PIA14417",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 59
+ },
+ {
+  "id": 60,
+  "at": "Cool a little more",
+  "desc": "Cool a little more and something surprising happens.",
+  "text": "Cool a little more and something surprising happens.",
+  "queries": [
+   [
+    "pixabay_video",
+    "densest layer"
+   ],
+   [
+    "pixabay_video",
+    "cold water sink"
+   ]
+  ],
+  "pick": "px252819",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 60
+ },
+ {
+  "id": 61,
+  "at": "The molecules start forming",
+  "desc": "The molecules start forming tiny hydrogen bonds that act like tiny hooks linking",
+  "text": "The molecules start forming tiny hydrogen bonds that act like tiny hooks linking each neighbor.",
+  "queries": [
+   [
+    "pixabay_video",
+    "insulating lid"
+   ],
+   [
+    "pixabay_video",
+    "thermal roof"
+   ]
+  ],
+  "pick": "nasa_PIA04924",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 61
+ },
+ {
+  "id": 62,
+  "at": "Those hooks force the",
+  "desc": "Those hooks force the molecules into an open lattice, a kind of three dimensiona",
+  "text": "Those hooks force the molecules into an open lattice, a kind of three dimensional honeycomb.",
+  "queries": [
+   [
+    "pixabay_video",
+    "life survive"
+   ],
+   [
+    "pixabay_video",
+    "winter survival"
+   ]
+  ],
+  "pick": "nasa_astronomers-set-a-new-galaxy-distance-record_17389972462_o",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 62
+ },
+ {
+  "id": 63,
+  "at": "The lattice leaves pockets",
+  "desc": "The lattice leaves pockets of empty space, so the same amount of water now occup",
+  "text": "The lattice leaves pockets of empty space, so the same amount of water now occupies a larger volume.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ecosystem ripple"
+   ],
+   [
+    "pixabay_video",
+    "climate ripple"
+   ]
+  ],
+  "pick": "nasa_PIA12174",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 63
+ },
+ {
+  "id": 64,
+  "at": "It is as if",
+  "desc": "It is as if the subway car suddenly expands because the passengers stretch their",
+  "text": "It is as if the subway car suddenly expands because the passengers stretch their arms and create",
+  "queries": [
+   [
+    "pixabay_video",
+    "weather patterns"
+   ],
+   [
+    "pixabay_video",
+    "climate impact"
+   ]
+  ],
+  "pick": "nasa_PIA17246",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 64
+ },
+ {
+  "id": 65,
+  "at": "gaps between them. That",
+  "desc": "gaps between them. That expansion makes ice about nine percent less dense than t",
+  "text": "gaps between them. That expansion makes ice about nine percent less dense than the liquid below it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "floating ice cap"
+   ],
+   [
+    "pixabay_video",
+    "climate regulator"
+   ]
+  ],
+  "pick": "nasa_PIA07911",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 65
+ },
+ {
+  "id": 66,
+  "at": "Because density is mass",
+  "desc": "Because density is mass divided by volume, the same mass of water now takes up m",
+  "text": "Because density is mass divided by volume, the same mass of water now takes up more space,",
+  "queries": [
+   [
+    "pixabay_video",
+    "protective blanket"
+   ],
+   [
+    "pixabay_video",
+    "ice shield"
+   ]
+  ],
+  "pick": "nasa_PIA08787",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 66
+ },
+ {
+  "id": 67,
+  "at": "and the ice rises",
+  "desc": "and the ice rises to the surface like a buoyant block. The result is a natural b",
+  "text": "and the ice rises to the surface like a buoyant block. The result is a natural barrier.",
+  "queries": [
+   [
+    "pixabay_video",
+    "lake freeze"
+   ],
+   [
+    "pixabay_video",
+    "ice lid"
+   ]
+  ],
+  "pick": "nasa_PIA14090",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 67
+ },
+ {
+  "id": 68,
+  "at": "In lakes and oceans",
+  "desc": "In lakes and oceans the coldest water sinks to the bottom, bringing nutrients do",
+  "text": "In lakes and oceans the coldest water sinks to the bottom, bringing nutrients down and mixing the layers.",
+  "queries": [
+   [
+    "pixabay_video",
+    "thermal roof"
+   ],
+   [
+    "pixabay_video",
+    "heat retention"
+   ]
+  ],
+  "pick": "nasa_PIA14417",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 68
+ },
+ {
+  "id": 69,
+  "at": "When the surface reaches",
+  "desc": "When the surface reaches the four degree sweet spot it becomes the densest layer",
+  "text": "When the surface reaches the four degree sweet spot it becomes the densest layer and stays at",
+  "queries": [
+   [
+    "pixabay_video",
+    "heat loss"
+   ],
+   [
+    "pixabay_video",
+    "cold night"
+   ]
+  ],
+  "pick": "nasa_PIA04225",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 69
+ },
+ {
+  "id": 70,
+  "at": "the bottom, while any",
+  "desc": "the bottom, while any water that cools further turns into ice that stays on top.",
+  "text": "the bottom, while any water that cools further turns into ice that stays on top.",
+  "queries": [
+   [
+    "pixabay_video",
+    "greenhouse analogy"
+   ],
+   [
+    "pixabay_video",
+    "greenhouse effect"
+   ]
+  ],
+  "pick": "nasa_PIA07902",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 70
+ },
+ {
+  "id": 71,
+  "at": "This floating lid insulates",
+  "desc": "This floating lid insulates the water below, keeping it from freezing solid and ",
+  "text": "This floating lid insulates the water below, keeping it from freezing solid and allowing life to survive",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice insulation"
+   ],
+   [
+    "pixabay_video",
+    "thermal insulation"
+   ]
+  ],
+  "pick": "nasa_astronomers-set-a-new-galaxy-distance-record_17389972462_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 71
+ },
+ {
+  "id": 72,
+  "at": "through harsh winters.",
+  "desc": "through harsh winters.",
+  "text": "through harsh winters.",
+  "queries": [
+   [
+    "pixabay_video",
+    "albedo effect"
+   ],
+   [
+    "pixabay_video",
+    "ice reflectivity"
+   ]
+  ],
+  "pick": "nasa_PIA12174",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 72
+ },
+ {
+  "id": 73,
+  "at": "But why does this",
+  "desc": "But why does this precise temperature of four degrees Celsius matter for ecosyst",
+  "text": "But why does this precise temperature of four degrees Celsius matter for ecosystems far beyond the poles?",
+  "queries": [
+   [
+    "pixabay_video",
+    "solar reflection"
+   ],
+   [
+    "pixabay_video",
+    "sunlight bounce"
+   ],
+   [
+    "nasa_image",
+    "solar reflection"
+   ]
+  ],
+  "pick": "nasa_KSC-20171120-PH_LCH01_0001",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 73
+ },
+ {
+  "id": 74,
+  "at": "How does this tiny",
+  "desc": "How does this tiny density shift ripple through weather patterns and marine food",
+  "text": "How does this tiny density shift ripple through weather patterns and marine food webs?",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice melt"
+   ],
+   [
+    "pixabay_video",
+    "ice melting"
+   ]
+  ],
+  "pick": "px222120",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 74
+ },
+ {
+  "id": 75,
+  "at": "The next chapter will",
+  "desc": "The next chapter will reveal how the floating ice cap shapes the climate and the",
+  "text": "The next chapter will reveal how the floating ice cap shapes the climate and the living world",
+  "queries": [
+   [
+    "pixabay_video",
+    "darker water"
+   ],
+   [
+    "pixabay_video",
+    "absorption increase"
+   ]
+  ],
+  "pick": "nasa_PIA17246",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 75
+ },
+ {
+  "id": 76,
+  "at": "from the Arctic to",
+  "desc": "from the Arctic to tropical seas.",
+  "text": "from the Arctic to tropical seas.",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet thermostat"
+   ],
+   [
+    "pixabay_video",
+    "climate balance"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ]
+  ],
+  "pick": "nasa_iss040e117941",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 76
+ },
+ {
+  "id": 77,
+  "at": "The world depends on",
+  "desc": "The world depends on that tiny cube of ice staying on top of the water because i",
+  "text": "The world depends on that tiny cube of ice staying on top of the water because it",
+  "queries": [
+   [
+    "pixabay_video",
+    "habitat ice"
+   ],
+   [
+    "pixabay_video",
+    "ice habitat"
+   ]
+  ],
+  "pick": "nasa_PIA07911",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 77
+ },
+ {
+  "id": 78,
+  "at": "creates a protective blanket",
+  "desc": "creates a protective blanket that keeps whole oceans from freezing solid.",
+  "text": "creates a protective blanket that keeps whole oceans from freezing solid.",
+  "queries": [
+   [
+    "pixabay_video",
+    "seals penguins"
+   ],
+   [
+    "pixabay_video",
+    "polar wildlife"
+   ]
+  ],
+  "pick": "nasa_PIA08787",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 78
+ },
+ {
+  "id": 79,
+  "at": "When a lake freezes,",
+  "desc": "When a lake freezes, the ice forms a lid that traps the liquid beneath at a temp",
+  "text": "When a lake freezes, the ice forms a lid that traps the liquid beneath at a temperature",
+  "queries": [
+   [
+    "pixabay_video",
+    "under ice algae"
+   ],
+   [
+    "pixabay_video",
+    "ice algae"
+   ]
+  ],
+  "pick": "nasa_PIA14090",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 79
+ },
+ {
+  "id": 80,
+  "at": "just above the point",
+  "desc": "just above the point where water turns to ice.",
+  "text": "just above the point where water turns to ice.",
+  "queries": [
+   [
+    "pixabay_video",
+    "crustacean base"
+   ],
+   [
+    "pixabay_video",
+    "food chain base"
+   ]
+  ],
+  "pick": "nasa_PIA14417",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 80
+ },
+ {
+  "id": 81,
+  "at": "That thin layer of",
+  "desc": "That thin layer of solid water acts like a thermal roof.",
+  "text": "That thin layer of solid water acts like a thermal roof.",
+  "queries": [
+   [
+    "pixabay_video",
+    "marine chain"
+   ],
+   [
+    "pixabay_video",
+    "ocean food web"
+   ]
+  ],
+  "pick": "nasa_PIA12174",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 81
+ },
+ {
+  "id": 82,
+  "at": "It stops the cold",
+  "desc": "It stops the cold wind from pulling heat out of the water faster than the sun ca",
+  "text": "It stops the cold wind from pulling heat out of the water faster than the sun can warm it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice drift"
+   ],
+   [
+    "pixabay_video",
+    "ice transport"
+   ]
+  ],
+  "pick": "px16038",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 82
+ },
+ {
+  "id": 83,
+  "at": "Without that roof, the",
+  "desc": "Without that roof, the water would lose heat night after night and eventually tu",
+  "text": "Without that roof, the water would lose heat night after night and eventually turn to ice from",
+  "queries": [
+   [
+    "pixabay_video",
+    "nutrient fertilization"
+   ],
+   [
+    "pixabay_video",
+    "nutrient spread"
+   ]
+  ],
+  "pick": "px219972",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 83
+ },
+ {
+  "id": 84,
+  "at": "the bottom up.",
+  "desc": "the bottom up.",
+  "text": "the bottom up.",
+  "queries": [
+   [
+    "pixabay_video",
+    "seasonal melt"
+   ],
+   [
+    "pixabay_video",
+    "freshwater influx"
+   ]
+  ],
+  "pick": "nasa_PIA17246",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 84
+ },
+ {
+  "id": 85,
+  "at": "Fish and plants that",
+  "desc": "Fish and plants that need liquid water would disappear, and entire food webs wou",
+  "text": "Fish and plants that need liquid water would disappear, and entire food webs would collapse.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ocean currents"
+   ],
+   [
+    "pixabay_video",
+    "heat distribution"
+   ]
+  ],
+  "pick": "px41298",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 85
+ },
+ {
+  "id": 86,
+  "at": "Think of a greenhouse",
+  "desc": "Think of a greenhouse in a garden.",
+  "text": "Think of a greenhouse in a garden.",
+  "queries": [
+   [
+    "pixabay_video",
+    "weather shaping"
+   ],
+   [
+    "pixabay_video",
+    "climate patterns"
+   ]
+  ],
+  "pick": "px71702",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 86
+ },
+ {
+  "id": 87,
+  "at": "The glass lets sunlight",
+  "desc": "The glass lets sunlight in but keeps the warm air inside.",
+  "text": "The glass lets sunlight in but keeps the warm air inside.",
+  "queries": [
+   [
+    "pixabay_video",
+    "paradox solid"
+   ],
+   [
+    "pixabay_video",
+    "floating solid"
+   ]
+  ],
+  "pick": "px230131",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 87
+ },
+ {
+  "id": 88,
+  "at": "Ice does the same",
+  "desc": "Ice does the same job for lakes and seas.",
+  "text": "Ice does the same job for lakes and seas.",
+  "queries": [
+   [
+    "pixabay_video",
+    "life cornerstone"
+   ],
+   [
+    "pixabay_video",
+    "ecosystem foundation"
+   ]
+  ],
+  "pick": "nasa_PIA07911",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 88
+ },
+ {
+  "id": 89,
+  "at": "The fact that ice",
+  "desc": "The fact that ice is about nine percent less dense than liquid water means it st",
+  "text": "The fact that ice is about nine percent less dense than liquid water means it stays on",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice disappearance"
+   ],
+   [
+    "pixabay_video",
+    "ice loss"
+   ]
+  ],
+  "pick": "px213484",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 89
+ },
+ {
+  "id": 90,
+  "at": "the surface, forming that",
+  "desc": "the surface, forming that insulating shield.",
+  "text": "the surface, forming that insulating shield.",
+  "queries": [
+   [
+    "pixabay_video",
+    "life rewrite"
+   ],
+   [
+    "pixabay_video",
+    "rapid change"
+   ]
+  ],
+  "pick": "nasa_PIA08787",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 90
+ },
+ {
+  "id": 91,
+  "at": "In the polar oceans,",
+  "desc": "In the polar oceans, a vast sheet of floating ice reflects sunlight back into sp",
+  "text": "In the polar oceans, a vast sheet of floating ice reflects sunlight back into space.",
+  "queries": [
+   [
+    "pixabay_video",
+    "like subscribe"
+   ],
+   [
+    "pixabay_video",
+    "channel engagement"
+   ]
+  ],
+  "pick": "nasa_PIA14090",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 91
+ },
+ {
+  "id": 92,
+  "at": "This reflection, called albedo,",
+  "desc": "This reflection, called albedo, cools the planet by sending solar energy away in",
+  "text": "This reflection, called albedo, cools the planet by sending solar energy away instead of letting it heat the water.",
+  "queries": [
+   [
+    "pixabay_video",
+    "next chapter"
+   ],
+   [
+    "pixabay_video",
+    "future video"
+   ]
+  ],
+  "pick": "nasa_PIA14417",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 92
+ },
+ {
+  "id": 93,
+  "at": "If the ice melted,",
+  "desc": "If the ice melted, darker water would absorb more sunlight, warming the ocean an",
+  "text": "If the ice melted, darker water would absorb more sunlight, warming the ocean and accelerating climate change.",
+  "queries": [
+   [
+    "pixabay_video",
+    "share thoughts"
+   ],
+   [
+    "pixabay_video",
+    "viewer comments"
+   ]
+  ],
+  "pick": "nasa_PIA04225",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 93
+ },
+ {
+  "id": 94,
+  "at": "The balance between ice",
+  "desc": "The balance between ice cover and open water is a delicate thermostat for Earth\u2019",
+  "text": "The balance between ice cover and open water is a delicate thermostat for Earth\u2019s climate.",
+  "queries": [
+   [
+    "pixabay_video",
+    "black holes"
+   ],
+   [
+    "pixabay_video",
+    "cosmic vacuum"
+   ],
+   [
+    "nasa_image",
+    "black hole chandra"
+   ],
+   [
+    "nasa_image",
+    "cosmic vacuum"
+   ]
+  ],
+  "pick": "nasa_0200206",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 94
+ },
+ {
+  "id": 95,
+  "at": "Floating ice also creates",
+  "desc": "Floating ice also creates habitats that many creatures call home.",
+  "text": "Floating ice also creates habitats that many creatures call home.",
+  "queries": [
+   [
+    "pixabay_video",
+    "cosmic vacuum"
+   ],
+   [
+    "pixabay_video",
+    "black hole gravity"
+   ],
+   [
+    "nasa_image",
+    "cosmic vacuum"
+   ],
+   [
+    "nasa_image",
+    "black hole gravity"
+   ]
+  ],
+  "pick": "nasa_iss061e045447",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 95
+ },
+ {
+  "id": 96,
+  "at": "Seals, penguins and polar",
+  "desc": "Seals, penguins and polar bears depend on the stable platform to rest, breed and",
+  "text": "Seals, penguins and polar bears depend on the stable platform to rest, breed and hunt.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ],
+   [
+    "nasa_image",
+    "stellar nursery"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd2338",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 96
+ },
+ {
+  "id": 97,
+  "at": "Tiny algae grow on",
+  "desc": "Tiny algae grow on the underside of the ice, turning sunlight into food that fee",
+  "text": "Tiny algae grow on the underside of the ice, turning sunlight into food that feeds tiny crustaceans.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ],
+   [
+    "nasa_image",
+    "pleiades"
+   ]
+  ],
+  "pick": "nasa_ARC-2008-ACD08-0272-004",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 97
+ },
+ {
+  "id": 98,
+  "at": "Those crustaceans become the",
+  "desc": "Those crustaceans become the base of a chain that supports fish, birds and mamma",
+  "text": "Those crustaceans become the base of a chain that supports fish, birds and mammals far beyond the poles.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ],
+   [
+    "nasa_image",
+    "star cluster"
+   ]
+  ],
+  "pick": "nasa_PIA16438",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 98
+ },
+ {
+  "id": 99,
+  "at": "When ice drifts, it",
+  "desc": "When ice drifts, it carries nutrients across the seas,",
+  "text": "When ice drifts, it carries nutrients across the seas,",
+  "queries": [
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ],
+   [
+    "nasa_image",
+    "star forming region"
+   ]
+  ],
+  "pick": "nasa_PIA14406",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 99
+ },
+ {
+  "id": 100,
+  "at": "fertilizing distant waters and",
+  "desc": "fertilizing distant waters and supporting marine life far from the cold frontier",
+  "text": "fertilizing distant waters and supporting marine life far from the cold frontiers.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ],
+   [
+    "nasa_image",
+    "red giant star"
+   ]
+  ],
+  "pick": "nasa_0300983",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 100
+ },
+ {
+  "id": 101,
+  "at": "The seasonal melt releases",
+  "desc": "The seasonal melt releases fresh water into the ocean, driving currents that dis",
+  "text": "The seasonal melt releases fresh water into the ocean, driving currents that distribute heat around the globe.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ],
+   [
+    "nasa_image",
+    "white dwarf"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd2330",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 101
+ },
+ {
+  "id": 102,
+  "at": "Those currents shape weather",
+  "desc": "Those currents shape weather patterns that affect agriculture, storms and the da",
+  "text": "Those currents shape weather patterns that affect agriculture, storms and the daily lives of billions of people.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ],
+   [
+    "nasa_image",
+    "globular cluster"
+   ]
+  ],
+  "pick": "nasa_hubble-catches-stellar-exodus-in-action_17644845341_o",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 102
+ },
+ {
+  "id": 103,
+  "at": "So the paradox of",
+  "desc": "So the paradox of a solid that floats is not a curiosity but a cornerstone of li",
+  "text": "So the paradox of a solid that floats is not a curiosity but a cornerstone of life on Earth.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ],
+   [
+    "nasa_image",
+    "stellar nursery"
+   ]
+  ],
+  "pick": "nasa_0302064",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 103
+ },
+ {
+  "id": 104,
+  "at": "It keeps water from",
+  "desc": "It keeps water from freezing solid, regulates climate, and sustains ecosystems f",
+  "text": "It keeps water from freezing solid, regulates climate, and sustains ecosystems from the Arctic to tropical seas.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ],
+   [
+    "nasa_image",
+    "pleiades"
+   ]
+  ],
+  "pick": "nasa_ARC-2008-ACD08-0272-002",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 104
+ },
+ {
+  "id": 105,
+  "at": "If that ice cube",
+  "desc": "If that ice cube vanished, the story of life as we know it would rewrite itself ",
+  "text": "If that ice cube vanished, the story of life as we know it would rewrite itself in minutes.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ],
+   [
+    "nasa_image",
+    "star cluster"
+   ]
+  ],
+  "pick": "nasa_PIA13121",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 105
+ },
+ {
+  "id": 106,
+  "at": "If you enjoyed this",
+  "desc": "If you enjoyed this journey, please like, subscribe and tap the bell icon so you",
+  "text": "If you enjoyed this journey, please like, subscribe and tap the bell icon so you never miss",
+  "queries": [
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ],
+   [
+    "nasa_image",
+    "star forming region"
+   ]
+  ],
+  "pick": "nasa_PIA22568",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 106
+ },
+ {
+  "id": 107,
+  "at": "the next chapter of",
+  "desc": "the next chapter of the story. Share your thoughts and questions in the comments",
+  "text": "the next chapter of the story. Share your thoughts and questions in the comments below.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ],
+   [
+    "nasa_image",
+    "red giant star"
+   ]
+  ],
+  "pick": "nasa_hubble-views-a-galactic-mega-merger_24314964401_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 107
+ },
+ {
+  "id": 108,
+  "at": "And next time: ever",
+  "desc": "And next time: ever wonder why black holes don\u2019t suck everything around them lik",
+  "text": "And next time: ever wonder why black holes don\u2019t suck everything around them like cosmic vacuum cleaners? Find out next.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ],
+   [
+    "nasa_image",
+    "white dwarf"
+   ]
+  ],
+  "pick": "nasa_southern_ring_nebula",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 108
+ }
+]
