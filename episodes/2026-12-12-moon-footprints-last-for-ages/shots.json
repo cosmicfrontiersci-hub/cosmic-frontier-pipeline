@@ -1,0 +1,210 @@
+[
+ {
+  "id": 1,
+  "at": "Did you know a",
+  "desc": "Did you know a footprint on the Moon can survive for millions of years?",
+  "text": "Did you know a footprint on the Moon can survive for millions of years?",
+  "queries": [
+   [
+    "pixabay_video",
+    "Moon footprint"
+   ],
+   [
+    "pixabay_video",
+    "lunar regolith"
+   ],
+   [
+    "nasa_image",
+    "full moon"
+   ]
+  ],
+  "pick": "nasa_PIA08005",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Picture a tiny boot",
+  "desc": "Picture a tiny boot print left on dusty regolith.",
+  "text": "Picture a tiny boot print left on dusty regolith.",
+  "queries": [
+   [
+    "pixabay_video",
+    "boot print"
+   ],
+   [
+    "pixabay_video",
+    "dusty moon surface"
+   ],
+   [
+    "nasa_image",
+    "dusty moon surface"
+   ]
+  ],
+  "pick": "nasa_PIA26428",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "The Moon has almost",
+  "desc": "The Moon has almost no wind or water to erase it.",
+  "text": "The Moon has almost no wind or water to erase it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Moon vacuum"
+   ],
+   [
+    "pixabay_video",
+    "no wind space"
+   ],
+   [
+    "nasa_image",
+    "moon apollo"
+   ],
+   [
+    "nasa_image",
+    "no wind space"
+   ]
+  ],
+  "pick": "nasa_jsc2026e396708",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Apollo astronauts walked on",
+  "desc": "Apollo astronauts walked on that surface between 1969 and 1972.",
+  "text": "Apollo astronauts walked on that surface between 1969 and 1972.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Apollo 11"
+   ],
+   [
+    "pixabay_video",
+    "Apollo 17 landing"
+   ]
+  ],
+  "pick": "px131500",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Their footprints stay sharp",
+  "desc": "Their footprints stay sharp because the lunar surface never moves and lacks an a",
+  "text": "Their footprints stay sharp because the lunar surface never moves and lacks an atmosphere to blow them away.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sharp lunar footprints"
+   ],
+   [
+    "pixabay_video",
+    "moon surface texture"
+   ],
+   [
+    "nasa_image",
+    "moon surface texture"
+   ]
+  ],
+  "pick": "nasa_art002e009582",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "The regolith locks the",
+  "desc": "The regolith locks the prints in place for ages.",
+  "text": "The regolith locks the prints in place for ages.",
+  "queries": [
+   [
+    "pixabay_video",
+    "regolith particles"
+   ],
+   [
+    "pixabay_video",
+    "lunar dust"
+   ],
+   [
+    "nasa_image",
+    "regolith particles"
+   ]
+  ],
+  "pick": "nasa_KSC-20220812-PH-KLS01_0050",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "subscribe button"
+   ],
+   [
+    "pixabay_video",
+    "notification bell"
+   ]
+  ],
+  "pick": "px147239",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "video description link"
+   ],
+   [
+    "pixabay_video",
+    "science channel thumbnail"
+   ]
+  ],
+  "pick": "px209690",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. A footprint on the Moon can survive for millions of year",
+  "text": "Ask it in the comments. A footprint on the Moon can survive for millions of years",
+  "queries": [
+   [
+    "pixabay_video",
+    "moon footprint"
+   ],
+   [
+    "pixabay_video",
+    "lunar preservation"
+   ],
+   [
+    "nasa_image",
+    "full moon"
+   ]
+  ],
+  "pick": "nasa_iss072e618284",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ }
+]

@@ -1,0 +1,567 @@
+[
+ {
+  "text": "Did",
+  "start": 0.1,
+  "end": 0.336
+ },
+ {
+  "text": "you",
+  "start": 0.35,
+  "end": 0.419
+ },
+ {
+  "text": "know",
+  "start": 0.433,
+  "end": 0.6
+ },
+ {
+  "text": "a",
+  "start": 0.614,
+  "end": 0.669
+ },
+ {
+  "text": "footprint",
+  "start": 0.683,
+  "end": 1.128
+ },
+ {
+  "text": "on",
+  "start": 1.142,
+  "end": 1.225
+ },
+ {
+  "text": "the",
+  "start": 1.239,
+  "end": 1.308
+ },
+ {
+  "text": "Moon",
+  "start": 1.322,
+  "end": 1.572
+ },
+ {
+  "text": "can",
+  "start": 1.586,
+  "end": 1.767
+ },
+ {
+  "text": "survive",
+  "start": 1.781,
+  "end": 2.281
+ },
+ {
+  "text": "for",
+  "start": 2.294,
+  "end": 2.419
+ },
+ {
+  "text": "millions",
+  "start": 2.433,
+  "end": 2.836
+ },
+ {
+  "text": "of",
+  "start": 2.85,
+  "end": 2.919
+ },
+ {
+  "text": "years",
+  "start": 2.933,
+  "end": 3.406
+ },
+ {
+  "text": "Picture",
+  "start": 3.814,
+  "end": 4.258
+ },
+ {
+  "text": "a",
+  "start": 4.272,
+  "end": 4.328
+ },
+ {
+  "text": "tiny",
+  "start": 4.342,
+  "end": 4.758
+ },
+ {
+  "text": "boot",
+  "start": 4.772,
+  "end": 5.05
+ },
+ {
+  "text": "print",
+  "start": 5.064,
+  "end": 5.356
+ },
+ {
+  "text": "left",
+  "start": 5.369,
+  "end": 5.689
+ },
+ {
+  "text": "on",
+  "start": 5.703,
+  "end": 5.814
+ },
+ {
+  "text": "dusty",
+  "start": 5.828,
+  "end": 6.217
+ },
+ {
+  "text": "regolith",
+  "start": 6.231,
+  "end": 6.814
+ },
+ {
+  "text": "The",
+  "start": 7.217,
+  "end": 7.383
+ },
+ {
+  "text": "Moon",
+  "start": 7.397,
+  "end": 7.606
+ },
+ {
+  "text": "has",
+  "start": 7.619,
+  "end": 7.786
+ },
+ {
+  "text": "almost",
+  "start": 7.8,
+  "end": 8.231
+ },
+ {
+  "text": "no",
+  "start": 8.244,
+  "end": 8.481
+ },
+ {
+  "text": "wind",
+  "start": 8.494,
+  "end": 8.911
+ },
+ {
+  "text": "or",
+  "start": 9.078,
+  "end": 9.3
+ },
+ {
+  "text": "water",
+  "start": 9.314,
+  "end": 9.661
+ },
+ {
+  "text": "to",
+  "start": 9.675,
+  "end": 9.814
+ },
+ {
+  "text": "erase",
+  "start": 9.828,
+  "end": 10.272
+ },
+ {
+  "text": "it",
+  "start": 10.286,
+  "end": 10.453
+ },
+ {
+  "text": "Apollo",
+  "start": 10.856,
+  "end": 11.397
+ },
+ {
+  "text": "astronauts",
+  "start": 11.411,
+  "end": 12.008
+ },
+ {
+  "text": "walked",
+  "start": 12.022,
+  "end": 12.356
+ },
+ {
+  "text": "on",
+  "start": 12.369,
+  "end": 12.453
+ },
+ {
+  "text": "that",
+  "start": 12.467,
+  "end": 12.606
+ },
+ {
+  "text": "surface",
+  "start": 12.619,
+  "end": 13.133
+ },
+ {
+  "text": "between 1969 and 1972",
+  "start": 13.147,
+  "end": 16.703
+ },
+ {
+  "text": "Their",
+  "start": 17.106,
+  "end": 17.369
+ },
+ {
+  "text": "footprints",
+  "start": 17.383,
+  "end": 17.883
+ },
+ {
+  "text": "stay",
+  "start": 17.897,
+  "end": 18.189
+ },
+ {
+  "text": "sharp",
+  "start": 18.203,
+  "end": 18.633
+ },
+ {
+  "text": "because",
+  "start": 18.647,
+  "end": 18.925
+ },
+ {
+  "text": "the",
+  "start": 18.939,
+  "end": 19.064
+ },
+ {
+  "text": "lunar",
+  "start": 19.078,
+  "end": 19.411
+ },
+ {
+  "text": "surface",
+  "start": 19.425,
+  "end": 19.883
+ },
+ {
+  "text": "never",
+  "start": 19.897,
+  "end": 20.175
+ },
+ {
+  "text": "moves",
+  "start": 20.189,
+  "end": 20.675
+ },
+ {
+  "text": "and",
+  "start": 20.689,
+  "end": 20.828
+ },
+ {
+  "text": "lacks",
+  "start": 20.842,
+  "end": 21.189
+ },
+ {
+  "text": "an",
+  "start": 21.203,
+  "end": 21.314
+ },
+ {
+  "text": "atmosphere",
+  "start": 21.328,
+  "end": 21.911
+ },
+ {
+  "text": "to",
+  "start": 21.925,
+  "end": 22.036
+ },
+ {
+  "text": "blow",
+  "start": 22.05,
+  "end": 22.272
+ },
+ {
+  "text": "them",
+  "start": 22.286,
+  "end": 22.439
+ },
+ {
+  "text": "away",
+  "start": 22.453,
+  "end": 22.814
+ },
+ {
+  "text": "The",
+  "start": 23.217,
+  "end": 23.411
+ },
+ {
+  "text": "regolith",
+  "start": 23.425,
+  "end": 23.869
+ },
+ {
+  "text": "locks",
+  "start": 23.883,
+  "end": 24.231
+ },
+ {
+  "text": "the",
+  "start": 24.244,
+  "end": 24.342
+ },
+ {
+  "text": "prints",
+  "start": 24.356,
+  "end": 24.717
+ },
+ {
+  "text": "in",
+  "start": 24.731,
+  "end": 24.842
+ },
+ {
+  "text": "place",
+  "start": 24.856,
+  "end": 25.189
+ },
+ {
+  "text": "for",
+  "start": 25.203,
+  "end": 25.369
+ },
+ {
+  "text": "ages",
+  "start": 25.383,
+  "end": 25.925
+ },
+ {
+  "text": "Like",
+  "start": 26.328,
+  "end": 26.606
+ },
+ {
+  "text": "this",
+  "start": 26.619,
+  "end": 27.05
+ },
+ {
+  "text": "subscribe",
+  "start": 27.3,
+  "end": 27.883
+ },
+ {
+  "text": "and",
+  "start": 28.244,
+  "end": 28.342
+ },
+ {
+  "text": "tap",
+  "start": 28.356,
+  "end": 28.675
+ },
+ {
+  "text": "the",
+  "start": 28.689,
+  "end": 28.786
+ },
+ {
+  "text": "bell",
+  "start": 28.8,
+  "end": 29.092
+ },
+ {
+  "text": "so",
+  "start": 29.147,
+  "end": 29.286
+ },
+ {
+  "text": "you",
+  "start": 29.3,
+  "end": 29.425
+ },
+ {
+  "text": "never",
+  "start": 29.439,
+  "end": 29.717
+ },
+ {
+  "text": "miss",
+  "start": 29.731,
+  "end": 29.939
+ },
+ {
+  "text": "the",
+  "start": 29.953,
+  "end": 30.05
+ },
+ {
+  "text": "next",
+  "start": 30.064,
+  "end": 30.411
+ },
+ {
+  "text": "mystery",
+  "start": 30.425,
+  "end": 30.981
+ },
+ {
+  "text": "and",
+  "start": 31.272,
+  "end": 31.439
+ },
+ {
+  "text": "watch",
+  "start": 31.453,
+  "end": 31.703
+ },
+ {
+  "text": "the",
+  "start": 31.717,
+  "end": 31.828
+ },
+ {
+  "text": "full",
+  "start": 31.842,
+  "end": 32.189
+ },
+ {
+  "text": "video",
+  "start": 32.203,
+  "end": 32.647
+ },
+ {
+  "text": "through",
+  "start": 32.661,
+  "end": 32.828
+ },
+ {
+  "text": "the",
+  "start": 32.842,
+  "end": 32.967
+ },
+ {
+  "text": "link",
+  "start": 32.981,
+  "end": 33.286
+ },
+ {
+  "text": "in",
+  "start": 33.3,
+  "end": 33.369
+ },
+ {
+  "text": "the",
+  "start": 33.383,
+  "end": 33.467
+ },
+ {
+  "text": "description",
+  "start": 33.481,
+  "end": 34.092
+ },
+ {
+  "text": "Got",
+  "start": 34.494,
+  "end": 34.703
+ },
+ {
+  "text": "a",
+  "start": 34.717,
+  "end": 34.758
+ },
+ {
+  "text": "science",
+  "start": 34.772,
+  "end": 35.175
+ },
+ {
+  "text": "question",
+  "start": 35.189,
+  "end": 35.647
+ },
+ {
+  "text": "Ask",
+  "start": 36.05,
+  "end": 36.439
+ },
+ {
+  "text": "it",
+  "start": 36.453,
+  "end": 36.536
+ },
+ {
+  "text": "in",
+  "start": 36.55,
+  "end": 36.619
+ },
+ {
+  "text": "the",
+  "start": 36.633,
+  "end": 36.717
+ },
+ {
+  "text": "comments",
+  "start": 36.731,
+  "end": 37.411
+ },
+ {
+  "text": "A",
+  "start": 37.924,
+  "end": 38.091
+ },
+ {
+  "text": "footprint",
+  "start": 38.105,
+  "end": 38.577
+ },
+ {
+  "text": "on",
+  "start": 38.591,
+  "end": 38.674
+ },
+ {
+  "text": "the",
+  "start": 38.688,
+  "end": 38.771
+ },
+ {
+  "text": "Moon",
+  "start": 38.785,
+  "end": 39.132
+ },
+ {
+  "text": "can",
+  "start": 39.146,
+  "end": 39.368
+ },
+ {
+  "text": "survive",
+  "start": 39.382,
+  "end": 39.896
+ },
+ {
+  "text": "for",
+  "start": 39.91,
+  "end": 40.035
+ },
+ {
+  "text": "millions",
+  "start": 40.049,
+  "end": 40.535
+ },
+ {
+  "text": "of",
+  "start": 40.549,
+  "end": 40.632
+ },
+ {
+  "text": "years",
+  "start": 40.646,
+  "end": 41.16
+ }
+]
