@@ -1,0 +1,218 @@
+[
+ {
+  "id": 1,
+  "at": "Did you know that",
+  "desc": "Did you know that a window from a 1800s house isn\u2019t a liquid that has settled?",
+  "text": "Did you know that a window from a 1800s house isn\u2019t a liquid that has settled?",
+  "queries": [
+   [
+    "pixabay_video",
+    "old window glass"
+   ],
+   [
+    "pixabay_video",
+    "historic glass pane"
+   ]
+  ],
+  "pick": "px31721",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "A sheet of glass",
+  "desc": "A sheet of glass is an amorphous solid.",
+  "text": "A sheet of glass is an amorphous solid.",
+  "queries": [
+   [
+    "pixabay_video",
+    "amorphous solid"
+   ],
+   [
+    "pixabay_video",
+    "glass structure"
+   ]
+  ],
+  "pick": "px259095",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "Imagine pouring hot sand",
+  "desc": "Imagine pouring hot sand onto a moving belt and letting it cool.",
+  "text": "Imagine pouring hot sand onto a moving belt and letting it cool.",
+  "queries": [
+   [
+    "pixabay_video",
+    "hot sand"
+   ],
+   [
+    "pixabay_video",
+    "sand flow"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "The glass thins as",
+  "desc": "The glass thins as it moves, so the bottom stays thicker.",
+  "text": "The glass thins as it moves, so the bottom stays thicker.",
+  "queries": [
+   [
+    "pixabay_video",
+    "glass stretching"
+   ],
+   [
+    "pixabay_video",
+    "viscous flow"
+   ]
+  ],
+  "pick": "px46989",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "The thick bottom is",
+  "desc": "The thick bottom is a manufacturing trick, not a slow flow over decades.",
+  "text": "The thick bottom is a manufacturing trick, not a slow flow over decades.",
+  "queries": [
+   [
+    "pixabay_video",
+    "glass manufacturing"
+   ],
+   [
+    "pixabay_video",
+    "glass casting"
+   ]
+  ],
+  "pick": "px11751",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "When the glass cools,",
+  "desc": "When the glass cools, its molecules lock into place like a frozen liquid.",
+  "text": "When the glass cools, its molecules lock into place like a frozen liquid.",
+  "queries": [
+   [
+    "pixabay_video",
+    "frozen liquid molecules"
+   ],
+   [
+    "pixabay_video",
+    "crystal lattice"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "That\u2019s why old windows",
+  "desc": "That\u2019s why old windows look uneven.",
+  "text": "That\u2019s why old windows look uneven.",
+  "queries": [
+   [
+    "pixabay_video",
+    "uneven glass"
+   ],
+   [
+    "pixabay_video",
+    "aged window"
+   ]
+  ],
+  "pick": "px3593",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery.",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy swirl"
+   ],
+   [
+    "pixabay_video",
+    "nebula background"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ]
+  ],
+  "pick": "nasa_PIA11968",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Got a science question?",
+  "desc": "Got a science question? Ask it in the comments.",
+  "text": "Got a science question? Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "star field"
+   ],
+   [
+    "pixabay_video",
+    "cosmic background"
+   ],
+   [
+    "nasa_image",
+    "red giant star"
+   ],
+   [
+    "nasa_image",
+    "cosmic background"
+   ]
+  ],
+  "pick": "nasa_PIA25434",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Did you know that",
+  "desc": "Did you know that a window from a 1800s house isn\u2019t a liquid that has settled?",
+  "text": "Did you know that a window from a 1800s house isn\u2019t a liquid that has settled?",
+  "queries": [
+   [
+    "pixabay_video",
+    "old window glass"
+   ],
+   [
+    "pixabay_video",
+    "historic glass pane"
+   ]
+  ],
+  "pick": "px3697",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]

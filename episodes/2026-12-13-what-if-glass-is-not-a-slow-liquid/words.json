@@ -1,0 +1,592 @@
+[
+ {
+  "text": "Did",
+  "start": 0.1,
+  "end": 0.322
+ },
+ {
+  "text": "you",
+  "start": 0.336,
+  "end": 0.419
+ },
+ {
+  "text": "know",
+  "start": 0.433,
+  "end": 0.6
+ },
+ {
+  "text": "that",
+  "start": 0.614,
+  "end": 0.753
+ },
+ {
+  "text": "a",
+  "start": 0.767,
+  "end": 0.822
+ },
+ {
+  "text": "window",
+  "start": 0.836,
+  "end": 1.197
+ },
+ {
+  "text": "from",
+  "start": 1.211,
+  "end": 1.378
+ },
+ {
+  "text": "a",
+  "start": 1.392,
+  "end": 1.475
+ },
+ {
+  "text": "1800s",
+  "start": 1.489,
+  "end": 2.447
+ },
+ {
+  "text": "house",
+  "start": 2.461,
+  "end": 2.808
+ },
+ {
+  "text": "isn\u2019t",
+  "start": 2.822,
+  "end": 3.031
+ },
+ {
+  "text": "a",
+  "start": 3.044,
+  "end": 3.072
+ },
+ {
+  "text": "liquid",
+  "start": 3.086,
+  "end": 3.378
+ },
+ {
+  "text": "that",
+  "start": 3.392,
+  "end": 3.489
+ },
+ {
+  "text": "has",
+  "start": 3.503,
+  "end": 3.586
+ },
+ {
+  "text": "settled",
+  "start": 3.6,
+  "end": 4.044
+ },
+ {
+  "text": "A",
+  "start": 4.453,
+  "end": 4.633
+ },
+ {
+  "text": "sheet",
+  "start": 4.647,
+  "end": 4.967
+ },
+ {
+  "text": "of",
+  "start": 4.981,
+  "end": 5.092
+ },
+ {
+  "text": "glass",
+  "start": 5.106,
+  "end": 5.606
+ },
+ {
+  "text": "is",
+  "start": 5.647,
+  "end": 5.786
+ },
+ {
+  "text": "an",
+  "start": 5.8,
+  "end": 5.883
+ },
+ {
+  "text": "amorphous",
+  "start": 5.897,
+  "end": 6.356
+ },
+ {
+  "text": "solid",
+  "start": 6.369,
+  "end": 6.842
+ },
+ {
+  "text": "Imagine",
+  "start": 7.244,
+  "end": 7.814
+ },
+ {
+  "text": "pouring",
+  "start": 7.828,
+  "end": 8.231
+ },
+ {
+  "text": "hot",
+  "start": 8.244,
+  "end": 8.55
+ },
+ {
+  "text": "sand",
+  "start": 8.564,
+  "end": 8.953
+ },
+ {
+  "text": "onto",
+  "start": 8.967,
+  "end": 9.286
+ },
+ {
+  "text": "a",
+  "start": 9.3,
+  "end": 9.383
+ },
+ {
+  "text": "moving",
+  "start": 9.397,
+  "end": 9.772
+ },
+ {
+  "text": "belt",
+  "start": 9.786,
+  "end": 10.092
+ },
+ {
+  "text": "and",
+  "start": 10.328,
+  "end": 10.453
+ },
+ {
+  "text": "letting",
+  "start": 10.467,
+  "end": 10.744
+ },
+ {
+  "text": "it",
+  "start": 10.758,
+  "end": 10.842
+ },
+ {
+  "text": "cool",
+  "start": 10.856,
+  "end": 11.244
+ },
+ {
+  "text": "The",
+  "start": 11.647,
+  "end": 11.842
+ },
+ {
+  "text": "glass",
+  "start": 11.856,
+  "end": 12.217
+ },
+ {
+  "text": "thins",
+  "start": 12.231,
+  "end": 12.536
+ },
+ {
+  "text": "as",
+  "start": 12.55,
+  "end": 12.647
+ },
+ {
+  "text": "it",
+  "start": 12.661,
+  "end": 12.731
+ },
+ {
+  "text": "moves",
+  "start": 12.744,
+  "end": 13.203
+ },
+ {
+  "text": "so",
+  "start": 13.481,
+  "end": 13.578
+ },
+ {
+  "text": "the",
+  "start": 13.592,
+  "end": 13.675
+ },
+ {
+  "text": "bottom",
+  "start": 13.689,
+  "end": 14.064
+ },
+ {
+  "text": "stays",
+  "start": 14.078,
+  "end": 14.411
+ },
+ {
+  "text": "thicker",
+  "start": 14.425,
+  "end": 14.856
+ },
+ {
+  "text": "The",
+  "start": 15.258,
+  "end": 15.481
+ },
+ {
+  "text": "thick",
+  "start": 15.494,
+  "end": 15.814
+ },
+ {
+  "text": "bottom",
+  "start": 15.828,
+  "end": 16.203
+ },
+ {
+  "text": "is",
+  "start": 16.286,
+  "end": 16.425
+ },
+ {
+  "text": "a",
+  "start": 16.439,
+  "end": 16.481
+ },
+ {
+  "text": "manufacturing",
+  "start": 16.494,
+  "end": 17.453
+ },
+ {
+  "text": "trick",
+  "start": 17.467,
+  "end": 17.856
+ },
+ {
+  "text": "not",
+  "start": 18.203,
+  "end": 18.397
+ },
+ {
+  "text": "a",
+  "start": 18.411,
+  "end": 18.453
+ },
+ {
+  "text": "slow",
+  "start": 18.467,
+  "end": 18.869
+ },
+ {
+  "text": "flow",
+  "start": 18.883,
+  "end": 19.272
+ },
+ {
+  "text": "over",
+  "start": 19.286,
+  "end": 19.494
+ },
+ {
+  "text": "decades",
+  "start": 19.508,
+  "end": 20.161
+ },
+ {
+  "text": "When",
+  "start": 20.564,
+  "end": 20.772
+ },
+ {
+  "text": "the",
+  "start": 20.786,
+  "end": 20.856
+ },
+ {
+  "text": "glass",
+  "start": 20.869,
+  "end": 21.244
+ },
+ {
+  "text": "cools",
+  "start": 21.258,
+  "end": 21.731
+ },
+ {
+  "text": "its",
+  "start": 21.967,
+  "end": 22.106
+ },
+ {
+  "text": "molecules",
+  "start": 22.119,
+  "end": 22.786
+ },
+ {
+  "text": "lock",
+  "start": 22.8,
+  "end": 23.078
+ },
+ {
+  "text": "into",
+  "start": 23.092,
+  "end": 23.244
+ },
+ {
+  "text": "place",
+  "start": 23.258,
+  "end": 23.633
+ },
+ {
+  "text": "like",
+  "start": 23.647,
+  "end": 23.786
+ },
+ {
+  "text": "a",
+  "start": 23.8,
+  "end": 23.856
+ },
+ {
+  "text": "frozen",
+  "start": 23.869,
+  "end": 24.328
+ },
+ {
+  "text": "liquid",
+  "start": 24.342,
+  "end": 24.731
+ },
+ {
+  "text": "That\u2019s",
+  "start": 25.133,
+  "end": 25.411
+ },
+ {
+  "text": "why",
+  "start": 25.425,
+  "end": 25.606
+ },
+ {
+  "text": "old",
+  "start": 25.619,
+  "end": 25.856
+ },
+ {
+  "text": "windows",
+  "start": 25.869,
+  "end": 26.328
+ },
+ {
+  "text": "look",
+  "start": 26.342,
+  "end": 26.508
+ },
+ {
+  "text": "uneven",
+  "start": 26.522,
+  "end": 26.939
+ },
+ {
+  "text": "Like",
+  "start": 27.342,
+  "end": 27.619
+ },
+ {
+  "text": "this",
+  "start": 27.633,
+  "end": 28.05
+ },
+ {
+  "text": "subscribe",
+  "start": 28.272,
+  "end": 28.842
+ },
+ {
+  "text": "and",
+  "start": 29.203,
+  "end": 29.3
+ },
+ {
+  "text": "tap",
+  "start": 29.314,
+  "end": 29.633
+ },
+ {
+  "text": "the",
+  "start": 29.647,
+  "end": 29.744
+ },
+ {
+  "text": "bell",
+  "start": 29.758,
+  "end": 30.036
+ },
+ {
+  "text": "so",
+  "start": 30.092,
+  "end": 30.217
+ },
+ {
+  "text": "you",
+  "start": 30.231,
+  "end": 30.356
+ },
+ {
+  "text": "never",
+  "start": 30.369,
+  "end": 30.647
+ },
+ {
+  "text": "miss",
+  "start": 30.661,
+  "end": 30.869
+ },
+ {
+  "text": "the",
+  "start": 30.883,
+  "end": 30.981
+ },
+ {
+  "text": "next",
+  "start": 30.994,
+  "end": 31.286
+ },
+ {
+  "text": "mystery",
+  "start": 31.3,
+  "end": 31.814
+ },
+ {
+  "text": "Got",
+  "start": 32.217,
+  "end": 32.425
+ },
+ {
+  "text": "a",
+  "start": 32.439,
+  "end": 32.481
+ },
+ {
+  "text": "science",
+  "start": 32.494,
+  "end": 32.897
+ },
+ {
+  "text": "question",
+  "start": 32.911,
+  "end": 33.369
+ },
+ {
+  "text": "Ask",
+  "start": 33.772,
+  "end": 34.161
+ },
+ {
+  "text": "it",
+  "start": 34.175,
+  "end": 34.258
+ },
+ {
+  "text": "in",
+  "start": 34.272,
+  "end": 34.342
+ },
+ {
+  "text": "the",
+  "start": 34.356,
+  "end": 34.439
+ },
+ {
+  "text": "comments",
+  "start": 34.453,
+  "end": 35.133
+ },
+ {
+  "text": "Did",
+  "start": 35.644,
+  "end": 35.866
+ },
+ {
+  "text": "you",
+  "start": 35.88,
+  "end": 35.963
+ },
+ {
+  "text": "know",
+  "start": 35.977,
+  "end": 36.144
+ },
+ {
+  "text": "that",
+  "start": 36.158,
+  "end": 36.297
+ },
+ {
+  "text": "a",
+  "start": 36.311,
+  "end": 36.366
+ },
+ {
+  "text": "window",
+  "start": 36.38,
+  "end": 36.741
+ },
+ {
+  "text": "from",
+  "start": 36.755,
+  "end": 36.922
+ },
+ {
+  "text": "a",
+  "start": 36.936,
+  "end": 37.019
+ },
+ {
+  "text": "1800s",
+  "start": 37.033,
+  "end": 37.991
+ },
+ {
+  "text": "house",
+  "start": 38.005,
+  "end": 38.352
+ },
+ {
+  "text": "isn\u2019t",
+  "start": 38.366,
+  "end": 38.575
+ },
+ {
+  "text": "a",
+  "start": 38.588,
+  "end": 38.616
+ },
+ {
+  "text": "liquid",
+  "start": 38.63,
+  "end": 38.922
+ },
+ {
+  "text": "that",
+  "start": 38.936,
+  "end": 39.033
+ },
+ {
+  "text": "has",
+  "start": 39.047,
+  "end": 39.13
+ },
+ {
+  "text": "settled",
+  "start": 39.144,
+  "end": 39.588
+ }
+]
