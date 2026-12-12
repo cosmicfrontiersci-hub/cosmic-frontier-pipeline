@@ -1,0 +1,234 @@
+[
+ {
+  "id": 1,
+  "at": "What if your phone\u2019s",
+  "desc": "What if your phone\u2019s map was off by ten kilometers every day?",
+  "text": "What if your phone\u2019s map was off by ten kilometers every day?",
+  "queries": [
+   [
+    "pixabay_video",
+    "GPS satellite"
+   ],
+   [
+    "pixabay_video",
+    "space clock"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ]
+  ],
+  "pick": "px286931",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "A GPS satellite clock",
+  "desc": "A GPS satellite clock ticks faster by about thirty-eight microseconds each day b",
+  "text": "A GPS satellite clock ticks faster by about thirty-eight microseconds each day because weaker gravity lets",
+  "queries": [
+   [
+    "pixabay_video",
+    "gravity time dilation"
+   ],
+   [
+    "pixabay_video",
+    "Einstein effect"
+   ]
+  ],
+  "pick": "px232205",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "it run faster, while",
+  "desc": "it run faster, while its speed makes it tick slower.",
+  "text": "it run faster, while its speed makes it tick slower.",
+  "queries": [
+   [
+    "pixabay_video",
+    "satellite speed"
+   ],
+   [
+    "pixabay_video",
+    "relativistic slowdown"
+   ]
+  ],
+  "pick": "px185459",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "The net effect is",
+  "desc": "The net effect is the same thirty-eight microseconds a day.",
+  "text": "The net effect is the same thirty-eight microseconds a day.",
+  "queries": [
+   [
+    "pixabay_video",
+    "microseconds drift"
+   ],
+   [
+    "pixabay_video",
+    "time correction"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Without correcting for it,",
+  "desc": "Without correcting for it, GPS would drift ten kilometers a day.",
+  "text": "Without correcting for it, GPS would drift ten kilometers a day.",
+  "queries": [
+   [
+    "pixabay_video",
+    "GPS error"
+   ],
+   [
+    "pixabay_video",
+    "kilometer offset"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "The correction is built",
+  "desc": "The correction is built into every satellite\u2019s software. That tiny tweak keeps y",
+  "text": "The correction is built into every satellite\u2019s software. That tiny tweak keeps your navigation accurate.",
+  "queries": [
+   [
+    "pixabay_video",
+    "satellite software"
+   ],
+   [
+    "pixabay_video",
+    "orbit correction"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula swirl"
+   ],
+   [
+    "pixabay_video",
+    "galaxy spiral"
+   ],
+   [
+    "nasa_image",
+    "nebula hubble"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ]
+  ],
+  "pick": "nasa_9700401",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "deep space"
+   ],
+   [
+    "pixabay_video",
+    "cosmic background"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ],
+   [
+    "nasa_image",
+    "cosmic background"
+   ]
+  ],
+  "pick": "nasa_PIA18916",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments.",
+  "text": "Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "star field"
+   ],
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "nasa_image",
+    "red giant star"
+   ],
+   [
+    "nasa_image",
+    "milky way infrared"
+   ]
+  ],
+  "pick": "nasa_PIA19341",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "What if your phone\u2019s",
+  "desc": "What if your phone\u2019s map was off by ten kilometers every day?",
+  "text": "What if your phone\u2019s map was off by ten kilometers every day?",
+  "queries": [
+   [
+    "pixabay_video",
+    "GPS satellite"
+   ],
+   [
+    "pixabay_video",
+    "space clock"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
