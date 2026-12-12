@@ -1,0 +1,242 @@
+[
+ {
+  "id": 1,
+  "at": "You never actually touch",
+  "desc": "You never actually touch anything, even a coin in your hand.",
+  "text": "You never actually touch anything, even a coin in your hand.",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin closeup"
+   ],
+   [
+    "pixabay_video",
+    "metallic object"
+   ]
+  ],
+  "pick": "px71758",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "What you feel is",
+  "desc": "What you feel is the electromagnetic push between the electron clouds of the ato",
+  "text": "What you feel is the electromagnetic push between the electron clouds of the atoms in the",
+  "queries": [
+   [
+    "pixabay_video",
+    "atom electron cloud"
+   ],
+   [
+    "pixabay_video",
+    "atomic structure"
+   ],
+   [
+    "nasa_image",
+    "atom electron cloud"
+   ],
+   [
+    "nasa_image",
+    "atomic structure"
+   ]
+  ],
+  "pick": "nasa_PIA22179",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "coin and the atoms",
+  "desc": "coin and the atoms in your skin.",
+  "text": "coin and the atoms in your skin.",
+  "queries": [
+   [
+    "pixabay_video",
+    "electron cloud"
+   ],
+   [
+    "pixabay_video",
+    "atom surface"
+   ],
+   [
+    "nasa_image",
+    "atom surface"
+   ]
+  ],
+  "pick": "nasa_PIA10940",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Electrons repel each other",
+  "desc": "Electrons repel each other like tiny magnets trying to occupy the same space,",
+  "text": "Electrons repel each other like tiny magnets trying to occupy the same space,",
+  "queries": [
+   [
+    "pixabay_video",
+    "magnetic field lines"
+   ],
+   [
+    "pixabay_video",
+    "electron repulsion"
+   ]
+  ],
+  "pick": "px291145",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "and the Pauli exclusion",
+  "desc": "and the Pauli exclusion principle forces them into separate states, so the atoms",
+  "text": "and the Pauli exclusion principle forces them into separate states, so the atoms never truly meet.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Pauli exclusion principle illustration"
+   ],
+   [
+    "pixabay_video",
+    "quantum particles"
+   ],
+   [
+    "nasa_image",
+    "quantum particles"
+   ]
+  ],
+  "pick": "nasa_jsc2024e016254",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "This invisible force creates",
+  "desc": "This invisible force creates the sensation of solidity.",
+  "text": "This invisible force creates the sensation of solidity.",
+  "queries": [
+   [
+    "pixabay_video",
+    "solid matter texture"
+   ],
+   [
+    "pixabay_video",
+    "force field visualization"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like, subscribe, and tap",
+  "desc": "Like, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy nebula"
+   ],
+   [
+    "pixabay_video",
+    "cosmic background"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ],
+   [
+    "nasa_image",
+    "cosmic background"
+   ]
+  ],
+  "pick": "nasa_PIA10388",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description.",
+  "text": "and watch the full video through the link in the description.",
+  "queries": [
+   [
+    "pixabay_video",
+    "deep space view"
+   ],
+   [
+    "pixabay_video",
+    "star field"
+   ],
+   [
+    "nasa_image",
+    "deep space view"
+   ],
+   [
+    "nasa_image",
+    "star forming region"
+   ]
+  ],
+  "pick": "nasa_PIA23123",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "The next time you",
+  "desc": "The next time you pick up a pencil, remember the same repulsion is at work.",
+  "text": "The next time you pick up a pencil, remember the same repulsion is at work.",
+  "queries": [
+   [
+    "pixabay_video",
+    "pencil tip macro"
+   ],
+   [
+    "pixabay_video",
+    "wooden object"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Got a science question?",
+  "desc": "Got a science question? Ask it in the comments. So remember, you never actually ",
+  "text": "Got a science question? Ask it in the comments. So remember, you never actually touch anything.",
+  "queries": [
+   [
+    "pixabay_video",
+    "question mark nebula"
+   ],
+   [
+    "pixabay_video",
+    "cosmic mystery"
+   ],
+   [
+    "nasa_image",
+    "question mark nebula"
+   ],
+   [
+    "nasa_image",
+    "cosmic mystery"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd0610",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
