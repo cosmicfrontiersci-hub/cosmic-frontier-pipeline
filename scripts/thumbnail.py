@@ -37,20 +37,21 @@ def main():
     font = (ROOT / "remotion" / "public" / "fonts" / "Montserrat.ttf").as_uri()
     logo = base64.b64encode((ROOT / "branding" / "out" / "cfs_watermark_300.png").read_bytes()).decode()
     lines = "".join(f'<div class="w{" hl" if i == hl else ""}">{html.escape(w.upper())}</div>' for i, w in enumerate(words))
-    size = {2: 168, 3: 140, 4: 118}[len(words)]
+    size = {2: 205, 3: 168, 4: 138}[len(words)]
     page = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:M;src:url("{font}");font-weight:100 900}}
 html,body{{margin:0}}
-.c{{width:1280px;height:720px;position:relative;overflow:hidden;background:{B['navy']} url(data:image/jpeg;base64,{bg64}) center/cover}}
-.shade{{position:absolute;inset:0;background:linear-gradient(90deg,{B['navy']}F2 0%,{B['navy']}C8 38%,{B['navy']}10 70%,transparent 100%)}}
-.vig{{position:absolute;inset:0;box-shadow:inset 0 0 160px rgba(0,0,0,.65)}}
+.c{{width:1280px;height:720px;position:relative;overflow:hidden;background:{B['navy']}}}
+.bgi{{position:absolute;inset:0;background:url(data:image/jpeg;base64,{bg64}) center/cover;filter:saturate(1.45) contrast(1.12) brightness(1.2)}}
+.shade{{position:absolute;inset:0;background:linear-gradient(90deg,{B['navy']}D9 0%,{B['navy']}8C 34%,{B['navy']}00 62%,transparent 100%)}}
+.vig{{position:absolute;inset:0;box-shadow:inset 0 0 120px rgba(0,0,0,.45)}}
 .t{{position:absolute;left:64px;top:50%;transform:translateY(-50%);font-family:M;font-weight:900;font-size:{size}px;line-height:.98;letter-spacing:-1px}}
-.w{{color:#fff;-webkit-text-stroke:10px {B['navy']};paint-order:stroke fill;text-shadow:0 10px 30px rgba(0,0,0,.7)}}
+.w{{color:#fff;-webkit-text-stroke:14px {B['navy']};paint-order:stroke fill;text-shadow:0 10px 30px rgba(0,0,0,.7)}}
 .hl{{color:{B['gold']};text-shadow:0 0 40px {B['gold']}66,0 10px 30px rgba(0,0,0,.7)}}
 .bar{{position:absolute;left:64px;bottom:70px;width:220px;height:12px;background:{B['cyan']};box-shadow:0 0 30px {B['cyan']}AA}}
 .edge{{position:absolute;inset:0;border:6px solid {B['cyan']}55}}
 .logo{{position:absolute;right:34px;bottom:30px;width:96px;height:96px;opacity:.95}}
-</style></head><body><div class="c"><div class="shade"></div><div class="vig"></div><div class="t">{lines}</div>
+</style></head><body><div class="c"><div class="bgi"></div><div class="shade"></div><div class="vig"></div><div class="t">{lines}</div>
 <div class="bar"></div><div class="edge"></div><img class="logo" src="data:image/png;base64,{logo}"></div></body></html>"""
     tmp = ep / "thumb.html"
     tmp.write_text(page)
