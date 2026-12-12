@@ -1,0 +1,2338 @@
+[
+ {
+  "id": 1,
+  "at": "Right now, you are",
+  "desc": "Right now, you are not touching your chair. Or your phone. Or the floor.",
+  "text": "Right now, you are not touching your chair. Or your phone. Or the floor.",
+  "queries": [
+   [
+    "pixabay_video",
+    "empty space"
+   ],
+   [
+    "pixabay_video",
+    "quantum vacuum"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Not really.",
+  "desc": "Not really.",
+  "text": "Not really.",
+  "queries": [
+   [
+    "pixabay_video",
+    "vacuum"
+   ],
+   [
+    "pixabay_video",
+    "nothingness"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "There is a tiny",
+  "desc": "There is a tiny gap between you and everything you think you are touching, and i",
+  "text": "There is a tiny gap between you and everything you think you are touching, and it never closes.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atomic gap"
+   ],
+   [
+    "pixabay_video",
+    "electron cloud"
+   ],
+   [
+    "nasa_image",
+    "atomic gap"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd2043",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "That sounds impossible. You",
+  "desc": "That sounds impossible. You can feel the chair pushing back. So what is going on",
+  "text": "That sounds impossible. You can feel the chair pushing back. So what is going on?",
+  "queries": [
+   [
+    "pixabay_video",
+    "force field"
+   ],
+   [
+    "pixabay_video",
+    "electromagnetic repulsion"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Today we are going",
+  "desc": "Today we are going to find out why nothing ever truly touches anything,",
+  "text": "Today we are going to find out why nothing ever truly touches anything,",
+  "queries": [
+   [
+    "pixabay_video",
+    "solid matter"
+   ],
+   [
+    "pixabay_video",
+    "atomic structure"
+   ],
+   [
+    "nasa_image",
+    "atomic structure"
+   ]
+  ],
+  "pick": "nasa_0001880",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "what you are really",
+  "desc": "what you are really feeling when you press your hand on a table,",
+  "text": "what you are really feeling when you press your hand on a table,",
+  "queries": [
+   [
+    "pixabay_video",
+    "hand on table"
+   ],
+   [
+    "pixabay_video",
+    "touch sensation"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "and why the answer",
+  "desc": "and why the answer starts inside a single atom.",
+  "text": "and why the answer starts inside a single atom.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atom interior"
+   ],
+   [
+    "pixabay_video",
+    "nucleus electron"
+   ],
+   [
+    "nasa_image",
+    "atom interior"
+   ]
+  ],
+  "pick": "nasa_9514774",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "By the end, you",
+  "desc": "By the end, you will never feel a solid object the same way again.",
+  "text": "By the end, you will never feel a solid object the same way again.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atomic perspective"
+   ],
+   [
+    "pixabay_video",
+    "microscopic view"
+   ],
+   [
+    "nasa_image",
+    "atomic perspective"
+   ]
+  ],
+  "pick": "nasa_0101749",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "And there is a",
+  "desc": "And there is a twist at the very end that most explanations skip.",
+  "text": "And there is a twist at the very end that most explanations skip.",
+  "queries": [
+   [
+    "pixabay_video",
+    "solid illusion"
+   ],
+   [
+    "pixabay_video",
+    "force perception"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Try a quick test.",
+  "desc": "Try a quick test. Press your finger against your desk right now. Notice that it ",
+  "text": "Try a quick test. Press your finger against your desk right now. Notice that it stops.",
+  "queries": [
+   [
+    "pixabay_video",
+    "finger press"
+   ],
+   [
+    "pixabay_video",
+    "desk contact"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ },
+ {
+  "id": 11,
+  "at": "Where exactly does your",
+  "desc": "Where exactly does your finger end and the desk begin?",
+  "text": "Where exactly does your finger end and the desk begin?",
+  "queries": [
+   [
+    "pixabay_video",
+    "contact point"
+   ],
+   [
+    "pixabay_video",
+    "boundary line"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 11
+ },
+ {
+  "id": 12,
+  "at": "Physicists have asked that",
+  "desc": "Physicists have asked that question for a century, and the honest answer is stra",
+  "text": "Physicists have asked that question for a century, and the honest answer is stranger than you would expect.",
+  "queries": [
+   [
+    "pixabay_video",
+    "century physics"
+   ],
+   [
+    "pixabay_video",
+    "historical experiment"
+   ]
+  ],
+  "pick": "px197486",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 12
+ },
+ {
+  "id": 13,
+  "at": "First, we need to",
+  "desc": "First, we need to look at what an atom really looks like.",
+  "text": "First, we need to look at what an atom really looks like.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atom model"
+   ],
+   [
+    "pixabay_video",
+    "atomic diagram"
+   ],
+   [
+    "nasa_image",
+    "atom model"
+   ],
+   [
+    "nasa_image",
+    "atomic diagram"
+   ]
+  ],
+  "pick": "nasa_GRC-1961-C-58453",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 13
+ },
+ {
+  "id": 14,
+  "at": "Because the picture most",
+  "desc": "Because the picture most of us carry in our heads is wrong.",
+  "text": "Because the picture most of us carry in our heads is wrong.",
+  "queries": [
+   [
+    "pixabay_video",
+    "common misconception"
+   ],
+   [
+    "pixabay_video",
+    "solid ball"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 14
+ },
+ {
+  "id": 15,
+  "at": "We imagine tiny solid",
+  "desc": "We imagine tiny solid balls, packed together like marbles in a jar.",
+  "text": "We imagine tiny solid balls, packed together like marbles in a jar.",
+  "queries": [
+   [
+    "pixabay_video",
+    "marble jar"
+   ],
+   [
+    "pixabay_video",
+    "packed spheres"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 15
+ },
+ {
+  "id": 16,
+  "at": "That picture is simple,",
+  "desc": "That picture is simple, and it is a comfortable one. But it hides the real story",
+  "text": "That picture is simple, and it is a comfortable one. But it hides the real story.",
+  "queries": [
+   [
+    "pixabay_video",
+    "comfort illusion"
+   ],
+   [
+    "pixabay_video",
+    "hidden reality"
+   ]
+  ],
+  "pick": "nasa_PIA20695",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 16
+ },
+ {
+  "id": 17,
+  "at": "Let us take it",
+  "desc": "Let us take it apart. Here is the first surprise.",
+  "text": "Let us take it apart. Here is the first surprise.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atom disassembly"
+   ],
+   [
+    "pixabay_video",
+    "visual breakdown"
+   ],
+   [
+    "nasa_image",
+    "atom disassembly"
+   ]
+  ],
+  "pick": "px206170",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 17
+ },
+ {
+  "id": 18,
+  "at": "Inside every atom, almost",
+  "desc": "Inside every atom, almost everything is empty space.",
+  "text": "Inside every atom, almost everything is empty space.",
+  "queries": [
+   [
+    "pixabay_video",
+    "empty space"
+   ],
+   [
+    "pixabay_video",
+    "atomic void"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ],
+   [
+    "nasa_image",
+    "atomic void"
+   ]
+  ],
+  "pick": "nasa_0004369",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 18
+ },
+ {
+  "id": 19,
+  "at": "At the center sits",
+  "desc": "At the center sits the nucleus, which holds nearly all of the mass.",
+  "text": "At the center sits the nucleus, which holds nearly all of the mass.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atomic nucleus"
+   ],
+   [
+    "pixabay_video",
+    "mass core"
+   ],
+   [
+    "nasa_image",
+    "atomic nucleus"
+   ]
+  ],
+  "pick": "px66732",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 19
+ },
+ {
+  "id": 20,
+  "at": "It is about a",
+  "desc": "It is about a hundred thousand times smaller than the atom around it.",
+  "text": "It is about a hundred thousand times smaller than the atom around it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nucleus scale"
+   ],
+   [
+    "pixabay_video",
+    "size comparison"
+   ]
+  ],
+  "pick": "px227814",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 20
+ },
+ {
+  "id": 21,
+  "at": "Picture a peanut in",
+  "desc": "Picture a peanut in the middle of a baseball stadium. The peanut is the nucleus.",
+  "text": "Picture a peanut in the middle of a baseball stadium. The peanut is the nucleus.",
+  "queries": [
+   [
+    "pixabay_video",
+    "peanut stadium"
+   ],
+   [
+    "pixabay_video",
+    "scale analogy"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 21
+ },
+ {
+  "id": 22,
+  "at": "The stadium is the",
+  "desc": "The stadium is the atom. What fills the rest? Electrons.",
+  "text": "The stadium is the atom. What fills the rest? Electrons.",
+  "queries": [
+   [
+    "pixabay_video",
+    "stadium atom"
+   ],
+   [
+    "pixabay_video",
+    "space filling"
+   ],
+   [
+    "nasa_image",
+    "stadium atom"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 22
+ },
+ {
+  "id": 23,
+  "at": "They are tiny, and",
+  "desc": "They are tiny, and they are not little planets on neat orbits.",
+  "text": "They are tiny, and they are not little planets on neat orbits.",
+  "queries": [
+   [
+    "pixabay_video",
+    "electron cloud"
+   ],
+   [
+    "pixabay_video",
+    "probability fog"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 23
+ },
+ {
+  "id": 24,
+  "at": "They behave more like",
+  "desc": "They behave more like a cloud of probability, a blur that shows where an electro",
+  "text": "They behave more like a cloud of probability, a blur that shows where an electron is likely to be.",
+  "queries": [
+   [
+    "pixabay_video",
+    "electron probability"
+   ],
+   [
+    "pixabay_video",
+    "quantum cloud"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 24
+ },
+ {
+  "id": 25,
+  "at": "Let us push the",
+  "desc": "Let us push the scale even further.",
+  "text": "Let us push the scale even further.",
+  "queries": [
+   [
+    "pixabay_video",
+    "scale analogy"
+   ],
+   [
+    "pixabay_video",
+    "marble cloud"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 25
+ },
+ {
+  "id": 26,
+  "at": "If the nucleus were",
+  "desc": "If the nucleus were a marble, the cloud of electrons would begin hundreds of met",
+  "text": "If the nucleus were a marble, the cloud of electrons would begin hundreds of meters away.",
+  "queries": [
+   [
+    "pixabay_video",
+    "electric field"
+   ],
+   [
+    "pixabay_video",
+    "field lines"
+   ]
+  ],
+  "pick": "nasa_PIA20695",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 26
+ },
+ {
+  "id": 27,
+  "at": "Between them, there is",
+  "desc": "Between them, there is nothing but a faint electric field.",
+  "text": "Between them, there is nothing but a faint electric field.",
+  "queries": [
+   [
+    "pixabay_video",
+    "matter solid"
+   ],
+   [
+    "pixabay_video",
+    "edge of fog"
+   ]
+  ],
+  "pick": "px165894",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 27
+ },
+ {
+  "id": 28,
+  "at": "So when we say",
+  "desc": "So when we say matter is solid, we are really describing the edge of that fog,",
+  "text": "So when we say matter is solid, we are really describing the edge of that fog,",
+  "queries": [
+   [
+    "pixabay_video",
+    "solid edge"
+   ],
+   [
+    "pixabay_video",
+    "force boundary"
+   ]
+  ],
+  "pick": "nasa_PIA04922",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 28
+ },
+ {
+  "id": 29,
+  "at": "not a wall of",
+  "desc": "not a wall of stuff.",
+  "text": "not a wall of stuff.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atom pea"
+   ],
+   [
+    "pixabay_video",
+    "stadium fog"
+   ],
+   [
+    "nasa_image",
+    "atom pea"
+   ]
+  ],
+  "pick": "nasa_PIA04924",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 29
+ },
+ {
+  "id": 30,
+  "at": "So an atom is",
+  "desc": "So an atom is a pea in a stadium, wrapped in a faint fog.",
+  "text": "So an atom is a pea in a stadium, wrapped in a faint fog.",
+  "queries": [
+   [
+    "pixabay_video",
+    "quadrillion empty"
+   ],
+   [
+    "pixabay_video",
+    "vast emptiness"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 30
+ },
+ {
+  "id": 31,
+  "at": "In terms of volume,",
+  "desc": "In terms of volume, all but about one part in a quadrillion is empty.",
+  "text": "In terms of volume, all but about one part in a quadrillion is empty.",
+  "queries": [
+   [
+    "pixabay_video",
+    "hand atoms"
+   ],
+   [
+    "pixabay_video",
+    "table atoms"
+   ],
+   [
+    "nasa_image",
+    "hand atoms"
+   ],
+   [
+    "nasa_image",
+    "table atoms"
+   ]
+  ],
+  "pick": "nasa_0300804",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 31
+ },
+ {
+  "id": 32,
+  "at": "That is true for",
+  "desc": "That is true for the atoms in your hand, and in the table, and in the floor.",
+  "text": "That is true for the atoms in your hand, and in the table, and in the floor.",
+  "queries": [
+   [
+    "pixabay_video",
+    "big question"
+   ],
+   [
+    "pixabay_video",
+    "atomic interaction"
+   ],
+   [
+    "nasa_image",
+    "atomic interaction"
+   ]
+  ],
+  "pick": "nasa_GRC-1965-C-00811",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 32
+ },
+ {
+  "id": 33,
+  "at": "So here is the",
+  "desc": "So here is the big question.",
+  "text": "So here is the big question.",
+  "queries": [
+   [
+    "pixabay_video",
+    "empty atoms"
+   ],
+   [
+    "pixabay_video",
+    "solid perception"
+   ],
+   [
+    "nasa_image",
+    "empty atoms"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 33
+ },
+ {
+  "id": 34,
+  "at": "If you are mostly",
+  "desc": "If you are mostly empty space, and the table is mostly empty space,",
+  "text": "If you are mostly empty space, and the table is mostly empty space,",
+  "queries": [
+   [
+    "pixabay_video",
+    "electromagnetic force"
+   ],
+   [
+    "pixabay_video",
+    "electron repulsion"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 34
+ },
+ {
+  "id": 35,
+  "at": "why can your hand",
+  "desc": "why can your hand not slip right through it? Now comes the twist that changes ev",
+  "text": "why can your hand not slip right through it? Now comes the twist that changes everything.",
+  "queries": [
+   [
+    "pixabay_video",
+    "negative charge"
+   ],
+   [
+    "pixabay_video",
+    "charge repulsion"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 35
+ },
+ {
+  "id": 36,
+  "at": "The answer is not",
+  "desc": "The answer is not that atoms are hard. They are not. The answer is a force.",
+  "text": "The answer is not that atoms are hard. They are not. The answer is a force.",
+  "queries": [
+   [
+    "pixabay_video",
+    "magnet poles"
+   ],
+   [
+    "pixabay_video",
+    "like poles"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 36
+ },
+ {
+  "id": 37,
+  "at": "Every atom is wrapped",
+  "desc": "Every atom is wrapped in electrons, and electrons carry negative electric charge",
+  "text": "Every atom is wrapped in electrons, and electrons carry negative electric charge.",
+  "queries": [
+   [
+    "pixabay_video",
+    "hand approach"
+   ],
+   [
+    "pixabay_video",
+    "electron clouds"
+   ]
+  ],
+  "pick": "px57786",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 37
+ },
+ {
+  "id": 38,
+  "at": "Two negative charges push",
+  "desc": "Two negative charges push each other away. That push is called electromagnetic r",
+  "text": "Two negative charges push each other away. That push is called electromagnetic repulsion.",
+  "queries": [
+   [
+    "pixabay_video",
+    "cloud collision"
+   ],
+   [
+    "pixabay_video",
+    "force feedback"
+   ]
+  ],
+  "pick": "nasa_PIA20695",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 38
+ },
+ {
+  "id": 39,
+  "at": "It is the same",
+  "desc": "It is the same kind of force you feel when you try to press two magnets together",
+  "text": "It is the same kind of force you feel when you try to press two magnets together",
+  "queries": [
+   [
+    "pixabay_video",
+    "solid feeling"
+   ],
+   [
+    "pixabay_video",
+    "force sensation"
+   ]
+  ],
+  "pick": "nasa_PIA04922",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 39
+ },
+ {
+  "id": 40,
+  "at": "with matching poles facing.",
+  "desc": "with matching poles facing.",
+  "text": "with matching poles facing.",
+  "queries": [
+   [
+    "pixabay_video",
+    "hand table"
+   ],
+   [
+    "pixabay_video",
+    "invisible edge"
+   ]
+  ],
+  "pick": "nasa_PIA04924",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 40
+ },
+ {
+  "id": 41,
+  "at": "When your hand moves",
+  "desc": "When your hand moves toward a table, the electron clouds in your skin meet the e",
+  "text": "When your hand moves toward a table, the electron clouds in your skin meet the electron clouds",
+  "queries": [
+   [
+    "pixabay_video",
+    "field interaction"
+   ],
+   [
+    "pixabay_video",
+    "leaning fields"
+   ]
+  ],
+  "pick": "nasa_astronomers-set-a-new-galaxy-distance-record_17389972462_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 41
+ },
+ {
+  "id": 42,
+  "at": "in the wood. Long",
+  "desc": "in the wood. Long before the clouds can overlap, they push back.",
+  "text": "in the wood. Long before the clouds can overlap, they push back.",
+  "queries": [
+   [
+    "pixabay_video",
+    "balloon static"
+   ],
+   [
+    "pixabay_video",
+    "electrostatic cling"
+   ]
+  ],
+  "pick": "nasa_PIA12174",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 42
+ },
+ {
+  "id": 43,
+  "at": "That push is what",
+  "desc": "That push is what you feel as solid.",
+  "text": "That push is what you feel as solid.",
+  "queries": [
+   [
+    "pixabay_video",
+    "electron transfer"
+   ],
+   [
+    "pixabay_video",
+    "static force"
+   ]
+  ],
+  "pick": "nasa_PIA17246",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 43
+ },
+ {
+  "id": 44,
+  "at": "So when you place",
+  "desc": "So when you place your hand on a table, you never reach the table.",
+  "text": "So when you place your hand on a table, you never reach the table.",
+  "queries": [
+   [
+    "pixabay_video",
+    "wood support"
+   ],
+   [
+    "pixabay_video",
+    "weight bearing"
+   ]
+  ],
+  "pick": "nasa_PIA07911",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 44
+ },
+ {
+  "id": 45,
+  "at": "You reach the invisible",
+  "desc": "You reach the invisible edge where its electrons push back against yours. It is ",
+  "text": "You reach the invisible edge where its electrons push back against yours. It is not a collision.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atomic gap"
+   ],
+   [
+    "pixabay_video",
+    "tiny space"
+   ],
+   [
+    "nasa_image",
+    "atomic gap"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd2043",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 45
+ },
+ {
+  "id": 46,
+  "at": "It is more like",
+  "desc": "It is more like two fields leaning on each other. You can see this force at work",
+  "text": "It is more like two fields leaning on each other. You can see this force at work.",
+  "queries": [
+   [
+    "pixabay_video",
+    "strange thought"
+   ],
+   [
+    "pixabay_video",
+    "quantum pause"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 46
+ },
+ {
+  "id": 47,
+  "at": "Rub a balloon on",
+  "desc": "Rub a balloon on your hair, and it sticks to a wall.",
+  "text": "Rub a balloon on your hair, and it sticks to a wall.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Pauli principle"
+   ],
+   [
+    "pixabay_video",
+    "exclusion rule"
+   ]
+  ],
+  "pick": "nasa_PIA20695",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 47
+ },
+ {
+  "id": 48,
+  "at": "You have only moved",
+  "desc": "You have only moved a few electrons, yet the force is strong enough to hold a ba",
+  "text": "You have only moved a few electrons, yet the force is strong enough to hold a balloon against gravity.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Pauli 1925"
+   ],
+   [
+    "pixabay_video",
+    "quantum exclusion"
+   ]
+  ],
+  "pick": "nasa_PIA04922",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 48
+ },
+ {
+  "id": 49,
+  "at": "Now imagine that force",
+  "desc": "Now imagine that force acting across every atom in your hand.",
+  "text": "Now imagine that force acting across every atom in your hand.",
+  "queries": [
+   [
+    "pixabay_video",
+    "quantum seats"
+   ],
+   [
+    "pixabay_video",
+    "electron occupancy"
+   ]
+  ],
+  "pick": "nasa_PIA04924",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 49
+ },
+ {
+  "id": 50,
+  "at": "That is why a",
+  "desc": "That is why a thin sheet of wood can hold up your whole weight.",
+  "text": "That is why a thin sheet of wood can hold up your whole weight.",
+  "queries": [
+   [
+    "pixabay_video",
+    "theater seats"
+   ],
+   [
+    "pixabay_video",
+    "quantum analogy"
+   ]
+  ],
+  "pick": "nasa_astronomers-set-a-new-galaxy-distance-record_17389972462_o",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 50
+ },
+ {
+  "id": 51,
+  "at": "And that small gap,",
+  "desc": "And that small gap, about as wide as an atom, always stays.",
+  "text": "And that small gap, about as wide as an atom, always stays.",
+  "queries": [
+   [
+    "pixabay_video",
+    "electron shells"
+   ],
+   [
+    "pixabay_video",
+    "energy levels"
+   ]
+  ],
+  "pick": "nasa_PIA12174",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 51
+ },
+ {
+  "id": 52,
+  "at": "Think about that for",
+  "desc": "Think about that for a moment, because it gets stranger.",
+  "text": "Think about that for a moment, because it gets stranger.",
+  "queries": [
+   [
+    "pixabay_video",
+    "periodic table"
+   ],
+   [
+    "pixabay_video",
+    "electron configuration"
+   ]
+  ],
+  "pick": "nasa_PIA17246",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 52
+ },
+ {
+  "id": 53,
+  "at": "There is a second",
+  "desc": "There is a second reason, and it is even more bizarre.",
+  "text": "There is a second reason, and it is even more bizarre.",
+  "queries": [
+   [
+    "pixabay_video",
+    "chemical bonding"
+   ],
+   [
+    "pixabay_video",
+    "electron sharing"
+   ]
+  ],
+  "pick": "px34684",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 53
+ },
+ {
+  "id": 54,
+  "at": "It is called the",
+  "desc": "It is called the Pauli exclusion principle. Wolfgang Pauli worked it out in 1925",
+  "text": "It is called the Pauli exclusion principle. Wolfgang Pauli worked it out in 1925.",
+  "queries": [
+   [
+    "pixabay_video",
+    "metal conductivity"
+   ],
+   [
+    "pixabay_video",
+    "electron flow"
+   ]
+  ],
+  "pick": "px140141",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 54
+ },
+ {
+  "id": 55,
+  "at": "It says that two",
+  "desc": "It says that two electrons of the same kind cannot sit in exactly the same quant",
+  "text": "It says that two electrons of the same kind cannot sit in exactly the same quantum state.",
+  "queries": [
+   [
+    "pixabay_video",
+    "repulsion exclusion"
+   ],
+   [
+    "pixabay_video",
+    "solid feel"
+   ]
+  ],
+  "pick": "nasa_PIA07911",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 55
+ },
+ {
+  "id": 56,
+  "at": "Think of a theater",
+  "desc": "Think of a theater where every seat can hold only one person.",
+  "text": "Think of a theater where every seat can hold only one person.",
+  "queries": [
+   [
+    "pixabay_video",
+    "floor support"
+   ],
+   [
+    "pixabay_video",
+    "atomic resistance"
+   ],
+   [
+    "nasa_image",
+    "atomic resistance"
+   ]
+  ],
+  "pick": "nasa_KSC-20180411-PH_CSH01_0029",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 56
+ },
+ {
+  "id": 57,
+  "at": "When the seats near",
+  "desc": "When the seats near the front fill up, the next people must sit farther back.",
+  "text": "When the seats near the front fill up, the next people must sit farther back.",
+  "queries": [
+   [
+    "pixabay_video",
+    "solid collapse"
+   ],
+   [
+    "pixabay_video",
+    "atomic crumple"
+   ],
+   [
+    "nasa_image",
+    "atomic crumple"
+   ]
+  ],
+  "pick": "nasa_PIA04922",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 57
+ },
+ {
+  "id": 58,
+  "at": "Electrons behave the same",
+  "desc": "Electrons behave the same way.",
+  "text": "Electrons behave the same way.",
+  "queries": [
+   [
+    "pixabay_video",
+    "hard balls"
+   ],
+   [
+    "pixabay_video",
+    "atom myth"
+   ],
+   [
+    "nasa_image",
+    "atom myth"
+   ]
+  ],
+  "pick": "px206170",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 58
+ },
+ {
+  "id": 59,
+  "at": "If you try to",
+  "desc": "If you try to squeeze atoms closer, the electrons run out of free seats,",
+  "text": "If you try to squeeze atoms closer, the electrons run out of free seats,",
+  "queries": [
+   [
+    "pixabay_video",
+    "electron rules"
+   ],
+   [
+    "pixabay_video",
+    "touch origin"
+   ]
+  ],
+  "pick": "nasa_PIA04924",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 59
+ },
+ {
+  "id": 60,
+  "at": "and some of them",
+  "desc": "and some of them are forced into higher energy.",
+  "text": "and some of them are forced into higher energy.",
+  "queries": [
+   [
+    "pixabay_video",
+    "skin nerves"
+   ],
+   [
+    "pixabay_video",
+    "pressure sensors"
+   ]
+  ],
+  "pick": "px362487",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 60
+ },
+ {
+  "id": 61,
+  "at": "That costs energy, so",
+  "desc": "That costs energy, so the atoms resist being squeezed. There is a famous consequ",
+  "text": "That costs energy, so the atoms resist being squeezed. There is a famous consequence of this rule.",
+  "queries": [
+   [
+    "pixabay_video",
+    "fingertip electrons"
+   ],
+   [
+    "pixabay_video",
+    "surface push"
+   ]
+  ],
+  "pick": "nasa_astronomers-set-a-new-galaxy-distance-record_17389972462_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 61
+ },
+ {
+  "id": 62,
+  "at": "It is the reason",
+  "desc": "It is the reason atoms have different shells, and why the periodic table looks t",
+  "text": "It is the reason atoms have different shells, and why the periodic table looks the way it does.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nerve signals"
+   ],
+   [
+    "pixabay_video",
+    "brain perception"
+   ]
+  ],
+  "pick": "px94744",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 62
+ },
+ {
+  "id": 63,
+  "at": "Chemistry itself comes from",
+  "desc": "Chemistry itself comes from electrons filling seats.",
+  "text": "Chemistry itself comes from electrons filling seats.",
+  "queries": [
+   [
+    "pixabay_video",
+    "hard rough warm"
+   ],
+   [
+    "pixabay_video",
+    "touch descriptors"
+   ]
+  ],
+  "pick": "nasa_PIA12174",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 63
+ },
+ {
+  "id": 64,
+  "at": "Even the way metals",
+  "desc": "Even the way metals conduct electricity traces back to this one simple rule abou",
+  "text": "Even the way metals conduct electricity traces back to this one simple rule about who can sit where.",
+  "queries": [
+   [
+    "pixabay_video",
+    "object perception"
+   ],
+   [
+    "pixabay_video",
+    "skin response"
+   ]
+  ],
+  "pick": "nasa_PIA17246",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 64
+ },
+ {
+  "id": 65,
+  "at": "Together, electric repulsion and",
+  "desc": "Together, electric repulsion and the exclusion rule are why a table feels solid,",
+  "text": "Together, electric repulsion and the exclusion rule are why a table feels solid,",
+  "queries": [
+   [
+    "pixabay_video",
+    "brain story"
+   ],
+   [
+    "pixabay_video",
+    "force narrative"
+   ]
+  ],
+  "pick": "nasa_PIA07911",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 65
+ },
+ {
+  "id": 66,
+  "at": "why a floor holds",
+  "desc": "why a floor holds you up, and why you do not sink into your chair.",
+  "text": "why a floor holds you up, and why you do not sink into your chair.",
+  "queries": [
+   [
+    "pixabay_video",
+    "touch difference"
+   ],
+   [
+    "pixabay_video",
+    "force vs contact"
+   ]
+  ],
+  "pick": "nasa_PIA08787",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 66
+ },
+ {
+  "id": 67,
+  "at": "Without them, atoms would",
+  "desc": "Without them, atoms would collapse into each other, and every solid thing would ",
+  "text": "Without them, atoms would collapse into each other, and every solid thing would crumple into a tiny dot.",
+  "queries": [
+   [
+    "pixabay_video",
+    "billiard balls"
+   ],
+   [
+    "pixabay_video",
+    "collision myth"
+   ]
+  ],
+  "pick": "px107019",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 67
+ },
+ {
+  "id": 68,
+  "at": "The reason this world",
+  "desc": "The reason this world feels firm is not because atoms are tiny hard balls.",
+  "text": "The reason this world feels firm is not because atoms are tiny hard balls.",
+  "queries": [
+   [
+    "pixabay_video",
+    "long-range force"
+   ],
+   [
+    "pixabay_video",
+    "tiny gap"
+   ]
+  ],
+  "pick": "nasa_PIA14090",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 68
+ },
+ {
+  "id": 69,
+  "at": "It is because of",
+  "desc": "It is because of two rules about electrons. So where does the feeling of touch c",
+  "text": "It is because of two rules about electrons. So where does the feeling of touch come from?",
+  "queries": [
+   [
+    "pixabay_video",
+    "hot touch"
+   ],
+   [
+    "pixabay_video",
+    "thermal reflex"
+   ]
+  ],
+  "pick": "nasa_PIA14417",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 69
+ },
+ {
+  "id": 70,
+  "at": "It starts in your",
+  "desc": "It starts in your skin. Nerve endings there sense pressure and tiny bends in the",
+  "text": "It starts in your skin. Nerve endings there sense pressure and tiny bends in the surface.",
+  "queries": [
+   [
+    "pixabay_video",
+    "spinal reflex"
+   ],
+   [
+    "pixabay_video",
+    "quick response"
+   ]
+  ],
+  "pick": "nasa_astronomers-set-a-new-galaxy-distance-record_17389972462_o",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 70
+ },
+ {
+  "id": 71,
+  "at": "When the electrons in",
+  "desc": "When the electrons in your fingertip push on the electrons in an object,",
+  "text": "When the electrons in your fingertip push on the electrons in an object,",
+  "queries": [
+   [
+    "pixabay_video",
+    "electron force"
+   ],
+   [
+    "pixabay_video",
+    "sensation start"
+   ],
+   [
+    "nasa_image",
+    "star forming region"
+   ]
+  ],
+  "pick": "nasa_PIA14415",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 71
+ },
+ {
+  "id": 72,
+  "at": "the skin is pressed",
+  "desc": "the skin is pressed in just a little.",
+  "text": "the skin is pressed in just a little.",
+  "queries": [
+   [
+    "pixabay_video",
+    "breeze handshake"
+   ],
+   [
+    "pixabay_video",
+    "force consistency"
+   ]
+  ],
+  "pick": "nasa_PIA12174",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 72
+ },
+ {
+  "id": 73,
+  "at": "Those nerves send electric",
+  "desc": "Those nerves send electric signals to your brain, and your brain builds the sens",
+  "text": "Those nerves send electric signals to your brain, and your brain builds the sensation.",
+  "queries": [
+   [
+    "pixabay_video",
+    "video subscribe"
+   ],
+   [
+    "pixabay_video",
+    "channel reminder"
+   ]
+  ],
+  "pick": "nasa_PIA17246",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 73
+ },
+ {
+  "id": 74,
+  "at": "It tells you this",
+  "desc": "It tells you this is hard, this is rough, this is warm.",
+  "text": "It tells you this is hard, this is rough, this is warm.",
+  "queries": [
+   [
+    "pixabay_video",
+    "twist promised"
+   ],
+   [
+    "pixabay_video",
+    "final reveal"
+   ]
+  ],
+  "pick": "nasa_PIA07911",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 74
+ },
+ {
+  "id": 75,
+  "at": "You never feel the",
+  "desc": "You never feel the object itself. You feel your own skin responding to a force.",
+  "text": "You never feel the object itself. You feel your own skin responding to a force.",
+  "queries": [
+   [
+    "pixabay_video",
+    "touch definition"
+   ],
+   [
+    "pixabay_video",
+    "atomic contact"
+   ],
+   [
+    "nasa_image",
+    "atomic contact"
+   ]
+  ],
+  "pick": "nasa_PIA08787",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 75
+ },
+ {
+  "id": 76,
+  "at": "Touch is a story",
+  "desc": "Touch is a story your brain tells about a push you cannot see.",
+  "text": "Touch is a story your brain tells about a push you cannot see.",
+  "queries": [
+   [
+    "pixabay_video",
+    "van der Waals"
+   ],
+   [
+    "pixabay_video",
+    "weak attraction"
+   ]
+  ],
+  "pick": "nasa_PIA07902",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 76
+ },
+ {
+  "id": 77,
+  "at": "And this makes touch",
+  "desc": "And this makes touch very different from what we imagine.",
+  "text": "And this makes touch very different from what we imagine.",
+  "queries": [
+   [
+    "pixabay_video",
+    "force balance"
+   ],
+   [
+    "pixabay_video",
+    "atomic spring"
+   ],
+   [
+    "nasa_image",
+    "atomic spring"
+   ]
+  ],
+  "pick": "nasa_ED05-0082-03",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 77
+ },
+ {
+  "id": 78,
+  "at": "It is not contact,",
+  "desc": "It is not contact, like two billiard balls clicking together.",
+  "text": "It is not contact, like two billiard balls clicking together.",
+  "queries": [
+   [
+    "pixabay_video",
+    "contact point"
+   ],
+   [
+    "pixabay_video",
+    "balance zone"
+   ]
+  ],
+  "pick": "nasa_PIA14090",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 78
+ },
+ {
+  "id": 79,
+  "at": "It is a long-range",
+  "desc": "It is a long-range force acting across a gap too small for any eye to see.",
+  "text": "It is a long-range force acting across a gap too small for any eye to see.",
+  "queries": [
+   [
+    "pixabay_video",
+    "no electron merge"
+   ],
+   [
+    "pixabay_video",
+    "force contact"
+   ]
+  ],
+  "pick": "nasa_PIA14417",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 79
+ },
+ {
+  "id": 80,
+  "at": "Here is a fun",
+  "desc": "Here is a fun check. Touch something hot and your hand pulls back before you eve",
+  "text": "Here is a fun check. Touch something hot and your hand pulls back before you even think.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atomic gap"
+   ],
+   [
+    "pixabay_video",
+    "touch scale"
+   ],
+   [
+    "nasa_image",
+    "atomic gap"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd2042",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 80
+ },
+ {
+  "id": 81,
+  "at": "That reflex runs through",
+  "desc": "That reflex runs through your spinal cord, not your brain.",
+  "text": "That reflex runs through your spinal cord, not your brain.",
+  "queries": [
+   [
+    "pixabay_video",
+    "dual truth"
+   ],
+   [
+    "pixabay_video",
+    "physics lesson"
+   ]
+  ],
+  "pick": "nasa_PIA04225",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 81
+ },
+ {
+  "id": 82,
+  "at": "Even then, the signal",
+  "desc": "Even then, the signal began as a force between electrons.",
+  "text": "Even then, the signal began as a force between electrons.",
+  "queries": [
+   [
+    "pixabay_video",
+    "solid world"
+   ],
+   [
+    "pixabay_video",
+    "force built"
+   ]
+  ],
+  "pick": "px143641",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 82
+ },
+ {
+  "id": 83,
+  "at": "Every sensation of touch,",
+  "desc": "Every sensation of touch, from a gentle breeze to a firm handshake,",
+  "text": "Every sensation of touch, from a gentle breeze to a firm handshake,",
+  "queries": [
+   [
+    "pixabay_video",
+    "odd feeling"
+   ],
+   [
+    "pixabay_video",
+    "common reaction"
+   ]
+  ],
+  "pick": "nasa_PIA15658",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 83
+ },
+ {
+  "id": 84,
+  "at": "begins as the same",
+  "desc": "begins as the same basic push across a tiny gap.",
+  "text": "begins as the same basic push across a tiny gap.",
+  "queries": [
+   [
+    "pixabay_video",
+    "language evolution"
+   ],
+   [
+    "pixabay_video",
+    "word origin"
+   ]
+  ],
+  "pick": "px207540",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 84
+ },
+ {
+  "id": 85,
+  "at": "If you enjoy ideas",
+  "desc": "If you enjoy ideas like this, like the video,",
+  "text": "If you enjoy ideas like this, like the video,",
+  "queries": [
+   [
+    "pixabay_video",
+    "daily words"
+   ],
+   [
+    "pixabay_video",
+    "scientific precision"
+   ]
+  ],
+  "pick": "px197486",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 85
+ },
+ {
+  "id": 86,
+  "at": "subscribe, and tap the",
+  "desc": "subscribe, and tap the bell icon so you never miss the next chapter of the story",
+  "text": "subscribe, and tap the bell icon so you never miss the next chapter of the story.",
+  "queries": [
+   [
+    "pixabay_video",
+    "zoomed physics"
+   ],
+   [
+    "pixabay_video",
+    "new terminology"
+   ]
+  ],
+  "pick": "px159409",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 86
+ },
+ {
+  "id": 87,
+  "at": "And now, the twist",
+  "desc": "And now, the twist I promised you.",
+  "text": "And now, the twist I promised you.",
+  "queries": [
+   [
+    "pixabay_video",
+    "new view"
+   ],
+   [
+    "pixabay_video",
+    "hand perception"
+   ]
+  ],
+  "pick": "nasa_PIA08787",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 87
+ },
+ {
+  "id": 88,
+  "at": "Some physicists argue that",
+  "desc": "Some physicists argue that the word touch needs a careful definition.",
+  "text": "Some physicists argue that the word touch needs a careful definition.",
+  "queries": [
+   [
+    "pixabay_video",
+    "subscribe reminder"
+   ],
+   [
+    "pixabay_video",
+    "channel call"
+   ]
+  ],
+  "pick": "nasa_PIA14090",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 88
+ },
+ {
+  "id": 89,
+  "at": "Philip Moriarty at the",
+  "desc": "Philip Moriarty at the University of Nottingham points out that at the atomic sc",
+  "text": "Philip Moriarty at the University of Nottingham points out that at the atomic scale,",
+  "queries": [
+   [
+    "pixabay_video",
+    "next feeling"
+   ],
+   [
+    "pixabay_video",
+    "future topic"
+   ]
+  ],
+  "pick": "nasa_PIA14417",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 89
+ },
+ {
+  "id": 90,
+  "at": "contact can mean the",
+  "desc": "contact can mean the point where attraction and repulsion between atoms balance ",
+  "text": "contact can mean the point where attraction and repulsion between atoms balance out.",
+  "queries": [
+   [
+    "pixabay_video",
+    "science questions"
+   ],
+   [
+    "pixabay_video",
+    "viewer queries"
+   ]
+  ],
+  "pick": "px141578",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 90
+ },
+ {
+  "id": 91,
+  "at": "Atoms attract each other",
+  "desc": "Atoms attract each other weakly when they are a little apart, through something ",
+  "text": "Atoms attract each other weakly when they are a little apart, through something called the van der Waals force.",
+  "queries": [
+   [
+    "pixabay_video",
+    "next video"
+   ],
+   [
+    "pixabay_video",
+    "black hole curiosity"
+   ],
+   [
+    "nasa_image",
+    "black hole curiosity"
+   ]
+  ],
+  "pick": "nasa_PIA26310",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 91
+ },
+ {
+  "id": 92,
+  "at": "They repel each other",
+  "desc": "They repel each other when they get too close.",
+  "text": "They repel each other when they get too close.",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole vacuum"
+   ],
+   [
+    "pixabay_video",
+    "cosmic suction"
+   ],
+   [
+    "nasa_image",
+    "black hole vacuum"
+   ],
+   [
+    "nasa_image",
+    "cosmic suction"
+   ]
+  ],
+  "pick": "nasa_9809344",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 92
+ },
+ {
+  "id": 93,
+  "at": "In between sits a",
+  "desc": "In between sits a sweet spot, where the forces cancel.",
+  "text": "In between sits a sweet spot, where the forces cancel.",
+  "queries": [
+   [
+    "pixabay_video",
+    "cosmic vacuum"
+   ],
+   [
+    "pixabay_video",
+    "black hole myth"
+   ],
+   [
+    "nasa_image",
+    "cosmic vacuum"
+   ],
+   [
+    "nasa_image",
+    "black hole myth"
+   ]
+  ],
+  "pick": "px211693",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 93
+ },
+ {
+  "id": 94,
+  "at": "In that sense, atoms",
+  "desc": "In that sense, atoms do make contact, in the way that a ball rests on a spring.",
+  "text": "In that sense, atoms do make contact, in the way that a ball rests on a spring.",
+  "queries": [
+   [
+    "pixabay_video",
+    "next wonder"
+   ],
+   [
+    "pixabay_video",
+    "gravity extremes"
+   ]
+  ],
+  "pick": "px141477",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 94
+ },
+ {
+  "id": 95,
+  "at": "So the honest answer",
+  "desc": "So the honest answer is this. You never touch things in the sense of electrons m",
+  "text": "So the honest answer is this. You never touch things in the sense of electrons merging.",
+  "queries": [
+   [
+    "pixabay_video",
+    "future explore"
+   ],
+   [
+    "pixabay_video",
+    "space phenomena"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ]
+  ],
+  "pick": "px338817",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 95
+ },
+ {
+  "id": 96,
+  "at": "But you do touch",
+  "desc": "But you do touch them in the sense that matters,",
+  "text": "But you do touch them in the sense that matters,",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy view"
+   ],
+   [
+    "pixabay_video",
+    "deep space"
+   ],
+   [
+    "nasa_image",
+    "colliding galaxies"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ]
+  ],
+  "pick": "nasa_PIA04213",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 96
+ },
+ {
+  "id": 97,
+  "at": "a balance of forces",
+  "desc": "a balance of forces in a gap about as wide as one atom.",
+  "text": "a balance of forces in a gap about as wide as one atom.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula swirl"
+   ],
+   [
+    "pixabay_video",
+    "stellar nursery"
+   ],
+   [
+    "nasa_image",
+    "crab nebula"
+   ]
+  ],
+  "pick": "px197786",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 97
+ },
+ {
+  "id": 98,
+  "at": "Both ideas are true.",
+  "desc": "Both ideas are true. And that is the lesson.",
+  "text": "Both ideas are true. And that is the lesson.",
+  "queries": [
+   [
+    "pixabay_video",
+    "star field"
+   ],
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "nasa_image",
+    "star cluster"
+   ],
+   [
+    "nasa_image",
+    "milky way spitzer"
+   ]
+  ],
+  "pick": "nasa_PIA12348",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 98
+ },
+ {
+  "id": 99,
+  "at": "The solid world you",
+  "desc": "The solid world you feel is real, but it is built from forces, not from hard lit",
+  "text": "The solid world you feel is real, but it is built from forces, not from hard little pieces.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sunlight"
+   ],
+   [
+    "pixabay_video",
+    "solar corona"
+   ],
+   [
+    "nasa_image",
+    "solar corona"
+   ]
+  ],
+  "pick": "nasa_KSC-20180419-PH_KLS01_0047",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 99
+ },
+ {
+  "id": 100,
+  "at": "If the idea feels",
+  "desc": "If the idea feels odd, you are not alone.",
+  "text": "If the idea feels odd, you are not alone.",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet Earth"
+   ],
+   [
+    "pixabay_video",
+    "blue marble"
+   ],
+   [
+    "nasa_image",
+    "saturn rings"
+   ]
+  ],
+  "pick": "nasa_PIA10081",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 100
+ },
+ {
+  "id": 101,
+  "at": "Scientists often say that",
+  "desc": "Scientists often say that our everyday words, like touch and solid, were invente",
+  "text": "Scientists often say that our everyday words, like touch and solid, were invented long before anyone knew about atoms.",
+  "queries": [
+   [
+    "pixabay_video",
+    "moon surface"
+   ],
+   [
+    "pixabay_video",
+    "lunar landscape"
+   ],
+   [
+    "nasa_image",
+    "full moon"
+   ]
+  ],
+  "pick": "nasa_PIA07763",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 101
+ },
+ {
+  "id": 102,
+  "at": "They work well for",
+  "desc": "They work well for daily life. They simply stop being precise when we zoom in fa",
+  "text": "They work well for daily life. They simply stop being precise when we zoom in far enough,",
+  "queries": [
+   [
+    "pixabay_video",
+    "telescope lens"
+   ],
+   [
+    "pixabay_video",
+    "observatory view"
+   ],
+   [
+    "nasa_image",
+    "telescope lens"
+   ]
+  ],
+  "pick": "nasa_sts061-65-015",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 102
+ },
+ {
+  "id": 103,
+  "at": "and then physics has",
+  "desc": "and then physics has to give us better words.",
+  "text": "and then physics has to give us better words.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atom diagram"
+   ],
+   [
+    "pixabay_video",
+    "quantum illustration"
+   ],
+   [
+    "nasa_image",
+    "atom diagram"
+   ]
+  ],
+  "pick": "nasa_PIA08787",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 103
+ },
+ {
+  "id": 104,
+  "at": "If this gave you",
+  "desc": "If this gave you a new view of your own hands,",
+  "text": "If this gave you a new view of your own hands,",
+  "queries": [
+   [
+    "pixabay_video",
+    "particle collision"
+   ],
+   [
+    "pixabay_video",
+    "accelerator image"
+   ],
+   [
+    "nasa_image",
+    "particle collision"
+   ]
+  ],
+  "pick": "nasa_ARC-1983-A83-0768-3",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 104
+ },
+ {
+  "id": 105,
+  "at": "like the video, subscribe,",
+  "desc": "like the video, subscribe, and tap the bell icon. And now it is your turn.",
+  "text": "like the video, subscribe, and tap the bell icon. And now it is your turn.",
+  "queries": [
+   [
+    "pixabay_video",
+    "laboratory glassware"
+   ],
+   [
+    "pixabay_video",
+    "science lab"
+   ]
+  ],
+  "pick": "px216230",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 105
+ },
+ {
+  "id": 106,
+  "at": "What everyday feeling do",
+  "desc": "What everyday feeling do you want us to explain next?",
+  "text": "What everyday feeling do you want us to explain next?",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice crystal"
+   ],
+   [
+    "pixabay_video",
+    "frozen water"
+   ]
+  ],
+  "pick": "px252820",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 106
+ },
+ {
+  "id": 107,
+  "at": "Ask your science question",
+  "desc": "Ask your science question in the comments, and we will answer as many as we can.",
+  "text": "Ask your science question in the comments, and we will answer as many as we can.",
+  "queries": [
+   [
+    "pixabay_video",
+    "water drop"
+   ],
+   [
+    "pixabay_video",
+    "liquid sphere"
+   ]
+  ],
+  "pick": "px2805",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 107
+ },
+ {
+  "id": 108,
+  "at": "And next time: ever",
+  "desc": "And next time: ever wonder why black holes don\u2019t suck everything around them lik",
+  "text": "And next time: ever wonder why black holes don\u2019t suck everything around them like cosmic vacuum cleaners? Find out next.",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin closeup"
+   ],
+   [
+    "pixabay_video",
+    "metal disc"
+   ]
+  ],
+  "pick": "px203874",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 108
+ }
+]
