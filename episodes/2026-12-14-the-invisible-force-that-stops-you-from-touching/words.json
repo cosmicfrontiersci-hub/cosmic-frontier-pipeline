@@ -1,0 +1,602 @@
+[
+ {
+  "text": "What",
+  "start": 0.1,
+  "end": 0.336
+ },
+ {
+  "text": "if",
+  "start": 0.35,
+  "end": 0.461
+ },
+ {
+  "text": "everything",
+  "start": 0.475,
+  "end": 0.85
+ },
+ {
+  "text": "you",
+  "start": 0.864,
+  "end": 0.989
+ },
+ {
+  "text": "feel",
+  "start": 1.003,
+  "end": 1.336
+ },
+ {
+  "text": "is",
+  "start": 1.35,
+  "end": 1.433
+ },
+ {
+  "text": "just",
+  "start": 1.447,
+  "end": 1.656
+ },
+ {
+  "text": "a",
+  "start": 1.669,
+  "end": 1.711
+ },
+ {
+  "text": "force",
+  "start": 1.725,
+  "end": 2.1
+ },
+ {
+  "text": "field",
+  "start": 2.114,
+  "end": 2.489
+ },
+ {
+  "text": "When",
+  "start": 2.897,
+  "end": 3.119
+ },
+ {
+  "text": "your",
+  "start": 3.133,
+  "end": 3.231
+ },
+ {
+  "text": "fingertip",
+  "start": 3.244,
+  "end": 3.772
+ },
+ {
+  "text": "meets",
+  "start": 3.786,
+  "end": 3.994
+ },
+ {
+  "text": "a",
+  "start": 4.008,
+  "end": 4.064
+ },
+ {
+  "text": "table",
+  "start": 4.078,
+  "end": 4.439
+ },
+ {
+  "text": "the",
+  "start": 4.453,
+  "end": 4.55
+ },
+ {
+  "text": "atoms",
+  "start": 4.564,
+  "end": 5.008
+ },
+ {
+  "text": "never",
+  "start": 5.022,
+  "end": 5.397
+ },
+ {
+  "text": "actually",
+  "start": 5.411,
+  "end": 5.869
+ },
+ {
+  "text": "collide",
+  "start": 5.883,
+  "end": 6.439
+ },
+ {
+  "text": "Each",
+  "start": 6.842,
+  "end": 7.161
+ },
+ {
+  "text": "atom",
+  "start": 7.175,
+  "end": 7.508
+ },
+ {
+  "text": "is",
+  "start": 7.578,
+  "end": 7.661
+ },
+ {
+  "text": "surrounded",
+  "start": 7.675,
+  "end": 8.231
+ },
+ {
+  "text": "by",
+  "start": 8.244,
+  "end": 8.397
+ },
+ {
+  "text": "a",
+  "start": 8.411,
+  "end": 8.494
+ },
+ {
+  "text": "cloud",
+  "start": 8.508,
+  "end": 8.953
+ },
+ {
+  "text": "of",
+  "start": 8.967,
+  "end": 9.036
+ },
+ {
+  "text": "electrons",
+  "start": 9.05,
+  "end": 9.731
+ },
+ {
+  "text": "that",
+  "start": 9.744,
+  "end": 9.911
+ },
+ {
+  "text": "repel",
+  "start": 9.925,
+  "end": 10.314
+ },
+ {
+  "text": "each",
+  "start": 10.328,
+  "end": 10.481
+ },
+ {
+  "text": "other",
+  "start": 10.494,
+  "end": 10.758
+ },
+ {
+  "text": "with",
+  "start": 10.772,
+  "end": 10.953
+ },
+ {
+  "text": "electromagnetic",
+  "start": 10.981,
+  "end": 11.925
+ },
+ {
+  "text": "force",
+  "start": 11.939,
+  "end": 12.494
+ },
+ {
+  "text": "At",
+  "start": 12.897,
+  "end": 13.092
+ },
+ {
+  "text": "the",
+  "start": 13.106,
+  "end": 13.175
+ },
+ {
+  "text": "same",
+  "start": 13.189,
+  "end": 13.494
+ },
+ {
+  "text": "time",
+  "start": 13.508,
+  "end": 13.8
+ },
+ {
+  "text": "the",
+  "start": 13.814,
+  "end": 13.911
+ },
+ {
+  "text": "Pauli",
+  "start": 13.925,
+  "end": 14.411
+ },
+ {
+  "text": "exclusion",
+  "start": 14.425,
+  "end": 15.022
+ },
+ {
+  "text": "principle",
+  "start": 15.036,
+  "end": 15.606
+ },
+ {
+  "text": "forbids",
+  "start": 15.619,
+  "end": 16.078
+ },
+ {
+  "text": "electrons",
+  "start": 16.092,
+  "end": 16.731
+ },
+ {
+  "text": "from",
+  "start": 16.744,
+  "end": 16.939
+ },
+ {
+  "text": "occupying",
+  "start": 16.967,
+  "end": 17.661
+ },
+ {
+  "text": "the",
+  "start": 17.675,
+  "end": 17.744
+ },
+ {
+  "text": "same",
+  "start": 17.758,
+  "end": 18.092
+ },
+ {
+  "text": "quantum",
+  "start": 18.106,
+  "end": 18.467
+ },
+ {
+  "text": "state",
+  "start": 18.481,
+  "end": 18.869
+ },
+ {
+  "text": "so",
+  "start": 19.342,
+  "end": 19.425
+ },
+ {
+  "text": "their",
+  "start": 19.439,
+  "end": 19.592
+ },
+ {
+  "text": "clouds",
+  "start": 19.606,
+  "end": 20.064
+ },
+ {
+  "text": "cannot",
+  "start": 20.078,
+  "end": 20.522
+ },
+ {
+  "text": "squeeze",
+  "start": 20.536,
+  "end": 20.925
+ },
+ {
+  "text": "together",
+  "start": 20.939,
+  "end": 21.425
+ },
+ {
+  "text": "The",
+  "start": 21.828,
+  "end": 22.022
+ },
+ {
+  "text": "result",
+  "start": 22.036,
+  "end": 22.467
+ },
+ {
+  "text": "is",
+  "start": 22.494,
+  "end": 22.647
+ },
+ {
+  "text": "a",
+  "start": 22.661,
+  "end": 22.731
+ },
+ {
+  "text": "tiny",
+  "start": 22.744,
+  "end": 23.119
+ },
+ {
+  "text": "cushion",
+  "start": 23.133,
+  "end": 23.494
+ },
+ {
+  "text": "of",
+  "start": 23.508,
+  "end": 23.619
+ },
+ {
+  "text": "energy",
+  "start": 23.689,
+  "end": 24.036
+ },
+ {
+  "text": "that",
+  "start": 24.05,
+  "end": 24.244
+ },
+ {
+  "text": "pushes",
+  "start": 24.258,
+  "end": 24.675
+ },
+ {
+  "text": "back",
+  "start": 24.689,
+  "end": 25.008
+ },
+ {
+  "text": "on",
+  "start": 25.022,
+  "end": 25.119
+ },
+ {
+  "text": "your",
+  "start": 25.133,
+  "end": 25.244
+ },
+ {
+  "text": "skin",
+  "start": 25.258,
+  "end": 25.772
+ },
+ {
+  "text": "creating",
+  "start": 26.119,
+  "end": 26.619
+ },
+ {
+  "text": "the",
+  "start": 26.633,
+  "end": 26.703
+ },
+ {
+  "text": "sensation",
+  "start": 26.717,
+  "end": 27.383
+ },
+ {
+  "text": "of",
+  "start": 27.397,
+  "end": 27.494
+ },
+ {
+  "text": "touch",
+  "start": 27.508,
+  "end": 27.967
+ },
+ {
+  "text": "Like",
+  "start": 28.492,
+  "end": 28.77
+ },
+ {
+  "text": "this",
+  "start": 28.784,
+  "end": 29.214
+ },
+ {
+  "text": "subscribe",
+  "start": 29.464,
+  "end": 30.048
+ },
+ {
+  "text": "and",
+  "start": 30.409,
+  "end": 30.506
+ },
+ {
+  "text": "tap",
+  "start": 30.52,
+  "end": 30.839
+ },
+ {
+  "text": "the",
+  "start": 30.853,
+  "end": 30.95
+ },
+ {
+  "text": "bell",
+  "start": 30.964,
+  "end": 31.256
+ },
+ {
+  "text": "so",
+  "start": 31.311,
+  "end": 31.45
+ },
+ {
+  "text": "you",
+  "start": 31.464,
+  "end": 31.589
+ },
+ {
+  "text": "never",
+  "start": 31.603,
+  "end": 31.881
+ },
+ {
+  "text": "miss",
+  "start": 31.895,
+  "end": 32.103
+ },
+ {
+  "text": "the",
+  "start": 32.117,
+  "end": 32.214
+ },
+ {
+  "text": "next",
+  "start": 32.228,
+  "end": 32.575
+ },
+ {
+  "text": "mystery",
+  "start": 32.589,
+  "end": 33.145
+ },
+ {
+  "text": "and",
+  "start": 33.436,
+  "end": 33.603
+ },
+ {
+  "text": "watch",
+  "start": 33.617,
+  "end": 33.867
+ },
+ {
+  "text": "the",
+  "start": 33.881,
+  "end": 33.992
+ },
+ {
+  "text": "full",
+  "start": 34.006,
+  "end": 34.353
+ },
+ {
+  "text": "video",
+  "start": 34.367,
+  "end": 34.811
+ },
+ {
+  "text": "through",
+  "start": 34.825,
+  "end": 34.992
+ },
+ {
+  "text": "the",
+  "start": 35.006,
+  "end": 35.131
+ },
+ {
+  "text": "link",
+  "start": 35.145,
+  "end": 35.45
+ },
+ {
+  "text": "in",
+  "start": 35.464,
+  "end": 35.534
+ },
+ {
+  "text": "the",
+  "start": 35.548,
+  "end": 35.631
+ },
+ {
+  "text": "description",
+  "start": 35.645,
+  "end": 36.256
+ },
+ {
+  "text": "Got",
+  "start": 36.664,
+  "end": 36.873
+ },
+ {
+  "text": "a",
+  "start": 36.886,
+  "end": 36.928
+ },
+ {
+  "text": "science",
+  "start": 36.942,
+  "end": 37.345
+ },
+ {
+  "text": "question",
+  "start": 37.359,
+  "end": 37.817
+ },
+ {
+  "text": "Ask",
+  "start": 38.22,
+  "end": 38.609
+ },
+ {
+  "text": "it",
+  "start": 38.623,
+  "end": 38.706
+ },
+ {
+  "text": "in",
+  "start": 38.72,
+  "end": 38.789
+ },
+ {
+  "text": "the",
+  "start": 38.803,
+  "end": 38.886
+ },
+ {
+  "text": "comments",
+  "start": 38.9,
+  "end": 39.581
+ },
+ {
+  "text": "The",
+  "start": 39.984,
+  "end": 40.178
+ },
+ {
+  "text": "invisible",
+  "start": 40.192,
+  "end": 40.748
+ },
+ {
+  "text": "force",
+  "start": 40.761,
+  "end": 41.15
+ },
+ {
+  "text": "that",
+  "start": 41.164,
+  "end": 41.317
+ },
+ {
+  "text": "stops",
+  "start": 41.331,
+  "end": 41.761
+ },
+ {
+  "text": "you",
+  "start": 41.775,
+  "end": 41.845
+ },
+ {
+  "text": "from",
+  "start": 41.859,
+  "end": 42.039
+ },
+ {
+  "text": "touching",
+  "start": 42.053,
+  "end": 42.498
+ }
+]

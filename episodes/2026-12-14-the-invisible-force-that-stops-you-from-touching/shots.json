@@ -1,0 +1,210 @@
+[
+ {
+  "id": 1,
+  "at": "What if everything you",
+  "desc": "What if everything you feel is just a force field?",
+  "text": "What if everything you feel is just a force field?",
+  "queries": [
+   [
+    "pixabay_video",
+    "force field"
+   ],
+   [
+    "pixabay_video",
+    "electromagnetic field"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "When your fingertip meets",
+  "desc": "When your fingertip meets a table the atoms never actually collide.",
+  "text": "When your fingertip meets a table the atoms never actually collide.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atom collision"
+   ],
+   [
+    "pixabay_video",
+    "atomic repulsion"
+   ],
+   [
+    "nasa_image",
+    "atom collision"
+   ],
+   [
+    "nasa_image",
+    "atomic repulsion"
+   ]
+  ],
+  "pick": "nasa_STS099-355-024",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "Each atom is surrounded",
+  "desc": "Each atom is surrounded by a cloud of electrons that repel each other with elect",
+  "text": "Each atom is surrounded by a cloud of electrons that repel each other with electromagnetic force.",
+  "queries": [
+   [
+    "pixabay_video",
+    "electron cloud"
+   ],
+   [
+    "pixabay_video",
+    "electromagnetic force"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "At the same time",
+  "desc": "At the same time the Pauli exclusion principle forbids electrons from occupying ",
+  "text": "At the same time the Pauli exclusion principle forbids electrons from occupying the same quantum state,",
+  "queries": [
+   [
+    "pixabay_video",
+    "Pauli exclusion"
+   ],
+   [
+    "pixabay_video",
+    "quantum state"
+   ]
+  ],
+  "pick": "px383627",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "so their clouds cannot",
+  "desc": "so their clouds cannot squeeze together.",
+  "text": "so their clouds cannot squeeze together.",
+  "queries": [
+   [
+    "pixabay_video",
+    "electron clouds"
+   ],
+   [
+    "pixabay_video",
+    "quantum pressure"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "The result is a",
+  "desc": "The result is a tiny cushion of energy that pushes back on your skin,",
+  "text": "The result is a tiny cushion of energy that pushes back on your skin,",
+  "queries": [
+   [
+    "pixabay_video",
+    "energy cushion"
+   ],
+   [
+    "pixabay_video",
+    "quantum vacuum"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "creating the sensation of",
+  "desc": "creating the sensation of touch.",
+  "text": "creating the sensation of touch.",
+  "queries": [
+   [
+    "pixabay_video",
+    "touch sensation"
+   ],
+   [
+    "pixabay_video",
+    "neural impulse"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "subscribe icon"
+   ],
+   [
+    "pixabay_video",
+    "notification bell"
+   ]
+  ],
+  "pick": "nasa_PIA20695",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "video link"
+   ],
+   [
+    "pixabay_video",
+    "description text"
+   ]
+  ],
+  "pick": "nasa_PIA04922",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. The invisible force that stops you from touching",
+  "text": "Ask it in the comments. The invisible force that stops you from touching",
+  "queries": [
+   [
+    "pixabay_video",
+    "invisible force"
+   ],
+   [
+    "pixabay_video",
+    "touch barrier"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
