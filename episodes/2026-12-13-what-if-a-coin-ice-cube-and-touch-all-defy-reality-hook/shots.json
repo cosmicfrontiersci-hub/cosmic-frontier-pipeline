@@ -1,0 +1,166 @@
+[
+ {
+  "id": 1,
+  "at": "A single coin can",
+  "desc": "A single coin can flip itself into a surprise that nobody can predict,",
+  "text": "A single coin can flip itself into a surprise that nobody can predict,",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin flip"
+   ],
+   [
+    "pixabay_video",
+    "quantum coin"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "an ice cube can",
+  "desc": "an ice cube can float on water even though it is the same material,",
+  "text": "an ice cube can float on water even though it is the same material,",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice cube floating"
+   ],
+   [
+    "pixabay_video",
+    "ice water"
+   ]
+  ],
+  "pick": "px292161",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "and the chair you",
+  "desc": "and the chair you sit on never truly touches you.",
+  "text": "and the chair you sit on never truly touches you.",
+  "queries": [
+   [
+    "pixabay_video",
+    "chair contact"
+   ],
+   [
+    "pixabay_video",
+    "floating chair"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Imagine a tiny crystal",
+  "desc": "Imagine a tiny crystal that births two particles whose spins lock together acros",
+  "text": "Imagine a tiny crystal that births two particles whose spins lock together across a room,",
+  "queries": [
+   [
+    "pixabay_video",
+    "entangled photons"
+   ],
+   [
+    "pixabay_video",
+    "quantum entanglement"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "a frozen lattice that",
+  "desc": "a frozen lattice that expands and makes water lighter than its own liquid,",
+  "text": "a frozen lattice that expands and makes water lighter than its own liquid,",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice lattice expansion"
+   ],
+   [
+    "pixabay_video",
+    "water density"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "and a sea of",
+  "desc": "and a sea of invisible forces that keep every surface just a breath apart.",
+  "text": "and a sea of invisible forces that keep every surface just a breath apart.",
+  "queries": [
+   [
+    "pixabay_video",
+    "vacuum fluctuations"
+   ],
+   [
+    "pixabay_video",
+    "quantum vacuum"
+   ]
+  ],
+  "pick": "px51313",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Stay with us as",
+  "desc": "Stay with us as we unravel three mind\u2011bending mysteries that rewrite how the uni",
+  "text": "Stay with us as we unravel three mind\u2011bending mysteries that rewrite how the universe works,",
+  "queries": [
+   [
+    "pixabay_video",
+    "mind bending mysteries"
+   ],
+   [
+    "pixabay_video",
+    "cosmic paradox"
+   ],
+   [
+    "nasa_image",
+    "cosmic paradox"
+   ]
+  ],
+  "pick": "px225171",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and discover a hidden",
+  "desc": "and discover a hidden twist that ties them all together.",
+  "text": "and discover a hidden twist that ties them all together.",
+  "queries": [
+   [
+    "pixabay_video",
+    "hidden twist"
+   ],
+   [
+    "pixabay_video",
+    "unified theory"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ }
+]

@@ -1,0 +1,33 @@
+{
+ "format": "compilation",
+ "title": "What If a Coin, Ice Cube, and Touch All Defy Reality",
+ "description": "Explore quantum entanglement with a coin analogy, then dive into the physics of particle spin, Bell's theorem, and why the connection cannot be used to send messages. We break down superposition, measurement, and the experimental proofs that keep the universe honest.\n\nDiscover why ice floats by examining water's molecular geometry, hydrogen bonding, and the expansion that occurs when liquid freezes. We compare densities, illustrate the lattice structure, and explain how this everyday oddity reveals deeper thermodynamic rules.\n\nFootage: Pixabay and NASA (public domain).\n\n#space #science #physics #universe #documentary",
+ "tags": [
+  "quantum entanglement",
+  "particle spin",
+  "Bell experiment",
+  "ice buoyancy",
+  "water density",
+  "hydrogen bond",
+  "solid liquid paradox",
+  "atomic forces",
+  "touch perception",
+  "physics everyday",
+  "science documentary",
+  "cosmic frontier science",
+  "quantum mechanics",
+  "thermodynamics",
+  "molecular structure"
+ ],
+ "privacy": "private",
+ "publishAt": "2026-12-13T15:00:00Z",
+ "playlist": "docs",
+ "slot": "compilation",
+ "thumb_words": "Defying Reality",
+ "parts": [
+  "2026-12-10-entanglement-can-t-send-messages-the-quantum-reality",
+  "2026-12-11-why-a-cube-of-ice-defies-gravity-on-earth",
+  "2026-12-12-you-never-actually-touch-anything-here-is-why"
+ ],
+ "generated_by": "llm-chain"
+}

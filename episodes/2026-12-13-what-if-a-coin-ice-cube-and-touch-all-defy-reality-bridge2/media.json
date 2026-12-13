@@ -1,0 +1,18 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_nasa_PIA04921.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA04921",
+  "credit": "JPL"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_px339326.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-339326/",
+  "credit": "Solarselle77"
+ }
+]

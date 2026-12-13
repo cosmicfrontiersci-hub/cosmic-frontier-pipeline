@@ -1,0 +1,66 @@
+[
+ {
+  "id": 1,
+  "at": "Now that we have",
+  "desc": "Now that we have seen how entangled particles share information without a signal",
+  "text": "Now that we have seen how entangled particles share information without a signal,",
+  "queries": [
+   [
+    "pixabay_video",
+    "quantum entanglement"
+   ],
+   [
+    "pixabay_video",
+    "particle wave"
+   ],
+   [
+    "nasa_image",
+    "particle wave"
+   ]
+  ],
+  "pick": "nasa_iss061e040708",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "let\u2019s turn to a",
+  "desc": "let\u2019s turn to a familiar solid that behaves like a feather.",
+  "text": "let\u2019s turn to a familiar solid that behaves like a feather.",
+  "queries": [
+   [
+    "pixabay_video",
+    "featherlike solid"
+   ],
+   [
+    "pixabay_video",
+    "lightweight metal"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "The same principles of",
+  "desc": "The same principles of hidden structure will guide us into the strange buoyancy ",
+  "text": "The same principles of hidden structure will guide us into the strange buoyancy of ice.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice buoyancy"
+   ],
+   [
+    "pixabay_video",
+    "crystal lattice"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ }
+]

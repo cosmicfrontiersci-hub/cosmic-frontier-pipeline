@@ -1,0 +1,522 @@
+[
+ {
+  "text": "A",
+  "start": 0.1,
+  "end": 0.281
+ },
+ {
+  "text": "single",
+  "start": 0.294,
+  "end": 0.683
+ },
+ {
+  "text": "coin",
+  "start": 0.697,
+  "end": 1.128
+ },
+ {
+  "text": "can",
+  "start": 1.142,
+  "end": 1.35
+ },
+ {
+  "text": "flip",
+  "start": 1.364,
+  "end": 1.656
+ },
+ {
+  "text": "itself",
+  "start": 1.669,
+  "end": 2.1
+ },
+ {
+  "text": "into",
+  "start": 2.114,
+  "end": 2.419
+ },
+ {
+  "text": "a",
+  "start": 2.433,
+  "end": 2.517
+ },
+ {
+  "text": "surprise",
+  "start": 2.531,
+  "end": 3.169
+ },
+ {
+  "text": "that",
+  "start": 3.183,
+  "end": 3.364
+ },
+ {
+  "text": "nobody",
+  "start": 3.378,
+  "end": 3.878
+ },
+ {
+  "text": "can",
+  "start": 3.892,
+  "end": 4.058
+ },
+ {
+  "text": "predict",
+  "start": 4.072,
+  "end": 4.572
+ },
+ {
+  "text": "an",
+  "start": 4.961,
+  "end": 5.072
+ },
+ {
+  "text": "ice",
+  "start": 5.086,
+  "end": 5.364
+ },
+ {
+  "text": "cube",
+  "start": 5.378,
+  "end": 5.711
+ },
+ {
+  "text": "can",
+  "start": 5.725,
+  "end": 5.892
+ },
+ {
+  "text": "float",
+  "start": 5.906,
+  "end": 6.281
+ },
+ {
+  "text": "on",
+  "start": 6.294,
+  "end": 6.433
+ },
+ {
+  "text": "water",
+  "start": 6.447,
+  "end": 6.85
+ },
+ {
+  "text": "even",
+  "start": 6.919,
+  "end": 7.183
+ },
+ {
+  "text": "though",
+  "start": 7.197,
+  "end": 7.35
+ },
+ {
+  "text": "it",
+  "start": 7.364,
+  "end": 7.447
+ },
+ {
+  "text": "is",
+  "start": 7.461,
+  "end": 7.544
+ },
+ {
+  "text": "the",
+  "start": 7.558,
+  "end": 7.642
+ },
+ {
+  "text": "same",
+  "start": 7.656,
+  "end": 7.961
+ },
+ {
+  "text": "material",
+  "start": 7.975,
+  "end": 8.6
+ },
+ {
+  "text": "and",
+  "start": 8.947,
+  "end": 9.003
+ },
+ {
+  "text": "the",
+  "start": 9.017,
+  "end": 9.072
+ },
+ {
+  "text": "chair",
+  "start": 9.086,
+  "end": 9.419
+ },
+ {
+  "text": "you",
+  "start": 9.433,
+  "end": 9.558
+ },
+ {
+  "text": "sit",
+  "start": 9.572,
+  "end": 9.878
+ },
+ {
+  "text": "on",
+  "start": 9.892,
+  "end": 10.058
+ },
+ {
+  "text": "never",
+  "start": 10.072,
+  "end": 10.35
+ },
+ {
+  "text": "truly",
+  "start": 10.364,
+  "end": 10.767
+ },
+ {
+  "text": "touches",
+  "start": 10.781,
+  "end": 11.225
+ },
+ {
+  "text": "you",
+  "start": 11.239,
+  "end": 11.433
+ },
+ {
+  "text": "Imagine",
+  "start": 11.842,
+  "end": 12.383
+ },
+ {
+  "text": "a",
+  "start": 12.397,
+  "end": 12.467
+ },
+ {
+  "text": "tiny",
+  "start": 12.481,
+  "end": 12.869
+ },
+ {
+  "text": "crystal",
+  "start": 12.883,
+  "end": 13.411
+ },
+ {
+  "text": "that",
+  "start": 13.425,
+  "end": 13.592
+ },
+ {
+  "text": "births",
+  "start": 13.606,
+  "end": 13.953
+ },
+ {
+  "text": "two",
+  "start": 13.967,
+  "end": 14.217
+ },
+ {
+  "text": "particles",
+  "start": 14.231,
+  "end": 14.911
+ },
+ {
+  "text": "whose",
+  "start": 14.925,
+  "end": 15.133
+ },
+ {
+  "text": "spins",
+  "start": 15.147,
+  "end": 15.522
+ },
+ {
+  "text": "lock",
+  "start": 15.536,
+  "end": 15.786
+ },
+ {
+  "text": "together",
+  "start": 15.8,
+  "end": 16.203
+ },
+ {
+  "text": "across",
+  "start": 16.217,
+  "end": 16.619
+ },
+ {
+  "text": "a",
+  "start": 16.633,
+  "end": 16.689
+ },
+ {
+  "text": "room",
+  "start": 16.703,
+  "end": 17.092
+ },
+ {
+  "text": "a",
+  "start": 17.481,
+  "end": 17.508
+ },
+ {
+  "text": "frozen",
+  "start": 17.522,
+  "end": 18.022
+ },
+ {
+  "text": "lattice",
+  "start": 18.036,
+  "end": 18.425
+ },
+ {
+  "text": "that",
+  "start": 18.439,
+  "end": 18.578
+ },
+ {
+  "text": "expands",
+  "start": 18.592,
+  "end": 19.258
+ },
+ {
+  "text": "and",
+  "start": 19.272,
+  "end": 19.383
+ },
+ {
+  "text": "makes",
+  "start": 19.397,
+  "end": 19.675
+ },
+ {
+  "text": "water",
+  "start": 19.689,
+  "end": 20.119
+ },
+ {
+  "text": "lighter",
+  "start": 20.133,
+  "end": 20.481
+ },
+ {
+  "text": "than",
+  "start": 20.494,
+  "end": 20.633
+ },
+ {
+  "text": "its",
+  "start": 20.647,
+  "end": 20.8
+ },
+ {
+  "text": "own",
+  "start": 20.814,
+  "end": 21.036
+ },
+ {
+  "text": "liquid",
+  "start": 21.05,
+  "end": 21.411
+ },
+ {
+  "text": "and",
+  "start": 21.814,
+  "end": 21.953
+ },
+ {
+  "text": "a",
+  "start": 21.967,
+  "end": 22.008
+ },
+ {
+  "text": "sea",
+  "start": 22.022,
+  "end": 22.272
+ },
+ {
+  "text": "of",
+  "start": 22.286,
+  "end": 22.383
+ },
+ {
+  "text": "invisible",
+  "start": 22.397,
+  "end": 22.939
+ },
+ {
+  "text": "forces",
+  "start": 22.953,
+  "end": 23.453
+ },
+ {
+  "text": "that",
+  "start": 23.467,
+  "end": 23.606
+ },
+ {
+  "text": "keep",
+  "start": 23.619,
+  "end": 23.883
+ },
+ {
+  "text": "every",
+  "start": 23.897,
+  "end": 24.147
+ },
+ {
+  "text": "surface",
+  "start": 24.161,
+  "end": 24.689
+ },
+ {
+  "text": "just",
+  "start": 24.703,
+  "end": 24.939
+ },
+ {
+  "text": "a",
+  "start": 24.953,
+  "end": 24.994
+ },
+ {
+  "text": "breath",
+  "start": 25.008,
+  "end": 25.314
+ },
+ {
+  "text": "apart",
+  "start": 25.328,
+  "end": 25.731
+ },
+ {
+  "text": "Stay",
+  "start": 26.133,
+  "end": 26.522
+ },
+ {
+  "text": "with",
+  "start": 26.536,
+  "end": 26.717
+ },
+ {
+  "text": "us",
+  "start": 26.731,
+  "end": 26.939
+ },
+ {
+  "text": "as",
+  "start": 26.953,
+  "end": 27.106
+ },
+ {
+  "text": "we",
+  "start": 27.119,
+  "end": 27.272
+ },
+ {
+  "text": "unravel",
+  "start": 27.286,
+  "end": 27.814
+ },
+ {
+  "text": "three",
+  "start": 27.828,
+  "end": 28.133
+ },
+ {
+  "text": "mind\u2011bending",
+  "start": 28.147,
+  "end": 28.772
+ },
+ {
+  "text": "mysteries",
+  "start": 28.786,
+  "end": 29.314
+ },
+ {
+  "text": "that",
+  "start": 29.328,
+  "end": 29.55
+ },
+ {
+  "text": "rewrite",
+  "start": 29.564,
+  "end": 29.981
+ },
+ {
+  "text": "how",
+  "start": 29.994,
+  "end": 30.133
+ },
+ {
+  "text": "the",
+  "start": 30.147,
+  "end": 30.217
+ },
+ {
+  "text": "universe",
+  "start": 30.231,
+  "end": 30.814
+ },
+ {
+  "text": "works",
+  "start": 30.828,
+  "end": 31.369
+ },
+ {
+  "text": "and",
+  "start": 31.661,
+  "end": 31.772
+ },
+ {
+  "text": "discover",
+  "start": 31.786,
+  "end": 32.356
+ },
+ {
+  "text": "a",
+  "start": 32.369,
+  "end": 32.397
+ },
+ {
+  "text": "hidden",
+  "start": 32.411,
+  "end": 32.772
+ },
+ {
+  "text": "twist",
+  "start": 32.786,
+  "end": 33.203
+ },
+ {
+  "text": "that",
+  "start": 33.217,
+  "end": 33.369
+ },
+ {
+  "text": "ties",
+  "start": 33.383,
+  "end": 33.786
+ },
+ {
+  "text": "them",
+  "start": 33.8,
+  "end": 33.953
+ },
+ {
+  "text": "all",
+  "start": 33.967,
+  "end": 34.133
+ },
+ {
+  "text": "together",
+  "start": 34.147,
+  "end": 34.675
+ }
+]
