@@ -1,0 +1,55 @@
+{
+ "format": "long",
+ "title": "Space Is Silent, So Why Does a Black Hole Hum?",
+ "description": "No sound travels through the vacuum of space, yet NASA has found a black hole sending out pressure waves that play a note 57 octaves below middle C. So is space really silent?\n\nYou will learn why sound needs a medium, how astronauts talk by radio, how Chandra found sound waves in the Perseus galaxy cluster, and how Voyager 1 hears the hum of interstellar gas. Subscribe to Cosmic Frontier Science for space and physics explained in plain English, and ask your science question in the comments. Coming next: Ever wonder why black holes don\u2019t suck everything around them like cosmic vacuum cleaners? Find out next.\n\nFootage: Pixabay and NASA (public domain).\n\n#space #science #physics #universe #blackhole",
+ "tags": [
+  "is space silent",
+  "sound in space",
+  "why is there no sound in space",
+  "black hole sound",
+  "Perseus cluster black hole",
+  "NASA sonification",
+  "Voyager 1 interstellar hum",
+  "how astronauts talk in space",
+  "can you hear in space",
+  "Chandra X-ray Observatory",
+  "space explained",
+  "astronomy",
+  "sound waves vacuum",
+  "science explained",
+  "universe"
+ ],
+ "privacy": "private",
+ "publishAt": "2026-12-15T15:00:00Z",
+ "playlist": "space",
+ "slot": "long",
+ "thumb_words": "SPACE IS SILENT?",
+ "generated_by": "llm-chain",
+ "chapters": [
+  {
+   "at": "Space is silent. You have",
+   "title": "Silent, Or Is It"
+  },
+  {
+   "at": "Sound is not a thing",
+   "title": "What Sound Really Is"
+  },
+  {
+   "at": "The answer is that radio",
+   "title": "How Astronauts Talk"
+  },
+  {
+   "at": "Here is where the story",
+   "title": "The Black Hole That Sings"
+  },
+  {
+   "at": "So how can you hear",
+   "title": "Turning Data Into Sound"
+  },
+  {
+   "at": "In August 2012, the Voyager",
+   "title": "Voyager Hears The Hum"
+  }
+ ],
+ "topic": "Space is silent"
+}

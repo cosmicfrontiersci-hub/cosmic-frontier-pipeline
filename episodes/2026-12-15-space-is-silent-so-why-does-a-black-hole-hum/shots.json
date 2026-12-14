@@ -1,0 +1,2482 @@
+[
+ {
+  "id": 1,
+  "at": "Space is silent. You",
+  "desc": "Space is silent. You have heard that a hundred times. No explosion in space make",
+  "text": "Space is silent. You have heard that a hundred times. No explosion in space makes a sound.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space silence"
+   ],
+   [
+    "pixabay_video",
+    "vacuum"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "No scream. No roar.",
+  "desc": "No scream. No roar. And that is true. But here is the part almost nobody tells y",
+  "text": "No scream. No roar. And that is true. But here is the part almost nobody tells you.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sound waves"
+   ],
+   [
+    "pixabay_video",
+    "cosmic silence"
+   ],
+   [
+    "nasa_image",
+    "cosmic silence"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "A black hole in",
+  "desc": "A black hole in a distant galaxy cluster has been sending out sound waves for a ",
+  "text": "A black hole in a distant galaxy cluster has been sending out sound waves for a very long time.",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole sound"
+   ],
+   [
+    "pixabay_video",
+    "galaxy cluster"
+   ],
+   [
+    "nasa_image",
+    "black hole sound"
+   ],
+   [
+    "nasa_image",
+    "andromeda galaxy"
+   ]
+  ],
+  "pick": "nasa_PIA25163",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Astronomers found them.",
+  "desc": "Astronomers found them.",
+  "text": "Astronomers found them.",
+  "queries": [
+   [
+    "pixabay_video",
+    "astronomers data"
+   ],
+   [
+    "pixabay_video",
+    "space observations"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ]
+  ],
+  "pick": "nasa_PIA24163",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "And the note it",
+  "desc": "And the note it plays is so deep that it sits fifty seven octaves below middle C",
+  "text": "And the note it plays is so deep that it sits fifty seven octaves below middle C.",
+  "queries": [
+   [
+    "pixabay_video",
+    "deep note"
+   ],
+   [
+    "pixabay_video",
+    "low frequency"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "So which is it?",
+  "desc": "So which is it? Is space silent, or is it full of sound we cannot hear?",
+  "text": "So which is it? Is space silent, or is it full of sound we cannot hear?",
+  "queries": [
+   [
+    "pixabay_video",
+    "space sound"
+   ],
+   [
+    "pixabay_video",
+    "silent universe"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ]
+  ],
+  "pick": "px143640",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "The honest answer is",
+  "desc": "The honest answer is both.",
+  "text": "The honest answer is both.",
+  "queries": [
+   [
+    "pixabay_video",
+    "dual nature"
+   ],
+   [
+    "pixabay_video",
+    "sound and silence"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Today we are going",
+  "desc": "Today we are going to find out why sound dies in a vacuum,",
+  "text": "Today we are going to find out why sound dies in a vacuum,",
+  "queries": [
+   [
+    "pixabay_video",
+    "sound vacuum"
+   ],
+   [
+    "pixabay_video",
+    "sound death"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "how astronauts talk to",
+  "desc": "how astronauts talk to each other anyway, and how a spacecraft more than fourtee",
+  "text": "how astronauts talk to each other anyway, and how a spacecraft more than fourteen billion miles away",
+  "queries": [
+   [
+    "pixabay_video",
+    "astronaut communication"
+   ],
+   [
+    "pixabay_video",
+    "radio waves"
+   ],
+   [
+    "nasa_image",
+    "radio waves"
+   ]
+  ],
+  "pick": "nasa_sts078-429-017",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "has been listening to",
+  "desc": "has been listening to the hum of the gas between the stars.",
+  "text": "has been listening to the hum of the gas between the stars.",
+  "queries": [
+   [
+    "pixabay_video",
+    "interstellar distance"
+   ],
+   [
+    "pixabay_video",
+    "spacecraft signal"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ },
+ {
+  "id": 11,
+  "at": "By the end, you",
+  "desc": "By the end, you will hear the universe in a very different way.",
+  "text": "By the end, you will hear the universe in a very different way.",
+  "queries": [
+   [
+    "pixabay_video",
+    "universe listening"
+   ],
+   [
+    "pixabay_video",
+    "cosmic audio"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ],
+   [
+    "nasa_image",
+    "cosmic audio"
+   ]
+  ],
+  "pick": "px233563",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 11
+ },
+ {
+  "id": 12,
+  "at": "A quick test of",
+  "desc": "A quick test of your intuition. Imagine you are in a spaceship, and a bomb explo",
+  "text": "A quick test of your intuition. Imagine you are in a spaceship, and a bomb explodes outside.",
+  "queries": [
+   [
+    "pixabay_video",
+    "spaceship explosion"
+   ],
+   [
+    "pixabay_video",
+    "space bomb"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "px130232",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 12
+ },
+ {
+  "id": 13,
+  "at": "What do you hear?",
+  "desc": "What do you hear? Nothing at all.",
+  "text": "What do you hear? Nothing at all.",
+  "queries": [
+   [
+    "pixabay_video",
+    "explosion silence"
+   ],
+   [
+    "pixabay_video",
+    "vacuum blast"
+   ]
+  ],
+  "pick": "px2932",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 13
+ },
+ {
+  "id": 14,
+  "at": "But if the explosion",
+  "desc": "But if the explosion happens inside the cabin, you hear it perfectly, because th",
+  "text": "But if the explosion happens inside the cabin, you hear it perfectly, because the cabin is full of air.",
+  "queries": [
+   [
+    "pixabay_video",
+    "cabin air"
+   ],
+   [
+    "pixabay_video",
+    "air inside spacecraft"
+   ],
+   [
+    "nasa_image",
+    "air inside spacecraft"
+   ]
+  ],
+  "pick": "nasa_PIA15410",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 14
+ },
+ {
+  "id": 15,
+  "at": "The difference is not",
+  "desc": "The difference is not the explosion. It is whether anything is there to carry th",
+  "text": "The difference is not the explosion. It is whether anything is there to carry the wave.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sound medium"
+   ],
+   [
+    "pixabay_video",
+    "wave carrier"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 15
+ },
+ {
+  "id": 16,
+  "at": "First, let us see",
+  "desc": "First, let us see what sound actually is.",
+  "text": "First, let us see what sound actually is.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sound definition"
+   ],
+   [
+    "pixabay_video",
+    "acoustic wave"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 16
+ },
+ {
+  "id": 17,
+  "at": "Sound is not a",
+  "desc": "Sound is not a thing that flies through the air by itself.",
+  "text": "Sound is not a thing that flies through the air by itself.",
+  "queries": [
+   [
+    "pixabay_video",
+    "drum vibration"
+   ],
+   [
+    "pixabay_video",
+    "air push"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 17
+ },
+ {
+  "id": 18,
+  "at": "Sound is a chain",
+  "desc": "Sound is a chain of pushes.",
+  "text": "Sound is a chain of pushes.",
+  "queries": [
+   [
+    "pixabay_video",
+    "air push chain"
+   ],
+   [
+    "pixabay_video",
+    "sound propagation"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 18
+ },
+ {
+  "id": 19,
+  "at": "When a drum is",
+  "desc": "When a drum is struck, it shoves the air next to it.",
+  "text": "When a drum is struck, it shoves the air next to it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sound pattern"
+   ],
+   [
+    "pixabay_video",
+    "wave travel"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 19
+ },
+ {
+  "id": 20,
+  "at": "That air shoves the",
+  "desc": "That air shoves the air next to it, and so on, like a line of people passing a b",
+  "text": "That air shoves the air next to it, and so on, like a line of people passing a bucket.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ear drum"
+   ],
+   [
+    "pixabay_video",
+    "hearing mechanism"
+   ]
+  ],
+  "pick": "nasa_PIA20695",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 20
+ },
+ {
+  "id": 21,
+  "at": "The pattern of pushes",
+  "desc": "The pattern of pushes travels outward, and when it reaches your ear,",
+  "text": "The pattern of pushes travels outward, and when it reaches your ear,",
+  "queries": [
+   [
+    "pixabay_video",
+    "sound speed"
+   ],
+   [
+    "pixabay_video",
+    "343 m/s"
+   ]
+  ],
+  "pick": "nasa_PIA04922",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 21
+ },
+ {
+  "id": 22,
+  "at": "your eardrum shakes, and",
+  "desc": "your eardrum shakes, and your brain turns that shaking into sound.",
+  "text": "your eardrum shakes, and your brain turns that shaking into sound.",
+  "queries": [
+   [
+    "pixabay_video",
+    "lightning thunder"
+   ],
+   [
+    "pixabay_video",
+    "storm sound"
+   ]
+  ],
+  "pick": "px33049",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 22
+ },
+ {
+  "id": 23,
+  "at": "In air at room",
+  "desc": "In air at room temperature, this wave moves at about three hundred and forty thr",
+  "text": "In air at room temperature, this wave moves at about three hundred and forty three meters per second.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sound medium"
+   ],
+   [
+    "pixabay_video",
+    "air water solid"
+   ]
+  ],
+  "pick": "px93280",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 23
+ },
+ {
+  "id": 24,
+  "at": "That is why you",
+  "desc": "That is why you see lightning before you hear thunder. But notice the key ingred",
+  "text": "That is why you see lightning before you hear thunder. But notice the key ingredient.",
+  "queries": [
+   [
+    "pixabay_video",
+    "no medium"
+   ],
+   [
+    "pixabay_video",
+    "sound absence"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 24
+ },
+ {
+  "id": 25,
+  "at": "Sound needs something to",
+  "desc": "Sound needs something to push. It needs a medium, like air, water, or a solid wa",
+  "text": "Sound needs something to push. It needs a medium, like air, water, or a solid wall.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sound variation"
+   ],
+   [
+    "pixabay_video",
+    "different environments"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 25
+ },
+ {
+  "id": 26,
+  "at": "Take away the medium,",
+  "desc": "Take away the medium, and there is nobody left to pass the bucket.",
+  "text": "Take away the medium, and there is nobody left to pass the bucket.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Mars microphone"
+   ],
+   [
+    "pixabay_video",
+    "Perseverance rover"
+   ],
+   [
+    "nasa_image",
+    "Mars microphone"
+   ]
+  ],
+  "pick": "nasa_PIA24166",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 26
+ },
+ {
+  "id": 27,
+  "at": "This also explains why",
+  "desc": "This also explains why different places sound different.",
+  "text": "This also explains why different places sound different.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Earth sound"
+   ],
+   [
+    "pixabay_video",
+    "atmospheric sound"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 27
+ },
+ {
+  "id": 28,
+  "at": "On Mars, microphones on",
+  "desc": "On Mars, microphones on NASA's Perseverance rover have recorded wind and the rov",
+  "text": "On Mars, microphones on NASA's Perseverance rover have recorded wind and the rover's own wheels,",
+  "queries": [
+   [
+    "pixabay_video",
+    "vacuum atoms"
+   ],
+   [
+    "pixabay_video",
+    "space emptiness"
+   ],
+   [
+    "nasa_image",
+    "vacuum atoms"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ]
+  ],
+  "pick": "nasa_0400786",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 28
+ },
+ {
+  "id": 29,
+  "at": "though the thin air",
+  "desc": "though the thin air carries sound weakly.",
+  "text": "though the thin air carries sound weakly.",
+  "queries": [
+   [
+    "pixabay_video",
+    "movie explosion"
+   ],
+   [
+    "pixabay_video",
+    "silent space"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ]
+  ],
+  "pick": "nasa_PIA24573",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 29
+ },
+ {
+  "id": 30,
+  "at": "On Earth, sound goes",
+  "desc": "On Earth, sound goes much farther, because our air is thick.",
+  "text": "On Earth, sound goes much farther, because our air is thick.",
+  "queries": [
+   [
+    "pixabay_video",
+    "radio communication"
+   ],
+   [
+    "pixabay_video",
+    "space radio"
+   ],
+   [
+    "nasa_image",
+    "radio communication"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ]
+  ],
+  "pick": "nasa_PIA17952",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 30
+ },
+ {
+  "id": 31,
+  "at": "In the near vacuum",
+  "desc": "In the near vacuum between planets and stars, there are so few atoms that the ch",
+  "text": "In the near vacuum between planets and stars, there are so few atoms that the chain breaks.",
+  "queries": [
+   [
+    "pixabay_video",
+    "radio light"
+   ],
+   [
+    "pixabay_video",
+    "electromagnetic wave"
+   ],
+   [
+    "nasa_image",
+    "radio light"
+   ]
+  ],
+  "pick": "nasa_EC02-0179-12",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 31
+ },
+ {
+  "id": 32,
+  "at": "That is why a",
+  "desc": "That is why a spaceship exploding in a movie should be completely silent.",
+  "text": "That is why a spaceship exploding in a movie should be completely silent.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sun warmth"
+   ],
+   [
+    "pixabay_video",
+    "solar radiation"
+   ],
+   [
+    "nasa_image",
+    "solar eruption"
+   ],
+   [
+    "nasa_image",
+    "solar radiation"
+   ]
+  ],
+  "pick": "nasa_PIA21958",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 32
+ },
+ {
+  "id": 33,
+  "at": "Now, you might ask,",
+  "desc": "Now, you might ask, how do astronauts talk? The answer is that radio waves are n",
+  "text": "Now, you might ask, how do astronauts talk? The answer is that radio waves are not sound.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space suit mic"
+   ],
+   [
+    "pixabay_video",
+    "astronaut microphone"
+   ],
+   [
+    "nasa_image",
+    "space suit mic"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 33
+ },
+ {
+  "id": 34,
+  "at": "They are light. Radio",
+  "desc": "They are light. Radio waves are the same kind of wave as visible light,",
+  "text": "They are light. Radio waves are the same kind of wave as visible light,",
+  "queries": [
+   [
+    "pixabay_video",
+    "radio signal"
+   ],
+   [
+    "pixabay_video",
+    "space transmission"
+   ],
+   [
+    "nasa_image",
+    "radio signal"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ]
+  ],
+  "pick": "nasa_PIA01364",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 34
+ },
+ {
+  "id": 35,
+  "at": "only with a much",
+  "desc": "only with a much longer wavelength, and light needs no medium at all.",
+  "text": "only with a much longer wavelength, and light needs no medium at all.",
+  "queries": [
+   [
+    "pixabay_video",
+    "moon radio"
+   ],
+   [
+    "pixabay_video",
+    "lunar communication"
+   ],
+   [
+    "nasa_image",
+    "moon apollo"
+   ]
+  ],
+  "pick": "nasa_jsc2026e396761",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 35
+ },
+ {
+  "id": 36,
+  "at": "It crosses empty space",
+  "desc": "It crosses empty space easily, which is how the Sun warms you from a hundred and",
+  "text": "It crosses empty space easily, which is how the Sun warms you from a hundred and fifty",
+  "queries": [
+   [
+    "pixabay_video",
+    "space mission radio"
+   ],
+   [
+    "pixabay_video",
+    "mission communication"
+   ],
+   [
+    "nasa_image",
+    "space mission radio"
+   ]
+  ],
+  "pick": "nasa_s35-15-010",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 36
+ },
+ {
+  "id": 37,
+  "at": "million kilometers away. So",
+  "desc": "million kilometers away. So astronauts speak into a microphone inside their suit",
+  "text": "million kilometers away. So astronauts speak into a microphone inside their suits.",
+  "queries": [
+   [
+    "pixabay_video",
+    "mars signal delay"
+   ],
+   [
+    "pixabay_video",
+    "communication lag"
+   ],
+   [
+    "nasa_image",
+    "mars signal delay"
+   ]
+  ],
+  "pick": "px208206",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 37
+ },
+ {
+  "id": 38,
+  "at": "The microphone turns their",
+  "desc": "The microphone turns their voice into an electrical signal, and a radio sends it",
+  "text": "The microphone turns their voice into an electrical signal, and a radio sends it out as invisible light.",
+  "queries": [
+   [
+    "pixabay_video",
+    "light speed"
+   ],
+   [
+    "pixabay_video",
+    "c speed"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 38
+ },
+ {
+  "id": 39,
+  "at": "The other astronaut's radio",
+  "desc": "The other astronaut's radio catches it and turns it back into sound inside the h",
+  "text": "The other astronaut's radio catches it and turns it back into sound inside the helmet.",
+  "queries": [
+   [
+    "pixabay_video",
+    "floating astronauts"
+   ],
+   [
+    "pixabay_video",
+    "space conversation"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ]
+  ],
+  "pick": "px97979",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 39
+ },
+ {
+  "id": 40,
+  "at": "That is why a",
+  "desc": "That is why a radio call to someone on the Moon works fine,",
+  "text": "That is why a radio call to someone on the Moon works fine,",
+  "queries": [
+   [
+    "pixabay_video",
+    "handrail vibration"
+   ],
+   [
+    "pixabay_video",
+    "metal transmission"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 40
+ },
+ {
+  "id": 41,
+  "at": "even though the Moon",
+  "desc": "even though the Moon is completely silent to an astronaut standing on it.",
+  "text": "even though the Moon is completely silent to an astronaut standing on it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "suit glove"
+   ],
+   [
+    "pixabay_video",
+    "space suit"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 41
+ },
+ {
+  "id": 42,
+  "at": "Radio is how every",
+  "desc": "Radio is how every space mission talks to Earth.",
+  "text": "Radio is how every space mission talks to Earth.",
+  "queries": [
+   [
+    "pixabay_video",
+    "solid sound"
+   ],
+   [
+    "pixabay_video",
+    "sound through solids"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 42
+ },
+ {
+  "id": 43,
+  "at": "A radio signal from",
+  "desc": "A radio signal from a probe near Mars takes between about three and twenty two m",
+  "text": "A radio signal from a probe near Mars takes between about three and twenty two minutes to",
+  "queries": [
+   [
+    "pixabay_video",
+    "empty gaps"
+   ],
+   [
+    "pixabay_video",
+    "sound barrier"
+   ]
+  ],
+  "pick": "nasa_PIA20695",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 43
+ },
+ {
+  "id": 44,
+  "at": "reach us, depending on",
+  "desc": "reach us, depending on where the planets are.",
+  "text": "reach us, depending on where the planets are.",
+  "queries": [
+   [
+    "pixabay_video",
+    "interstellar gas"
+   ],
+   [
+    "pixabay_video",
+    "space gas"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ]
+  ],
+  "pick": "px49251",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 44
+ },
+ {
+  "id": 45,
+  "at": "That is the speed",
+  "desc": "That is the speed of light at work, not the speed of sound.",
+  "text": "That is the speed of light at work, not the speed of sound.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atom density"
+   ],
+   [
+    "pixabay_video",
+    "space atoms"
+   ],
+   [
+    "nasa_image",
+    "atom density"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ]
+  ],
+  "pick": "nasa_0300231",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 45
+ },
+ {
+  "id": 46,
+  "at": "Two people floating a",
+  "desc": "Two people floating a few meters apart in space cannot hear each other directly,",
+  "text": "Two people floating a few meters apart in space cannot hear each other directly,",
+  "queries": [
+   [
+    "pixabay_video",
+    "dense gas"
+   ],
+   [
+    "pixabay_video",
+    "cluster medium"
+   ],
+   [
+    "nasa_image",
+    "cluster medium"
+   ]
+  ],
+  "pick": "nasa_9127075",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 46
+ },
+ {
+  "id": 47,
+  "at": "but they chat as",
+  "desc": "but they chat as clearly as a phone call. And here is a small twist.",
+  "text": "but they chat as clearly as a phone call. And here is a small twist.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy cluster"
+   ],
+   [
+    "pixabay_video",
+    "cluster of galaxies"
+   ],
+   [
+    "nasa_image",
+    "colliding galaxies"
+   ],
+   [
+    "nasa_image",
+    "cluster of galaxies"
+   ]
+  ],
+  "pick": "nasa_PIA11828",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 47
+ },
+ {
+  "id": 48,
+  "at": "If an astronaut taps",
+  "desc": "If an astronaut taps a metal handrail, the vibration travels through the metal,",
+  "text": "If an astronaut taps a metal handrail, the vibration travels through the metal,",
+  "queries": [
+   [
+    "pixabay_video",
+    "hot gas cloud"
+   ],
+   [
+    "pixabay_video",
+    "intracluster medium"
+   ],
+   [
+    "nasa_image",
+    "intracluster medium"
+   ]
+  ],
+  "pick": "nasa_PIA04922",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 48
+ },
+ {
+  "id": 49,
+  "at": "into the glove, and",
+  "desc": "into the glove, and into the suit.",
+  "text": "into the glove, and into the suit.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Perseus cluster"
+   ],
+   [
+    "pixabay_video",
+    "Perseus galaxy cluster"
+   ],
+   [
+    "nasa_image",
+    "Perseus cluster"
+   ],
+   [
+    "nasa_image",
+    "Perseus galaxy cluster"
+   ]
+  ],
+  "pick": "nasa_PIA04924",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 49
+ },
+ {
+  "id": 50,
+  "at": "So they can feel",
+  "desc": "So they can feel and hear a sort of rumble, even without any air.",
+  "text": "So they can feel and hear a sort of rumble, even without any air.",
+  "queries": [
+   [
+    "pixabay_video",
+    "central black hole"
+   ],
+   [
+    "pixabay_video",
+    "cluster black hole"
+   ],
+   [
+    "nasa_image",
+    "central black hole"
+   ],
+   [
+    "nasa_image",
+    "cluster black hole"
+   ]
+  ],
+  "pick": "nasa_PIA19348",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 50
+ },
+ {
+  "id": 51,
+  "at": "Sound can travel through",
+  "desc": "Sound can travel through solids. It just cannot cross the empty gaps.",
+  "text": "Sound can travel through solids. It just cannot cross the empty gaps.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Chandra ripples"
+   ],
+   [
+    "pixabay_video",
+    "X\u2011ray ripples"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 51
+ },
+ {
+  "id": 52,
+  "at": "Here is where the",
+  "desc": "Here is where the story gets surprising. Space is not perfectly empty.",
+  "text": "Here is where the story gets surprising. Space is not perfectly empty.",
+  "queries": [
+   [
+    "pixabay_video",
+    "pressure waves"
+   ],
+   [
+    "pixabay_video",
+    "sound waves"
+   ]
+  ],
+  "pick": "nasa_PIA20695",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 52
+ },
+ {
+  "id": 53,
+  "at": "Between the stars, there",
+  "desc": "Between the stars, there is a thin gas, with only about one atom in every cubic ",
+  "text": "Between the stars, there is a thin gas, with only about one atom in every cubic centimeter.",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole jets"
+   ],
+   [
+    "pixabay_video",
+    "AGN jets"
+   ],
+   [
+    "nasa_image",
+    "black hole jets"
+   ]
+  ],
+  "pick": "nasa_PIA18462",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 53
+ },
+ {
+  "id": 54,
+  "at": "That is thinner than",
+  "desc": "That is thinner than almost any vacuum we can make in a lab.",
+  "text": "That is thinner than almost any vacuum we can make in a lab.",
+  "queries": [
+   [
+    "pixabay_video",
+    "cluster bell"
+   ],
+   [
+    "pixabay_video",
+    "cosmic bell"
+   ],
+   [
+    "nasa_image",
+    "cluster bell"
+   ],
+   [
+    "nasa_image",
+    "cosmic bell"
+   ]
+  ],
+  "pick": "nasa_astronomers-set-a-new-galaxy-distance-record_17389972462_o",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 54
+ },
+ {
+  "id": 55,
+  "at": "But in some places,",
+  "desc": "But in some places, the gas is dense enough to carry a wave.",
+  "text": "But in some places, the gas is dense enough to carry a wave.",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole clapper"
+   ],
+   [
+    "pixabay_video",
+    "black hole core"
+   ],
+   [
+    "nasa_image",
+    "black hole clapper"
+   ],
+   [
+    "nasa_image",
+    "black hole core"
+   ]
+  ],
+  "pick": "nasa_PIA17009",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 55
+ },
+ {
+  "id": 56,
+  "at": "The biggest example is",
+  "desc": "The biggest example is a galaxy cluster.",
+  "text": "The biggest example is a galaxy cluster.",
+  "queries": [
+   [
+    "pixabay_video",
+    "metal gas"
+   ],
+   [
+    "pixabay_video",
+    "hot plasma"
+   ]
+  ],
+  "pick": "px56995",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 56
+ },
+ {
+  "id": 57,
+  "at": "These are huge collections",
+  "desc": "These are huge collections of galaxies, held together by gravity, and wrapped in",
+  "text": "These are huge collections of galaxies, held together by gravity, and wrapped in a vast cloud of hot gas.",
+  "queries": [
+   [
+    "pixabay_video",
+    "bell ringing"
+   ],
+   [
+    "pixabay_video",
+    "cosmic resonance"
+   ],
+   [
+    "nasa_image",
+    "cosmic resonance"
+   ]
+  ],
+  "pick": "nasa_PIA04922",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 57
+ },
+ {
+  "id": 58,
+  "at": "In the middle of",
+  "desc": "In the middle of the Perseus cluster sits a giant black hole.",
+  "text": "In the middle of the Perseus cluster sits a giant black hole.",
+  "queries": [
+   [
+    "pixabay_video",
+    "slow sound"
+   ],
+   [
+    "pixabay_video",
+    "low frequency wave"
+   ]
+  ],
+  "pick": "nasa_PIA04924",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 58
+ },
+ {
+  "id": 59,
+  "at": "In 2003, NASA's Chandra",
+  "desc": "In 2003, NASA's Chandra X-ray Observatory found ripples in that hot gas.",
+  "text": "In 2003, NASA's Chandra X-ray Observatory found ripples in that hot gas.",
+  "queries": [
+   [
+    "pixabay_video",
+    "57 octaves"
+   ],
+   [
+    "pixabay_video",
+    "deep pitch"
+   ]
+  ],
+  "pick": "nasa_PIA12174",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 59
+ },
+ {
+  "id": 60,
+  "at": "Astronomers realized that they",
+  "desc": "Astronomers realized that they were pressure waves, sent out by the black hole a",
+  "text": "Astronomers realized that they were pressure waves, sent out by the black hole as it fed and",
+  "queries": [
+   [
+    "pixabay_video",
+    "million year cycle"
+   ],
+   [
+    "pixabay_video",
+    "long period"
+   ]
+  ],
+  "pick": "nasa_PIA17246",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 60
+ },
+ {
+  "id": 61,
+  "at": "blasted out jets. In",
+  "desc": "blasted out jets. In other words, real sound waves, crossing a medium.",
+  "text": "blasted out jets. In other words, real sound waves, crossing a medium.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sonification"
+   ],
+   [
+    "pixabay_video",
+    "data to sound"
+   ]
+  ],
+  "pick": "nasa_PIA20695",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 61
+ },
+ {
+  "id": 62,
+  "at": "To picture the scale,",
+  "desc": "To picture the scale, think of the cluster as a giant bell.",
+  "text": "To picture the scale, think of the cluster as a giant bell.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Perseus data"
+   ],
+   [
+    "pixabay_video",
+    "cluster data"
+   ],
+   [
+    "nasa_image",
+    "cluster data"
+   ]
+  ],
+  "pick": "nasa_PIA19837",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 62
+ },
+ {
+  "id": 63,
+  "at": "The black hole is",
+  "desc": "The black hole is the clapper, and the hot gas is the metal.",
+  "text": "The black hole is the clapper, and the hot gas is the metal.",
+  "queries": [
+   [
+    "pixabay_video",
+    "pitch scaling"
+   ],
+   [
+    "pixabay_video",
+    "frequency shift"
+   ]
+  ],
+  "pick": "nasa_astronomers-set-a-new-galaxy-distance-record_17389972462_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 63
+ },
+ {
+  "id": 64,
+  "at": "Every time the black",
+  "desc": "Every time the black hole erupts, it rings the bell with a pressure wave.",
+  "text": "Every time the black hole erupts, it rings the bell with a pressure wave.",
+  "queries": [
+   [
+    "pixabay_video",
+    "human hearing"
+   ],
+   [
+    "pixabay_video",
+    "audio range"
+   ]
+  ],
+  "pick": "nasa_PIA07911",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 64
+ },
+ {
+  "id": 65,
+  "at": "But this bell is",
+  "desc": "But this bell is far bigger than our whole galaxy, so one ring takes a very long",
+  "text": "But this bell is far bigger than our whole galaxy, so one ring takes a very long time.",
+  "queries": [
+   [
+    "pixabay_video",
+    "radar sweep"
+   ],
+   [
+    "pixabay_video",
+    "sound direction"
+   ]
+  ],
+  "pick": "nasa_PIA08787",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 65
+ },
+ {
+  "id": 66,
+  "at": "But they are far",
+  "desc": "But they are far too slow to hear.",
+  "text": "But they are far too slow to hear.",
+  "queries": [
+   [
+    "pixabay_video",
+    "deep drone"
+   ],
+   [
+    "pixabay_video",
+    "low tone"
+   ]
+  ],
+  "pick": "nasa_PIA04922",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 66
+ },
+ {
+  "id": 67,
+  "at": "The note they make",
+  "desc": "The note they make is about fifty seven octaves below middle C.",
+  "text": "The note they make is about fifty seven octaves below middle C.",
+  "queries": [
+   [
+    "pixabay_video",
+    "human ear"
+   ],
+   [
+    "pixabay_video",
+    "auditory perception"
+   ]
+  ],
+  "pick": "nasa_PIA04924",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 67
+ },
+ {
+  "id": 68,
+  "at": "That is a wave",
+  "desc": "That is a wave that takes roughly seventeen million years to complete one single",
+  "text": "That is a wave that takes roughly seventeen million years to complete one single cycle.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Geiger clicks"
+   ],
+   [
+    "pixabay_video",
+    "radiation detection"
+   ]
+  ],
+  "pick": "px144769",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 68
+ },
+ {
+  "id": 69,
+  "at": "So how can you",
+  "desc": "So how can you hear it?",
+  "text": "So how can you hear it?",
+  "queries": [
+   [
+    "pixabay_video",
+    "measuring tool"
+   ],
+   [
+    "pixabay_video",
+    "scientific instrument"
+   ]
+  ],
+  "pick": "nasa_PIA12174",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 69
+ },
+ {
+  "id": 70,
+  "at": "You cannot, and that",
+  "desc": "You cannot, and that is where the idea of sonification comes in.",
+  "text": "You cannot, and that is where the idea of sonification comes in.",
+  "queries": [
+   [
+    "pixabay_video",
+    "gas waves"
+   ],
+   [
+    "pixabay_video",
+    "temperature probe"
+   ]
+  ],
+  "pick": "px175332",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 70
+ },
+ {
+  "id": 71,
+  "at": "NASA scientists took the",
+  "desc": "NASA scientists took the real data from the Perseus cluster,",
+  "text": "NASA scientists took the real data from the Perseus cluster,",
+  "queries": [
+   [
+    "pixabay_video",
+    "cluster cooling"
+   ],
+   [
+    "pixabay_video",
+    "star formation"
+   ],
+   [
+    "nasa_image",
+    "cluster cooling"
+   ],
+   [
+    "nasa_image",
+    "star forming region"
+   ]
+  ],
+  "pick": "nasa_PIA13276",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 71
+ },
+ {
+  "id": 72,
+  "at": "and they scaled it",
+  "desc": "and they scaled it up in pitch by fifty seven and fifty eight octaves,",
+  "text": "and they scaled it up in pitch by fifty seven and fifty eight octaves,",
+  "queries": [
+   [
+    "pixabay_video",
+    "listening vision"
+   ],
+   [
+    "pixabay_video",
+    "audio imaging"
+   ]
+  ],
+  "pick": "nasa_astronomers-set-a-new-galaxy-distance-record_17389972462_o",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 72
+ },
+ {
+  "id": 73,
+  "at": "until it landed in",
+  "desc": "until it landed in the range of human hearing.",
+  "text": "until it landed in the range of human hearing.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Voyager 1"
+   ],
+   [
+    "pixabay_video",
+    "space probe"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ]
+  ],
+  "pick": "px389190",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 73
+ },
+ {
+  "id": 74,
+  "at": "That is like speeding",
+  "desc": "That is like speeding up a record that plays one note for millions of years,",
+  "text": "That is like speeding up a record that plays one note for millions of years,",
+  "queries": [
+   [
+    "pixabay_video",
+    "Sun bubble"
+   ],
+   [
+    "pixabay_video",
+    "heliosphere"
+   ],
+   [
+    "nasa_image",
+    "solar eruption"
+   ]
+  ],
+  "pick": "nasa_PIA21958",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 74
+ },
+ {
+  "id": 75,
+  "at": "into something you can",
+  "desc": "into something you can play on a speaker.",
+  "text": "into something you can play on a speaker.",
+  "queries": [
+   [
+    "pixabay_video",
+    "interstellar space"
+   ],
+   [
+    "pixabay_video",
+    "galactic edge"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ]
+  ],
+  "pick": "nasa_PIA17246",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 75
+ },
+ {
+  "id": 76,
+  "at": "They also swept around",
+  "desc": "They also swept around the image like a radar, so you can hear waves coming from",
+  "text": "They also swept around the image like a radar, so you can hear waves coming from different directions.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Plasma Wave Subsystem"
+   ],
+   [
+    "pixabay_video",
+    "plasma instrument"
+   ]
+  ],
+  "pick": "nasa_PIA04924",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 76
+ },
+ {
+  "id": 77,
+  "at": "The result sounds like",
+  "desc": "The result sounds like a deep, eerie drone.",
+  "text": "The result sounds like a deep, eerie drone.",
+  "queries": [
+   [
+    "pixabay_video",
+    "antenna vibration"
+   ],
+   [
+    "pixabay_video",
+    "space antenna"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA07911",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 77
+ },
+ {
+  "id": 78,
+  "at": "It is not what",
+  "desc": "It is not what a human ear would hear if it floated there,",
+  "text": "It is not what a human ear would hear if it floated there,",
+  "queries": [
+   [
+    "pixabay_video",
+    "solar flare"
+   ],
+   [
+    "pixabay_video",
+    "sun eruption"
+   ],
+   [
+    "nasa_image",
+    "solar flare"
+   ],
+   [
+    "nasa_image",
+    "solar flare"
+   ]
+  ],
+  "pick": "nasa_PIA19821",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 78
+ },
+ {
+  "id": 79,
+  "at": "because the real sound",
+  "desc": "because the real sound is far below hearing.",
+  "text": "because the real sound is far below hearing.",
+  "queries": [
+   [
+    "pixabay_video",
+    "2021 hum"
+   ],
+   [
+    "pixabay_video",
+    "interstellar hum"
+   ]
+  ],
+  "pick": "nasa_PIA12174",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 79
+ },
+ {
+  "id": 80,
+  "at": "But it is a",
+  "desc": "But it is a faithful translation of real data into sound,",
+  "text": "But it is a faithful translation of real data into sound,",
+  "queries": [
+   [
+    "pixabay_video",
+    "interstellar gas"
+   ],
+   [
+    "pixabay_video",
+    "cosmic medium"
+   ],
+   [
+    "nasa_image",
+    "cosmic medium"
+   ]
+  ],
+  "pick": "nasa_KSC-02pd2054",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 80
+ },
+ {
+  "id": 81,
+  "at": "just as a Geiger",
+  "desc": "just as a Geiger counter turns invisible radiation into clicks.",
+  "text": "just as a Geiger counter turns invisible radiation into clicks.",
+  "queries": [
+   [
+    "pixabay_video",
+    "hum travel"
+   ],
+   [
+    "pixabay_video",
+    "sound propagation"
+   ]
+  ],
+  "pick": "nasa_astronomers-set-a-new-galaxy-distance-record_17389972462_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 81
+ },
+ {
+  "id": 82,
+  "at": "That matters, because sound",
+  "desc": "That matters, because sound is a measuring tool.",
+  "text": "That matters, because sound is a measuring tool.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Voyager transmitter"
+   ],
+   [
+    "pixabay_video",
+    "space transmitter"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA08787",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 82
+ },
+ {
+  "id": 83,
+  "at": "Waves in the gas",
+  "desc": "Waves in the gas tell astronomers how hot it is,",
+  "text": "Waves in the gas tell astronomers how hot it is,",
+  "queries": [
+   [
+    "pixabay_video",
+    "signal day"
+   ],
+   [
+    "pixabay_video",
+    "one day delay"
+   ]
+  ],
+  "pick": "nasa_PIA14090",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 83
+ },
+ {
+  "id": 84,
+  "at": "how thick it is,",
+  "desc": "how thick it is, and how much energy the black hole released.",
+  "text": "how thick it is, and how much energy the black hole released.",
+  "queries": [
+   [
+    "pixabay_video",
+    "voice of gas"
+   ],
+   [
+    "pixabay_video",
+    "cosmic sound"
+   ],
+   [
+    "nasa_image",
+    "cosmic sound"
+   ]
+  ],
+  "pick": "nasa_0102087",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 84
+ },
+ {
+  "id": 85,
+  "at": "Those ripples may help",
+  "desc": "Those ripples may help explain why gas in these clusters does not cool down and ",
+  "text": "Those ripples may help explain why gas in these clusters does not cool down and form endless new stars.",
+  "queries": [
+   [
+    "pixabay_video",
+    "empty neighborhood"
+   ],
+   [
+    "pixabay_video",
+    "void space"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ]
+  ],
+  "pick": "nasa_PIA17246",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 85
+ },
+ {
+  "id": 86,
+  "at": "So listening is a",
+  "desc": "So listening is a form of seeing. If you enjoy hearing the universe like this,",
+  "text": "So listening is a form of seeing. If you enjoy hearing the universe like this,",
+  "queries": [
+   [
+    "pixabay_video",
+    "silent ears"
+   ],
+   [
+    "pixabay_video",
+    "human hearing limit"
+   ]
+  ],
+  "pick": "nasa_PIA07911",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 86
+ },
+ {
+  "id": 87,
+  "at": "like the video, subscribe,",
+  "desc": "like the video, subscribe, and tap the bell icon so you never miss the next chap",
+  "text": "like the video, subscribe, and tap the bell icon so you never miss the next chapter of",
+  "queries": [
+   [
+    "pixabay_video",
+    "instrument listening"
+   ],
+   [
+    "pixabay_video",
+    "space instruments"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA14417",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 87
+ },
+ {
+  "id": 88,
+  "at": "the story. And now,",
+  "desc": "the story. And now, the strangest example of all.",
+  "text": "the story. And now, the strangest example of all.",
+  "queries": [
+   [
+    "pixabay_video",
+    "next explanation"
+   ],
+   [
+    "pixabay_video",
+    "future topic"
+   ]
+  ],
+  "pick": "nasa_PIA12174",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 88
+ },
+ {
+  "id": 89,
+  "at": "In August 2012, the",
+  "desc": "In August 2012, the Voyager 1 spacecraft crossed the edge of the Sun's bubble an",
+  "text": "In August 2012, the Voyager 1 spacecraft crossed the edge of the Sun's bubble and entered interstellar space.",
+  "queries": [
+   [
+    "pixabay_video",
+    "science question"
+   ],
+   [
+    "pixabay_video",
+    "viewer query"
+   ]
+  ],
+  "pick": "nasa_PIA07902",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 89
+ },
+ {
+  "id": 90,
+  "at": "It had been launched",
+  "desc": "It had been launched in 1977, so it had been traveling for thirty five years.",
+  "text": "It had been launched in 1977, so it had been traveling for thirty five years.",
+  "queries": [
+   [
+    "pixabay_video",
+    "like subscribe"
+   ],
+   [
+    "pixabay_video",
+    "channel engagement"
+   ]
+  ],
+  "pick": "nasa_PIA04225",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 90
+ },
+ {
+  "id": 91,
+  "at": "On board is an",
+  "desc": "On board is an instrument called the Plasma Wave Subsystem,",
+  "text": "On board is an instrument called the Plasma Wave Subsystem,",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole vacuum"
+   ],
+   [
+    "pixabay_video",
+    "black hole myth"
+   ],
+   [
+    "nasa_image",
+    "black hole vacuum"
+   ],
+   [
+    "nasa_image",
+    "black hole myth"
+   ]
+  ],
+  "pick": "nasa_PIA08787",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 91
+ },
+ {
+  "id": 92,
+  "at": "with two long antennas,",
+  "desc": "with two long antennas, about ten meters each,",
+  "text": "with two long antennas, about ten meters each,",
+  "queries": [
+   [
+    "pixabay_video",
+    "cosmic vacuum"
+   ],
+   [
+    "pixabay_video",
+    "space vacuum"
+   ],
+   [
+    "nasa_image",
+    "cosmic vacuum"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA14090",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 92
+ },
+ {
+  "id": 93,
+  "at": "that pick up vibrations",
+  "desc": "that pick up vibrations in the gas around the probe.",
+  "text": "that pick up vibrations in the gas around the probe.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space silence"
+   ],
+   [
+    "pixabay_video",
+    "quiet cosmos"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ]
+  ],
+  "pick": "nasa_PIA15658",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 93
+ },
+ {
+  "id": 94,
+  "at": "For years, it only",
+  "desc": "For years, it only caught occasional bursts, when the Sun threw out a flare.",
+  "text": "For years, it only caught occasional bursts, when the Sun threw out a flare.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sound death"
+   ],
+   [
+    "pixabay_video",
+    "vacuum silence"
+   ]
+  ],
+  "pick": "nasa_PIA17246",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 94
+ },
+ {
+  "id": 95,
+  "at": "Then, in 2021, scientists",
+  "desc": "Then, in 2021, scientists at Cornell University reported something new.",
+  "text": "Then, in 2021, scientists at Cornell University reported something new.",
+  "queries": [
+   [
+    "pixabay_video",
+    "astronaut talk"
+   ],
+   [
+    "pixabay_video",
+    "space communication"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ]
+  ],
+  "pick": "px143640",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 95
+ },
+ {
+  "id": 96,
+  "at": "In between the flares,",
+  "desc": "In between the flares, the instrument had been picking up a faint,",
+  "text": "In between the flares, the instrument had been picking up a faint,",
+  "queries": [
+   [
+    "pixabay_video",
+    "radio light"
+   ],
+   [
+    "pixabay_video",
+    "electromagnetic communication"
+   ],
+   [
+    "nasa_image",
+    "radio light"
+   ]
+  ],
+  "pick": "nasa_EC02-0179-12",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 96
+ },
+ {
+  "id": 97,
+  "at": "steady hum, the sound",
+  "desc": "steady hum, the sound of interstellar gas vibrating.",
+  "text": "steady hum, the sound of interstellar gas vibrating.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sun warmth"
+   ],
+   [
+    "pixabay_video",
+    "solar heating"
+   ],
+   [
+    "nasa_image",
+    "sun corona"
+   ],
+   [
+    "nasa_image",
+    "solar heating"
+   ]
+  ],
+  "pick": "nasa_PIA09322",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 97
+ },
+ {
+  "id": 98,
+  "at": "That hum lets astronomers",
+  "desc": "That hum lets astronomers measure how dense the space between the stars really i",
+  "text": "That hum lets astronomers measure how dense the space between the stars really is.",
+  "queries": [
+   [
+    "pixabay_video",
+    "moon silence"
+   ],
+   [
+    "pixabay_video",
+    "lunar quiet"
+   ],
+   [
+    "nasa_image",
+    "lunar crater"
+   ]
+  ],
+  "pick": "nasa_as16-121-19407",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 98
+ },
+ {
+  "id": 99,
+  "at": "Think about how far",
+  "desc": "Think about how far that hum traveled to reach us.",
+  "text": "Think about how far that hum traveled to reach us.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Mars microphone"
+   ],
+   [
+    "pixabay_video",
+    "Martian sound"
+   ],
+   [
+    "nasa_image",
+    "Mars microphone"
+   ]
+  ],
+  "pick": "nasa_PIA24166",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 99
+ },
+ {
+  "id": 100,
+  "at": "The transmitter on Voyager",
+  "desc": "The transmitter on Voyager 1 uses only about twenty two watts of power,",
+  "text": "The transmitter on Voyager 1 uses only about twenty two watts of power,",
+  "queries": [
+   [
+    "pixabay_video",
+    "vacuum atoms"
+   ],
+   [
+    "pixabay_video",
+    "space atom density"
+   ],
+   [
+    "nasa_image",
+    "vacuum atoms"
+   ],
+   [
+    "nasa_image",
+    "space atom density"
+   ]
+  ],
+  "pick": "nasa_0400786",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 100
+ },
+ {
+  "id": 101,
+  "at": "and its signal takes",
+  "desc": "and its signal takes about a day to reach Earth.",
+  "text": "and its signal takes about a day to reach Earth.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy cluster"
+   ],
+   [
+    "pixabay_video",
+    "cluster of galaxies"
+   ],
+   [
+    "nasa_image",
+    "andromeda galaxy"
+   ],
+   [
+    "nasa_image",
+    "cluster of galaxies"
+   ]
+  ],
+  "pick": "nasa_PIA25163",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 101
+ },
+ {
+  "id": 102,
+  "at": "Yet it carries the",
+  "desc": "Yet it carries the voice of the gas between the stars.",
+  "text": "Yet it carries the voice of the gas between the stars.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Perseus black hole"
+   ],
+   [
+    "pixabay_video",
+    "Perseus core"
+   ],
+   [
+    "nasa_image",
+    "Perseus black hole"
+   ]
+  ],
+  "pick": "nasa_PIA07911",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 102
+ },
+ {
+  "id": 103,
+  "at": "So even the emptiest",
+  "desc": "So even the emptiest place in our neighborhood is not silent, if you know how to",
+  "text": "So even the emptiest place in our neighborhood is not silent, if you know how to listen.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Chandra ripples"
+   ],
+   [
+    "pixabay_video",
+    "X\u2011ray waves"
+   ]
+  ],
+  "pick": "nasa_PIA08787",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 103
+ },
+ {
+  "id": 104,
+  "at": "Space is silent to",
+  "desc": "Space is silent to our ears. But to the right instrument, it is full of music.",
+  "text": "Space is silent to our ears. But to the right instrument, it is full of music.",
+  "queries": [
+   [
+    "pixabay_video",
+    "pressure wave"
+   ],
+   [
+    "pixabay_video",
+    "sound wave"
+   ]
+  ],
+  "pick": "nasa_PIA14090",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 104
+ },
+ {
+  "id": 105,
+  "at": "And now it is",
+  "desc": "And now it is your turn. What do you want us to explain next?",
+  "text": "And now it is your turn. What do you want us to explain next?",
+  "queries": [
+   [
+    "pixabay_video",
+    "cosmic bell"
+   ],
+   [
+    "pixabay_video",
+    "galaxy bell"
+   ],
+   [
+    "nasa_image",
+    "cosmic bell"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ]
+  ],
+  "pick": "nasa_9126013",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 105
+ },
+ {
+  "id": 106,
+  "at": "Ask your science question",
+  "desc": "Ask your science question in the comments, and we will answer as many as we can.",
+  "text": "Ask your science question in the comments, and we will answer as many as we can.",
+  "queries": [
+   [
+    "pixabay_video",
+    "57 octaves"
+   ],
+   [
+    "pixabay_video",
+    "deep frequency"
+   ]
+  ],
+  "pick": "nasa_PIA14417",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 106
+ },
+ {
+  "id": 107,
+  "at": "Like, subscribe, and tap",
+  "desc": "Like, subscribe, and tap the bell icon.",
+  "text": "Like, subscribe, and tap the bell icon.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sonification process"
+   ],
+   [
+    "pixabay_video",
+    "audio conversion"
+   ]
+  ],
+  "pick": "nasa_PIA07902",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 107
+ },
+ {
+  "id": 108,
+  "at": "And next time: ever",
+  "desc": "And next time: ever wonder why black holes don\u2019t suck everything around them lik",
+  "text": "And next time: ever wonder why black holes don\u2019t suck everything around them like cosmic vacuum cleaners? Find out next.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Voyager hum"
+   ],
+   [
+    "pixabay_video",
+    "interstellar hum"
+   ]
+  ],
+  "pick": "nasa_PIA04225",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 108
+ }
+]
