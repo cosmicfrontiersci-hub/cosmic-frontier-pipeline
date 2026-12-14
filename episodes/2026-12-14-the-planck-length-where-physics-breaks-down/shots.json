@@ -1,0 +1,2310 @@
+[
+ {
+  "id": 1,
+  "at": "There is a distance",
+  "desc": "There is a distance so small that, if you tried to measure it, physics itself wo",
+  "text": "There is a distance so small that, if you tried to measure it, physics itself would stop making sense.",
+  "queries": [
+   [
+    "pixabay_video",
+    "quantum foam"
+   ],
+   [
+    "pixabay_video",
+    "Planck scale"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "It is called the",
+  "desc": "It is called the Planck length.",
+  "text": "It is called the Planck length.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Planck length"
+   ],
+   [
+    "pixabay_video",
+    "fundamental constant"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "It is about one",
+  "desc": "It is about one point six times ten to the minus thirty five meters.",
+  "text": "It is about one point six times ten to the minus thirty five meters.",
+  "queries": [
+   [
+    "pixabay_video",
+    "10^-35 meters"
+   ],
+   [
+    "pixabay_video",
+    "tiny distance"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "That is a decimal",
+  "desc": "That is a decimal point, then thirty four zeros, then a one and a six.",
+  "text": "That is a decimal point, then thirty four zeros, then a one and a six.",
+  "queries": [
+   [
+    "pixabay_video",
+    "decimal point zeros"
+   ],
+   [
+    "pixabay_video",
+    "numerical illustration"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "It is about a",
+  "desc": "It is about a hundred billion billion times smaller than a proton.",
+  "text": "It is about a hundred billion billion times smaller than a proton.",
+  "queries": [
+   [
+    "pixabay_video",
+    "proton size"
+   ],
+   [
+    "pixabay_video",
+    "subatomic scale"
+   ],
+   [
+    "nasa_image",
+    "subatomic scale"
+   ]
+  ],
+  "pick": "px188809",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "And yet it appears",
+  "desc": "And yet it appears in physics textbooks as one of the most important numbers we ",
+  "text": "And yet it appears in physics textbooks as one of the most important numbers we know.",
+  "queries": [
+   [
+    "pixabay_video",
+    "physics textbook"
+   ],
+   [
+    "pixabay_video",
+    "science illustration"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Why? Because it marks",
+  "desc": "Why? Because it marks the edge of what our best theories can tell us.",
+  "text": "Why? Because it marks the edge of what our best theories can tell us.",
+  "queries": [
+   [
+    "pixabay_video",
+    "theory limits"
+   ],
+   [
+    "pixabay_video",
+    "edge of physics"
+   ]
+  ],
+  "pick": "nasa_PIA20695",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Past that edge, they",
+  "desc": "Past that edge, they fall silent.",
+  "text": "Past that edge, they fall silent.",
+  "queries": [
+   [
+    "pixabay_video",
+    "silence of theory"
+   ],
+   [
+    "pixabay_video",
+    "conceptual void"
+   ]
+  ],
+  "pick": "nasa_PIA04922",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Today we are going",
+  "desc": "Today we are going to find out where this number comes from,",
+  "text": "Today we are going to find out where this number comes from,",
+  "queries": [
+   [
+    "pixabay_video",
+    "origin of number"
+   ],
+   [
+    "pixabay_video",
+    "scientific history"
+   ]
+  ],
+  "pick": "px85064",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "why some people call",
+  "desc": "why some people call it the smallest length in the universe,",
+  "text": "why some people call it the smallest length in the universe,",
+  "queries": [
+   [
+    "pixabay_video",
+    "smallest length"
+   ],
+   [
+    "pixabay_video",
+    "cosmic scale"
+   ],
+   [
+    "nasa_image",
+    "cosmic scale"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd2191",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ },
+ {
+  "id": 11,
+  "at": "and why that popular",
+  "desc": "and why that popular claim is not quite right.",
+  "text": "and why that popular claim is not quite right.",
+  "queries": [
+   [
+    "pixabay_video",
+    "misconception smallest"
+   ],
+   [
+    "pixabay_video",
+    "myth busting"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 11
+ },
+ {
+  "id": 12,
+  "at": "Along the way, we",
+  "desc": "Along the way, we will meet a black hole made of almost nothing,",
+  "text": "Along the way, we will meet a black hole made of almost nothing,",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole nothing"
+   ],
+   [
+    "pixabay_video",
+    "vacuum black hole"
+   ],
+   [
+    "nasa_image",
+    "black hole nothing"
+   ],
+   [
+    "nasa_image",
+    "vacuum black hole"
+   ]
+  ],
+  "pick": "nasa_8003548",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 12
+ },
+ {
+  "id": 13,
+  "at": "and a mystery that",
+  "desc": "and a mystery that scientists are still trying to solve.",
+  "text": "and a mystery that scientists are still trying to solve.",
+  "queries": [
+   [
+    "pixabay_video",
+    "unsolved mystery"
+   ],
+   [
+    "pixabay_video",
+    "cosmic puzzle"
+   ],
+   [
+    "nasa_image",
+    "cosmic puzzle"
+   ]
+  ],
+  "pick": "nasa_PIA18452",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 13
+ },
+ {
+  "id": 14,
+  "at": "Here is a way",
+  "desc": "Here is a way to feel the number.",
+  "text": "Here is a way to feel the number.",
+  "queries": [
+   [
+    "pixabay_video",
+    "scale analogy"
+   ],
+   [
+    "pixabay_video",
+    "meter stick"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 14
+ },
+ {
+  "id": 15,
+  "at": "Take a one meter",
+  "desc": "Take a one meter stick and cut it in half.",
+  "text": "Take a one meter stick and cut it in half.",
+  "queries": [
+   [
+    "pixabay_video",
+    "halving meter"
+   ],
+   [
+    "pixabay_video",
+    "divide length"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 15
+ },
+ {
+  "id": 16,
+  "at": "Then cut that in",
+  "desc": "Then cut that in half, and keep going.",
+  "text": "Then cut that in half, and keep going.",
+  "queries": [
+   [
+    "pixabay_video",
+    "repeated halving"
+   ],
+   [
+    "pixabay_video",
+    "binary division"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 16
+ },
+ {
+  "id": 17,
+  "at": "Most people guess it",
+  "desc": "Most people guess it would take thousands of cuts to reach the Planck length.",
+  "text": "Most people guess it would take thousands of cuts to reach the Planck length.",
+  "queries": [
+   [
+    "pixabay_video",
+    "hundred cuts"
+   ],
+   [
+    "pixabay_video",
+    "exponential decay"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 17
+ },
+ {
+  "id": 18,
+  "at": "The real answer is",
+  "desc": "The real answer is only about one hundred and sixteen halvings.",
+  "text": "The real answer is only about one hundred and sixteen halvings.",
+  "queries": [
+   [
+    "pixabay_video",
+    "one hundred sixteen"
+   ],
+   [
+    "pixabay_video",
+    "precise halving"
+   ]
+  ],
+  "pick": "nasa_PIA20695",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 18
+ },
+ {
+  "id": 19,
+  "at": "That is how fast",
+  "desc": "That is how fast shrinking by halves really runs.",
+  "text": "That is how fast shrinking by halves really runs.",
+  "queries": [
+   [
+    "pixabay_video",
+    "shrinking speed"
+   ],
+   [
+    "pixabay_video",
+    "exponential reduction"
+   ]
+  ],
+  "pick": "nasa_PIA04922",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 19
+ },
+ {
+  "id": 20,
+  "at": "And yet, those last",
+  "desc": "And yet, those last few cuts take you somewhere no experiment has ever been.",
+  "text": "And yet, those last few cuts take you somewhere no experiment has ever been.",
+  "queries": [
+   [
+    "pixabay_video",
+    "experimental limit"
+   ],
+   [
+    "pixabay_video",
+    "unreachable scale"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 20
+ },
+ {
+  "id": 21,
+  "at": "First, let us see",
+  "desc": "First, let us see how small small really is. Start with something you can pictur",
+  "text": "First, let us see how small small really is. Start with something you can picture.",
+  "queries": [
+   [
+    "pixabay_video",
+    "visual scale"
+   ],
+   [
+    "pixabay_video",
+    "size comparison"
+   ]
+  ],
+  "pick": "nasa_PIA04924",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 21
+ },
+ {
+  "id": 22,
+  "at": "A human hair is",
+  "desc": "A human hair is about a tenth of a millimeter wide.",
+  "text": "A human hair is about a tenth of a millimeter wide.",
+  "queries": [
+   [
+    "pixabay_video",
+    "human hair"
+   ],
+   [
+    "pixabay_video",
+    "microscopic object"
+   ]
+  ],
+  "pick": "nasa_astronomers-set-a-new-galaxy-distance-record_17389972462_o",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 22
+ },
+ {
+  "id": 23,
+  "at": "A single atom is",
+  "desc": "A single atom is about a million times thinner than that hair.",
+  "text": "A single atom is about a million times thinner than that hair.",
+  "queries": [
+   [
+    "pixabay_video",
+    "single atom"
+   ],
+   [
+    "pixabay_video",
+    "atomic scale"
+   ],
+   [
+    "nasa_image",
+    "single atom"
+   ],
+   [
+    "nasa_image",
+    "atomic scale"
+   ]
+  ],
+  "pick": "nasa_PIA22562",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 23
+ },
+ {
+  "id": 24,
+  "at": "Inside the atom sits",
+  "desc": "Inside the atom sits a nucleus, a hundred thousand times smaller than the atom i",
+  "text": "Inside the atom sits a nucleus, a hundred thousand times smaller than the atom itself.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atomic nucleus"
+   ],
+   [
+    "pixabay_video",
+    "subatomic core"
+   ],
+   [
+    "nasa_image",
+    "atomic nucleus"
+   ],
+   [
+    "nasa_image",
+    "subatomic core"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 24
+ },
+ {
+  "id": 25,
+  "at": "Inside the nucleus are",
+  "desc": "Inside the nucleus are protons, and a proton is about one quadrillionth of a met",
+  "text": "Inside the nucleus are protons, and a proton is about one quadrillionth of a meter across.",
+  "queries": [
+   [
+    "pixabay_video",
+    "proton size"
+   ],
+   [
+    "pixabay_video",
+    "particle dimension"
+   ],
+   [
+    "nasa_image",
+    "particle dimension"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 25
+ },
+ {
+  "id": 26,
+  "at": "Now here is the",
+  "desc": "Now here is the scale shock.",
+  "text": "Now here is the scale shock.",
+  "queries": [
+   [
+    "pixabay_video",
+    "scale shock"
+   ],
+   [
+    "pixabay_video",
+    "size contrast"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 26
+ },
+ {
+  "id": 27,
+  "at": "Imagine a proton blown",
+  "desc": "Imagine a proton blown up until it is as wide as the entire observable universe.",
+  "text": "Imagine a proton blown up until it is as wide as the entire observable universe.",
+  "queries": [
+   [
+    "pixabay_video",
+    "observable universe"
+   ],
+   [
+    "pixabay_video",
+    "cosmic horizon"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ],
+   [
+    "nasa_image",
+    "cosmic horizon"
+   ]
+  ],
+  "pick": "nasa_PIA17253",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 27
+ },
+ {
+  "id": 28,
+  "at": "On that scale, the",
+  "desc": "On that scale, the Planck length would still be only about two thirds of the wid",
+  "text": "On that scale, the Planck length would still be only about two thirds of the width of the Earth.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Earth width"
+   ],
+   [
+    "pixabay_video",
+    "planetary scale"
+   ],
+   [
+    "nasa_image",
+    "exoplanet"
+   ]
+  ],
+  "pick": "nasa_hubble-sees-a-behemoth-bleeding-atmosphere-around-a-warm-exoplanet_19125041621_o",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 28
+ },
+ {
+  "id": 29,
+  "at": "Let that sink in.",
+  "desc": "Let that sink in. We stretched a proton to the size of everything we can see,",
+  "text": "Let that sink in. We stretched a proton to the size of everything we can see,",
+  "queries": [
+   [
+    "pixabay_video",
+    "stretched proton"
+   ],
+   [
+    "pixabay_video",
+    "size analogy"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 29
+ },
+ {
+  "id": 30,
+  "at": "and the Planck length",
+  "desc": "and the Planck length is still smaller than our planet.",
+  "text": "and the Planck length is still smaller than our planet.",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet smaller"
+   ],
+   [
+    "pixabay_video",
+    "comparative size"
+   ],
+   [
+    "nasa_image",
+    "saturn rings"
+   ]
+  ],
+  "pick": "nasa_PIA07872",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 30
+ },
+ {
+  "id": 31,
+  "at": "Our best particle colliders",
+  "desc": "Our best particle colliders can probe distances about ten thousand times smaller",
+  "text": "Our best particle colliders can probe distances about ten thousand times smaller than a proton.",
+  "queries": [
+   [
+    "pixabay_video",
+    "particle collider"
+   ],
+   [
+    "pixabay_video",
+    "accelerator footage"
+   ],
+   [
+    "nasa_image",
+    "particle collider"
+   ]
+  ],
+  "pick": "nasa_0300723",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 31
+ },
+ {
+  "id": 32,
+  "at": "The Planck length is",
+  "desc": "The Planck length is millions of billions of times smaller still.",
+  "text": "The Planck length is millions of billions of times smaller still.",
+  "queries": [
+   [
+    "pixabay_video",
+    "LHC scale"
+   ],
+   [
+    "pixabay_video",
+    "large hadron collider"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 32
+ },
+ {
+  "id": 33,
+  "at": "The Large Hadron Collider",
+  "desc": "The Large Hadron Collider near Geneva is the most powerful particle accelerator ",
+  "text": "The Large Hadron Collider near Geneva is the most powerful particle accelerator ever built.",
+  "queries": [
+   [
+    "pixabay_video",
+    "collider experiment"
+   ],
+   [
+    "pixabay_video",
+    "particle smash"
+   ],
+   [
+    "nasa_image",
+    "particle smash"
+   ]
+  ],
+  "pick": "px262188",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 33
+ },
+ {
+  "id": 34,
+  "at": "It smashes protons together",
+  "desc": "It smashes protons together so hard that it can probe distances far smaller than",
+  "text": "It smashes protons together so hard that it can probe distances far smaller than a proton.",
+  "queries": [
+   [
+    "pixabay_video",
+    "energy requirement"
+   ],
+   [
+    "pixabay_video",
+    "massive power"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 34
+ },
+ {
+  "id": 35,
+  "at": "Even so, to reach",
+  "desc": "Even so, to reach the Planck scale, we would need about a million billion times ",
+  "text": "Even so, to reach the Planck scale, we would need about a million billion times more energy",
+  "queries": [
+   [
+    "pixabay_video",
+    "imagined machine"
+   ],
+   [
+    "pixabay_video",
+    "future tech"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 35
+ },
+ {
+  "id": 36,
+  "at": "than it uses. No",
+  "desc": "than it uses. No machine we can imagine comes close. So what makes this tiny dis",
+  "text": "than it uses. No machine we can imagine comes close. So what makes this tiny distance special?",
+  "queries": [
+   [
+    "pixabay_video",
+    "pencil discovery"
+   ],
+   [
+    "pixabay_video",
+    "historical instrument"
+   ]
+  ],
+  "pick": "px54040",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 36
+ },
+ {
+  "id": 37,
+  "at": "Here is the surprise.",
+  "desc": "Here is the surprise. The Planck length was not found with a microscope.",
+  "text": "Here is the surprise. The Planck length was not found with a microscope.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Max Planck 1899"
+   ],
+   [
+    "pixabay_video",
+    "historical figure"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 37
+ },
+ {
+  "id": 38,
+  "at": "It was found with",
+  "desc": "It was found with a pencil. In the year 1899, the German physicist Max Planck no",
+  "text": "It was found with a pencil. In the year 1899, the German physicist Max Planck noticed something.",
+  "queries": [
+   [
+    "pixabay_video",
+    "fundamental constants"
+   ],
+   [
+    "pixabay_video",
+    "physics constants"
+   ]
+  ],
+  "pick": "nasa_PIA20695",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 38
+ },
+ {
+  "id": 39,
+  "at": "If you take three",
+  "desc": "If you take three of nature's basic constants, you can combine them into a uniqu",
+  "text": "If you take three of nature's basic constants, you can combine them into a unique length.",
+  "queries": [
+   [
+    "pixabay_video",
+    "speed of light"
+   ],
+   [
+    "pixabay_video",
+    "c light"
+   ]
+  ],
+  "pick": "nasa_PIA04922",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 39
+ },
+ {
+  "id": 40,
+  "at": "The first is the",
+  "desc": "The first is the speed of light. The second is the strength of gravity.",
+  "text": "The first is the speed of light. The second is the strength of gravity.",
+  "queries": [
+   [
+    "pixabay_video",
+    "gravitational constant"
+   ],
+   [
+    "pixabay_video",
+    "G constant"
+   ]
+  ],
+  "pick": "px207172",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 40
+ },
+ {
+  "id": 41,
+  "at": "The third is the",
+  "desc": "The third is the quantum constant that sets the size of the smallest chunks of e",
+  "text": "The third is the quantum constant that sets the size of the smallest chunks of energy.",
+  "queries": [
+   [
+    "pixabay_video",
+    "quantum constant"
+   ],
+   [
+    "pixabay_video",
+    "Planck constant"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 41
+ },
+ {
+  "id": 42,
+  "at": "Put them together in",
+  "desc": "Put them together in the right way, and out comes one single distance.",
+  "text": "Put them together in the right way, and out comes one single distance.",
+  "queries": [
+   [
+    "pixabay_video",
+    "combined constants"
+   ],
+   [
+    "pixabay_video",
+    "physics formula"
+   ]
+  ],
+  "pick": "nasa_PIA04924",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 42
+ },
+ {
+  "id": 43,
+  "at": "No one chose it.",
+  "desc": "No one chose it. Nature handed it over.",
+  "text": "No one chose it. Nature handed it over.",
+  "queries": [
+   [
+    "pixabay_video",
+    "natural ruler"
+   ],
+   [
+    "pixabay_video",
+    "universal measure"
+   ]
+  ],
+  "pick": "nasa_astronomers-set-a-new-galaxy-distance-record_17389972462_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 43
+ },
+ {
+  "id": 44,
+  "at": "The same trick gives",
+  "desc": "The same trick gives a Planck time, about five times ten to the minus forty four",
+  "text": "The same trick gives a Planck time, about five times ten to the minus forty four seconds.",
+  "queries": [
+   [
+    "pixabay_video",
+    "natural stopwatch"
+   ],
+   [
+    "pixabay_video",
+    "time measurement"
+   ]
+  ],
+  "pick": "nasa_PIA12174",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 44
+ },
+ {
+  "id": 45,
+  "at": "In fact, light covers",
+  "desc": "In fact, light covers exactly one Planck length in one Planck time.",
+  "text": "In fact, light covers exactly one Planck length in one Planck time.",
+  "queries": [
+   [
+    "pixabay_video",
+    "speed of light 300 million"
+   ],
+   [
+    "pixabay_video",
+    "light speed"
+   ]
+  ],
+  "pick": "nasa_PIA17246",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 45
+ },
+ {
+  "id": 46,
+  "at": "So these two numbers",
+  "desc": "So these two numbers are the natural ruler and the natural stopwatch of the univ",
+  "text": "So these two numbers are the natural ruler and the natural stopwatch of the universe.",
+  "queries": [
+   [
+    "pixabay_video",
+    "gravity pull"
+   ],
+   [
+    "pixabay_video",
+    "gravitational attraction"
+   ]
+  ],
+  "pick": "nasa_PIA07911",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 46
+ },
+ {
+  "id": 47,
+  "at": "The three constants themselves",
+  "desc": "The three constants themselves are famous.",
+  "text": "The three constants themselves are famous.",
+  "queries": [
+   [
+    "pixabay_video",
+    "quantum energy packet"
+   ],
+   [
+    "pixabay_video",
+    "photon energy"
+   ]
+  ],
+  "pick": "nasa_PIA20695",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 47
+ },
+ {
+  "id": 48,
+  "at": "The speed of light",
+  "desc": "The speed of light is about three hundred million meters per second.",
+  "text": "The speed of light is about three hundred million meters per second.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Planck time"
+   ],
+   [
+    "pixabay_video",
+    "tiny time"
+   ]
+  ],
+  "pick": "nasa_PIA04922",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 48
+ },
+ {
+  "id": 49,
+  "at": "The gravitational constant tells",
+  "desc": "The gravitational constant tells you how strongly masses pull on each other.",
+  "text": "The gravitational constant tells you how strongly masses pull on each other.",
+  "queries": [
+   [
+    "pixabay_video",
+    "light travel Planck"
+   ],
+   [
+    "pixabay_video",
+    "light distance"
+   ]
+  ],
+  "pick": "nasa_PIA08787",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 49
+ },
+ {
+  "id": 50,
+  "at": "And the quantum constant,",
+  "desc": "And the quantum constant, named after Planck himself,",
+  "text": "And the quantum constant, named after Planck himself,",
+  "queries": [
+   [
+    "pixabay_video",
+    "universal ruler"
+   ],
+   [
+    "pixabay_video",
+    "cosmic ruler"
+   ],
+   [
+    "nasa_image",
+    "cosmic ruler"
+   ]
+  ],
+  "pick": "nasa_PIA14090",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 50
+ },
+ {
+  "id": 51,
+  "at": "sets the size of",
+  "desc": "sets the size of the smallest packet of light energy at each color.",
+  "text": "sets the size of the smallest packet of light energy at each color.",
+  "queries": [
+   [
+    "pixabay_video",
+    "universal stopwatch"
+   ],
+   [
+    "pixabay_video",
+    "cosmic clock"
+   ],
+   [
+    "nasa_image",
+    "cosmic clock"
+   ]
+  ],
+  "pick": "px338804",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 51
+ },
+ {
+  "id": 52,
+  "at": "Each one rules a",
+  "desc": "Each one rules a different corner of physics. Planck simply asked, what happens ",
+  "text": "Each one rules a different corner of physics. Planck simply asked, what happens when you combine them?",
+  "queries": [
+   [
+    "pixabay_video",
+    "speed of light illustration"
+   ],
+   [
+    "pixabay_video",
+    "light beam"
+   ]
+  ],
+  "pick": "nasa_PIA04924",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 52
+ },
+ {
+  "id": 53,
+  "at": "That is why the",
+  "desc": "That is why the number matters.",
+  "text": "That is why the number matters.",
+  "queries": [
+   [
+    "pixabay_video",
+    "gravity illustration"
+   ],
+   [
+    "pixabay_video",
+    "mass attraction"
+   ]
+  ],
+  "pick": "nasa_astronomers-set-a-new-galaxy-distance-record_17389972462_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 53
+ },
+ {
+  "id": 54,
+  "at": "It is built from",
+  "desc": "It is built from the three pillars of modern physics, all at once.",
+  "text": "It is built from the three pillars of modern physics, all at once.",
+  "queries": [
+   [
+    "pixabay_video",
+    "quantum constant illustration"
+   ],
+   [
+    "pixabay_video",
+    "quantum energy"
+   ]
+  ],
+  "pick": "nasa_PIA12174",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 54
+ },
+ {
+  "id": 55,
+  "at": "And that is a",
+  "desc": "And that is a clue that something big is hiding there.",
+  "text": "And that is a clue that something big is hiding there.",
+  "queries": [
+   [
+    "pixabay_video",
+    "physics pillars"
+   ],
+   [
+    "pixabay_video",
+    "fundamental forces"
+   ]
+  ],
+  "pick": "nasa_PIA17246",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 55
+ },
+ {
+  "id": 56,
+  "at": "So why would physics",
+  "desc": "So why would physics break down at that scale? Think about how you measure somet",
+  "text": "So why would physics break down at that scale? Think about how you measure something very tiny.",
+  "queries": [
+   [
+    "pixabay_video",
+    "big idea"
+   ],
+   [
+    "pixabay_video",
+    "conceptual image"
+   ]
+  ],
+  "pick": "nasa_PIA07911",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 56
+ },
+ {
+  "id": 57,
+  "at": "You need to shine",
+  "desc": "You need to shine light on it, and the smaller the object, the shorter the wavel",
+  "text": "You need to shine light on it, and the smaller the object, the shorter the wavelength you need.",
+  "queries": [
+   [
+    "pixabay_video",
+    "hidden clue"
+   ],
+   [
+    "pixabay_video",
+    "mystery visual"
+   ]
+  ],
+  "pick": "nasa_PIA14417",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 57
+ },
+ {
+  "id": 58,
+  "at": "A shorter wavelength carries",
+  "desc": "A shorter wavelength carries more energy. Keep going, and the energy gets huge.",
+  "text": "A shorter wavelength carries more energy. Keep going, and the energy gets huge.",
+  "queries": [
+   [
+    "pixabay_video",
+    "measurement challenge"
+   ],
+   [
+    "pixabay_video",
+    "tiny measurement"
+   ]
+  ],
+  "pick": "nasa_PIA08787",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 58
+ },
+ {
+  "id": 59,
+  "at": "At some point, you",
+  "desc": "At some point, you are packing so much energy into such a small space that gravi",
+  "text": "At some point, you are packing so much energy into such a small space that gravity can",
+  "queries": [
+   [
+    "pixabay_video",
+    "shine light"
+   ],
+   [
+    "pixabay_video",
+    "laser beam"
+   ]
+  ],
+  "pick": "px10351",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 59
+ },
+ {
+  "id": 60,
+  "at": "no longer be ignored.",
+  "desc": "no longer be ignored. In fact, the space itself would collapse into a tiny black",
+  "text": "no longer be ignored. In fact, the space itself would collapse into a tiny black hole.",
+  "queries": [
+   [
+    "pixabay_video",
+    "short wavelength"
+   ],
+   [
+    "pixabay_video",
+    "ultraviolet light"
+   ]
+  ],
+  "pick": "nasa_PIA14090",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 60
+ },
+ {
+  "id": 61,
+  "at": "When you reach the",
+  "desc": "When you reach the Planck length, the energy needed is about two billion joules,",
+  "text": "When you reach the Planck length, the energy needed is about two billion joules,",
+  "queries": [
+   [
+    "pixabay_video",
+    "high energy light"
+   ],
+   [
+    "pixabay_video",
+    "gamma ray"
+   ]
+  ],
+  "pick": "nasa_PIA04924",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 61
+ },
+ {
+  "id": 62,
+  "at": "roughly a full tank",
+  "desc": "roughly a full tank of gasoline, packed into a single particle.",
+  "text": "roughly a full tank of gasoline, packed into a single particle.",
+  "queries": [
+   [
+    "pixabay_video",
+    "gravity collapse"
+   ],
+   [
+    "pixabay_video",
+    "black hole formation"
+   ],
+   [
+    "nasa_image",
+    "black hole formation"
+   ]
+  ],
+  "pick": "nasa_0300606",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 62
+ },
+ {
+  "id": 63,
+  "at": "That particle would have",
+  "desc": "That particle would have a mass of about twenty two millionths of a gram,",
+  "text": "That particle would have a mass of about twenty two millionths of a gram,",
+  "queries": [
+   [
+    "pixabay_video",
+    "tiny black hole"
+   ],
+   [
+    "pixabay_video",
+    "micro black hole"
+   ],
+   [
+    "nasa_image",
+    "tiny black hole"
+   ],
+   [
+    "nasa_image",
+    "micro black hole"
+   ]
+  ],
+  "pick": "nasa_hubble-sees-elegant-spiral-hiding-a-hungry-monster_22037110968_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 63
+ },
+ {
+  "id": 64,
+  "at": "about a speck of",
+  "desc": "about a speck of dust, squeezed into the Planck length.",
+  "text": "about a speck of dust, squeezed into the Planck length.",
+  "queries": [
+   [
+    "pixabay_video",
+    "two billion joules"
+   ],
+   [
+    "pixabay_video",
+    "energy burst"
+   ]
+  ],
+  "pick": "nasa_astronomers-set-a-new-galaxy-distance-record_17389972462_o",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 64
+ },
+ {
+  "id": 65,
+  "at": "At that point, the",
+  "desc": "At that point, the instrument you built to look would be swallowed by what it wa",
+  "text": "At that point, the instrument you built to look would be swallowed by what it was trying to see.",
+  "queries": [
+   [
+    "pixabay_video",
+    "gasoline energy"
+   ],
+   [
+    "pixabay_video",
+    "fuel comparison"
+   ]
+  ],
+  "pick": "nasa_PIA12174",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 65
+ },
+ {
+  "id": 66,
+  "at": "Physicists have a name",
+  "desc": "Physicists have a name for this clash. They call it the problem of quantum gravi",
+  "text": "Physicists have a name for this clash. They call it the problem of quantum gravity.",
+  "queries": [
+   [
+    "pixabay_video",
+    "dust speck"
+   ],
+   [
+    "pixabay_video",
+    "tiny particle"
+   ],
+   [
+    "nasa_image",
+    "tiny particle"
+   ]
+  ],
+  "pick": "nasa_iss073e0917376",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 66
+ },
+ {
+  "id": 67,
+  "at": "Gravity is the force",
+  "desc": "Gravity is the force that bends space and holds the planets in orbit.",
+  "text": "Gravity is the force that bends space and holds the planets in orbit.",
+  "queries": [
+   [
+    "pixabay_video",
+    "instrument swallowed"
+   ],
+   [
+    "pixabay_video",
+    "telescope engulfed"
+   ],
+   [
+    "nasa_image",
+    "telescope engulfed"
+   ]
+  ],
+  "pick": "nasa_KSC-2012-3249",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 67
+ },
+ {
+  "id": 68,
+  "at": "Quantum mechanics describes everything",
+  "desc": "Quantum mechanics describes everything small, like atoms and light. Both work wo",
+  "text": "Quantum mechanics describes everything small, like atoms and light. Both work wonderfully on their own.",
+  "queries": [
+   [
+    "pixabay_video",
+    "quantum gravity problem"
+   ],
+   [
+    "pixabay_video",
+    "theory clash"
+   ]
+  ],
+  "pick": "nasa_PIA17246",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 68
+ },
+ {
+  "id": 69,
+  "at": "They just refuse to",
+  "desc": "They just refuse to agree about what happens inside a black hole, or at the star",
+  "text": "They just refuse to agree about what happens inside a black hole, or at the start of time.",
+  "queries": [
+   [
+    "pixabay_video",
+    "gravity bends space"
+   ],
+   [
+    "pixabay_video",
+    "spacetime curvature"
+   ],
+   [
+    "nasa_image",
+    "gravity bends space"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ]
+  ],
+  "pick": "nasa_PIA23682",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 69
+ },
+ {
+  "id": 70,
+  "at": "This is the wall.",
+  "desc": "This is the wall. It is not a wall made of matter.",
+  "text": "This is the wall. It is not a wall made of matter.",
+  "queries": [
+   [
+    "pixabay_video",
+    "quantum mechanics atoms"
+   ],
+   [
+    "pixabay_video",
+    "quantum particles"
+   ],
+   [
+    "nasa_image",
+    "quantum mechanics atoms"
+   ],
+   [
+    "nasa_image",
+    "quantum particles"
+   ]
+  ],
+  "pick": "nasa_jsc2024e016253",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 70
+ },
+ {
+  "id": 71,
+  "at": "It is a wall",
+  "desc": "It is a wall made of our own theories.",
+  "text": "It is a wall made of our own theories.",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole interior"
+   ],
+   [
+    "pixabay_video",
+    "event horizon"
+   ],
+   [
+    "nasa_image",
+    "black hole interior"
+   ]
+  ],
+  "pick": "nasa_PIA25432",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 71
+ },
+ {
+  "id": 72,
+  "at": "Now let us clear",
+  "desc": "Now let us clear up a very popular myth.",
+  "text": "Now let us clear up a very popular myth.",
+  "queries": [
+   [
+    "pixabay_video",
+    "start of time"
+   ],
+   [
+    "pixabay_video",
+    "big bang origin"
+   ],
+   [
+    "nasa_image",
+    "start of time"
+   ]
+  ],
+  "pick": "nasa_PIA13577",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 72
+ },
+ {
+  "id": 73,
+  "at": "You may have heard",
+  "desc": "You may have heard that the Planck length is the smallest possible length, like ",
+  "text": "You may have heard that the Planck length is the smallest possible length, like one pixel of space.",
+  "queries": [
+   [
+    "pixabay_video",
+    "theoretical wall"
+   ],
+   [
+    "pixabay_video",
+    "conceptual barrier"
+   ]
+  ],
+  "pick": "nasa_PIA07911",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 73
+ },
+ {
+  "id": 74,
+  "at": "Many videos say that.",
+  "desc": "Many videos say that. But scientists do not actually know that.",
+  "text": "Many videos say that. But scientists do not actually know that.",
+  "queries": [
+   [
+    "pixabay_video",
+    "theory wall"
+   ],
+   [
+    "pixabay_video",
+    "abstract barrier"
+   ]
+  ],
+  "pick": "nasa_PIA12174",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 74
+ },
+ {
+  "id": 75,
+  "at": "What we know is",
+  "desc": "What we know is that our current theories,",
+  "text": "What we know is that our current theories,",
+  "queries": [
+   [
+    "pixabay_video",
+    "popular myth"
+   ],
+   [
+    "pixabay_video",
+    "misinformation"
+   ]
+  ],
+  "pick": "nasa_PIA08787",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 75
+ },
+ {
+  "id": 76,
+  "at": "general relativity for gravity",
+  "desc": "general relativity for gravity and quantum mechanics for the small, cannot both ",
+  "text": "general relativity for gravity and quantum mechanics for the small, cannot both be trusted below that scale.",
+  "queries": [
+   [
+    "pixabay_video",
+    "pixel of space"
+   ],
+   [
+    "pixabay_video",
+    "discrete space"
+   ],
+   [
+    "nasa_image",
+    "pixel of space"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ]
+  ],
+  "pick": "nasa_PIA23360",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 76
+ },
+ {
+  "id": 77,
+  "at": "They give nonsense answers",
+  "desc": "They give nonsense answers if you push them there.",
+  "text": "They give nonsense answers if you push them there.",
+  "queries": [
+   [
+    "pixabay_video",
+    "current theories"
+   ],
+   [
+    "pixabay_video",
+    "scientific models"
+   ]
+  ],
+  "pick": "px85064",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 77
+ },
+ {
+  "id": 78,
+  "at": "That is very different",
+  "desc": "That is very different from saying space comes in tiny blocks. The truth is humb",
+  "text": "That is very different from saying space comes in tiny blocks. The truth is humbler.",
+  "queries": [
+   [
+    "pixabay_video",
+    "general relativity"
+   ],
+   [
+    "pixabay_video",
+    "Einstein gravity"
+   ]
+  ],
+  "pick": "px271764",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 78
+ },
+ {
+  "id": 79,
+  "at": "The Planck length is",
+  "desc": "The Planck length is where we run out of knowledge, not where we have found a fl",
+  "text": "The Planck length is where we run out of knowledge, not where we have found a floor.",
+  "queries": [
+   [
+    "pixabay_video",
+    "quantum mechanics"
+   ],
+   [
+    "pixabay_video",
+    "quantum theory"
+   ]
+  ],
+  "pick": "nasa_PIA17246",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 79
+ },
+ {
+  "id": 80,
+  "at": "Some ideas, like string",
+  "desc": "Some ideas, like string theory and loop quantum gravity, suggest that space migh",
+  "text": "Some ideas, like string theory and loop quantum gravity, suggest that space might become grainy at that scale.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nonsense answers"
+   ],
+   [
+    "pixabay_video",
+    "failed predictions"
+   ]
+  ],
+  "pick": "px187991",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 80
+ },
+ {
+  "id": 81,
+  "at": "Others say space stays",
+  "desc": "Others say space stays smooth forever. Nobody has tested it, and nobody can yet.",
+  "text": "Others say space stays smooth forever. Nobody has tested it, and nobody can yet.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space grainy"
+   ],
+   [
+    "pixabay_video",
+    "quantum foam"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd2191",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 81
+ },
+ {
+  "id": 82,
+  "at": "Think of it like",
+  "desc": "Think of it like a map of the world that fades into a blank gray border.",
+  "text": "Think of it like a map of the world that fades into a blank gray border.",
+  "queries": [
+   [
+    "pixabay_video",
+    "smooth space"
+   ],
+   [
+    "pixabay_video",
+    "continuous spacetime"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA20920",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 82
+ },
+ {
+  "id": 83,
+  "at": "The border does not",
+  "desc": "The border does not mean the world ends there. It means the mapmakers ran out of",
+  "text": "The border does not mean the world ends there. It means the mapmakers ran out of data.",
+  "queries": [
+   [
+    "pixabay_video",
+    "untested scale"
+   ],
+   [
+    "pixabay_video",
+    "experimental frontier"
+   ]
+  ],
+  "pick": "nasa_PIA07911",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 83
+ },
+ {
+  "id": 84,
+  "at": "The Planck length is",
+  "desc": "The Planck length is that border for physics.",
+  "text": "The Planck length is that border for physics.",
+  "queries": [
+   [
+    "pixabay_video",
+    "map border"
+   ],
+   [
+    "pixabay_video",
+    "visual metaphor"
+   ]
+  ],
+  "pick": "nasa_PIA08787",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 84
+ },
+ {
+  "id": 85,
+  "at": "Beyond it there could",
+  "desc": "Beyond it there could be more land, or an ocean of surprises, and no one has sai",
+  "text": "Beyond it there could be more land, or an ocean of surprises, and no one has sailed there yet.",
+  "queries": [
+   [
+    "pixabay_video",
+    "blank gray border"
+   ],
+   [
+    "pixabay_video",
+    "unknown region"
+   ]
+  ],
+  "pick": "nasa_PIA14090",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 85
+ },
+ {
+  "id": 86,
+  "at": "If you enjoy digging",
+  "desc": "If you enjoy digging into questions like this,",
+  "text": "If you enjoy digging into questions like this,",
+  "queries": [
+   [
+    "pixabay_video",
+    "border of physics"
+   ],
+   [
+    "pixabay_video",
+    "theoretical limit"
+   ]
+  ],
+  "pick": "nasa_PIA14417",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 86
+ },
+ {
+  "id": 87,
+  "at": "like the video, subscribe,",
+  "desc": "like the video, subscribe, and tap the bell icon so you never miss the next chap",
+  "text": "like the video, subscribe, and tap the bell icon so you never miss the next chapter of",
+  "queries": [
+   [
+    "pixabay_video",
+    "unknown land"
+   ],
+   [
+    "pixabay_video",
+    "future discoveries"
+   ]
+  ],
+  "pick": "px208205",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 87
+ },
+ {
+  "id": 88,
+  "at": "the story. So why",
+  "desc": "the story. So why does this matter outside a physics lab?",
+  "text": "the story. So why does this matter outside a physics lab?",
+  "queries": [
+   [
+    "pixabay_video",
+    "ocean of surprises"
+   ],
+   [
+    "pixabay_video",
+    "cosmic unknown"
+   ],
+   [
+    "nasa_image",
+    "cosmic unknown"
+   ]
+  ],
+  "pick": "nasa_PIA24579",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 88
+ },
+ {
+  "id": 89,
+  "at": "Because the earliest moment",
+  "desc": "Because the earliest moment of our universe lives right at this edge.",
+  "text": "Because the earliest moment of our universe lives right at this edge.",
+  "queries": [
+   [
+    "pixabay_video",
+    "subscribe reminder"
+   ],
+   [
+    "pixabay_video",
+    "call to action"
+   ]
+  ],
+  "pick": "nasa_PIA07902",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 89
+ },
+ {
+  "id": 90,
+  "at": "The Big Bang started",
+  "desc": "The Big Bang started from a state that was hot and dense beyond anything we can ",
+  "text": "The Big Bang started from a state that was hot and dense beyond anything we can imagine.",
+  "queries": [
+   [
+    "pixabay_video",
+    "why matter"
+   ],
+   [
+    "pixabay_video",
+    "practical relevance"
+   ]
+  ],
+  "pick": "px388213",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 90
+ },
+ {
+  "id": 91,
+  "at": "Our equations trace the",
+  "desc": "Our equations trace the story back to a tiny fraction of a second,",
+  "text": "Our equations trace the story back to a tiny fraction of a second,",
+  "queries": [
+   [
+    "pixabay_video",
+    "early universe"
+   ],
+   [
+    "pixabay_video",
+    "big bang era"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ]
+  ],
+  "pick": "nasa_hubble-reveals-stellar-fireworks-in-skyrocket-galaxy_27946907106_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 91
+ },
+ {
+  "id": 92,
+  "at": "and then they hit",
+  "desc": "and then they hit the Planck time, about five times ten to the minus forty four ",
+  "text": "and then they hit the Planck time, about five times ten to the minus forty four seconds.",
+  "queries": [
+   [
+    "pixabay_video",
+    "hot dense state"
+   ],
+   [
+    "pixabay_video",
+    "primordial fireball"
+   ]
+  ],
+  "pick": "px352345",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 92
+ },
+ {
+  "id": 93,
+  "at": "Before that, we simply",
+  "desc": "Before that, we simply cannot say what happened. Was there a beginning, or somet",
+  "text": "Before that, we simply cannot say what happened. Was there a beginning, or something before it?",
+  "queries": [
+   [
+    "pixabay_video",
+    "Planck time"
+   ],
+   [
+    "pixabay_video",
+    "initial moment"
+   ]
+  ],
+  "pick": "nasa_PIA04225",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 93
+ },
+ {
+  "id": 94,
+  "at": "That question sits behind",
+  "desc": "That question sits behind this single number.",
+  "text": "That question sits behind this single number.",
+  "queries": [
+   [
+    "pixabay_video",
+    "no knowledge"
+   ],
+   [
+    "pixabay_video",
+    "knowledge gap"
+   ]
+  ],
+  "pick": "nasa_PIA14090",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 94
+ },
+ {
+  "id": 95,
+  "at": "Some researchers hope to",
+  "desc": "Some researchers hope to find hints without reaching the Planck scale.",
+  "text": "Some researchers hope to find hints without reaching the Planck scale.",
+  "queries": [
+   [
+    "pixabay_video",
+    "beginning question"
+   ],
+   [
+    "pixabay_video",
+    "origin inquiry"
+   ]
+  ],
+  "pick": "nasa_PIA14417",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 95
+ },
+ {
+  "id": 96,
+  "at": "They study light from",
+  "desc": "They study light from distant exploding stars to see whether different colors ar",
+  "text": "They study light from distant exploding stars to see whether different colors arrive slightly out of sync,",
+  "queries": [
+   [
+    "pixabay_video",
+    "single number"
+   ],
+   [
+    "pixabay_video",
+    "key constant"
+   ]
+  ],
+  "pick": "nasa_PIA15658",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 96
+ },
+ {
+  "id": 97,
+  "at": "which could reveal a",
+  "desc": "which could reveal a grainy space. So far, no such effect has been seen.",
+  "text": "which could reveal a grainy space. So far, no such effect has been seen.",
+  "queries": [
+   [
+    "pixabay_video",
+    "research hints"
+   ],
+   [
+    "pixabay_video",
+    "observational study"
+   ]
+  ],
+  "pick": "px262188",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 97
+ },
+ {
+  "id": 98,
+  "at": "The search goes on,",
+  "desc": "The search goes on, and it is one of the cleverest experiments in modern physics",
+  "text": "The search goes on, and it is one of the cleverest experiments in modern physics.",
+  "queries": [
+   [
+    "pixabay_video",
+    "exploding stars light"
+   ],
+   [
+    "pixabay_video",
+    "supernova spectrum"
+   ],
+   [
+    "nasa_image",
+    "exploding stars light"
+   ],
+   [
+    "nasa_image",
+    "cassiopeia a"
+   ]
+  ],
+  "pick": "nasa_PIA22351",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 98
+ },
+ {
+  "id": 99,
+  "at": "Every attempt to join",
+  "desc": "Every attempt to join gravity with quantum physics,",
+  "text": "Every attempt to join gravity with quantum physics,",
+  "queries": [
+   [
+    "pixabay_video",
+    "color sync test"
+   ],
+   [
+    "pixabay_video",
+    "spectral dispersion"
+   ]
+  ],
+  "pick": "nasa_PIA07902",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 99
+ },
+ {
+  "id": 100,
+  "at": "the great unfinished project",
+  "desc": "the great unfinished project of our age, is really an attempt to understand what",
+  "text": "the great unfinished project of our age, is really an attempt to understand what happens at the",
+  "queries": [
+   [
+    "pixabay_video",
+    "no effect seen"
+   ],
+   [
+    "pixabay_video",
+    "null result"
+   ]
+  ],
+  "pick": "nasa_hubble-sees-the-wings-of-a-butterfly-the-twin-jet-nebula_20283986193_o",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 100
+ },
+ {
+  "id": 101,
+  "at": "Planck length. When someone",
+  "desc": "Planck length. When someone finally cracks it, we may learn what space is made o",
+  "text": "Planck length. When someone finally cracks it, we may learn what space is made of,",
+  "queries": [
+   [
+    "pixabay_video",
+    "search continues"
+   ],
+   [
+    "pixabay_video",
+    "ongoing research"
+   ]
+  ],
+  "pick": "nasa_PIA04200",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 101
+ },
+ {
+  "id": 102,
+  "at": "what time really is,",
+  "desc": "what time really is, and how everything began.",
+  "text": "what time really is, and how everything began.",
+  "queries": [
+   [
+    "pixabay_video",
+    "gravity quantum join"
+   ],
+   [
+    "pixabay_video",
+    "unified theory"
+   ]
+  ],
+  "pick": "nasa_PIA04225",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 102
+ },
+ {
+  "id": 103,
+  "at": "Until then, this tiny",
+  "desc": "Until then, this tiny distance stands as a signpost that reads, here be mysterie",
+  "text": "Until then, this tiny distance stands as a signpost that reads, here be mysteries.",
+  "queries": [
+   [
+    "pixabay_video",
+    "unfinished project"
+   ],
+   [
+    "pixabay_video",
+    "scientific quest"
+   ]
+  ],
+  "pick": "nasa_PIA05062",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 103
+ },
+ {
+  "id": 104,
+  "at": "And now it is",
+  "desc": "And now it is your turn. What do you want us to explain next?",
+  "text": "And now it is your turn. What do you want us to explain next?",
+  "queries": [
+   [
+    "pixabay_video",
+    "crack mystery"
+   ],
+   [
+    "pixabay_video",
+    "breakthrough"
+   ]
+  ],
+  "pick": "nasa_PIA14417",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 104
+ },
+ {
+  "id": 105,
+  "at": "Ask your science question",
+  "desc": "Ask your science question in the comments, and we will answer as many as we can.",
+  "text": "Ask your science question in the comments, and we will answer as many as we can.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space composition"
+   ],
+   [
+    "pixabay_video",
+    "spacetime structure"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ]
+  ],
+  "pick": "nasa_PIA15658",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 105
+ },
+ {
+  "id": 106,
+  "at": "Like, subscribe, and tap",
+  "desc": "Like, subscribe, and tap the bell icon so you never miss the next chapter of the",
+  "text": "Like, subscribe, and tap the bell icon so you never miss the next chapter of the story.",
+  "queries": [
+   [
+    "pixabay_video",
+    "time nature"
+   ],
+   [
+    "pixabay_video",
+    "temporal reality"
+   ]
+  ],
+  "pick": "nasa_PIA03606",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 106
+ },
+ {
+  "id": 107,
+  "at": "And next time: ever",
+  "desc": "And next time: ever wonder why black holes don\u2019t suck everything around them lik",
+  "text": "And next time: ever wonder why black holes don\u2019t suck everything around them like cosmic vacuum cleaners? Find out next.",
+  "queries": [
+   [
+    "pixabay_video",
+    "universe beginning"
+   ],
+   [
+    "pixabay_video",
+    "cosmic origin"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ],
+   [
+    "nasa_image",
+    "cosmic origin"
+   ]
+  ],
+  "pick": "nasa_PIA17253",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 107
+ }
+]
