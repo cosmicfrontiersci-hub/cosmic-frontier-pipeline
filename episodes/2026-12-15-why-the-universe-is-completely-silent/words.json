@@ -1,0 +1,642 @@
+[
+ {
+  "text": "A",
+  "start": 0.1,
+  "end": 0.294
+ },
+ {
+  "text": "whisper",
+  "start": 0.308,
+  "end": 0.725
+ },
+ {
+  "text": "in",
+  "start": 0.739,
+  "end": 0.864
+ },
+ {
+  "text": "space",
+  "start": 0.878,
+  "end": 1.364
+ },
+ {
+  "text": "would",
+  "start": 1.378,
+  "end": 1.544
+ },
+ {
+  "text": "never",
+  "start": 1.558,
+  "end": 1.878
+ },
+ {
+  "text": "be",
+  "start": 1.892,
+  "end": 2.003
+ },
+ {
+  "text": "heard",
+  "start": 2.017,
+  "end": 2.406
+ },
+ {
+  "text": "Hold",
+  "start": 2.814,
+  "end": 3.147
+ },
+ {
+  "text": "a",
+  "start": 3.161,
+  "end": 3.217
+ },
+ {
+  "text": "penny",
+  "start": 3.231,
+  "end": 3.633
+ },
+ {
+  "text": "and",
+  "start": 3.647,
+  "end": 3.758
+ },
+ {
+  "text": "tap",
+  "start": 3.772,
+  "end": 4.092
+ },
+ {
+  "text": "it",
+  "start": 4.106,
+  "end": 4.189
+ },
+ {
+  "text": "on",
+  "start": 4.203,
+  "end": 4.328
+ },
+ {
+  "text": "a",
+  "start": 4.342,
+  "end": 4.383
+ },
+ {
+  "text": "table",
+  "start": 4.397,
+  "end": 4.814
+ },
+ {
+  "text": "In",
+  "start": 5.217,
+  "end": 5.439
+ },
+ {
+  "text": "air",
+  "start": 5.453,
+  "end": 5.619
+ },
+ {
+  "text": "the",
+  "start": 5.633,
+  "end": 5.717
+ },
+ {
+  "text": "tap",
+  "start": 5.731,
+  "end": 6.022
+ },
+ {
+  "text": "creates",
+  "start": 6.036,
+  "end": 6.453
+ },
+ {
+  "text": "vibrations",
+  "start": 6.467,
+  "end": 7.203
+ },
+ {
+  "text": "that",
+  "start": 7.217,
+  "end": 7.342
+ },
+ {
+  "text": "travel",
+  "start": 7.356,
+  "end": 7.856
+ },
+ {
+  "text": "through",
+  "start": 7.869,
+  "end": 8.036
+ },
+ {
+  "text": "molecules",
+  "start": 8.05,
+  "end": 8.814
+ },
+ {
+  "text": "at",
+  "start": 8.828,
+  "end": 8.953
+ },
+ {
+  "text": "three",
+  "start": 8.967,
+  "end": 9.272
+ },
+ {
+  "text": "hundred",
+  "start": 9.286,
+  "end": 9.661
+ },
+ {
+  "text": "forty",
+  "start": 9.675,
+  "end": 10.092
+ },
+ {
+  "text": "three",
+  "start": 10.106,
+  "end": 10.369
+ },
+ {
+  "text": "meters",
+  "start": 10.383,
+  "end": 10.828
+ },
+ {
+  "text": "per",
+  "start": 10.842,
+  "end": 11.036
+ },
+ {
+  "text": "second",
+  "start": 11.05,
+  "end": 11.536
+ },
+ {
+  "text": "and",
+  "start": 11.55,
+  "end": 11.675
+ },
+ {
+  "text": "reach",
+  "start": 11.689,
+  "end": 11.953
+ },
+ {
+  "text": "your",
+  "start": 11.967,
+  "end": 12.119
+ },
+ {
+  "text": "ear",
+  "start": 12.133,
+  "end": 12.425
+ },
+ {
+  "text": "In",
+  "start": 12.828,
+  "end": 13.008
+ },
+ {
+  "text": "the",
+  "start": 13.022,
+  "end": 13.092
+ },
+ {
+  "text": "vacuum",
+  "start": 13.106,
+  "end": 13.564
+ },
+ {
+  "text": "of",
+  "start": 13.578,
+  "end": 13.661
+ },
+ {
+  "text": "space",
+  "start": 13.675,
+  "end": 14.119
+ },
+ {
+  "text": "there",
+  "start": 14.133,
+  "end": 14.272
+ },
+ {
+  "text": "are",
+  "start": 14.286,
+  "end": 14.411
+ },
+ {
+  "text": "almost",
+  "start": 14.425,
+  "end": 14.883
+ },
+ {
+  "text": "no",
+  "start": 14.897,
+  "end": 15.092
+ },
+ {
+  "text": "molecules",
+  "start": 15.106,
+  "end": 15.8
+ },
+ {
+  "text": "so",
+  "start": 16.064,
+  "end": 16.147
+ },
+ {
+  "text": "those",
+  "start": 16.161,
+  "end": 16.369
+ },
+ {
+  "text": "vibrations",
+  "start": 16.383,
+  "end": 17.078
+ },
+ {
+  "text": "have",
+  "start": 17.092,
+  "end": 17.258
+ },
+ {
+  "text": "nowhere",
+  "start": 17.272,
+  "end": 17.661
+ },
+ {
+  "text": "to",
+  "start": 17.675,
+  "end": 17.731
+ },
+ {
+  "text": "go",
+  "start": 17.744,
+  "end": 18.092
+ },
+ {
+  "text": "Without",
+  "start": 18.494,
+  "end": 18.925
+ },
+ {
+  "text": "a",
+  "start": 18.939,
+  "end": 18.967
+ },
+ {
+  "text": "medium",
+  "start": 18.981,
+  "end": 19.467
+ },
+ {
+  "text": "sound",
+  "start": 19.481,
+  "end": 19.8
+ },
+ {
+  "text": "simply",
+  "start": 19.814,
+  "end": 20.189
+ },
+ {
+  "text": "cannot",
+  "start": 20.203,
+  "end": 20.592
+ },
+ {
+  "text": "exist",
+  "start": 20.606,
+  "end": 21.203
+ },
+ {
+  "text": "That",
+  "start": 21.606,
+  "end": 21.828
+ },
+ {
+  "text": "is",
+  "start": 21.842,
+  "end": 21.939
+ },
+ {
+  "text": "why",
+  "start": 21.953,
+  "end": 22.106
+ },
+ {
+  "text": "the",
+  "start": 22.119,
+  "end": 22.217
+ },
+ {
+  "text": "cosmos",
+  "start": 22.231,
+  "end": 22.814
+ },
+ {
+  "text": "is",
+  "start": 22.828,
+  "end": 22.939
+ },
+ {
+  "text": "silent",
+  "start": 22.953,
+  "end": 23.494
+ },
+ {
+  "text": "Astronauts",
+  "start": 23.897,
+  "end": 24.661
+ },
+ {
+  "text": "rely",
+  "start": 24.675,
+  "end": 25.078
+ },
+ {
+  "text": "on",
+  "start": 25.092,
+  "end": 25.244
+ },
+ {
+  "text": "radio",
+  "start": 25.258,
+  "end": 25.675
+ },
+ {
+  "text": "waves",
+  "start": 25.689,
+  "end": 26.106
+ },
+ {
+  "text": "which",
+  "start": 26.314,
+  "end": 26.467
+ },
+ {
+  "text": "are",
+  "start": 26.481,
+  "end": 26.606
+ },
+ {
+  "text": "electromagnetic",
+  "start": 26.619,
+  "end": 27.619
+ },
+ {
+  "text": "waves",
+  "start": 27.633,
+  "end": 27.981
+ },
+ {
+  "text": "that",
+  "start": 27.994,
+  "end": 28.133
+ },
+ {
+  "text": "travel",
+  "start": 28.147,
+  "end": 28.647
+ },
+ {
+  "text": "through",
+  "start": 28.661,
+  "end": 28.911
+ },
+ {
+  "text": "empty",
+  "start": 28.939,
+  "end": 29.189
+ },
+ {
+  "text": "space",
+  "start": 29.203,
+  "end": 29.633
+ },
+ {
+  "text": "like",
+  "start": 29.647,
+  "end": 29.842
+ },
+ {
+  "text": "light",
+  "start": 29.856,
+  "end": 30.231
+ },
+ {
+  "text": "Like",
+  "start": 30.748,
+  "end": 31.026
+ },
+ {
+  "text": "this",
+  "start": 31.04,
+  "end": 31.47
+ },
+ {
+  "text": "subscribe",
+  "start": 31.72,
+  "end": 32.304
+ },
+ {
+  "text": "and",
+  "start": 32.665,
+  "end": 32.762
+ },
+ {
+  "text": "tap",
+  "start": 32.776,
+  "end": 33.095
+ },
+ {
+  "text": "the",
+  "start": 33.109,
+  "end": 33.206
+ },
+ {
+  "text": "bell",
+  "start": 33.22,
+  "end": 33.512
+ },
+ {
+  "text": "so",
+  "start": 33.567,
+  "end": 33.706
+ },
+ {
+  "text": "you",
+  "start": 33.72,
+  "end": 33.845
+ },
+ {
+  "text": "never",
+  "start": 33.859,
+  "end": 34.137
+ },
+ {
+  "text": "miss",
+  "start": 34.151,
+  "end": 34.359
+ },
+ {
+  "text": "the",
+  "start": 34.373,
+  "end": 34.47
+ },
+ {
+  "text": "next",
+  "start": 34.484,
+  "end": 34.831
+ },
+ {
+  "text": "mystery",
+  "start": 34.845,
+  "end": 35.401
+ },
+ {
+  "text": "and",
+  "start": 35.692,
+  "end": 35.859
+ },
+ {
+  "text": "watch",
+  "start": 35.873,
+  "end": 36.123
+ },
+ {
+  "text": "the",
+  "start": 36.137,
+  "end": 36.248
+ },
+ {
+  "text": "full",
+  "start": 36.262,
+  "end": 36.609
+ },
+ {
+  "text": "video",
+  "start": 36.623,
+  "end": 37.067
+ },
+ {
+  "text": "through",
+  "start": 37.081,
+  "end": 37.248
+ },
+ {
+  "text": "the",
+  "start": 37.262,
+  "end": 37.387
+ },
+ {
+  "text": "link",
+  "start": 37.401,
+  "end": 37.706
+ },
+ {
+  "text": "in",
+  "start": 37.72,
+  "end": 37.79
+ },
+ {
+  "text": "the",
+  "start": 37.804,
+  "end": 37.887
+ },
+ {
+  "text": "description",
+  "start": 37.901,
+  "end": 38.512
+ },
+ {
+  "text": "Got",
+  "start": 38.92,
+  "end": 39.129
+ },
+ {
+  "text": "a",
+  "start": 39.142,
+  "end": 39.184
+ },
+ {
+  "text": "science",
+  "start": 39.198,
+  "end": 39.601
+ },
+ {
+  "text": "question",
+  "start": 39.615,
+  "end": 40.073
+ },
+ {
+  "text": "Ask",
+  "start": 40.476,
+  "end": 40.865
+ },
+ {
+  "text": "it",
+  "start": 40.879,
+  "end": 40.962
+ },
+ {
+  "text": "in",
+  "start": 40.976,
+  "end": 41.045
+ },
+ {
+  "text": "the",
+  "start": 41.059,
+  "end": 41.142
+ },
+ {
+  "text": "comments",
+  "start": 41.156,
+  "end": 41.837
+ },
+ {
+  "text": "A",
+  "start": 42.24,
+  "end": 42.434
+ },
+ {
+  "text": "whisper",
+  "start": 42.448,
+  "end": 42.865
+ },
+ {
+  "text": "in",
+  "start": 42.879,
+  "end": 43.004
+ },
+ {
+  "text": "space",
+  "start": 43.017,
+  "end": 43.504
+ },
+ {
+  "text": "would",
+  "start": 43.517,
+  "end": 43.684
+ },
+ {
+  "text": "never",
+  "start": 43.698,
+  "end": 44.017
+ },
+ {
+  "text": "be",
+  "start": 44.031,
+  "end": 44.142
+ },
+ {
+  "text": "heard",
+  "start": 44.156,
+  "end": 44.545
+ }
+]

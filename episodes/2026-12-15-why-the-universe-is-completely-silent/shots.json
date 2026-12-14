@@ -1,0 +1,226 @@
+[
+ {
+  "id": 1,
+  "at": "A whisper in space",
+  "desc": "A whisper in space would never be heard.",
+  "text": "A whisper in space would never be heard.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space silence"
+   ],
+   [
+    "pixabay_video",
+    "vacuum silence"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd2557",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Hold a penny and",
+  "desc": "Hold a penny and tap it on a table.",
+  "text": "Hold a penny and tap it on a table.",
+  "queries": [
+   [
+    "pixabay_video",
+    "penny closeup"
+   ],
+   [
+    "pixabay_video",
+    "metal coin"
+   ]
+  ],
+  "pick": "px68560",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "In air the tap",
+  "desc": "In air the tap creates vibrations that travel through molecules at three hundred",
+  "text": "In air the tap creates vibrations that travel through molecules at three hundred forty three meters",
+  "queries": [
+   [
+    "pixabay_video",
+    "air molecules"
+   ],
+   [
+    "pixabay_video",
+    "sound waves"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "per second and reach",
+  "desc": "per second and reach your ear.",
+  "text": "per second and reach your ear.",
+  "queries": [
+   [
+    "pixabay_video",
+    "speed of sound"
+   ],
+   [
+    "pixabay_video",
+    "sound propagation"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "In the vacuum of",
+  "desc": "In the vacuum of space there are almost no molecules, so those vibrations have n",
+  "text": "In the vacuum of space there are almost no molecules, so those vibrations have nowhere to go.",
+  "queries": [
+   [
+    "pixabay_video",
+    "vacuum space"
+   ],
+   [
+    "pixabay_video",
+    "empty space"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Without a medium sound",
+  "desc": "Without a medium sound simply cannot exist. That is why the cosmos is silent.",
+  "text": "Without a medium sound simply cannot exist. That is why the cosmos is silent.",
+  "queries": [
+   [
+    "pixabay_video",
+    "no medium"
+   ],
+   [
+    "pixabay_video",
+    "silence cosmos"
+   ]
+  ],
+  "pick": "px142189",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Astronauts rely on radio",
+  "desc": "Astronauts rely on radio waves, which are electromagnetic waves that travel thro",
+  "text": "Astronauts rely on radio waves, which are electromagnetic waves that travel through empty space like light.",
+  "queries": [
+   [
+    "pixabay_video",
+    "radio waves"
+   ],
+   [
+    "pixabay_video",
+    "electromagnetic wave"
+   ],
+   [
+    "nasa_image",
+    "radio waves"
+   ]
+  ],
+  "pick": "nasa_PIA17744",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "subscribe icon"
+   ],
+   [
+    "pixabay_video",
+    "notification bell"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "video thumbnail"
+   ],
+   [
+    "pixabay_video",
+    "science description"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. A whisper in space would never be heard.",
+  "text": "Ask it in the comments. A whisper in space would never be heard.",
+  "queries": [
+   [
+    "pixabay_video",
+    "whisper space"
+   ],
+   [
+    "pixabay_video",
+    "silent universe"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ],
+   [
+    "nasa_image",
+    "cosmic microwave background"
+   ]
+  ],
+  "pick": "nasa_01pp1126",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
