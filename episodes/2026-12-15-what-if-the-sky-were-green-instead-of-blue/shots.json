@@ -1,0 +1,218 @@
+[
+ {
+  "id": 1,
+  "at": "What if the sky",
+  "desc": "What if the sky were green instead of blue?",
+  "text": "What if the sky were green instead of blue?",
+  "queries": [
+   [
+    "pixabay_video",
+    "green nebula"
+   ],
+   [
+    "pixabay_video",
+    "Earth atmosphere green"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ]
+  ],
+  "pick": "nasa_PIA17552",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Take a single sunbeam",
+  "desc": "Take a single sunbeam and imagine it as a crowd of tiny waves.",
+  "text": "Take a single sunbeam and imagine it as a crowd of tiny waves.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sunbeam"
+   ],
+   [
+    "pixabay_video",
+    "light wave"
+   ]
+  ],
+  "pick": "px171682",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "Short blue waves bounce",
+  "desc": "Short blue waves bounce off air molecules much more than long red waves.",
+  "text": "Short blue waves bounce off air molecules much more than long red waves.",
+  "queries": [
+   [
+    "pixabay_video",
+    "blue light scattering"
+   ],
+   [
+    "pixabay_video",
+    "Rayleigh scattering"
+   ]
+  ],
+  "pick": "px223164",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "This scattering, called Rayleigh",
+  "desc": "This scattering, called Rayleigh scattering, sends blue light in every direction",
+  "text": "This scattering, called Rayleigh scattering, sends blue light in every direction while reds slip straight through.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Rayleigh scattering"
+   ],
+   [
+    "pixabay_video",
+    "blue sky particles"
+   ],
+   [
+    "nasa_image",
+    "blue sky particles"
+   ]
+  ],
+  "pick": "nasa_01pp1436",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "That is why we",
+  "desc": "That is why we see a blue dome overhead on a clear day.",
+  "text": "That is why we see a blue dome overhead on a clear day.",
+  "queries": [
+   [
+    "pixabay_video",
+    "blue sky from space"
+   ],
+   [
+    "pixabay_video",
+    "Earth atmosphere blue"
+   ],
+   [
+    "nasa_image",
+    "blue sky from space"
+   ]
+  ],
+  "pick": "nasa_iss073e0830977",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "The effect grows stronger",
+  "desc": "The effect grows stronger when the sun is low, letting reds dominate at sunrise ",
+  "text": "The effect grows stronger when the sun is low, letting reds dominate at sunrise and sunset.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sunrise red sky"
+   ],
+   [
+    "pixabay_video",
+    "sunset red atmosphere"
+   ]
+  ],
+  "pick": "px19641",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "spiral galaxy"
+   ],
+   [
+    "pixabay_video",
+    "colorful nebula"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ],
+   [
+    "nasa_image",
+    "nebula hubble"
+   ]
+  ],
+  "pick": "nasa_PIA10389",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "Hubble Deep Field"
+   ],
+   [
+    "pixabay_video",
+    "Milky Way"
+   ],
+   [
+    "nasa_image",
+    "Hubble Deep Field"
+   ],
+   [
+    "nasa_image",
+    "milky way galactic center"
+   ]
+  ],
+  "pick": "nasa_PIA13101",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. What if the sky were green instead of blue?",
+  "text": "Ask it in the comments. What if the sky were green instead of blue?",
+  "queries": [
+   [
+    "pixabay_video",
+    "Andromeda galaxy"
+   ],
+   [
+    "pixabay_video",
+    "cosmic microwave background"
+   ],
+   [
+    "nasa_image",
+    "hubble deep field"
+   ],
+   [
+    "nasa_image",
+    "cosmic microwave background"
+   ]
+  ],
+  "pick": "nasa_01pp0882",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ }
+]
