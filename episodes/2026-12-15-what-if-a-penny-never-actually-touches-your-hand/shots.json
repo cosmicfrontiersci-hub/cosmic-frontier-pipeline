@@ -1,0 +1,206 @@
+[
+ {
+  "id": 1,
+  "at": "A single penny on",
+  "desc": "A single penny on your palm never truly meets your skin.",
+  "text": "A single penny on your palm never truly meets your skin.",
+  "queries": [
+   [
+    "pixabay_video",
+    "penny closeup"
+   ],
+   [
+    "pixabay_video",
+    "hand palm"
+   ]
+  ],
+  "pick": "px140733",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "What you feel as",
+  "desc": "What you feel as touch is actually an invisible push from electrons repelling ea",
+  "text": "What you feel as touch is actually an invisible push from electrons repelling each other.",
+  "queries": [
+   [
+    "pixabay_video",
+    "electron repulsion"
+   ],
+   [
+    "pixabay_video",
+    "atomic electron cloud"
+   ],
+   [
+    "nasa_image",
+    "atomic electron cloud"
+   ]
+  ],
+  "pick": "nasa_0101745",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "Every atom is surrounded",
+  "desc": "Every atom is surrounded by a cloud of electrons that refuses to overlap,",
+  "text": "Every atom is surrounded by a cloud of electrons that refuses to overlap,",
+  "queries": [
+   [
+    "pixabay_video",
+    "atom electron cloud"
+   ],
+   [
+    "pixabay_video",
+    "quantum orbital"
+   ],
+   [
+    "nasa_image",
+    "atom electron cloud"
+   ]
+  ],
+  "pick": "px372274",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "like two balloons that",
+  "desc": "like two balloons that never let their surfaces touch.",
+  "text": "like two balloons that never let their surfaces touch.",
+  "queries": [
+   [
+    "pixabay_video",
+    "balloon surface"
+   ],
+   [
+    "pixabay_video",
+    "inflated balloon"
+   ]
+  ],
+  "pick": "px142575",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "The same rule, called",
+  "desc": "The same rule, called the Pauli exclusion principle, forces electrons into separ",
+  "text": "The same rule, called the Pauli exclusion principle, forces electrons into separate states, adding another layer of resistance.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Pauli exclusion principle"
+   ],
+   [
+    "pixabay_video",
+    "quantum energy levels"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "This electromagnetic dance keeps",
+  "desc": "This electromagnetic dance keeps you from ever making direct contact with anythi",
+  "text": "This electromagnetic dance keeps you from ever making direct contact with anything.",
+  "queries": [
+   [
+    "pixabay_video",
+    "electromagnetic field"
+   ],
+   [
+    "pixabay_video",
+    "electric force lines"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula swirl"
+   ],
+   [
+    "pixabay_video",
+    "galaxy arms"
+   ],
+   [
+    "nasa_image",
+    "nebula hubble"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ]
+  ],
+  "pick": "nasa_PIA14442",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "deep space background"
+   ],
+   [
+    "pixabay_video",
+    "cosmic microwave background"
+   ],
+   [
+    "nasa_image",
+    "deep space background"
+   ],
+   [
+    "nasa_image",
+    "cosmic microwave background"
+   ]
+  ],
+  "pick": "nasa_PIA26456",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. So that penny on your palm never truly meets your skin.",
+  "text": "Ask it in the comments. So that penny on your palm never truly meets your skin.",
+  "queries": [
+   [
+    "pixabay_video",
+    "penny macro"
+   ],
+   [
+    "pixabay_video",
+    "metal surface texture"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ }
+]
