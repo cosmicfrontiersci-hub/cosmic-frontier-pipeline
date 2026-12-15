@@ -1,0 +1,242 @@
+[
+ {
+  "id": 1,
+  "at": "Space is completely silent",
+  "desc": "Space is completely silent because there is no air to carry sound.",
+  "text": "Space is completely silent because there is no air to carry sound.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space vacuum"
+   ],
+   [
+    "pixabay_video",
+    "silent space"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd2186",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Hold a coin in",
+  "desc": "Hold a coin in your hand and drop it in a vacuum chamber\u2014no clang reaches your e",
+  "text": "Hold a coin in your hand and drop it in a vacuum chamber\u2014no clang reaches your ears.",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin drop"
+   ],
+   [
+    "pixabay_video",
+    "vacuum chamber"
+   ]
+  ],
+  "pick": "px223165",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "Sound moves by vibrating",
+  "desc": "Sound moves by vibrating molecules, like ripples across a pond,",
+  "text": "Sound moves by vibrating molecules, like ripples across a pond,",
+  "queries": [
+   [
+    "pixabay_video",
+    "sound waves"
+   ],
+   [
+    "pixabay_video",
+    "pond ripples"
+   ]
+  ],
+  "pick": "px130703",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "but in the near\u2011vacuum",
+  "desc": "but in the near\u2011vacuum of space there are almost none to ripple.",
+  "text": "but in the near\u2011vacuum of space there are almost none to ripple.",
+  "queries": [
+   [
+    "pixabay_video",
+    "near vacuum"
+   ],
+   [
+    "pixabay_video",
+    "space particles"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ]
+  ],
+  "pick": "nasa_PIA23214",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Astronauts talk not by",
+  "desc": "Astronauts talk not by shouting but by turning their voices into radio waves,",
+  "text": "Astronauts talk not by shouting but by turning their voices into radio waves,",
+  "queries": [
+   [
+    "pixabay_video",
+    "astronaut radio"
+   ],
+   [
+    "pixabay_video",
+    "space communication"
+   ],
+   [
+    "nasa_image",
+    "astronaut radio"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ]
+  ],
+  "pick": "nasa_iss045e089495",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "a form of light",
+  "desc": "a form of light that can cross empty space.",
+  "text": "a form of light that can cross empty space.",
+  "queries": [
+   [
+    "pixabay_video",
+    "radio waves"
+   ],
+   [
+    "pixabay_video",
+    "electromagnetic light"
+   ],
+   [
+    "nasa_image",
+    "radio waves"
+   ]
+  ],
+  "pick": "nasa_PIA16635",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Those signals are caught",
+  "desc": "Those signals are caught by receivers and changed back into sound for us on Eart",
+  "text": "Those signals are caught by receivers and changed back into sound for us on Earth.",
+  "queries": [
+   [
+    "pixabay_video",
+    "signal receiver"
+   ],
+   [
+    "pixabay_video",
+    "space antenna"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA20054",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, like, subscribe,",
+  "desc": "Like this, like, subscribe, and tap the bell so you never miss the next mystery.",
+  "text": "Like this, like, subscribe, and tap the bell so you never miss the next mystery.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy background"
+   ],
+   [
+    "pixabay_video",
+    "nebula texture"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ]
+  ],
+  "pick": "nasa_PIA13335",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Got a science question?",
+  "desc": "Got a science question? Ask it in the comments.",
+  "text": "Got a science question? Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "science question"
+   ],
+   [
+    "pixabay_video",
+    "space curiosity"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ]
+  ],
+  "pick": "nasa_PIA25137",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Because there is no",
+  "desc": "Because there is no air to carry sound, space is completely silent.",
+  "text": "Because there is no air to carry sound, space is completely silent.",
+  "queries": [
+   [
+    "pixabay_video",
+    "no air silence"
+   ],
+   [
+    "pixabay_video",
+    "vacuum silence"
+   ]
+  ],
+  "pick": "px31442",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
