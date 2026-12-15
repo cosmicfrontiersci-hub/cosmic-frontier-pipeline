@@ -1,0 +1,218 @@
+[
+ {
+  "id": 1,
+  "at": "Your fingertip never actually",
+  "desc": "Your fingertip never actually penetrates the surface of a coin because invisible",
+  "text": "Your fingertip never actually penetrates the surface of a coin because invisible forces keep atoms apart.",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin closeup"
+   ],
+   [
+    "pixabay_video",
+    "atomic lattice"
+   ],
+   [
+    "nasa_image",
+    "atomic lattice"
+   ]
+  ],
+  "pick": "px139586",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "When the outer electrons",
+  "desc": "When the outer electrons of the coin and your skin approach,",
+  "text": "When the outer electrons of the coin and your skin approach,",
+  "queries": [
+   [
+    "pixabay_video",
+    "electron cloud"
+   ],
+   [
+    "pixabay_video",
+    "electric field"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "they push each other",
+  "desc": "they push each other away with the Coulomb force.",
+  "text": "they push each other away with the Coulomb force.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Coulomb force"
+   ],
+   [
+    "pixabay_video",
+    "charged particles"
+   ],
+   [
+    "nasa_image",
+    "charged particles"
+   ]
+  ],
+  "pick": "nasa_PIA13898",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "At the same time",
+  "desc": "At the same time the Pauli exclusion principle forbids those electrons from shar",
+  "text": "At the same time the Pauli exclusion principle forbids those electrons from sharing the same quantum",
+  "queries": [
+   [
+    "pixabay_video",
+    "Pauli exclusion"
+   ],
+   [
+    "pixabay_video",
+    "quantum orbitals"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "state, so the atoms",
+  "desc": "state, so the atoms cannot occupy the same space.",
+  "text": "state, so the atoms cannot occupy the same space.",
+  "queries": [
+   [
+    "pixabay_video",
+    "quantum states"
+   ],
+   [
+    "pixabay_video",
+    "electron shells"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "The result is a",
+  "desc": "The result is a tiny pressure cushion that your nerves read as solid contact.",
+  "text": "The result is a tiny pressure cushion that your nerves read as solid contact.",
+  "queries": [
+   [
+    "pixabay_video",
+    "pressure wave"
+   ],
+   [
+    "pixabay_video",
+    "nebula density"
+   ],
+   [
+    "nasa_image",
+    "crab nebula"
+   ]
+  ],
+  "pick": "nasa_PIA21474",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery.",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy animation"
+   ],
+   [
+    "pixabay_video",
+    "starfield background"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ],
+   [
+    "nasa_image",
+    "star cluster"
+   ]
+  ],
+  "pick": "nasa_PIA14096",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Got a science question?",
+  "desc": "Got a science question? Ask it in the comments.",
+  "text": "Got a science question? Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space background"
+   ],
+   [
+    "pixabay_video",
+    "cosmic void"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ],
+   [
+    "nasa_image",
+    "cosmic void"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "And that same invisible",
+  "desc": "And that same invisible pressure is why your fingertip never actually penetrates",
+  "text": "And that same invisible pressure is why your fingertip never actually penetrates the surface of a coin.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atom collision"
+   ],
+   [
+    "pixabay_video",
+    "particle interaction"
+   ],
+   [
+    "nasa_image",
+    "atom collision"
+   ],
+   [
+    "nasa_image",
+    "particle interaction"
+   ]
+  ],
+  "pick": "nasa_iss059e061932",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ }
+]
