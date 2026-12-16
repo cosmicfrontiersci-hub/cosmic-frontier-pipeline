@@ -1,0 +1,246 @@
+[
+ {
+  "id": 1,
+  "at": "What if the sky",
+  "desc": "What if the sky were violet?",
+  "text": "What if the sky were violet?",
+  "queries": [
+   [
+    "pixabay_video",
+    "violet nebula"
+   ],
+   [
+    "pixabay_video",
+    "purple galaxy"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ]
+  ],
+  "pick": "nasa_PIA20063",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Sunlight is a white",
+  "desc": "Sunlight is a white mix of many colors, like a rainbow squeezed into one beam.",
+  "text": "Sunlight is a white mix of many colors, like a rainbow squeezed into one beam.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sunlight spectrum"
+   ],
+   [
+    "pixabay_video",
+    "white light space"
+   ],
+   [
+    "nasa_image",
+    "white light space"
+   ]
+  ],
+  "pick": "nasa_KSC-07pd0046",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "Tiny air molecules are",
+  "desc": "Tiny air molecules are far smaller than a light wave and they bounce the short b",
+  "text": "Tiny air molecules are far smaller than a light wave and they bounce the short blue",
+  "queries": [
+   [
+    "pixabay_video",
+    "Rayleigh scattering"
+   ],
+   [
+    "pixabay_video",
+    "blue light scattering"
+   ]
+  ],
+  "pick": "px131499",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "wavelengths much more than",
+  "desc": "wavelengths much more than the long red ones.",
+  "text": "wavelengths much more than the long red ones.",
+  "queries": [
+   [
+    "pixabay_video",
+    "red light scattering"
+   ],
+   [
+    "pixabay_video",
+    "blue wavelength scattering"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "This scattering sends blue",
+  "desc": "This scattering sends blue light in every direction, turning the dome above us a",
+  "text": "This scattering sends blue light in every direction, turning the dome above us a bright blue.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Earth atmosphere blue"
+   ],
+   [
+    "pixabay_video",
+    "blue Earth from orbit"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "When the sun sits",
+  "desc": "When the sun sits low, its light travels through more air,",
+  "text": "When the sun sits low, its light travels through more air,",
+  "queries": [
+   [
+    "pixabay_video",
+    "sunset scattering"
+   ],
+   [
+    "pixabay_video",
+    "low sun horizon"
+   ],
+   [
+    "nasa_image",
+    "low sun horizon"
+   ]
+  ],
+  "pick": "nasa_iss074e0784417",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "so even more blue",
+  "desc": "so even more blue is scattered away and the reds and oranges paint the horizon.",
+  "text": "so even more blue is scattered away and the reds and oranges paint the horizon.",
+  "queries": [
+   [
+    "pixabay_video",
+    "red sunset"
+   ],
+   [
+    "pixabay_video",
+    "orange horizon space"
+   ],
+   [
+    "nasa_image",
+    "orange horizon space"
+   ]
+  ],
+  "pick": "nasa_iss073e0865646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, like, subscribe,",
+  "desc": "Like this, like, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, like, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "spiral galaxy"
+   ],
+   [
+    "pixabay_video",
+    "colorful nebula"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ]
+  ],
+  "pick": "nasa_PIA15803",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "deep space"
+   ],
+   [
+    "pixabay_video",
+    "cosmic background"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ],
+   [
+    "nasa_image",
+    "cosmic background"
+   ]
+  ],
+  "pick": "nasa_PIA18851",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. What if the sky were violet?",
+  "text": "Ask it in the comments. What if the sky were violet?",
+  "queries": [
+   [
+    "pixabay_video",
+    "star field"
+   ],
+   [
+    "pixabay_video",
+    "question mark nebula"
+   ],
+   [
+    "nasa_image",
+    "white dwarf"
+   ],
+   [
+    "nasa_image",
+    "question mark nebula"
+   ]
+  ],
+  "pick": "nasa_PIA22353",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
