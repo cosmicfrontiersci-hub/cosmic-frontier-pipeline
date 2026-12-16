@@ -1,0 +1,206 @@
+[
+ {
+  "id": 1,
+  "at": "What if the sky",
+  "desc": "What if the sky stole the sun\u2019s red light?",
+  "text": "What if the sky stole the sun\u2019s red light?",
+  "queries": [
+   [
+    "pixabay_video",
+    "sun red light"
+   ],
+   [
+    "pixabay_video",
+    "blue sky scattering"
+   ],
+   [
+    "nasa_image",
+    "sun red light"
+   ]
+  ],
+  "pick": "nasa_PIA22195",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Imagine a tiny water",
+  "desc": "Imagine a tiny water droplet on a leaf.",
+  "text": "Imagine a tiny water droplet on a leaf.",
+  "queries": [
+   [
+    "pixabay_video",
+    "water droplet"
+   ],
+   [
+    "pixabay_video",
+    "leaf surface"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "Sunlight hits it and",
+  "desc": "Sunlight hits it and splits into colors, just like a prism.",
+  "text": "Sunlight hits it and splits into colors, just like a prism.",
+  "queries": [
+   [
+    "pixabay_video",
+    "prism light split"
+   ],
+   [
+    "pixabay_video",
+    "spectrum colors"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "The air around us",
+  "desc": "The air around us is filled with countless molecules that act like ping\u2011pong bal",
+  "text": "The air around us is filled with countless molecules that act like ping\u2011pong balls.",
+  "queries": [
+   [
+    "pixabay_video",
+    "molecules animation"
+   ],
+   [
+    "pixabay_video",
+    "ping pong balls"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "When light hits these",
+  "desc": "When light hits these molecules, the short blue waves bounce in all directions w",
+  "text": "When light hits these molecules, the short blue waves bounce in all directions while the longer",
+  "queries": [
+   [
+    "pixabay_video",
+    "blue light scattering"
+   ],
+   [
+    "pixabay_video",
+    "short wavelength bounce"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "red waves mostly pass",
+  "desc": "red waves mostly pass straight through. This selective scattering spreads blue a",
+  "text": "red waves mostly pass straight through. This selective scattering spreads blue across the whole dome.",
+  "queries": [
+   [
+    "pixabay_video",
+    "red light transmission"
+   ],
+   [
+    "pixabay_video",
+    "long wavelength pass"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "On a clear day",
+  "desc": "On a clear day the sky looks blue because of this effect.",
+  "text": "On a clear day the sky looks blue because of this effect.",
+  "queries": [
+   [
+    "pixabay_video",
+    "clear blue sky"
+   ],
+   [
+    "pixabay_video",
+    "atmospheric scattering"
+   ]
+  ],
+  "pick": "nasa_PIA20695",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "subscribe button"
+   ],
+   [
+    "pixabay_video",
+    "notification bell"
+   ]
+  ],
+  "pick": "nasa_PIA04922",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "video description link"
+   ],
+   [
+    "pixabay_video",
+    "science question comment"
+   ]
+  ],
+  "pick": "nasa_PIA04924",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. So the sky keeps stealing the sun\u2019s red light.",
+  "text": "Ask it in the comments. So the sky keeps stealing the sun\u2019s red light.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sky stealing red light"
+   ],
+   [
+    "pixabay_video",
+    "rayleigh scattering"
+   ]
+  ],
+  "pick": "nasa_astronomers-set-a-new-galaxy-distance-record_17389972462_o",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]

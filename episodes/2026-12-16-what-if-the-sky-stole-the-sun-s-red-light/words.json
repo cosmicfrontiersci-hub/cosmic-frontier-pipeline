@@ -1,0 +1,642 @@
+[
+ {
+  "text": "What",
+  "start": 0.1,
+  "end": 0.336
+ },
+ {
+  "text": "if",
+  "start": 0.35,
+  "end": 0.433
+ },
+ {
+  "text": "the",
+  "start": 0.447,
+  "end": 0.517
+ },
+ {
+  "text": "sky",
+  "start": 0.531,
+  "end": 0.864
+ },
+ {
+  "text": "stole",
+  "start": 0.878,
+  "end": 1.211
+ },
+ {
+  "text": "the",
+  "start": 1.225,
+  "end": 1.308
+ },
+ {
+  "text": "sun\u2019s",
+  "start": 1.322,
+  "end": 1.642
+ },
+ {
+  "text": "red",
+  "start": 1.656,
+  "end": 1.919
+ },
+ {
+  "text": "light",
+  "start": 1.933,
+  "end": 2.281
+ },
+ {
+  "text": "Imagine",
+  "start": 2.689,
+  "end": 3.272
+ },
+ {
+  "text": "a",
+  "start": 3.286,
+  "end": 3.342
+ },
+ {
+  "text": "tiny",
+  "start": 3.356,
+  "end": 3.731
+ },
+ {
+  "text": "water",
+  "start": 3.744,
+  "end": 4.05
+ },
+ {
+  "text": "droplet",
+  "start": 4.064,
+  "end": 4.508
+ },
+ {
+  "text": "on",
+  "start": 4.522,
+  "end": 4.647
+ },
+ {
+  "text": "a",
+  "start": 4.661,
+  "end": 4.731
+ },
+ {
+  "text": "leaf",
+  "start": 4.744,
+  "end": 5.203
+ },
+ {
+  "text": "Sunlight",
+  "start": 5.606,
+  "end": 6.161
+ },
+ {
+  "text": "hits",
+  "start": 6.175,
+  "end": 6.439
+ },
+ {
+  "text": "it",
+  "start": 6.453,
+  "end": 6.578
+ },
+ {
+  "text": "and",
+  "start": 6.619,
+  "end": 6.717
+ },
+ {
+  "text": "splits",
+  "start": 6.731,
+  "end": 7.161
+ },
+ {
+  "text": "into",
+  "start": 7.175,
+  "end": 7.342
+ },
+ {
+  "text": "colors",
+  "start": 7.356,
+  "end": 7.897
+ },
+ {
+  "text": "just",
+  "start": 8.133,
+  "end": 8.342
+ },
+ {
+  "text": "like",
+  "start": 8.356,
+  "end": 8.494
+ },
+ {
+  "text": "a",
+  "start": 8.508,
+  "end": 8.564
+ },
+ {
+  "text": "prism",
+  "start": 8.578,
+  "end": 8.994
+ },
+ {
+  "text": "The",
+  "start": 9.397,
+  "end": 9.592
+ },
+ {
+  "text": "air",
+  "start": 9.606,
+  "end": 9.744
+ },
+ {
+  "text": "around",
+  "start": 9.758,
+  "end": 10.092
+ },
+ {
+  "text": "us",
+  "start": 10.106,
+  "end": 10.272
+ },
+ {
+  "text": "is",
+  "start": 10.286,
+  "end": 10.453
+ },
+ {
+  "text": "filled",
+  "start": 10.467,
+  "end": 10.828
+ },
+ {
+  "text": "with",
+  "start": 10.842,
+  "end": 10.967
+ },
+ {
+  "text": "countless",
+  "start": 10.981,
+  "end": 11.439
+ },
+ {
+  "text": "molecules",
+  "start": 11.453,
+  "end": 12.161
+ },
+ {
+  "text": "that",
+  "start": 12.175,
+  "end": 12.356
+ },
+ {
+  "text": "act",
+  "start": 12.397,
+  "end": 12.675
+ },
+ {
+  "text": "like",
+  "start": 12.689,
+  "end": 12.856
+ },
+ {
+  "text": "ping\u2011pong",
+  "start": 12.869,
+  "end": 13.425
+ },
+ {
+  "text": "balls",
+  "start": 13.439,
+  "end": 13.939
+ },
+ {
+  "text": "When",
+  "start": 14.342,
+  "end": 14.592
+ },
+ {
+  "text": "light",
+  "start": 14.606,
+  "end": 14.8
+ },
+ {
+  "text": "hits",
+  "start": 14.814,
+  "end": 15.022
+ },
+ {
+  "text": "these",
+  "start": 15.036,
+  "end": 15.217
+ },
+ {
+  "text": "molecules",
+  "start": 15.231,
+  "end": 16.022
+ },
+ {
+  "text": "the",
+  "start": 16.203,
+  "end": 16.286
+ },
+ {
+  "text": "short",
+  "start": 16.3,
+  "end": 16.675
+ },
+ {
+  "text": "blue",
+  "start": 16.689,
+  "end": 16.967
+ },
+ {
+  "text": "waves",
+  "start": 16.981,
+  "end": 17.369
+ },
+ {
+  "text": "bounce",
+  "start": 17.383,
+  "end": 17.717
+ },
+ {
+  "text": "in",
+  "start": 17.731,
+  "end": 17.842
+ },
+ {
+  "text": "all",
+  "start": 17.856,
+  "end": 18.106
+ },
+ {
+  "text": "directions",
+  "start": 18.119,
+  "end": 18.717
+ },
+ {
+  "text": "while",
+  "start": 18.731,
+  "end": 18.883
+ },
+ {
+  "text": "the",
+  "start": 18.897,
+  "end": 18.994
+ },
+ {
+  "text": "longer",
+  "start": 19.008,
+  "end": 19.411
+ },
+ {
+  "text": "red",
+  "start": 19.425,
+  "end": 19.689
+ },
+ {
+  "text": "waves",
+  "start": 19.703,
+  "end": 20.008
+ },
+ {
+  "text": "mostly",
+  "start": 20.022,
+  "end": 20.522
+ },
+ {
+  "text": "pass",
+  "start": 20.536,
+  "end": 20.897
+ },
+ {
+  "text": "straight",
+  "start": 20.911,
+  "end": 21.231
+ },
+ {
+  "text": "through",
+  "start": 21.244,
+  "end": 21.564
+ },
+ {
+  "text": "This",
+  "start": 21.967,
+  "end": 22.231
+ },
+ {
+  "text": "selective",
+  "start": 22.244,
+  "end": 22.703
+ },
+ {
+  "text": "scattering",
+  "start": 22.717,
+  "end": 23.272
+ },
+ {
+  "text": "spreads",
+  "start": 23.286,
+  "end": 23.717
+ },
+ {
+  "text": "blue",
+  "start": 23.731,
+  "end": 24.022
+ },
+ {
+  "text": "across",
+  "start": 24.036,
+  "end": 24.397
+ },
+ {
+  "text": "the",
+  "start": 24.411,
+  "end": 24.494
+ },
+ {
+  "text": "whole",
+  "start": 24.508,
+  "end": 24.8
+ },
+ {
+  "text": "dome",
+  "start": 24.814,
+  "end": 25.203
+ },
+ {
+  "text": "On",
+  "start": 25.606,
+  "end": 25.814
+ },
+ {
+  "text": "a",
+  "start": 25.828,
+  "end": 25.897
+ },
+ {
+  "text": "clear",
+  "start": 25.911,
+  "end": 26.217
+ },
+ {
+  "text": "day",
+  "start": 26.231,
+  "end": 26.397
+ },
+ {
+  "text": "the",
+  "start": 26.425,
+  "end": 26.522
+ },
+ {
+  "text": "sky",
+  "start": 26.536,
+  "end": 26.842
+ },
+ {
+  "text": "looks",
+  "start": 26.856,
+  "end": 27.106
+ },
+ {
+  "text": "blue",
+  "start": 27.119,
+  "end": 27.439
+ },
+ {
+  "text": "because",
+  "start": 27.453,
+  "end": 27.786
+ },
+ {
+  "text": "of",
+  "start": 27.8,
+  "end": 27.869
+ },
+ {
+  "text": "this",
+  "start": 27.883,
+  "end": 28.05
+ },
+ {
+  "text": "effect",
+  "start": 28.064,
+  "end": 28.55
+ },
+ {
+  "text": "Like",
+  "start": 29.068,
+  "end": 29.346
+ },
+ {
+  "text": "this",
+  "start": 29.36,
+  "end": 29.79
+ },
+ {
+  "text": "subscribe",
+  "start": 30.04,
+  "end": 30.624
+ },
+ {
+  "text": "and",
+  "start": 30.985,
+  "end": 31.082
+ },
+ {
+  "text": "tap",
+  "start": 31.096,
+  "end": 31.415
+ },
+ {
+  "text": "the",
+  "start": 31.429,
+  "end": 31.526
+ },
+ {
+  "text": "bell",
+  "start": 31.54,
+  "end": 31.832
+ },
+ {
+  "text": "so",
+  "start": 31.887,
+  "end": 32.026
+ },
+ {
+  "text": "you",
+  "start": 32.04,
+  "end": 32.165
+ },
+ {
+  "text": "never",
+  "start": 32.179,
+  "end": 32.457
+ },
+ {
+  "text": "miss",
+  "start": 32.471,
+  "end": 32.679
+ },
+ {
+  "text": "the",
+  "start": 32.693,
+  "end": 32.79
+ },
+ {
+  "text": "next",
+  "start": 32.804,
+  "end": 33.151
+ },
+ {
+  "text": "mystery",
+  "start": 33.165,
+  "end": 33.721
+ },
+ {
+  "text": "and",
+  "start": 34.012,
+  "end": 34.179
+ },
+ {
+  "text": "watch",
+  "start": 34.193,
+  "end": 34.443
+ },
+ {
+  "text": "the",
+  "start": 34.457,
+  "end": 34.568
+ },
+ {
+  "text": "full",
+  "start": 34.582,
+  "end": 34.929
+ },
+ {
+  "text": "video",
+  "start": 34.943,
+  "end": 35.387
+ },
+ {
+  "text": "through",
+  "start": 35.401,
+  "end": 35.568
+ },
+ {
+  "text": "the",
+  "start": 35.582,
+  "end": 35.707
+ },
+ {
+  "text": "link",
+  "start": 35.721,
+  "end": 36.026
+ },
+ {
+  "text": "in",
+  "start": 36.04,
+  "end": 36.11
+ },
+ {
+  "text": "the",
+  "start": 36.124,
+  "end": 36.207
+ },
+ {
+  "text": "description",
+  "start": 36.221,
+  "end": 36.832
+ },
+ {
+  "text": "Got",
+  "start": 37.24,
+  "end": 37.449
+ },
+ {
+  "text": "a",
+  "start": 37.462,
+  "end": 37.504
+ },
+ {
+  "text": "science",
+  "start": 37.518,
+  "end": 37.921
+ },
+ {
+  "text": "question",
+  "start": 37.935,
+  "end": 38.393
+ },
+ {
+  "text": "Ask",
+  "start": 38.796,
+  "end": 39.185
+ },
+ {
+  "text": "it",
+  "start": 39.199,
+  "end": 39.282
+ },
+ {
+  "text": "in",
+  "start": 39.296,
+  "end": 39.365
+ },
+ {
+  "text": "the",
+  "start": 39.379,
+  "end": 39.462
+ },
+ {
+  "text": "comments",
+  "start": 39.476,
+  "end": 40.157
+ },
+ {
+  "text": "So",
+  "start": 40.56,
+  "end": 40.796
+ },
+ {
+  "text": "the",
+  "start": 40.81,
+  "end": 40.907
+ },
+ {
+  "text": "sky",
+  "start": 40.921,
+  "end": 41.282
+ },
+ {
+  "text": "keeps",
+  "start": 41.296,
+  "end": 41.601
+ },
+ {
+  "text": "stealing",
+  "start": 41.615,
+  "end": 42.074
+ },
+ {
+  "text": "the",
+  "start": 42.087,
+  "end": 42.157
+ },
+ {
+  "text": "sun\u2019s",
+  "start": 42.171,
+  "end": 42.518
+ },
+ {
+  "text": "red",
+  "start": 42.532,
+  "end": 42.824
+ },
+ {
+  "text": "light",
+  "start": 42.837,
+  "end": 43.185
+ }
+]
