@@ -1,0 +1,194 @@
+[
+ {
+  "id": 1,
+  "at": "You never really touch",
+  "desc": "You never really touch anything.",
+  "text": "You never really touch anything.",
+  "queries": [
+   [
+    "pixabay_video",
+    "electron repulsion"
+   ],
+   [
+    "pixabay_video",
+    "atomic surface"
+   ],
+   [
+    "nasa_image",
+    "atomic surface"
+   ]
+  ],
+  "pick": "nasa_0101744",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "When your fingertip meets",
+  "desc": "When your fingertip meets a table, electrons on both surfaces repel each other w",
+  "text": "When your fingertip meets a table, electrons on both surfaces repel each other with invisible force.",
+  "queries": [
+   [
+    "pixabay_video",
+    "electromagnetic force"
+   ],
+   [
+    "pixabay_video",
+    "field lines"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "That push is the",
+  "desc": "That push is the electromagnetic force, the same force that holds atoms together",
+  "text": "That push is the electromagnetic force, the same force that holds atoms together.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atom bond"
+   ],
+   [
+    "pixabay_video",
+    "quantum electron"
+   ],
+   [
+    "nasa_image",
+    "atom bond"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "The Pauli exclusion principle",
+  "desc": "The Pauli exclusion principle adds another barrier by refusing to let electrons ",
+  "text": "The Pauli exclusion principle adds another barrier by refusing to let electrons share the same space.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Pauli exclusion"
+   ],
+   [
+    "pixabay_video",
+    "fermion space"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ]
+  ],
+  "pick": "nasa_PIA04232",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "So what you feel",
+  "desc": "So what you feel as contact is actually a tiny cushion of repelling charge.",
+  "text": "So what you feel as contact is actually a tiny cushion of repelling charge.",
+  "queries": [
+   [
+    "pixabay_video",
+    "charge cushion"
+   ],
+   [
+    "pixabay_video",
+    "electric field"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Like a crowd at",
+  "desc": "Like a crowd at a concert that can\u2019t occupy the same spot, the electrons keep a ",
+  "text": "Like a crowd at a concert that can\u2019t occupy the same spot, the electrons keep a safe distance.",
+  "queries": [
+   [
+    "pixabay_video",
+    "electron cloud"
+   ],
+   [
+    "pixabay_video",
+    "quantum crowd"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "subscribe icon"
+   ],
+   [
+    "pixabay_video",
+    "notification bell"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "video link"
+   ],
+   [
+    "pixabay_video",
+    "science question"
+   ]
+  ],
+  "pick": "nasa_PIA20695",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. Because you never really touch anything.",
+  "text": "Ask it in the comments. Because you never really touch anything.",
+  "queries": [
+   [
+    "pixabay_video",
+    "comment section"
+   ],
+   [
+    "pixabay_video",
+    "touch illusion"
+   ]
+  ],
+  "pick": "nasa_PIA04922",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ }
+]
