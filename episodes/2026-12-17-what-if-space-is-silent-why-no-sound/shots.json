@@ -1,0 +1,246 @@
+[
+ {
+  "id": 1,
+  "at": "Imagine a roaring rocket",
+  "desc": "Imagine a roaring rocket in the vacuum of space and hear nothing.",
+  "text": "Imagine a roaring rocket in the vacuum of space and hear nothing.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rocket vacuum"
+   ],
+   [
+    "pixabay_video",
+    "silence space"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ]
+  ],
+  "pick": "px186200",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "That happens because sound",
+  "desc": "That happens because sound needs air to move, and space has almost none.",
+  "text": "That happens because sound needs air to move, and space has almost none.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space vacuum"
+   ],
+   [
+    "pixabay_video",
+    "airless space"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_hubble-spies-big-bang-frontiers_22202541749_o",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "In a near\u2011vacuum the",
+  "desc": "In a near\u2011vacuum the pressure waves have no medium, so they vanish instantly.",
+  "text": "In a near\u2011vacuum the pressure waves have no medium, so they vanish instantly.",
+  "queries": [
+   [
+    "pixabay_video",
+    "pressure waves"
+   ],
+   [
+    "pixabay_video",
+    "vacuum medium"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Astronauts communicate through radio,",
+  "desc": "Astronauts communicate through radio, a type of light that travels through empti",
+  "text": "Astronauts communicate through radio, a type of light that travels through emptiness.",
+  "queries": [
+   [
+    "pixabay_video",
+    "radio waves"
+   ],
+   [
+    "pixabay_video",
+    "space communication"
+   ],
+   [
+    "nasa_image",
+    "radio waves"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ]
+  ],
+  "pick": "nasa_PIA25136",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "The speed of sound",
+  "desc": "The speed of sound in air is three hundred forty three meters per second,",
+  "text": "The speed of sound in air is three hundred forty three meters per second,",
+  "queries": [
+   [
+    "pixabay_video",
+    "sound speed air"
+   ],
+   [
+    "pixabay_video",
+    "air vibration"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "but in space there",
+  "desc": "but in space there is no speed for sound.",
+  "text": "but in space there is no speed for sound.",
+  "queries": [
+   [
+    "pixabay_video",
+    "no sound space"
+   ],
+   [
+    "pixabay_video",
+    "soundless vacuum"
+   ],
+   [
+    "nasa_image",
+    "no sound space"
+   ]
+  ],
+  "pick": "nasa_PIA17045",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, like, subscribe,",
+  "desc": "Like this, like, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, like, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy nebula"
+   ],
+   [
+    "pixabay_video",
+    "stars background"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ],
+   [
+    "nasa_image",
+    "star cluster"
+   ]
+  ],
+  "pick": "nasa_PIA13123",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "space background"
+   ],
+   [
+    "pixabay_video",
+    "deep space"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ]
+  ],
+  "pick": "px5169",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments.",
+  "text": "Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "comment section"
+   ],
+   [
+    "pixabay_video",
+    "question mark"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Imagine a roaring rocket",
+  "desc": "Imagine a roaring rocket in the vacuum of space and hear nothing.",
+  "text": "Imagine a roaring rocket in the vacuum of space and hear nothing.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rocket vacuum"
+   ],
+   [
+    "pixabay_video",
+    "silence space"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ]
+  ],
+  "pick": "nasa_hubble-sees-a-legion-of-galaxies_25608651281_o",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]

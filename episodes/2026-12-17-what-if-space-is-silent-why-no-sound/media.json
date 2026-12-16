@@ -1,0 +1,82 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_px186200.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-186200/",
+  "credit": "UniverseUnique"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_nasa_hubble-spies-big-bang-frontiers_22202541749_o.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/hubble-spies-big-bang-frontiers_22202541749_o",
+  "credit": "GSFC"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_nasa_PIA04921.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA04921",
+  "credit": "JPL"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_nasa_PIA25136.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA25136",
+  "credit": "JPL"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_nasa_PIA07906.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA07906",
+  "credit": "JPL"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_nasa_PIA17045.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA17045",
+  "credit": "JPL"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_nasa_PIA13123.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA13123",
+  "credit": "JPL"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_px5169.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-5169/",
+  "credit": "tommyvideo"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_nasa_PIA08646.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA08646",
+  "credit": "JPL"
+ },
+ {
+  "shot": 10,
+  "file": "media/shot10_nasa_hubble-sees-a-legion-of-galaxies_25608651281_o.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/hubble-sees-a-legion-of-galaxies_25608651281_o",
+  "credit": "GSFC"
+ }
+]
