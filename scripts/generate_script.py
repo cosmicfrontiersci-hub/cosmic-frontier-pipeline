@@ -252,7 +252,9 @@ def chunk_script(script, target):
 
 def check(data, kind):
     errs = []
-    sc = data.get("script", "")
+    sc = re.sub(r"[()\[\]*#\"]", "", data.get("script", ""))
+    sc = re.sub(r"  +", " ", sc)
+    data["script"] = sc  # stray quotes/brackets/asterisks are harmless for the voice: strip them instead of rejecting the script
     lo, hi = (115, 130) if kind.startswith("short") else (1350, 1550)
     n = words(sc)
     if not lo <= n <= hi:
