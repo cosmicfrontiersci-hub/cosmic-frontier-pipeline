@@ -1,0 +1,246 @@
+[
+ {
+  "id": 1,
+  "at": "Every time you press",
+  "desc": "Every time you press a hand against a table, the atoms never actually meet.",
+  "text": "Every time you press a hand against a table, the atoms never actually meet.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atom collision"
+   ],
+   [
+    "pixabay_video",
+    "quantum atoms"
+   ],
+   [
+    "nasa_image",
+    "atom collision"
+   ],
+   [
+    "nasa_image",
+    "quantum atoms"
+   ]
+  ],
+  "pick": "nasa_iss061e145487",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "The outer electrons of",
+  "desc": "The outer electrons of the atoms in your skin and the table push against each ot",
+  "text": "The outer electrons of the atoms in your skin and the table push against each other",
+  "queries": [
+   [
+    "pixabay_video",
+    "electron cloud"
+   ],
+   [
+    "pixabay_video",
+    "electromagnetic repulsion"
+   ]
+  ],
+  "pick": "px332744",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "with electromagnetic force, a",
+  "desc": "with electromagnetic force, a kind of cushion. Because electrons cannot occupy t",
+  "text": "with electromagnetic force, a kind of cushion. Because electrons cannot occupy the same quantum state,",
+  "queries": [
+   [
+    "pixabay_video",
+    "quantum electrons"
+   ],
+   [
+    "pixabay_video",
+    "Pauli exclusion"
+   ]
+  ],
+  "pick": "px2619",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "the Pauli exclusion principle",
+  "desc": "the Pauli exclusion principle adds a barrier that keeps the clouds apart.",
+  "text": "the Pauli exclusion principle adds a barrier that keeps the clouds apart.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Pauli principle"
+   ],
+   [
+    "pixabay_video",
+    "electron shells"
+   ]
+  ],
+  "pick": "px6219",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "What you feel as",
+  "desc": "What you feel as solid contact is really a dance of repelling charge clouds.",
+  "text": "What you feel as solid contact is really a dance of repelling charge clouds.",
+  "queries": [
+   [
+    "pixabay_video",
+    "charge clouds"
+   ],
+   [
+    "pixabay_video",
+    "repelling particles"
+   ],
+   [
+    "nasa_image",
+    "repelling particles"
+   ]
+  ],
+  "pick": "px220514",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Like two balloons that",
+  "desc": "Like two balloons that never touch, they simply bounce their fields.",
+  "text": "Like two balloons that never touch, they simply bounce their fields.",
+  "queries": [
+   [
+    "pixabay_video",
+    "balloon fields"
+   ],
+   [
+    "pixabay_video",
+    "magnetic field lines"
+   ]
+  ],
+  "pick": "px139105",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula swirl"
+   ],
+   [
+    "pixabay_video",
+    "galaxy collision"
+   ],
+   [
+    "nasa_image",
+    "nebula hubble"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ]
+  ],
+  "pick": "nasa_PIA22089",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "space telescope"
+   ],
+   [
+    "pixabay_video",
+    "planet Earth view"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ],
+   [
+    "nasa_image",
+    "planet Earth view"
+   ]
+  ],
+  "pick": "nasa_PIA17542",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments.",
+  "text": "Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "cosmic background"
+   ],
+   [
+    "pixabay_video",
+    "star field"
+   ],
+   [
+    "nasa_image",
+    "cosmic background"
+   ],
+   [
+    "nasa_image",
+    "red giant star"
+   ]
+  ],
+  "pick": "nasa_PIA18855",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Every time you press",
+  "desc": "Every time you press a hand against a table, the atoms never actually meet.",
+  "text": "Every time you press a hand against a table, the atoms never actually meet.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atom collision"
+   ],
+   [
+    "pixabay_video",
+    "quantum atoms"
+   ],
+   [
+    "nasa_image",
+    "atom collision"
+   ],
+   [
+    "nasa_image",
+    "quantum atoms"
+   ]
+  ],
+  "pick": "nasa_iss057e106407",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
