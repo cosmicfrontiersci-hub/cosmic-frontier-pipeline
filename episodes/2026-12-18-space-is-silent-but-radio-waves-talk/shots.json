@@ -1,0 +1,238 @@
+[
+ {
+  "id": 1,
+  "at": "A whisper on a",
+  "desc": "A whisper on a penny can never echo in the void.",
+  "text": "A whisper on a penny can never echo in the void.",
+  "queries": [
+   [
+    "pixabay_video",
+    "penny"
+   ],
+   [
+    "pixabay_video",
+    "space background"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ]
+  ],
+  "pick": "px192937",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Sound needs a medium",
+  "desc": "Sound needs a medium like air to travel, so in the near\u2011vacuum of space there is",
+  "text": "Sound needs a medium like air to travel, so in the near\u2011vacuum of space there is no sound.",
+  "queries": [
+   [
+    "pixabay_video",
+    "vacuum space"
+   ],
+   [
+    "pixabay_video",
+    "empty space"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "px389185",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "Astronauts talk by turning",
+  "desc": "Astronauts talk by turning their words into radio waves, a type of light that ca",
+  "text": "Astronauts talk by turning their words into radio waves, a type of light that can jump the emptiness.",
+  "queries": [
+   [
+    "pixabay_video",
+    "radio telescope"
+   ],
+   [
+    "pixabay_video",
+    "radio waves"
+   ],
+   [
+    "nasa_image",
+    "radio telescope"
+   ],
+   [
+    "nasa_image",
+    "radio waves"
+   ]
+  ],
+  "pick": "nasa_ACD17-0168-005",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Those waves move through",
+  "desc": "Those waves move through the vacuum and reach the helmet receivers.",
+  "text": "Those waves move through the vacuum and reach the helmet receivers.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space helmet"
+   ],
+   [
+    "pixabay_video",
+    "radio receiver"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ],
+   [
+    "nasa_image",
+    "radio receiver"
+   ]
+  ],
+  "pick": "nasa_PIA24562",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "The speed of sound",
+  "desc": "The speed of sound on Earth is three hundred forty three meters per second,",
+  "text": "The speed of sound on Earth is three hundred forty three meters per second,",
+  "queries": [
+   [
+    "pixabay_video",
+    "sound wave"
+   ],
+   [
+    "pixabay_video",
+    "speed of sound"
+   ]
+  ],
+  "pick": "px18741",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "but in space there",
+  "desc": "but in space there is no medium to carry that speed.",
+  "text": "but in space there is no medium to carry that speed.",
+  "queries": [
+   [
+    "pixabay_video",
+    "vacuum"
+   ],
+   [
+    "pixabay_video",
+    "empty space"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ]
+  ],
+  "pick": "px210884",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "star cluster"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ]
+  ],
+  "pick": "nasa_PIA07909",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "star forming region"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ]
+  ],
+  "pick": "nasa_PIA08516",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. Space is silent, but radio waves talk",
+  "text": "Ask it in the comments. Space is silent, but radio waves talk",
+  "queries": [
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "red giant star"
+   ],
+   [
+    "nasa_image",
+    "hubble deep field"
+   ]
+  ],
+  "pick": "nasa_PIA17843",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ }
+]
