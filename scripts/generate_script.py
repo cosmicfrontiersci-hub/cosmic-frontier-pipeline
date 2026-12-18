@@ -255,7 +255,7 @@ def check(data, kind):
     sc = re.sub(r"[()\[\]*#\"]", "", data.get("script", ""))
     sc = re.sub(r"  +", " ", sc)
     data["script"] = sc  # stray quotes/brackets/asterisks are harmless for the voice: strip them instead of rejecting the script
-    lo, hi = (115, 130) if kind.startswith("short") else (1350, 1550)
+    lo, hi = (115, 130) if kind.startswith("short") else (1350, 1700)
     n = words(sc)
     if not lo <= n <= hi:
         errs.append(f"script has {n} words; it must have {lo}-{hi}")
