@@ -1,0 +1,234 @@
+[
+ {
+  "id": 1,
+  "at": "Sound cannot travel in",
+  "desc": "Sound cannot travel in the vacuum of space. Imagine a penny floating in a vacuum",
+  "text": "Sound cannot travel in the vacuum of space. Imagine a penny floating in a vacuum chamber.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space debris"
+   ],
+   [
+    "pixabay_video",
+    "microgravity"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ]
+  ],
+  "pick": "px10871",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "There is no air",
+  "desc": "There is no air to push against, so the tiny vibrations that make sound in a",
+  "text": "There is no air to push against, so the tiny vibrations that make sound in a",
+  "queries": [
+   [
+    "pixabay_video",
+    "vacuum space"
+   ],
+   [
+    "pixabay_video",
+    "microgravity"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "px15299",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "room never reach your",
+  "desc": "room never reach your ears. Astronauts instead use radio waves to talk.",
+  "text": "room never reach your ears. Astronauts instead use radio waves to talk.",
+  "queries": [
+   [
+    "pixabay_video",
+    "astronaut radio"
+   ],
+   [
+    "pixabay_video",
+    "space radio"
+   ],
+   [
+    "nasa_image",
+    "astronaut radio"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ]
+  ],
+  "pick": "nasa_iss011e05494",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Radio waves are a",
+  "desc": "Radio waves are a form of light that can zip through empty space.",
+  "text": "Radio waves are a form of light that can zip through empty space.",
+  "queries": [
+   [
+    "pixabay_video",
+    "radio wave"
+   ],
+   [
+    "pixabay_video",
+    "light spectrum"
+   ],
+   [
+    "nasa_image",
+    "radio wave"
+   ]
+  ],
+  "pick": "nasa_0200145",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "They bounce off metal",
+  "desc": "They bounce off metal and can be picked up by a receiver on the ground.",
+  "text": "They bounce off metal and can be picked up by a receiver on the ground.",
+  "queries": [
+   [
+    "pixabay_video",
+    "antenna"
+   ],
+   [
+    "pixabay_video",
+    "metal reflection space"
+   ],
+   [
+    "nasa_image",
+    "metal reflection space"
+   ]
+  ],
+  "pick": "nasa_9903013",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "That\u2019s why a shout",
+  "desc": "That\u2019s why a shout from a spacecraft turns into a click on a radio screen.",
+  "text": "That\u2019s why a shout from a spacecraft turns into a click on a radio screen.",
+  "queries": [
+   [
+    "pixabay_video",
+    "radio transmission"
+   ],
+   [
+    "pixabay_video",
+    "space communication"
+   ],
+   [
+    "nasa_image",
+    "radio transmission"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ]
+  ],
+  "pick": "nasa_s35-12-024",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "nebula hubble"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ]
+  ],
+  "pick": "nasa_PIA20064",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ]
+  ],
+  "pick": "nasa_PIA18164",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. Sound cannot travel in the vacuum of space.",
+  "text": "Ask it in the comments. Sound cannot travel in the vacuum of space.",
+  "queries": [
+   [
+    "pixabay_video",
+    "vacuum space"
+   ],
+   [
+    "pixabay_video",
+    "microgravity"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ]
+  ],
+  "pick": "nasa_PIA26147",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ }
+]
