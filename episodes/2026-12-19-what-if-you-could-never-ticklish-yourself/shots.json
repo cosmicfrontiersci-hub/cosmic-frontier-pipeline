@@ -1,0 +1,210 @@
+[
+ {
+  "id": 1,
+  "at": "Your brain predicts the",
+  "desc": "Your brain predicts the sensation of your own movements and dampens it, so self\u2011",
+  "text": "Your brain predicts the sensation of your own movements and dampens it, so self\u2011tickling feels weaker.",
+  "queries": [
+   [
+    "pixabay_video",
+    "brain activity"
+   ],
+   [
+    "pixabay_video",
+    "neural pathways"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "When you move a",
+  "desc": "When you move a feather across your skin,",
+  "text": "When you move a feather across your skin,",
+  "queries": [
+   [
+    "pixabay_video",
+    "feather touch"
+   ],
+   [
+    "pixabay_video",
+    "soft feather"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "a copy of the",
+  "desc": "a copy of the motor command runs ahead in the brain.",
+  "text": "a copy of the motor command runs ahead in the brain.",
+  "queries": [
+   [
+    "pixabay_video",
+    "motor command"
+   ],
+   [
+    "pixabay_video",
+    "brain signal"
+   ]
+  ],
+  "pick": "px362486",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "That copy tells the",
+  "desc": "That copy tells the sensory centers to expect the touch, cancelling the surprise",
+  "text": "That copy tells the sensory centers to expect the touch, cancelling the surprise.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sensory expectation"
+   ],
+   [
+    "pixabay_video",
+    "predictive coding"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Surprise is the spark",
+  "desc": "Surprise is the spark that makes a tickle feel intense.",
+  "text": "Surprise is the spark that makes a tickle feel intense.",
+  "queries": [
+   [
+    "pixabay_video",
+    "surprise spark"
+   ],
+   [
+    "pixabay_video",
+    "cosmic burst"
+   ],
+   [
+    "nasa_image",
+    "cosmic burst"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd0769",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Without it the nerve",
+  "desc": "Without it the nerve signals are muted like a dimmed light.",
+  "text": "Without it the nerve signals are muted like a dimmed light.",
+  "queries": [
+   [
+    "pixabay_video",
+    "dimmed light"
+   ],
+   [
+    "pixabay_video",
+    "faint stars"
+   ],
+   [
+    "nasa_image",
+    "pleiades"
+   ]
+  ],
+  "pick": "nasa_ARC-2008-ACD08-0272-003",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "subscribe button"
+   ],
+   [
+    "pixabay_video",
+    "notification bell"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "video link"
+   ],
+   [
+    "pixabay_video",
+    "play button"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments.",
+  "text": "Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "comment section"
+   ],
+   [
+    "pixabay_video",
+    "text bubble"
+   ]
+  ],
+  "pick": "nasa_PIA20695",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Your brain predicts the",
+  "desc": "Your brain predicts the sensation of your own movements and dampens it, so self\u2011",
+  "text": "Your brain predicts the sensation of your own movements and dampens it, so self\u2011tickling feels weaker.",
+  "queries": [
+   [
+    "pixabay_video",
+    "brain activity"
+   ],
+   [
+    "pixabay_video",
+    "neural pathways"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]

@@ -1,0 +1,597 @@
+[
+ {
+  "text": "Your",
+  "start": 0.1,
+  "end": 0.35
+ },
+ {
+  "text": "brain",
+  "start": 0.364,
+  "end": 0.739
+ },
+ {
+  "text": "predicts",
+  "start": 0.753,
+  "end": 1.211
+ },
+ {
+  "text": "the",
+  "start": 1.225,
+  "end": 1.336
+ },
+ {
+  "text": "sensation",
+  "start": 1.35,
+  "end": 2.031
+ },
+ {
+  "text": "of",
+  "start": 2.044,
+  "end": 2.169
+ },
+ {
+  "text": "your",
+  "start": 2.183,
+  "end": 2.392
+ },
+ {
+  "text": "own",
+  "start": 2.406,
+  "end": 2.628
+ },
+ {
+  "text": "movements",
+  "start": 2.642,
+  "end": 3.142
+ },
+ {
+  "text": "and",
+  "start": 3.156,
+  "end": 3.253
+ },
+ {
+  "text": "dampens",
+  "start": 3.267,
+  "end": 3.711
+ },
+ {
+  "text": "it",
+  "start": 3.725,
+  "end": 3.85
+ },
+ {
+  "text": "so",
+  "start": 4.35,
+  "end": 4.475
+ },
+ {
+  "text": "self\u2011tickling",
+  "start": 4.489,
+  "end": 5.211
+ },
+ {
+  "text": "feels",
+  "start": 5.225,
+  "end": 5.572
+ },
+ {
+  "text": "weaker",
+  "start": 5.586,
+  "end": 6.058
+ },
+ {
+  "text": "When",
+  "start": 6.467,
+  "end": 6.689
+ },
+ {
+  "text": "you",
+  "start": 6.703,
+  "end": 6.772
+ },
+ {
+  "text": "move",
+  "start": 6.786,
+  "end": 6.981
+ },
+ {
+  "text": "a",
+  "start": 6.994,
+  "end": 7.064
+ },
+ {
+  "text": "feather",
+  "start": 7.078,
+  "end": 7.453
+ },
+ {
+  "text": "across",
+  "start": 7.467,
+  "end": 7.897
+ },
+ {
+  "text": "your",
+  "start": 7.911,
+  "end": 8.022
+ },
+ {
+  "text": "skin",
+  "start": 8.036,
+  "end": 8.508
+ },
+ {
+  "text": "a",
+  "start": 8.925,
+  "end": 8.967
+ },
+ {
+  "text": "copy",
+  "start": 8.981,
+  "end": 9.397
+ },
+ {
+  "text": "of",
+  "start": 9.411,
+  "end": 9.494
+ },
+ {
+  "text": "the",
+  "start": 9.508,
+  "end": 9.578
+ },
+ {
+  "text": "motor",
+  "start": 9.592,
+  "end": 9.967
+ },
+ {
+  "text": "command",
+  "start": 9.981,
+  "end": 10.328
+ },
+ {
+  "text": "runs",
+  "start": 10.342,
+  "end": 10.592
+ },
+ {
+  "text": "ahead",
+  "start": 10.606,
+  "end": 10.953
+ },
+ {
+  "text": "in",
+  "start": 10.967,
+  "end": 11.036
+ },
+ {
+  "text": "the",
+  "start": 11.05,
+  "end": 11.133
+ },
+ {
+  "text": "brain",
+  "start": 11.147,
+  "end": 11.564
+ },
+ {
+  "text": "That",
+  "start": 11.967,
+  "end": 12.217
+ },
+ {
+  "text": "copy",
+  "start": 12.231,
+  "end": 12.619
+ },
+ {
+  "text": "tells",
+  "start": 12.633,
+  "end": 12.897
+ },
+ {
+  "text": "the",
+  "start": 12.911,
+  "end": 13.022
+ },
+ {
+  "text": "sensory",
+  "start": 13.036,
+  "end": 13.536
+ },
+ {
+  "text": "centers",
+  "start": 13.55,
+  "end": 13.981
+ },
+ {
+  "text": "to",
+  "start": 13.994,
+  "end": 14.133
+ },
+ {
+  "text": "expect",
+  "start": 14.147,
+  "end": 14.633
+ },
+ {
+  "text": "the",
+  "start": 14.647,
+  "end": 14.731
+ },
+ {
+  "text": "touch",
+  "start": 14.744,
+  "end": 15.203
+ },
+ {
+  "text": "cancelling",
+  "start": 15.425,
+  "end": 15.897
+ },
+ {
+  "text": "the",
+  "start": 15.911,
+  "end": 15.994
+ },
+ {
+  "text": "surprise",
+  "start": 16.008,
+  "end": 16.744
+ },
+ {
+  "text": "Surprise",
+  "start": 17.147,
+  "end": 17.814
+ },
+ {
+  "text": "is",
+  "start": 17.828,
+  "end": 17.911
+ },
+ {
+  "text": "the",
+  "start": 17.925,
+  "end": 18.022
+ },
+ {
+  "text": "spark",
+  "start": 18.036,
+  "end": 18.508
+ },
+ {
+  "text": "that",
+  "start": 18.522,
+  "end": 18.647
+ },
+ {
+  "text": "makes",
+  "start": 18.661,
+  "end": 18.911
+ },
+ {
+  "text": "a",
+  "start": 18.925,
+  "end": 18.994
+ },
+ {
+  "text": "tickle",
+  "start": 19.008,
+  "end": 19.411
+ },
+ {
+  "text": "feel",
+  "start": 19.425,
+  "end": 19.689
+ },
+ {
+  "text": "intense",
+  "start": 19.703,
+  "end": 20.369
+ },
+ {
+  "text": "Without",
+  "start": 20.772,
+  "end": 21.175
+ },
+ {
+  "text": "it",
+  "start": 21.189,
+  "end": 21.258
+ },
+ {
+  "text": "the",
+  "start": 21.272,
+  "end": 21.342
+ },
+ {
+  "text": "nerve",
+  "start": 21.356,
+  "end": 21.689
+ },
+ {
+  "text": "signals",
+  "start": 21.703,
+  "end": 22.189
+ },
+ {
+  "text": "are",
+  "start": 22.203,
+  "end": 22.314
+ },
+ {
+  "text": "muted",
+  "start": 22.328,
+  "end": 22.661
+ },
+ {
+  "text": "like",
+  "start": 22.675,
+  "end": 22.869
+ },
+ {
+  "text": "a",
+  "start": 22.883,
+  "end": 22.953
+ },
+ {
+  "text": "dimmed",
+  "start": 22.967,
+  "end": 23.244
+ },
+ {
+  "text": "light",
+  "start": 23.258,
+  "end": 23.661
+ },
+ {
+  "text": "Like",
+  "start": 24.064,
+  "end": 24.342
+ },
+ {
+  "text": "this",
+  "start": 24.356,
+  "end": 24.786
+ },
+ {
+  "text": "subscribe",
+  "start": 25.036,
+  "end": 25.619
+ },
+ {
+  "text": "and",
+  "start": 25.981,
+  "end": 26.078
+ },
+ {
+  "text": "tap",
+  "start": 26.092,
+  "end": 26.411
+ },
+ {
+  "text": "the",
+  "start": 26.425,
+  "end": 26.522
+ },
+ {
+  "text": "bell",
+  "start": 26.536,
+  "end": 26.828
+ },
+ {
+  "text": "so",
+  "start": 26.883,
+  "end": 27.022
+ },
+ {
+  "text": "you",
+  "start": 27.036,
+  "end": 27.161
+ },
+ {
+  "text": "never",
+  "start": 27.175,
+  "end": 27.453
+ },
+ {
+  "text": "miss",
+  "start": 27.467,
+  "end": 27.675
+ },
+ {
+  "text": "the",
+  "start": 27.689,
+  "end": 27.786
+ },
+ {
+  "text": "next",
+  "start": 27.8,
+  "end": 28.147
+ },
+ {
+  "text": "mystery",
+  "start": 28.161,
+  "end": 28.717
+ },
+ {
+  "text": "and",
+  "start": 29.008,
+  "end": 29.175
+ },
+ {
+  "text": "watch",
+  "start": 29.189,
+  "end": 29.439
+ },
+ {
+  "text": "the",
+  "start": 29.453,
+  "end": 29.564
+ },
+ {
+  "text": "full",
+  "start": 29.578,
+  "end": 29.925
+ },
+ {
+  "text": "video",
+  "start": 29.939,
+  "end": 30.383
+ },
+ {
+  "text": "through",
+  "start": 30.397,
+  "end": 30.564
+ },
+ {
+  "text": "the",
+  "start": 30.578,
+  "end": 30.703
+ },
+ {
+  "text": "link",
+  "start": 30.717,
+  "end": 31.022
+ },
+ {
+  "text": "in",
+  "start": 31.036,
+  "end": 31.106
+ },
+ {
+  "text": "the",
+  "start": 31.119,
+  "end": 31.203
+ },
+ {
+  "text": "description",
+  "start": 31.217,
+  "end": 31.828
+ },
+ {
+  "text": "Got",
+  "start": 32.231,
+  "end": 32.439
+ },
+ {
+  "text": "a",
+  "start": 32.453,
+  "end": 32.494
+ },
+ {
+  "text": "science",
+  "start": 32.508,
+  "end": 32.911
+ },
+ {
+  "text": "question",
+  "start": 32.925,
+  "end": 33.383
+ },
+ {
+  "text": "Ask",
+  "start": 33.786,
+  "end": 34.175
+ },
+ {
+  "text": "it",
+  "start": 34.189,
+  "end": 34.272
+ },
+ {
+  "text": "in",
+  "start": 34.286,
+  "end": 34.356
+ },
+ {
+  "text": "the",
+  "start": 34.369,
+  "end": 34.453
+ },
+ {
+  "text": "comments",
+  "start": 34.467,
+  "end": 35.147
+ },
+ {
+  "text": "Your",
+  "start": 35.668,
+  "end": 35.918
+ },
+ {
+  "text": "brain",
+  "start": 35.932,
+  "end": 36.307
+ },
+ {
+  "text": "predicts",
+  "start": 36.321,
+  "end": 36.779
+ },
+ {
+  "text": "the",
+  "start": 36.793,
+  "end": 36.904
+ },
+ {
+  "text": "sensation",
+  "start": 36.918,
+  "end": 37.599
+ },
+ {
+  "text": "of",
+  "start": 37.612,
+  "end": 37.737
+ },
+ {
+  "text": "your",
+  "start": 37.751,
+  "end": 37.96
+ },
+ {
+  "text": "own",
+  "start": 37.974,
+  "end": 38.196
+ },
+ {
+  "text": "movements",
+  "start": 38.21,
+  "end": 38.71
+ },
+ {
+  "text": "and",
+  "start": 38.724,
+  "end": 38.821
+ },
+ {
+  "text": "dampens",
+  "start": 38.835,
+  "end": 39.279
+ },
+ {
+  "text": "it",
+  "start": 39.293,
+  "end": 39.418
+ },
+ {
+  "text": "so",
+  "start": 39.918,
+  "end": 40.043
+ },
+ {
+  "text": "self\u2011tickling",
+  "start": 40.057,
+  "end": 40.779
+ },
+ {
+  "text": "feels",
+  "start": 40.793,
+  "end": 41.14
+ },
+ {
+  "text": "weaker",
+  "start": 41.154,
+  "end": 41.626
+ }
+]
