@@ -1,0 +1,234 @@
+[
+ {
+  "id": 1,
+  "at": "Sound needs a medium,",
+  "desc": "Sound needs a medium, so a coin dropped on Earth makes a click.",
+  "text": "Sound needs a medium, so a coin dropped on Earth makes a click.",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin drop"
+   ],
+   [
+    "pixabay_video",
+    "metal clink"
+   ]
+  ],
+  "pick": "px39",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "In space the coin",
+  "desc": "In space the coin would vanish into quiet, because there is no air to carry the ",
+  "text": "In space the coin would vanish into quiet, because there is no air to carry the vibration.",
+  "queries": [
+   [
+    "pixabay_video",
+    "vacuum space"
+   ],
+   [
+    "pixabay_video",
+    "silent void"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA26702",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "Radio waves are a",
+  "desc": "Radio waves are a type of light, so astronauts talk with radios that can jump th",
+  "text": "Radio waves are a type of light, so astronauts talk with radios that can jump the void.",
+  "queries": [
+   [
+    "pixabay_video",
+    "radio wave"
+   ],
+   [
+    "pixabay_video",
+    "space communication"
+   ],
+   [
+    "nasa_image",
+    "radio wave"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ]
+  ],
+  "pick": "nasa_KSC-2011-3264",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Light travels about three",
+  "desc": "Light travels about three hundred thousand kilometers every second.",
+  "text": "Light travels about three hundred thousand kilometers every second.",
+  "queries": [
+   [
+    "pixabay_video",
+    "light speed"
+   ],
+   [
+    "pixabay_video",
+    "photons traveling"
+   ]
+  ],
+  "pick": "px129936",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "The Sun\u2019s light takes",
+  "desc": "The Sun\u2019s light takes eight minutes and twenty seconds to reach Earth,",
+  "text": "The Sun\u2019s light takes eight minutes and twenty seconds to reach Earth,",
+  "queries": [
+   [
+    "pixabay_video",
+    "Sun light"
+   ],
+   [
+    "pixabay_video",
+    "solar photons"
+   ],
+   [
+    "nasa_image",
+    "solar prominence"
+   ],
+   [
+    "nasa_image",
+    "solar photons"
+   ]
+  ],
+  "pick": "nasa_PIA22537",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "so we see it",
+  "desc": "so we see it as it was then.",
+  "text": "so we see it as it was then.",
+  "queries": [
+   [
+    "pixabay_video",
+    "light delay"
+   ],
+   [
+    "pixabay_video",
+    "sunlight travel time"
+   ]
+  ],
+  "pick": "px5",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy animation"
+   ],
+   [
+    "pixabay_video",
+    "cosmic background"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ],
+   [
+    "nasa_image",
+    "cosmic background"
+   ]
+  ],
+  "pick": "nasa_PIA18850",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "space video"
+   ],
+   [
+    "pixabay_video",
+    "astronomy footage"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ]
+  ],
+  "pick": "px380935",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments.",
+  "text": "Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "comment section"
+   ],
+   [
+    "pixabay_video",
+    "question mark"
+   ]
+  ],
+  "pick": "px57694",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Sound needs a medium,",
+  "desc": "Sound needs a medium, so a coin dropped on Earth makes a click.",
+  "text": "Sound needs a medium, so a coin dropped on Earth makes a click.",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin drop"
+   ],
+   [
+    "pixabay_video",
+    "metal clink"
+   ]
+  ],
+  "pick": "px143017",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
