@@ -1,0 +1,74 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_px186198.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-186198/",
+  "credit": "UniverseUnique"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_px257464.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-257464/",
+  "credit": "Luis_Humanoide"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_px27498.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-27498/",
+  "credit": "FreeCreativeStuff"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_nasa_hubble-view-of-a-galaxy-resembling-an-atomic-nucleus_23054747873_o.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/hubble-view-of-a-galaxy-resembling-an-atomic-nucleus_23054747873_o",
+  "credit": "GSFC"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_px118251.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-118251/",
+  "credit": "jodywhiteley"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_nasa_9804666.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/9804666",
+  "credit": "MSFC"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_px209373.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-209373/",
+  "credit": "olenchic"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_px7558.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-7558/",
+  "credit": "B_A"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_px242224.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-242224/",
+  "credit": "Andrey\u0421"
+ }
+]

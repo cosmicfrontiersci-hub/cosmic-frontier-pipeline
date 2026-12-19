@@ -1,0 +1,194 @@
+[
+ {
+  "id": 1,
+  "at": "What if everything you",
+  "desc": "What if everything you feel is just invisible repulsion?",
+  "text": "What if everything you feel is just invisible repulsion?",
+  "queries": [
+   [
+    "pixabay_video",
+    "invisible repulsion"
+   ],
+   [
+    "pixabay_video",
+    "electromagnetic field"
+   ]
+  ],
+  "pick": "px186198",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "When your hand meets",
+  "desc": "When your hand meets a table, electrons on the surface push against electrons in",
+  "text": "When your hand meets a table, electrons on the surface push against electrons in your skin.",
+  "queries": [
+   [
+    "pixabay_video",
+    "hand table contact"
+   ],
+   [
+    "pixabay_video",
+    "electron cloud"
+   ]
+  ],
+  "pick": "px257464",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "This push is an",
+  "desc": "This push is an electromagnetic force, the same force that holds a magnet to a f",
+  "text": "This push is an electromagnetic force, the same force that holds a magnet to a fridge.",
+  "queries": [
+   [
+    "pixabay_video",
+    "magnet fridge"
+   ],
+   [
+    "pixabay_video",
+    "magnetic field"
+   ]
+  ],
+  "pick": "px27498",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "The atoms never actually",
+  "desc": "The atoms never actually collide because their electron clouds repel each other.",
+  "text": "The atoms never actually collide because their electron clouds repel each other.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atom collision"
+   ],
+   [
+    "pixabay_video",
+    "electron cloud repulsion"
+   ],
+   [
+    "nasa_image",
+    "atom collision"
+   ]
+  ],
+  "pick": "nasa_hubble-view-of-a-galaxy-resembling-an-atomic-nucleus_23054747873_o",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "The Pauli exclusion principle",
+  "desc": "The Pauli exclusion principle adds another layer, keeping electrons from squeezi",
+  "text": "The Pauli exclusion principle adds another layer, keeping electrons from squeezing into the same space.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Pauli exclusion principle"
+   ],
+   [
+    "pixabay_video",
+    "quantum electrons"
+   ]
+  ],
+  "pick": "px118251",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "That is why you",
+  "desc": "That is why you can\u2019t pass through solid objects even though most of an atom is ",
+  "text": "That is why you can\u2019t pass through solid objects even though most of an atom is empty space.",
+  "queries": [
+   [
+    "pixabay_video",
+    "empty atom space"
+   ],
+   [
+    "pixabay_video",
+    "atomic nucleus"
+   ],
+   [
+    "nasa_image",
+    "empty atom space"
+   ],
+   [
+    "nasa_image",
+    "atomic nucleus"
+   ]
+  ],
+  "pick": "nasa_9804666",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "subscribe button"
+   ],
+   [
+    "pixabay_video",
+    "notification bell"
+   ]
+  ],
+  "pick": "px209373",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "video description link"
+   ],
+   [
+    "pixabay_video",
+    "science question"
+   ]
+  ],
+  "pick": "px7558",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. So remember, everything you feel is just invisible repul",
+  "text": "Ask it in the comments. So remember, everything you feel is just invisible repulsion.",
+  "queries": [
+   [
+    "pixabay_video",
+    "invisible repulsion concept"
+   ],
+   [
+    "pixabay_video",
+    "force field"
+   ]
+  ],
+  "pick": "px242224",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ }
+]
