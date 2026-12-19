@@ -11,7 +11,7 @@
   python3 scripts/youtube.py thumb <slug> <videoId>      set episodes/<slug>/thumbnail.jpg
   python3 scripts/youtube.py status <videoId>
 """
-import json, re, sys, urllib.error, urllib.parse, urllib.request
+import os, json, re, sys, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 from common import CFG, EPISODES, ROOT, episode_dir
@@ -24,6 +24,14 @@ TOKEN_FILES = [ROOT / CFG["oauth"]["token_path"], ROOT / "secrets" / "token_shar
 _access = None
 
 
+def _mask(*values):
+    """In GitHub Actions, hide these values if they are ever printed (logs of a public repo are public)."""
+    if os.environ.get("GITHUB_ACTIONS"):
+        for v in values:
+            if v and len(str(v)) > 5:
+                print(f"::add-mask::{v}", flush=True)
+
+
 # ---------- auth ----------
 def access_token():
     global _access
@@ -34,11 +42,13 @@ def access_token():
         if not path.exists():
             continue
         tok = json.loads(path.read_text())
+        _mask(tok.get("client_secret"), tok.get("refresh_token"))
         data = urllib.parse.urlencode({"client_id": tok["client_id"], "client_secret": tok["client_secret"],
                                        "refresh_token": tok["refresh_token"], "grant_type": "refresh_token"}).encode()
         try:
             with urllib.request.urlopen(urllib.request.Request(tok["token_uri"], data=data), timeout=30) as r:
                 _access = json.load(r)["access_token"]
+            _mask(_access)
             if path != TOKEN_FILES[0]:
                 print(f"WARNING: main token failed ({errors[-1] if errors else 'missing'}); using fallback {path.name}. "
                       "Ask Manzoor to redo the Google sign-in (scripts/oauth_setup.py).", file=sys.stderr)

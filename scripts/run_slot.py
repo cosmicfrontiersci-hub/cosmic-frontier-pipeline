@@ -28,9 +28,9 @@ def py(*args, capture=False):
 
 
 def generate(*args):
-    """Script generation with up to 4 attempts (free LLM limits and JSON glitches are usually gone a few minutes later)."""
+    """Script generation with up to 4 attempts. Short waits: every waiting minute is a billed GitHub minute."""
     import time
-    for attempt, wait in enumerate((90, 240, 600, 0), 1):
+    for attempt, wait in enumerate((45, 90, 180, 0), 1):
         try:
             return py("generate_script.py", *args, capture=True).splitlines()[-1]
         except subprocess.CalledProcessError:
@@ -123,7 +123,7 @@ def recipe_paths(slug):
             for p in [ep / n] if p.exists()]
 
 
-def main(kind, dry=False, do_push=True):
+def main(kind, dry=False, do_push=True, check_only=False):
     py("youtube.py", "whoami")
     when = slot_time(kind)
     if os.environ.get("PUBLISH_AT"):  # manual run for an extra/late slot, e.g. 2026-12-04T21:00:00Z
@@ -136,6 +136,9 @@ def main(kind, dry=False, do_push=True):
             filled = taken_on_youtube(publish_at)
         except Exception as e:  # never block a slot because the check itself failed
             print(f"(YouTube slot check skipped: {e})", flush=True)
+    if check_only:  # cheap pre-check used by the workflow: exit 10 = slot already filled, anything else = build it
+        print(f"CHECK: slot filled by {filled}" if filled else "CHECK: slot is empty")
+        sys.exit(10 if filled else 0)
     if filled and not dry:
         print(f"Slot already filled by {filled}; nothing to do.")
         return
@@ -177,4 +180,4 @@ def main(kind, dry=False, do_push=True):
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    main(a[0], dry="--dry-run" in a, do_push="--no-push" not in a)
+    main(a[0], dry="--dry-run" in a, do_push="--no-push" not in a, check_only="--check-only" in a)

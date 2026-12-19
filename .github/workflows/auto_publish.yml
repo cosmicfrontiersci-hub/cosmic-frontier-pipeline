@@ -58,19 +58,14 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  publish:
+  # Cheap first job (about 1 minute): work out which slot this is and whether YouTube already has a video for it.
+  # Rescue runs and double runs stop here instead of spending 5+ minutes installing FFmpeg, Chrome and Node.
+  check:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
-    env:
-      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
-      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      LONG_RENDERER: fast          # fast = FFmpeg (fits the free minutes); remotion = full Remotion render (~70+ min)
-      RENDER_CONCURRENCY: "2"
-      TZ: Asia/Riyadh
-      PUBLISH_AT: ${{ inputs.publish_at }}
-      USE_SPARE: ${{ inputs.use_spare }}
+    timeout-minutes: 10
+    outputs:
+      kind: ${{ steps.slot.outputs.kind }}
+      skip: ${{ steps.taken.outputs.skip }}
     steps:
       - name: Pick slot
         id: slot
@@ -93,6 +88,52 @@ jobs:
           echo "kind=$K" >> "$GITHUB_OUTPUT"
           echo "Building slot: $K"
 
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Is the slot already filled on YouTube?
+        id: taken
+        env:
+          CLIENT_SECRET_JSON: ${{ secrets.CLIENT_SECRET_JSON }}
+          TOKEN_COSMIC_JSON: ${{ secrets.TOKEN_COSMIC_JSON }}
+          TOKEN_SHARED_JSON: ${{ secrets.TOKEN_SHARED_JSON }}
+          PUBLISH_AT: ${{ inputs.publish_at }}
+        run: |
+          echo "skip=false" >> "$GITHUB_OUTPUT"
+          K="${{ steps.slot.outputs.kind }}"
+          case "$K" in short0|short1|short2|long|compilation) ;; *) exit 0 ;; esac
+          if [ "${{ inputs.dry_run }}" = "true" ]; then exit 0; fi
+          mkdir -p secrets && chmod 700 secrets
+          printf '%s' "$CLIENT_SECRET_JSON" > secrets/client_secret.json
+          printf '%s' "$TOKEN_COSMIC_JSON" > secrets/token_cosmic_frontier.json
+          if [ -n "$TOKEN_SHARED_JSON" ]; then printf '%s' "$TOKEN_SHARED_JSON" > secrets/token_shared_project.json; fi
+          chmod 600 secrets/*
+          set +e
+          python3 scripts/run_slot.py "$K" --check-only
+          rc=$?
+          set -e
+          rm -rf secrets
+          if [ "$rc" -eq 10 ]; then echo "skip=true" >> "$GITHUB_OUTPUT"; echo "Slot already filled: nothing to build."; fi
+
+  publish:
+    needs: check
+    if: needs.check.outputs.skip != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      LONG_RENDERER: fast          # fast = FFmpeg (fits the free minutes); remotion = full Remotion render (~70+ min)
+      RENDER_CONCURRENCY: "2"
+      TZ: Asia/Riyadh
+      PUBLISH_AT: ${{ inputs.publish_at }}
+      USE_SPARE: ${{ inputs.use_spare }}
+    steps:
       - uses: actions/checkout@v4
 
       - uses: actions/setup-python@v5
@@ -141,7 +182,7 @@ jobs:
         run: python3 scripts/youtube.py unschedule "${{ inputs.unschedule_id }}"
 
       - name: Channel report
-        if: steps.slot.outputs.kind == 'report'
+        if: needs.check.outputs.kind == 'report'
         run: |
           python3 scripts/channel_report.py
           git add docs/channel-report.md
@@ -149,26 +190,26 @@ jobs:
           git pull --rebase -q && git push -q
 
       - name: LLM provider self-test
-        if: steps.slot.outputs.kind == 'llmtest'
+        if: needs.check.outputs.kind == 'llmtest'
         run: |
           python3 scripts/llm.py --selftest
           python3 scripts/vision.py --selftest || true
 
       - name: Top up spare scripts
-        if: steps.slot.outputs.kind == 'spares'
-        timeout-minutes: 25
+        if: needs.check.outputs.kind == 'spares'
+        timeout-minutes: 15
         continue-on-error: true
         run: python3 scripts/make_spares.py
 
       - name: Save spare scripts
-        if: always() && steps.slot.outputs.kind == 'spares'
+        if: always() && needs.check.outputs.kind == 'spares'
         run: |
           git add config/spares
           git diff --cached --quiet || git commit -m "Top up spare scripts"
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
 
       - name: Weekly topic demand scan
-        if: steps.slot.outputs.kind == 'trends'
+        if: needs.check.outputs.kind == 'trends'
         run: |
           # 1) 4 broad trend searches (last 14 days) -> 5 new fact-checked topics appended to config/topics.json
           # 2) demand scan (last 30 days) of 24 topics per week: new topics first, then the oldest scans (~2,900 quota units in total)
@@ -178,17 +219,17 @@ jobs:
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
 
       - name: Build and upload
-        if: steps.slot.outputs.kind != 'trends' && steps.slot.outputs.kind != 'llmtest' && steps.slot.outputs.kind != 'spares' && steps.slot.outputs.kind != 'fix' && steps.slot.outputs.kind != 'report'
+        if: needs.check.outputs.kind != 'trends' && needs.check.outputs.kind != 'llmtest' && needs.check.outputs.kind != 'spares' && needs.check.outputs.kind != 'fix' && needs.check.outputs.kind != 'report'
         run: |
           ARGS=""
           if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="--dry-run"; fi
-          python3 scripts/run_slot.py "${{ steps.slot.outputs.kind }}" $ARGS
+          python3 scripts/run_slot.py "${{ needs.check.outputs.kind }}" $ARGS
 
       - name: Keep the video if something failed
         if: failure()
         uses: actions/upload-artifact@v4
         with:
-          name: failed-${{ steps.slot.outputs.kind }}-${{ github.run_id }}
+          name: failed-${{ needs.check.outputs.kind }}-${{ github.run_id }}
           path: |
             episodes/*/final.mp4
             episodes/*/metadata.json

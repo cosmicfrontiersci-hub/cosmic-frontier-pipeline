@@ -1,4 +1,4 @@
-# secrets stay out of git (encrypted copy: secrets.enc)
+# secrets stay out of git (they live only in GitHub Actions secrets)
 secrets/
 # heavy / generated files
 node_modules/
