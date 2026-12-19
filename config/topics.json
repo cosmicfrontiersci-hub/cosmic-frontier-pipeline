@@ -239,6 +239,21 @@
     "Without tunneling, the core would need temperatures of around ten billion degrees.",
     "Every second the Sun fuses about 600 million tons of hydrogen into helium."
    ]
+  },
+  {
+   "topic": "Quantum Entanglement Explained",
+   "facts": [
+    "Entangled particles remain correlated over any distance without transmitting signals",
+    "Experiments confirm violations of Bell\u2019s inequalities, proving non\u2011local connections"
+   ],
+   "source": "trend-discovery 2026-12-19",
+   "evidence": [
+    {
+     "title": "Quantum Entanglement : Nobody explain like this",
+     "views": 168794,
+     "channel": "Physicstio "
+    }
+   ]
   }
  ],
  "everyday": [
