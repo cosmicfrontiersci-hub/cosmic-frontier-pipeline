@@ -1,0 +1,194 @@
+[
+ {
+  "id": 1,
+  "at": "A penny is massive",
+  "desc": "A penny is massive compared to the tiniest unit of space that it dwarfs it compl",
+  "text": "A penny is massive compared to the tiniest unit of space that it dwarfs it completely.",
+  "queries": [
+   [
+    "pixabay_video",
+    "penny closeup"
+   ],
+   [
+    "pixabay_video",
+    "copper coin"
+   ]
+  ],
+  "pick": "px51722",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "That unit is the",
+  "desc": "That unit is the Planck length, about one point six times ten to the minus thirt",
+  "text": "That unit is the Planck length, about one point six times ten to the minus thirty\u2011five meters.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Planck length illustration"
+   ],
+   [
+    "pixabay_video",
+    "quantum scale"
+   ]
+  ],
+  "pick": "px301126",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "It is roughly a",
+  "desc": "It is roughly a hundred billion billion times smaller than a proton, far beyond ",
+  "text": "It is roughly a hundred billion billion times smaller than a proton, far beyond any microscope\u2019s reach.",
+  "queries": [
+   [
+    "pixabay_video",
+    "proton size comparison"
+   ],
+   [
+    "pixabay_video",
+    "atomic nucleus"
+   ],
+   [
+    "nasa_image",
+    "atomic nucleus"
+   ]
+  ],
+  "pick": "nasa_KSC-2011-1465",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Picture a line that",
+  "desc": "Picture a line that short and you can\u2019t even draw it with the finest tip of a ne",
+  "text": "Picture a line that short and you can\u2019t even draw it with the finest tip of a needle.",
+  "queries": [
+   [
+    "pixabay_video",
+    "needle tip macro"
+   ],
+   [
+    "pixabay_video",
+    "microscope tip"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "If you could stretch",
+  "desc": "If you could stretch a penny to the size of a stadium,",
+  "text": "If you could stretch a penny to the size of a stadium,",
+  "queries": [
+   [
+    "pixabay_video",
+    "stadium aerial view"
+   ],
+   [
+    "pixabay_video",
+    "large arena"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "the Planck length would",
+  "desc": "the Planck length would still be hidden inside the fabric of reality.",
+  "text": "the Planck length would still be hidden inside the fabric of reality.",
+  "queries": [
+   [
+    "pixabay_video",
+    "fabric of space"
+   ],
+   [
+    "pixabay_video",
+    "spacetime texture"
+   ],
+   [
+    "nasa_image",
+    "fabric of space"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ]
+  ],
+  "pick": "nasa_jsc2022e072974",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss next mystery.",
+  "text": "Like this, subscribe, and tap the bell so you never miss next mystery.",
+  "queries": [
+   [
+    "pixabay_video",
+    "subscribe animation"
+   ],
+   [
+    "pixabay_video",
+    "notification bell icon"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Got a science question?",
+  "desc": "Got a science question? Ask it in the comments.",
+  "text": "Got a science question? Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "science question mark"
+   ],
+   [
+    "pixabay_video",
+    "question overlay"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "So the next time",
+  "desc": "So the next time you hold that penny, remember it dwarfs the tiniest unit of spa",
+  "text": "So the next time you hold that penny, remember it dwarfs the tiniest unit of space.",
+  "queries": [
+   [
+    "pixabay_video",
+    "penny hand hold"
+   ],
+   [
+    "pixabay_video",
+    "coin perspective"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ }
+]
