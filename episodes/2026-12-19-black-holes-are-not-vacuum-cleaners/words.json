@@ -1,0 +1,8172 @@
+[
+ {
+  "text": "A",
+  "start": 0.1,
+  "end": 0.281
+ },
+ {
+  "text": "black",
+  "start": 0.294,
+  "end": 0.614
+ },
+ {
+  "text": "hole",
+  "start": 0.628,
+  "end": 0.836
+ },
+ {
+  "text": "the",
+  "start": 0.85,
+  "end": 0.933
+ },
+ {
+  "text": "size",
+  "start": 0.947,
+  "end": 1.336
+ },
+ {
+  "text": "of",
+  "start": 1.35,
+  "end": 1.419
+ },
+ {
+  "text": "a",
+  "start": 1.433,
+  "end": 1.503
+ },
+ {
+  "text": "small",
+  "start": 1.517,
+  "end": 1.933
+ },
+ {
+  "text": "town",
+  "start": 1.947,
+  "end": 2.378
+ },
+ {
+  "text": "can",
+  "start": 2.392,
+  "end": 2.572
+ },
+ {
+  "text": "have",
+  "start": 2.586,
+  "end": 2.808
+ },
+ {
+  "text": "the",
+  "start": 2.822,
+  "end": 2.892
+ },
+ {
+  "text": "mass",
+  "start": 2.906,
+  "end": 3.239
+ },
+ {
+  "text": "of",
+  "start": 3.253,
+  "end": 3.336
+ },
+ {
+  "text": "the",
+  "start": 3.35,
+  "end": 3.433
+ },
+ {
+  "text": "entire",
+  "start": 3.447,
+  "end": 4.058
+ },
+ {
+  "text": "Sun.",
+  "start": 4.072,
+  "end": 4.308
+ },
+ {
+  "text": "Imagine",
+  "start": 4.322,
+  "end": 4.808
+ },
+ {
+  "text": "a",
+  "start": 4.822,
+  "end": 4.892
+ },
+ {
+  "text": "coin",
+  "start": 4.906,
+  "end": 5.35
+ },
+ {
+  "text": "that",
+  "start": 5.364,
+  "end": 5.503
+ },
+ {
+  "text": "is",
+  "start": 5.517,
+  "end": 5.669
+ },
+ {
+  "text": "only",
+  "start": 5.683,
+  "end": 5.961
+ },
+ {
+  "text": "six",
+  "start": 5.975,
+  "end": 6.308
+ },
+ {
+  "text": "kilometers",
+  "start": 6.322,
+  "end": 6.947
+ },
+ {
+  "text": "across",
+  "start": 6.961,
+  "end": 7.656
+ },
+ {
+  "text": "That",
+  "start": 8.064,
+  "end": 8.3
+ },
+ {
+  "text": "coin",
+  "start": 8.314,
+  "end": 8.633
+ },
+ {
+  "text": "holds",
+  "start": 8.647,
+  "end": 8.953
+ },
+ {
+  "text": "enough",
+  "start": 8.967,
+  "end": 9.3
+ },
+ {
+  "text": "matter",
+  "start": 9.314,
+  "end": 9.717
+ },
+ {
+  "text": "to",
+  "start": 9.731,
+  "end": 9.842
+ },
+ {
+  "text": "outshine",
+  "start": 9.856,
+  "end": 10.411
+ },
+ {
+  "text": "the",
+  "start": 10.425,
+  "end": 10.508
+ },
+ {
+  "text": "Sun",
+  "start": 10.522,
+  "end": 10.814
+ },
+ {
+  "text": "by",
+  "start": 10.828,
+  "end": 11.022
+ },
+ {
+  "text": "a",
+  "start": 11.036,
+  "end": 11.106
+ },
+ {
+  "text": "factor",
+  "start": 11.119,
+  "end": 11.647
+ },
+ {
+  "text": "of",
+  "start": 11.661,
+  "end": 11.758
+ },
+ {
+  "text": "one",
+  "start": 11.772,
+  "end": 11.911
+ },
+ {
+  "text": "hundred",
+  "start": 11.925,
+  "end": 12.286
+ },
+ {
+  "text": "million",
+  "start": 12.3,
+  "end": 12.717
+ },
+ {
+  "text": "A",
+  "start": 13.119,
+  "end": 13.314
+ },
+ {
+  "text": "one\u2011solar\u2011mass",
+  "start": 13.328,
+  "end": 14.147
+ },
+ {
+  "text": "black",
+  "start": 14.161,
+  "end": 14.508
+ },
+ {
+  "text": "hole",
+  "start": 14.522,
+  "end": 14.842
+ },
+ {
+  "text": "is",
+  "start": 14.869,
+  "end": 15.078
+ },
+ {
+  "text": "only",
+  "start": 15.133,
+  "end": 15.453
+ },
+ {
+  "text": "about",
+  "start": 15.467,
+  "end": 15.758
+ },
+ {
+  "text": "six",
+  "start": 15.772,
+  "end": 16.106
+ },
+ {
+  "text": "kilometers",
+  "start": 16.119,
+  "end": 16.731
+ },
+ {
+  "text": "across",
+  "start": 16.744,
+  "end": 17.425
+ },
+ {
+  "text": "That",
+  "start": 17.828,
+  "end": 18.05
+ },
+ {
+  "text": "is",
+  "start": 18.064,
+  "end": 18.189
+ },
+ {
+  "text": "less",
+  "start": 18.203,
+  "end": 18.439
+ },
+ {
+  "text": "than",
+  "start": 18.453,
+  "end": 18.578
+ },
+ {
+  "text": "the",
+  "start": 18.592,
+  "end": 18.689
+ },
+ {
+  "text": "length",
+  "start": 18.703,
+  "end": 19.078
+ },
+ {
+  "text": "of",
+  "start": 19.092,
+  "end": 19.175
+ },
+ {
+  "text": "a",
+  "start": 19.189,
+  "end": 19.258
+ },
+ {
+  "text": "city",
+  "start": 19.272,
+  "end": 19.592
+ },
+ {
+  "text": "block",
+  "start": 19.606,
+  "end": 20.064
+ },
+ {
+  "text": "The",
+  "start": 20.467,
+  "end": 20.661
+ },
+ {
+  "text": "Sun",
+  "start": 20.675,
+  "end": 21.036
+ },
+ {
+  "text": "by",
+  "start": 21.217,
+  "end": 21.411
+ },
+ {
+  "text": "contrast",
+  "start": 21.425,
+  "end": 22.175
+ },
+ {
+  "text": "stretches",
+  "start": 22.369,
+  "end": 22.856
+ },
+ {
+  "text": "over",
+  "start": 22.869,
+  "end": 23.092
+ },
+ {
+  "text": "two",
+  "start": 23.106,
+  "end": 23.397
+ },
+ {
+  "text": "hundred",
+  "start": 23.411,
+  "end": 23.786
+ },
+ {
+  "text": "thousand",
+  "start": 23.8,
+  "end": 24.258
+ },
+ {
+  "text": "kilometers",
+  "start": 24.272,
+  "end": 24.869
+ },
+ {
+  "text": "across",
+  "start": 24.883,
+  "end": 25.522
+ },
+ {
+  "text": "The",
+  "start": 25.925,
+  "end": 26.119
+ },
+ {
+  "text": "black",
+  "start": 26.133,
+  "end": 26.467
+ },
+ {
+  "text": "hole",
+  "start": 26.481,
+  "end": 26.758
+ },
+ {
+  "text": "is",
+  "start": 26.772,
+  "end": 26.911
+ },
+ {
+  "text": "so",
+  "start": 26.925,
+  "end": 27.175
+ },
+ {
+  "text": "tiny",
+  "start": 27.189,
+  "end": 27.619
+ },
+ {
+  "text": "that",
+  "start": 27.633,
+  "end": 27.786
+ },
+ {
+  "text": "it",
+  "start": 27.8,
+  "end": 27.869
+ },
+ {
+  "text": "would",
+  "start": 27.883,
+  "end": 27.994
+ },
+ {
+  "text": "fit",
+  "start": 28.008,
+  "end": 28.244
+ },
+ {
+  "text": "inside",
+  "start": 28.258,
+  "end": 28.717
+ },
+ {
+  "text": "a",
+  "start": 28.731,
+  "end": 28.786
+ },
+ {
+  "text": "single",
+  "start": 28.8,
+  "end": 29.258
+ },
+ {
+  "text": "apartment",
+  "start": 29.272,
+  "end": 29.772
+ },
+ {
+  "text": "building",
+  "start": 29.786,
+  "end": 30.217
+ },
+ {
+  "text": "yet",
+  "start": 30.633,
+  "end": 30.731
+ },
+ {
+  "text": "it",
+  "start": 30.744,
+  "end": 30.814
+ },
+ {
+  "text": "would",
+  "start": 30.828,
+  "end": 30.939
+ },
+ {
+  "text": "weigh",
+  "start": 30.953,
+  "end": 31.092
+ },
+ {
+  "text": "the",
+  "start": 31.106,
+  "end": 31.189
+ },
+ {
+  "text": "same",
+  "start": 31.203,
+  "end": 31.55
+ },
+ {
+  "text": "as",
+  "start": 31.578,
+  "end": 31.661
+ },
+ {
+  "text": "the",
+  "start": 31.675,
+  "end": 31.772
+ },
+ {
+  "text": "Sun.",
+  "start": 31.786,
+  "end": 32.217
+ },
+ {
+  "text": "The",
+  "start": 32.619,
+  "end": 32.842
+ },
+ {
+  "text": "key",
+  "start": 32.856,
+  "end": 33.036
+ },
+ {
+  "text": "to",
+  "start": 33.05,
+  "end": 33.133
+ },
+ {
+  "text": "understanding",
+  "start": 33.147,
+  "end": 33.828
+ },
+ {
+  "text": "why",
+  "start": 33.842,
+  "end": 34.022
+ },
+ {
+  "text": "this",
+  "start": 34.036,
+  "end": 34.217
+ },
+ {
+  "text": "is",
+  "start": 34.231,
+  "end": 34.369
+ },
+ {
+  "text": "possible",
+  "start": 34.383,
+  "end": 35.078
+ },
+ {
+  "text": "is",
+  "start": 35.092,
+  "end": 35.258
+ },
+ {
+  "text": "the",
+  "start": 35.272,
+  "end": 35.383
+ },
+ {
+  "text": "way",
+  "start": 35.397,
+  "end": 35.661
+ },
+ {
+  "text": "gravity",
+  "start": 35.675,
+  "end": 36.161
+ },
+ {
+  "text": "works",
+  "start": 36.175,
+  "end": 36.731
+ },
+ {
+  "text": "Gravity",
+  "start": 37.252,
+  "end": 37.738
+ },
+ {
+  "text": "depends",
+  "start": 37.752,
+  "end": 38.196
+ },
+ {
+  "text": "only",
+  "start": 38.21,
+  "end": 38.488
+ },
+ {
+  "text": "on",
+  "start": 38.502,
+  "end": 38.613
+ },
+ {
+  "text": "mass",
+  "start": 38.627,
+  "end": 39.141
+ },
+ {
+  "text": "It",
+  "start": 39.549,
+  "end": 39.744
+ },
+ {
+  "text": "does",
+  "start": 39.758,
+  "end": 39.91
+ },
+ {
+  "text": "not",
+  "start": 39.924,
+  "end": 40.174
+ },
+ {
+  "text": "care",
+  "start": 40.188,
+  "end": 40.466
+ },
+ {
+  "text": "how",
+  "start": 40.48,
+  "end": 40.591
+ },
+ {
+  "text": "that",
+  "start": 40.605,
+  "end": 40.771
+ },
+ {
+  "text": "mass",
+  "start": 40.785,
+  "end": 41.119
+ },
+ {
+  "text": "is",
+  "start": 41.133,
+  "end": 41.258
+ },
+ {
+  "text": "packed",
+  "start": 41.271,
+  "end": 41.744
+ },
+ {
+  "text": "Whether",
+  "start": 42.146,
+  "end": 42.521
+ },
+ {
+  "text": "the",
+  "start": 42.535,
+  "end": 42.605
+ },
+ {
+  "text": "mass",
+  "start": 42.619,
+  "end": 43.008
+ },
+ {
+  "text": "is",
+  "start": 43.021,
+  "end": 43.133
+ },
+ {
+  "text": "spread",
+  "start": 43.146,
+  "end": 43.521
+ },
+ {
+  "text": "out",
+  "start": 43.535,
+  "end": 43.73
+ },
+ {
+  "text": "over",
+  "start": 43.744,
+  "end": 44.049
+ },
+ {
+  "text": "a",
+  "start": 44.063,
+  "end": 44.119
+ },
+ {
+  "text": "sphere",
+  "start": 44.133,
+  "end": 44.605
+ },
+ {
+  "text": "the",
+  "start": 44.619,
+  "end": 44.688
+ },
+ {
+  "text": "size",
+  "start": 44.702,
+  "end": 45.16
+ },
+ {
+  "text": "of",
+  "start": 45.174,
+  "end": 45.258
+ },
+ {
+  "text": "the",
+  "start": 45.271,
+  "end": 45.355
+ },
+ {
+  "text": "Sun",
+  "start": 45.369,
+  "end": 45.799
+ },
+ {
+  "text": "or",
+  "start": 45.869,
+  "end": 46.008
+ },
+ {
+  "text": "compressed",
+  "start": 46.021,
+  "end": 46.521
+ },
+ {
+  "text": "into",
+  "start": 46.535,
+  "end": 46.771
+ },
+ {
+  "text": "a",
+  "start": 46.785,
+  "end": 46.869
+ },
+ {
+  "text": "point",
+  "start": 46.883,
+  "end": 47.341
+ },
+ {
+  "text": "the",
+  "start": 47.716,
+  "end": 47.799
+ },
+ {
+  "text": "gravitational",
+  "start": 47.813,
+  "end": 48.646
+ },
+ {
+  "text": "pull",
+  "start": 48.66,
+  "end": 49.021
+ },
+ {
+  "text": "at",
+  "start": 49.035,
+  "end": 49.105
+ },
+ {
+  "text": "a",
+  "start": 49.119,
+  "end": 49.202
+ },
+ {
+  "text": "distance",
+  "start": 49.216,
+  "end": 49.674
+ },
+ {
+  "text": "remains",
+  "start": 49.688,
+  "end": 50.105
+ },
+ {
+  "text": "the",
+  "start": 50.119,
+  "end": 50.202
+ },
+ {
+  "text": "same",
+  "start": 50.216,
+  "end": 50.646
+ },
+ {
+  "text": "Think",
+  "start": 51.049,
+  "end": 51.341
+ },
+ {
+  "text": "of",
+  "start": 51.355,
+  "end": 51.438
+ },
+ {
+  "text": "gravity",
+  "start": 51.452,
+  "end": 51.938
+ },
+ {
+  "text": "like",
+  "start": 51.952,
+  "end": 52.16
+ },
+ {
+  "text": "a",
+  "start": 52.174,
+  "end": 52.216
+ },
+ {
+  "text": "magnet",
+  "start": 52.23,
+  "end": 52.771
+ },
+ {
+  "text": "A",
+  "start": 53.174,
+  "end": 53.327
+ },
+ {
+  "text": "magnet\u2019s",
+  "start": 53.341,
+  "end": 53.827
+ },
+ {
+  "text": "strength",
+  "start": 53.841,
+  "end": 54.271
+ },
+ {
+  "text": "at",
+  "start": 54.285,
+  "end": 54.383
+ },
+ {
+  "text": "a",
+  "start": 54.396,
+  "end": 54.452
+ },
+ {
+  "text": "certain",
+  "start": 54.466,
+  "end": 54.883
+ },
+ {
+  "text": "distance",
+  "start": 54.896,
+  "end": 55.341
+ },
+ {
+  "text": "depends",
+  "start": 55.355,
+  "end": 55.827
+ },
+ {
+  "text": "on",
+  "start": 55.841,
+  "end": 55.952
+ },
+ {
+  "text": "how",
+  "start": 55.966,
+  "end": 56.188
+ },
+ {
+  "text": "much",
+  "start": 56.202,
+  "end": 56.466
+ },
+ {
+  "text": "metal",
+  "start": 56.48,
+  "end": 56.827
+ },
+ {
+  "text": "it",
+  "start": 56.841,
+  "end": 56.924
+ },
+ {
+  "text": "holds",
+  "start": 56.938,
+  "end": 57.285
+ },
+ {
+  "text": "inside",
+  "start": 57.299,
+  "end": 57.869
+ },
+ {
+  "text": "not",
+  "start": 58.258,
+  "end": 58.466
+ },
+ {
+  "text": "on",
+  "start": 58.48,
+  "end": 58.591
+ },
+ {
+  "text": "how",
+  "start": 58.605,
+  "end": 58.827
+ },
+ {
+  "text": "big",
+  "start": 58.841,
+  "end": 59.077
+ },
+ {
+  "text": "the",
+  "start": 59.091,
+  "end": 59.16
+ },
+ {
+  "text": "magnet",
+  "start": 59.174,
+  "end": 59.619
+ },
+ {
+  "text": "is",
+  "start": 59.633,
+  "end": 59.952
+ },
+ {
+  "text": "If",
+  "start": 60.355,
+  "end": 60.549
+ },
+ {
+  "text": "the",
+  "start": 60.563,
+  "end": 60.646
+ },
+ {
+  "text": "Sun",
+  "start": 60.66,
+  "end": 60.938
+ },
+ {
+  "text": "were",
+  "start": 60.952,
+  "end": 61.091
+ },
+ {
+  "text": "replaced",
+  "start": 61.105,
+  "end": 61.633
+ },
+ {
+  "text": "by",
+  "start": 61.646,
+  "end": 61.799
+ },
+ {
+  "text": "a",
+  "start": 61.813,
+  "end": 61.896
+ },
+ {
+  "text": "black",
+  "start": 61.91,
+  "end": 62.341
+ },
+ {
+  "text": "hole",
+  "start": 62.355,
+  "end": 62.633
+ },
+ {
+  "text": "of",
+  "start": 62.646,
+  "end": 62.716
+ },
+ {
+  "text": "the",
+  "start": 62.73,
+  "end": 62.799
+ },
+ {
+  "text": "same",
+  "start": 62.813,
+  "end": 63.16
+ },
+ {
+  "text": "mass",
+  "start": 63.174,
+  "end": 63.66
+ },
+ {
+  "text": "Earth",
+  "start": 63.91,
+  "end": 64.133
+ },
+ {
+  "text": "would",
+  "start": 64.146,
+  "end": 64.299
+ },
+ {
+  "text": "keep",
+  "start": 64.313,
+  "end": 64.619
+ },
+ {
+  "text": "orbiting",
+  "start": 64.66,
+  "end": 65.105
+ },
+ {
+  "text": "just",
+  "start": 65.133,
+  "end": 65.438
+ },
+ {
+  "text": "as",
+  "start": 65.452,
+  "end": 65.549
+ },
+ {
+  "text": "it",
+  "start": 65.563,
+  "end": 65.633
+ },
+ {
+  "text": "does",
+  "start": 65.646,
+  "end": 65.883
+ },
+ {
+  "text": "now",
+  "start": 65.896,
+  "end": 66.244
+ },
+ {
+  "text": "The",
+  "start": 66.646,
+  "end": 66.855
+ },
+ {
+  "text": "distance",
+  "start": 66.869,
+  "end": 67.258
+ },
+ {
+  "text": "between",
+  "start": 67.271,
+  "end": 67.702
+ },
+ {
+  "text": "Earth",
+  "start": 67.73,
+  "end": 68.063
+ },
+ {
+  "text": "and",
+  "start": 68.077,
+  "end": 68.244
+ },
+ {
+  "text": "the",
+  "start": 68.258,
+  "end": 68.341
+ },
+ {
+  "text": "Sun",
+  "start": 68.355,
+  "end": 68.646
+ },
+ {
+  "text": "would",
+  "start": 68.66,
+  "end": 68.799
+ },
+ {
+  "text": "stay",
+  "start": 68.813,
+  "end": 69.063
+ },
+ {
+  "text": "the",
+  "start": 69.077,
+  "end": 69.16
+ },
+ {
+  "text": "same",
+  "start": 69.174,
+  "end": 69.591
+ },
+ {
+  "text": "The",
+  "start": 69.994,
+  "end": 70.188
+ },
+ {
+  "text": "shape",
+  "start": 70.202,
+  "end": 70.535
+ },
+ {
+  "text": "of",
+  "start": 70.549,
+  "end": 70.66
+ },
+ {
+  "text": "Earth\u2019s",
+  "start": 70.674,
+  "end": 71.008
+ },
+ {
+  "text": "orbit",
+  "start": 71.035,
+  "end": 71.41
+ },
+ {
+  "text": "would",
+  "start": 71.424,
+  "end": 71.521
+ },
+ {
+  "text": "be",
+  "start": 71.535,
+  "end": 71.702
+ },
+ {
+  "text": "unchanged",
+  "start": 71.716,
+  "end": 72.535
+ },
+ {
+  "text": "The",
+  "start": 73.06,
+  "end": 73.31
+ },
+ {
+  "text": "only",
+  "start": 73.324,
+  "end": 73.602
+ },
+ {
+  "text": "difference",
+  "start": 73.616,
+  "end": 74.074
+ },
+ {
+  "text": "would",
+  "start": 74.088,
+  "end": 74.213
+ },
+ {
+  "text": "be",
+  "start": 74.227,
+  "end": 74.352
+ },
+ {
+  "text": "that",
+  "start": 74.366,
+  "end": 74.518
+ },
+ {
+  "text": "the",
+  "start": 74.532,
+  "end": 74.629
+ },
+ {
+  "text": "Sun",
+  "start": 74.643,
+  "end": 74.949
+ },
+ {
+  "text": "would",
+  "start": 74.963,
+  "end": 75.102
+ },
+ {
+  "text": "no",
+  "start": 75.116,
+  "end": 75.366
+ },
+ {
+  "text": "longer",
+  "start": 75.379,
+  "end": 75.796
+ },
+ {
+  "text": "shine",
+  "start": 75.81,
+  "end": 76.282
+ },
+ {
+  "text": "The",
+  "start": 76.691,
+  "end": 76.885
+ },
+ {
+  "text": "black",
+  "start": 76.899,
+  "end": 77.26
+ },
+ {
+  "text": "hole",
+  "start": 77.274,
+  "end": 77.566
+ },
+ {
+  "text": "would",
+  "start": 77.579,
+  "end": 77.76
+ },
+ {
+  "text": "not",
+  "start": 77.774,
+  "end": 78.038
+ },
+ {
+  "text": "emit",
+  "start": 78.052,
+  "end": 78.357
+ },
+ {
+  "text": "light",
+  "start": 78.371,
+  "end": 78.677
+ },
+ {
+  "text": "but",
+  "start": 79.052,
+  "end": 79.191
+ },
+ {
+  "text": "the",
+  "start": 79.204,
+  "end": 79.302
+ },
+ {
+  "text": "Sun\u2019s",
+  "start": 79.316,
+  "end": 79.677
+ },
+ {
+  "text": "gravity",
+  "start": 79.691,
+  "end": 80.163
+ },
+ {
+  "text": "would",
+  "start": 80.177,
+  "end": 80.316
+ },
+ {
+  "text": "still",
+  "start": 80.329,
+  "end": 80.663
+ },
+ {
+  "text": "tug",
+  "start": 80.677,
+  "end": 81.024
+ },
+ {
+  "text": "on",
+  "start": 81.038,
+  "end": 81.107
+ },
+ {
+  "text": "the",
+  "start": 81.121,
+  "end": 81.204
+ },
+ {
+  "text": "planet",
+  "start": 81.218,
+  "end": 81.663
+ },
+ {
+  "text": "People",
+  "start": 82.066,
+  "end": 82.496
+ },
+ {
+  "text": "often",
+  "start": 82.51,
+  "end": 82.871
+ },
+ {
+  "text": "picture",
+  "start": 82.885,
+  "end": 83.26
+ },
+ {
+  "text": "black",
+  "start": 83.274,
+  "end": 83.607
+ },
+ {
+  "text": "holes",
+  "start": 83.621,
+  "end": 83.968
+ },
+ {
+  "text": "as",
+  "start": 83.982,
+  "end": 84.107
+ },
+ {
+  "text": "cosmic",
+  "start": 84.121,
+  "end": 84.621
+ },
+ {
+  "text": "vacuum",
+  "start": 84.635,
+  "end": 85.066
+ },
+ {
+  "text": "cleaners",
+  "start": 85.079,
+  "end": 85.51
+ },
+ {
+  "text": "that",
+  "start": 85.524,
+  "end": 85.663
+ },
+ {
+  "text": "suck",
+  "start": 85.677,
+  "end": 85.968
+ },
+ {
+  "text": "everything",
+  "start": 86.079,
+  "end": 86.538
+ },
+ {
+  "text": "in",
+  "start": 86.552,
+  "end": 86.76
+ },
+ {
+  "text": "That",
+  "start": 87.163,
+  "end": 87.441
+ },
+ {
+  "text": "image",
+  "start": 87.454,
+  "end": 87.704
+ },
+ {
+  "text": "comes",
+  "start": 87.718,
+  "end": 87.996
+ },
+ {
+  "text": "from",
+  "start": 88.01,
+  "end": 88.163
+ },
+ {
+  "text": "the",
+  "start": 88.177,
+  "end": 88.274
+ },
+ {
+  "text": "idea",
+  "start": 88.288,
+  "end": 88.816
+ },
+ {
+  "text": "that",
+  "start": 88.829,
+  "end": 88.982
+ },
+ {
+  "text": "a",
+  "start": 88.996,
+  "end": 89.066
+ },
+ {
+  "text": "black",
+  "start": 89.079,
+  "end": 89.496
+ },
+ {
+  "text": "hole",
+  "start": 89.51,
+  "end": 89.802
+ },
+ {
+  "text": "can",
+  "start": 89.816,
+  "end": 90.01
+ },
+ {
+  "text": "swallow",
+  "start": 90.024,
+  "end": 90.524
+ },
+ {
+  "text": "nearby",
+  "start": 90.538,
+  "end": 91.01
+ },
+ {
+  "text": "objects",
+  "start": 91.024,
+  "end": 91.871
+ },
+ {
+  "text": "In",
+  "start": 92.274,
+  "end": 92.468
+ },
+ {
+  "text": "reality",
+  "start": 92.482,
+  "end": 93.163
+ },
+ {
+  "text": "a",
+  "start": 93.302,
+  "end": 93.343
+ },
+ {
+  "text": "black",
+  "start": 93.357,
+  "end": 93.746
+ },
+ {
+  "text": "hole",
+  "start": 93.76,
+  "end": 94.066
+ },
+ {
+  "text": "only",
+  "start": 94.079,
+  "end": 94.329
+ },
+ {
+  "text": "captures",
+  "start": 94.343,
+  "end": 94.913
+ },
+ {
+  "text": "matter",
+  "start": 94.927,
+  "end": 95.316
+ },
+ {
+  "text": "that",
+  "start": 95.329,
+  "end": 95.468
+ },
+ {
+  "text": "crosses",
+  "start": 95.482,
+  "end": 96.066
+ },
+ {
+  "text": "its",
+  "start": 96.079,
+  "end": 96.232
+ },
+ {
+  "text": "event",
+  "start": 96.246,
+  "end": 96.524
+ },
+ {
+  "text": "horizon",
+  "start": 96.538,
+  "end": 97.135
+ },
+ {
+  "text": "The",
+  "start": 97.538,
+  "end": 97.718
+ },
+ {
+  "text": "event",
+  "start": 97.732,
+  "end": 97.996
+ },
+ {
+  "text": "horizon",
+  "start": 98.01,
+  "end": 98.621
+ },
+ {
+  "text": "is",
+  "start": 98.649,
+  "end": 98.774
+ },
+ {
+  "text": "the",
+  "start": 98.788,
+  "end": 98.885
+ },
+ {
+  "text": "point",
+  "start": 98.899,
+  "end": 99.288
+ },
+ {
+  "text": "of",
+  "start": 99.302,
+  "end": 99.399
+ },
+ {
+  "text": "no",
+  "start": 99.413,
+  "end": 99.635
+ },
+ {
+  "text": "return",
+  "start": 99.649,
+  "end": 100.191
+ },
+ {
+  "text": "Anything",
+  "start": 100.593,
+  "end": 101.149
+ },
+ {
+  "text": "that",
+  "start": 101.163,
+  "end": 101.288
+ },
+ {
+  "text": "stays",
+  "start": 101.302,
+  "end": 101.732
+ },
+ {
+  "text": "outside",
+  "start": 101.746,
+  "end": 102.316
+ },
+ {
+  "text": "of",
+  "start": 102.329,
+  "end": 102.399
+ },
+ {
+  "text": "it",
+  "start": 102.413,
+  "end": 102.496
+ },
+ {
+  "text": "simply",
+  "start": 102.51,
+  "end": 102.941
+ },
+ {
+  "text": "feels",
+  "start": 102.954,
+  "end": 103.343
+ },
+ {
+  "text": "the",
+  "start": 103.357,
+  "end": 103.468
+ },
+ {
+  "text": "same",
+  "start": 103.482,
+  "end": 103.829
+ },
+ {
+  "text": "gravity",
+  "start": 103.843,
+  "end": 104.482
+ },
+ {
+  "text": "as",
+  "start": 104.496,
+  "end": 104.635
+ },
+ {
+  "text": "it",
+  "start": 104.649,
+  "end": 104.718
+ },
+ {
+  "text": "would",
+  "start": 104.732,
+  "end": 104.829
+ },
+ {
+  "text": "from",
+  "start": 104.843,
+  "end": 105.038
+ },
+ {
+  "text": "any",
+  "start": 105.135,
+  "end": 105.413
+ },
+ {
+  "text": "other",
+  "start": 105.427,
+  "end": 105.649
+ },
+ {
+  "text": "mass",
+  "start": 105.663,
+  "end": 106.163
+ },
+ {
+  "text": "Imagine",
+  "start": 106.566,
+  "end": 107.135
+ },
+ {
+  "text": "standing",
+  "start": 107.149,
+  "end": 107.607
+ },
+ {
+  "text": "on",
+  "start": 107.621,
+  "end": 107.718
+ },
+ {
+  "text": "a",
+  "start": 107.732,
+  "end": 107.788
+ },
+ {
+  "text": "trampoline",
+  "start": 107.802,
+  "end": 108.399
+ },
+ {
+  "text": "The",
+  "start": 108.916,
+  "end": 109.11
+ },
+ {
+  "text": "trampoline",
+  "start": 109.124,
+  "end": 109.708
+ },
+ {
+  "text": "pulls",
+  "start": 109.722,
+  "end": 110.013
+ },
+ {
+  "text": "you",
+  "start": 110.027,
+  "end": 110.124
+ },
+ {
+  "text": "down",
+  "start": 110.138,
+  "end": 110.555
+ },
+ {
+  "text": "but",
+  "start": 110.93,
+  "end": 111.069
+ },
+ {
+  "text": "if",
+  "start": 111.083,
+  "end": 111.18
+ },
+ {
+  "text": "you",
+  "start": 111.194,
+  "end": 111.277
+ },
+ {
+  "text": "stay",
+  "start": 111.291,
+  "end": 111.569
+ },
+ {
+  "text": "on",
+  "start": 111.583,
+  "end": 111.666
+ },
+ {
+  "text": "the",
+  "start": 111.68,
+  "end": 111.749
+ },
+ {
+  "text": "surface",
+  "start": 111.763,
+  "end": 112.263
+ },
+ {
+  "text": "you",
+  "start": 112.277,
+  "end": 112.36
+ },
+ {
+  "text": "are",
+  "start": 112.374,
+  "end": 112.472
+ },
+ {
+  "text": "not",
+  "start": 112.485,
+  "end": 112.777
+ },
+ {
+  "text": "falling",
+  "start": 112.791,
+  "end": 113.222
+ },
+ {
+  "text": "into",
+  "start": 113.235,
+  "end": 113.374
+ },
+ {
+  "text": "the",
+  "start": 113.388,
+  "end": 113.472
+ },
+ {
+  "text": "center",
+  "start": 113.485,
+  "end": 113.916
+ },
+ {
+  "text": "Only",
+  "start": 114.324,
+  "end": 114.699
+ },
+ {
+  "text": "if",
+  "start": 114.713,
+  "end": 114.838
+ },
+ {
+  "text": "you",
+  "start": 114.852,
+  "end": 114.949
+ },
+ {
+  "text": "jump",
+  "start": 114.963,
+  "end": 115.269
+ },
+ {
+  "text": "in",
+  "start": 115.283,
+  "end": 115.38
+ },
+ {
+  "text": "would",
+  "start": 115.394,
+  "end": 115.519
+ },
+ {
+  "text": "you",
+  "start": 115.533,
+  "end": 115.602
+ },
+ {
+  "text": "be",
+  "start": 115.616,
+  "end": 115.741
+ },
+ {
+  "text": "trapped",
+  "start": 115.755,
+  "end": 116.297
+ },
+ {
+  "text": "So",
+  "start": 116.699,
+  "end": 117.213
+ },
+ {
+  "text": "if",
+  "start": 117.366,
+  "end": 117.477
+ },
+ {
+  "text": "we",
+  "start": 117.491,
+  "end": 117.588
+ },
+ {
+  "text": "placed",
+  "start": 117.602,
+  "end": 117.977
+ },
+ {
+  "text": "a",
+  "start": 117.991,
+  "end": 118.047
+ },
+ {
+  "text": "one\u2011solar\u2011mass",
+  "start": 118.06,
+  "end": 119.005
+ },
+ {
+  "text": "black",
+  "start": 119.019,
+  "end": 119.394
+ },
+ {
+  "text": "hole",
+  "start": 119.408,
+  "end": 119.727
+ },
+ {
+  "text": "in",
+  "start": 119.741,
+  "end": 119.88
+ },
+ {
+  "text": "our",
+  "start": 119.894,
+  "end": 119.991
+ },
+ {
+  "text": "solar",
+  "start": 120.005,
+  "end": 120.422
+ },
+ {
+  "text": "system",
+  "start": 120.435,
+  "end": 120.894
+ },
+ {
+  "text": "nothing",
+  "start": 121.185,
+  "end": 121.477
+ },
+ {
+  "text": "would",
+  "start": 121.491,
+  "end": 121.616
+ },
+ {
+  "text": "happen",
+  "start": 121.63,
+  "end": 121.963
+ },
+ {
+  "text": "to",
+  "start": 121.977,
+  "end": 122.047
+ },
+ {
+  "text": "the",
+  "start": 122.06,
+  "end": 122.158
+ },
+ {
+  "text": "planets",
+  "start": 122.172,
+  "end": 122.769
+ },
+ {
+  "text": "They",
+  "start": 123.172,
+  "end": 123.366
+ },
+ {
+  "text": "would",
+  "start": 123.38,
+  "end": 123.574
+ },
+ {
+  "text": "orbit",
+  "start": 123.602,
+  "end": 123.949
+ },
+ {
+  "text": "as",
+  "start": 123.963,
+  "end": 124.102
+ },
+ {
+  "text": "usual",
+  "start": 124.116,
+  "end": 124.574
+ },
+ {
+  "text": "The",
+  "start": 124.977,
+  "end": 125.199
+ },
+ {
+  "text": "only",
+  "start": 125.213,
+  "end": 125.435
+ },
+ {
+  "text": "thing",
+  "start": 125.449,
+  "end": 125.672
+ },
+ {
+  "text": "that",
+  "start": 125.685,
+  "end": 125.783
+ },
+ {
+  "text": "would",
+  "start": 125.797,
+  "end": 125.922
+ },
+ {
+  "text": "change",
+  "start": 125.935,
+  "end": 126.435
+ },
+ {
+  "text": "is",
+  "start": 126.449,
+  "end": 126.547
+ },
+ {
+  "text": "the",
+  "start": 126.56,
+  "end": 126.644
+ },
+ {
+  "text": "lack",
+  "start": 126.658,
+  "end": 126.991
+ },
+ {
+  "text": "of",
+  "start": 127.005,
+  "end": 127.088
+ },
+ {
+  "text": "sunlight",
+  "start": 127.102,
+  "end": 127.699
+ },
+ {
+  "text": "The",
+  "start": 128.102,
+  "end": 128.297
+ },
+ {
+  "text": "universe",
+  "start": 128.31,
+  "end": 128.908
+ },
+ {
+  "text": "would",
+  "start": 128.922,
+  "end": 129.033
+ },
+ {
+  "text": "be",
+  "start": 129.047,
+  "end": 129.158
+ },
+ {
+  "text": "a",
+  "start": 129.172,
+  "end": 129.241
+ },
+ {
+  "text": "darker",
+  "start": 129.255,
+  "end": 129.658
+ },
+ {
+  "text": "place",
+  "start": 129.672,
+  "end": 130.172
+ },
+ {
+  "text": "but",
+  "start": 130.449,
+  "end": 130.574
+ },
+ {
+  "text": "the",
+  "start": 130.588,
+  "end": 130.672
+ },
+ {
+  "text": "motion",
+  "start": 130.685,
+  "end": 131.088
+ },
+ {
+  "text": "of",
+  "start": 131.102,
+  "end": 131.199
+ },
+ {
+  "text": "the",
+  "start": 131.213,
+  "end": 131.31
+ },
+ {
+  "text": "Earth",
+  "start": 131.324,
+  "end": 131.63
+ },
+ {
+  "text": "would",
+  "start": 131.644,
+  "end": 131.783
+ },
+ {
+  "text": "remain",
+  "start": 131.797,
+  "end": 132.199
+ },
+ {
+  "text": "the",
+  "start": 132.213,
+  "end": 132.283
+ },
+ {
+  "text": "same",
+  "start": 132.297,
+  "end": 132.713
+ },
+ {
+  "text": "The",
+  "start": 133.116,
+  "end": 133.31
+ },
+ {
+  "text": "question",
+  "start": 133.324,
+  "end": 133.727
+ },
+ {
+  "text": "now",
+  "start": 133.741,
+  "end": 134.005
+ },
+ {
+  "text": "is",
+  "start": 134.033,
+  "end": 134.31
+ },
+ {
+  "text": "what",
+  "start": 134.505,
+  "end": 134.658
+ },
+ {
+  "text": "would",
+  "start": 134.672,
+  "end": 134.797
+ },
+ {
+  "text": "happen",
+  "start": 134.81,
+  "end": 135.158
+ },
+ {
+  "text": "if",
+  "start": 135.172,
+  "end": 135.241
+ },
+ {
+  "text": "the",
+  "start": 135.255,
+  "end": 135.338
+ },
+ {
+  "text": "black",
+  "start": 135.352,
+  "end": 135.713
+ },
+ {
+  "text": "hole",
+  "start": 135.727,
+  "end": 135.991
+ },
+ {
+  "text": "were",
+  "start": 136.005,
+  "end": 136.144
+ },
+ {
+  "text": "close",
+  "start": 136.158,
+  "end": 136.533
+ },
+ {
+  "text": "enough",
+  "start": 136.547,
+  "end": 136.838
+ },
+ {
+  "text": "that",
+  "start": 136.852,
+  "end": 136.963
+ },
+ {
+  "text": "its",
+  "start": 136.977,
+  "end": 137.116
+ },
+ {
+  "text": "event",
+  "start": 137.13,
+  "end": 137.422
+ },
+ {
+  "text": "horizon",
+  "start": 137.435,
+  "end": 138.074
+ },
+ {
+  "text": "reached",
+  "start": 138.088,
+  "end": 138.422
+ },
+ {
+  "text": "Earth",
+  "start": 138.435,
+  "end": 138.797
+ },
+ {
+  "text": "What",
+  "start": 139.3,
+  "end": 139.55
+ },
+ {
+  "text": "if",
+  "start": 139.564,
+  "end": 139.661
+ },
+ {
+  "text": "a",
+  "start": 139.675,
+  "end": 139.744
+ },
+ {
+  "text": "black",
+  "start": 139.758,
+  "end": 140.133
+ },
+ {
+  "text": "hole",
+  "start": 140.147,
+  "end": 140.397
+ },
+ {
+  "text": "of",
+  "start": 140.411,
+  "end": 140.481
+ },
+ {
+  "text": "the",
+  "start": 140.494,
+  "end": 140.564
+ },
+ {
+  "text": "same",
+  "start": 140.578,
+  "end": 140.911
+ },
+ {
+  "text": "mass",
+  "start": 140.925,
+  "end": 141.286
+ },
+ {
+  "text": "as",
+  "start": 141.3,
+  "end": 141.397
+ },
+ {
+  "text": "the",
+  "start": 141.411,
+  "end": 141.508
+ },
+ {
+  "text": "Sun",
+  "start": 141.522,
+  "end": 141.856
+ },
+ {
+  "text": "sat",
+  "start": 141.869,
+  "end": 142.175
+ },
+ {
+  "text": "in",
+  "start": 142.189,
+  "end": 142.258
+ },
+ {
+  "text": "our",
+  "start": 142.272,
+  "end": 142.383
+ },
+ {
+  "text": "solar",
+  "start": 142.397,
+  "end": 142.842
+ },
+ {
+  "text": "system",
+  "start": 142.856,
+  "end": 143.3
+ },
+ {
+  "text": "and",
+  "start": 143.356,
+  "end": 143.467
+ },
+ {
+  "text": "nothing",
+  "start": 143.481,
+  "end": 143.772
+ },
+ {
+  "text": "else",
+  "start": 143.786,
+  "end": 143.994
+ },
+ {
+  "text": "changed",
+  "start": 144.008,
+  "end": 144.564
+ },
+ {
+  "text": "The",
+  "start": 144.972,
+  "end": 145.194
+ },
+ {
+  "text": "answer",
+  "start": 145.208,
+  "end": 145.625
+ },
+ {
+  "text": "is",
+  "start": 145.639,
+  "end": 145.806
+ },
+ {
+  "text": "surprisingly",
+  "start": 145.819,
+  "end": 146.569
+ },
+ {
+  "text": "simple",
+  "start": 146.583,
+  "end": 147.056
+ },
+ {
+  "text": "A",
+  "start": 147.458,
+  "end": 147.625
+ },
+ {
+  "text": "black",
+  "start": 147.639,
+  "end": 147.958
+ },
+ {
+  "text": "hole",
+  "start": 147.972,
+  "end": 148.208
+ },
+ {
+  "text": "pulls",
+  "start": 148.222,
+  "end": 148.542
+ },
+ {
+  "text": "on",
+  "start": 148.556,
+  "end": 148.639
+ },
+ {
+  "text": "the",
+  "start": 148.653,
+  "end": 148.75
+ },
+ {
+  "text": "Earth",
+  "start": 148.764,
+  "end": 149.056
+ },
+ {
+  "text": "exactly",
+  "start": 149.097,
+  "end": 149.722
+ },
+ {
+  "text": "the",
+  "start": 149.736,
+  "end": 149.819
+ },
+ {
+  "text": "same",
+  "start": 149.833,
+  "end": 150.208
+ },
+ {
+  "text": "as",
+  "start": 150.222,
+  "end": 150.319
+ },
+ {
+  "text": "the",
+  "start": 150.333,
+  "end": 150.431
+ },
+ {
+  "text": "Sun",
+  "start": 150.444,
+  "end": 150.764
+ },
+ {
+  "text": "does",
+  "start": 150.778,
+  "end": 151.0
+ },
+ {
+  "text": "when",
+  "start": 151.014,
+  "end": 151.125
+ },
+ {
+  "text": "they",
+  "start": 151.139,
+  "end": 151.236
+ },
+ {
+  "text": "are",
+  "start": 151.25,
+  "end": 151.333
+ },
+ {
+  "text": "at",
+  "start": 151.347,
+  "end": 151.417
+ },
+ {
+  "text": "the",
+  "start": 151.431,
+  "end": 151.514
+ },
+ {
+  "text": "same",
+  "start": 151.528,
+  "end": 151.847
+ },
+ {
+  "text": "distance",
+  "start": 151.861,
+  "end": 152.472
+ },
+ {
+  "text": "Gravity",
+  "start": 152.875,
+  "end": 153.347
+ },
+ {
+  "text": "depends",
+  "start": 153.361,
+  "end": 153.819
+ },
+ {
+  "text": "only",
+  "start": 153.833,
+  "end": 154.153
+ },
+ {
+  "text": "on",
+  "start": 154.167,
+  "end": 154.278
+ },
+ {
+  "text": "mass",
+  "start": 154.292,
+  "end": 154.847
+ },
+ {
+  "text": "not",
+  "start": 154.931,
+  "end": 155.139
+ },
+ {
+  "text": "on",
+  "start": 155.153,
+  "end": 155.264
+ },
+ {
+  "text": "size",
+  "start": 155.278,
+  "end": 155.694
+ },
+ {
+  "text": "or",
+  "start": 155.708,
+  "end": 155.778
+ },
+ {
+  "text": "shape",
+  "start": 155.792,
+  "end": 156.264
+ },
+ {
+  "text": "The",
+  "start": 156.667,
+  "end": 156.861
+ },
+ {
+  "text": "Sun",
+  "start": 156.875,
+  "end": 157.292
+ },
+ {
+  "text": "and",
+  "start": 157.472,
+  "end": 157.583
+ },
+ {
+  "text": "the",
+  "start": 157.597,
+  "end": 157.681
+ },
+ {
+  "text": "black",
+  "start": 157.694,
+  "end": 158.083
+ },
+ {
+  "text": "hole",
+  "start": 158.097,
+  "end": 158.417
+ },
+ {
+  "text": "have",
+  "start": 158.431,
+  "end": 158.611
+ },
+ {
+  "text": "the",
+  "start": 158.625,
+  "end": 158.694
+ },
+ {
+  "text": "same",
+  "start": 158.708,
+  "end": 159.083
+ },
+ {
+  "text": "weight",
+  "start": 159.097,
+  "end": 159.375
+ },
+ {
+  "text": "so",
+  "start": 159.722,
+  "end": 159.806
+ },
+ {
+  "text": "they",
+  "start": 159.819,
+  "end": 159.931
+ },
+ {
+  "text": "tug",
+  "start": 159.944,
+  "end": 160.222
+ },
+ {
+  "text": "with",
+  "start": 160.236,
+  "end": 160.361
+ },
+ {
+  "text": "the",
+  "start": 160.375,
+  "end": 160.458
+ },
+ {
+  "text": "same",
+  "start": 160.472,
+  "end": 160.778
+ },
+ {
+  "text": "force",
+  "start": 160.792,
+  "end": 161.347
+ },
+ {
+  "text": "Imagine",
+  "start": 161.75,
+  "end": 162.319
+ },
+ {
+  "text": "holding",
+  "start": 162.333,
+  "end": 162.708
+ },
+ {
+  "text": "a",
+  "start": 162.722,
+  "end": 162.764
+ },
+ {
+  "text": "heavy",
+  "start": 162.778,
+  "end": 163.181
+ },
+ {
+  "text": "bag",
+  "start": 163.194,
+  "end": 163.5
+ },
+ {
+  "text": "of",
+  "start": 163.514,
+  "end": 163.597
+ },
+ {
+  "text": "groceries",
+  "start": 163.611,
+  "end": 164.417
+ },
+ {
+  "text": "and",
+  "start": 164.444,
+  "end": 164.597
+ },
+ {
+  "text": "a",
+  "start": 164.611,
+  "end": 164.667
+ },
+ {
+  "text": "light",
+  "start": 164.681,
+  "end": 165.042
+ },
+ {
+  "text": "bag",
+  "start": 165.056,
+  "end": 165.292
+ },
+ {
+  "text": "of",
+  "start": 165.306,
+  "end": 165.403
+ },
+ {
+  "text": "feathers",
+  "start": 165.417,
+  "end": 165.986
+ },
+ {
+  "text": "If",
+  "start": 166.389,
+  "end": 166.583
+ },
+ {
+  "text": "you",
+  "start": 166.597,
+  "end": 166.681
+ },
+ {
+  "text": "balance",
+  "start": 166.694,
+  "end": 167.097
+ },
+ {
+  "text": "them",
+  "start": 167.111,
+  "end": 167.25
+ },
+ {
+  "text": "on",
+  "start": 167.264,
+  "end": 167.361
+ },
+ {
+  "text": "a",
+  "start": 167.375,
+  "end": 167.431
+ },
+ {
+  "text": "scale",
+  "start": 167.444,
+  "end": 167.931
+ },
+ {
+  "text": "the",
+  "start": 168.139,
+  "end": 168.222
+ },
+ {
+  "text": "heavier",
+  "start": 168.236,
+  "end": 168.625
+ },
+ {
+  "text": "bag",
+  "start": 168.639,
+  "end": 168.889
+ },
+ {
+  "text": "pulls",
+  "start": 168.903,
+  "end": 169.194
+ },
+ {
+  "text": "down",
+  "start": 169.208,
+  "end": 169.444
+ },
+ {
+  "text": "more",
+  "start": 169.458,
+  "end": 169.819
+ },
+ {
+  "text": "The",
+  "start": 170.222,
+  "end": 170.417
+ },
+ {
+  "text": "bag's",
+  "start": 170.431,
+  "end": 170.792
+ },
+ {
+  "text": "weight",
+  "start": 170.806,
+  "end": 171.028
+ },
+ {
+  "text": "matters",
+  "start": 171.042,
+  "end": 171.569
+ },
+ {
+  "text": "not",
+  "start": 171.708,
+  "end": 171.944
+ },
+ {
+  "text": "how",
+  "start": 171.958,
+  "end": 172.111
+ },
+ {
+  "text": "many",
+  "start": 172.125,
+  "end": 172.417
+ },
+ {
+  "text": "feathers",
+  "start": 172.431,
+  "end": 172.861
+ },
+ {
+  "text": "it",
+  "start": 172.875,
+  "end": 172.972
+ },
+ {
+  "text": "contains",
+  "start": 172.986,
+  "end": 173.708
+ },
+ {
+  "text": "In",
+  "start": 174.22,
+  "end": 174.442
+ },
+ {
+  "text": "space",
+  "start": 174.456,
+  "end": 175.095
+ },
+ {
+  "text": "the",
+  "start": 175.331,
+  "end": 175.442
+ },
+ {
+  "text": "Sun's",
+  "start": 175.456,
+  "end": 175.803
+ },
+ {
+  "text": "mass",
+  "start": 175.817,
+  "end": 176.206
+ },
+ {
+  "text": "is",
+  "start": 176.22,
+  "end": 176.317
+ },
+ {
+  "text": "the",
+  "start": 176.331,
+  "end": 176.428
+ },
+ {
+  "text": "same",
+  "start": 176.442,
+  "end": 176.803
+ },
+ {
+  "text": "as",
+  "start": 176.831,
+  "end": 176.928
+ },
+ {
+  "text": "the",
+  "start": 176.942,
+  "end": 177.039
+ },
+ {
+  "text": "black",
+  "start": 177.053,
+  "end": 177.456
+ },
+ {
+  "text": "hole's",
+  "start": 177.47,
+  "end": 177.789
+ },
+ {
+  "text": "mass",
+  "start": 177.803,
+  "end": 178.289
+ },
+ {
+  "text": "so",
+  "start": 178.609,
+  "end": 178.72
+ },
+ {
+  "text": "the",
+  "start": 178.734,
+  "end": 178.887
+ },
+ {
+  "text": "Earth",
+  "start": 178.901,
+  "end": 179.178
+ },
+ {
+  "text": "feels",
+  "start": 179.192,
+  "end": 179.539
+ },
+ {
+  "text": "the",
+  "start": 179.553,
+  "end": 179.637
+ },
+ {
+  "text": "same",
+  "start": 179.651,
+  "end": 179.984
+ },
+ {
+  "text": "pull",
+  "start": 179.998,
+  "end": 180.331
+ },
+ {
+  "text": "That",
+  "start": 180.739,
+  "end": 181.003
+ },
+ {
+  "text": "means",
+  "start": 181.017,
+  "end": 181.267
+ },
+ {
+  "text": "the",
+  "start": 181.281,
+  "end": 181.406
+ },
+ {
+  "text": "Earth",
+  "start": 181.434,
+  "end": 181.712
+ },
+ {
+  "text": "would",
+  "start": 181.726,
+  "end": 181.878
+ },
+ {
+  "text": "keep",
+  "start": 181.892,
+  "end": 182.156
+ },
+ {
+  "text": "circling",
+  "start": 182.17,
+  "end": 182.684
+ },
+ {
+  "text": "the",
+  "start": 182.698,
+  "end": 182.795
+ },
+ {
+  "text": "black",
+  "start": 182.809,
+  "end": 183.198
+ },
+ {
+  "text": "hole",
+  "start": 183.212,
+  "end": 183.573
+ },
+ {
+  "text": "just",
+  "start": 183.587,
+  "end": 183.892
+ },
+ {
+  "text": "as",
+  "start": 183.906,
+  "end": 184.017
+ },
+ {
+  "text": "it",
+  "start": 184.031,
+  "end": 184.114
+ },
+ {
+  "text": "circles",
+  "start": 184.128,
+  "end": 184.614
+ },
+ {
+  "text": "the",
+  "start": 184.628,
+  "end": 184.726
+ },
+ {
+  "text": "Sun",
+  "start": 184.739,
+  "end": 184.976
+ },
+ {
+  "text": "today",
+  "start": 184.989,
+  "end": 185.392
+ },
+ {
+  "text": "Think",
+  "start": 185.795,
+  "end": 186.114
+ },
+ {
+  "text": "of",
+  "start": 186.128,
+  "end": 186.198
+ },
+ {
+  "text": "it",
+  "start": 186.212,
+  "end": 186.309
+ },
+ {
+  "text": "like",
+  "start": 186.323,
+  "end": 186.489
+ },
+ {
+  "text": "this",
+  "start": 186.503,
+  "end": 186.948
+ },
+ {
+  "text": "a",
+  "start": 187.337,
+  "end": 187.364
+ },
+ {
+  "text": "magnet",
+  "start": 187.378,
+  "end": 187.864
+ },
+ {
+  "text": "attracts",
+  "start": 187.878,
+  "end": 188.42
+ },
+ {
+  "text": "metal",
+  "start": 188.434,
+  "end": 188.906
+ },
+ {
+  "text": "objects",
+  "start": 188.92,
+  "end": 189.517
+ },
+ {
+  "text": "regardless",
+  "start": 189.531,
+  "end": 190.198
+ },
+ {
+  "text": "of",
+  "start": 190.212,
+  "end": 190.309
+ },
+ {
+  "text": "how",
+  "start": 190.323,
+  "end": 190.503
+ },
+ {
+  "text": "small",
+  "start": 190.517,
+  "end": 190.962
+ },
+ {
+  "text": "the",
+  "start": 190.976,
+  "end": 191.059
+ },
+ {
+  "text": "metal",
+  "start": 191.073,
+  "end": 191.392
+ },
+ {
+  "text": "piece",
+  "start": 191.406,
+  "end": 191.781
+ },
+ {
+  "text": "is",
+  "start": 191.795,
+  "end": 192.073
+ },
+ {
+  "text": "The",
+  "start": 192.476,
+  "end": 192.656
+ },
+ {
+  "text": "magnet's",
+  "start": 192.67,
+  "end": 193.128
+ },
+ {
+  "text": "strength",
+  "start": 193.142,
+  "end": 193.587
+ },
+ {
+  "text": "depends",
+  "start": 193.601,
+  "end": 194.059
+ },
+ {
+  "text": "on",
+  "start": 194.073,
+  "end": 194.156
+ },
+ {
+  "text": "its",
+  "start": 194.17,
+  "end": 194.323
+ },
+ {
+  "text": "own",
+  "start": 194.351,
+  "end": 194.573
+ },
+ {
+  "text": "mass",
+  "start": 194.587,
+  "end": 194.892
+ },
+ {
+  "text": "of",
+  "start": 194.906,
+  "end": 195.017
+ },
+ {
+  "text": "iron",
+  "start": 195.031,
+  "end": 195.462
+ },
+ {
+  "text": "not",
+  "start": 195.809,
+  "end": 195.962
+ },
+ {
+  "text": "on",
+  "start": 195.976,
+  "end": 196.073
+ },
+ {
+  "text": "how",
+  "start": 196.087,
+  "end": 196.281
+ },
+ {
+  "text": "thick",
+  "start": 196.295,
+  "end": 196.545
+ },
+ {
+  "text": "the",
+  "start": 196.559,
+  "end": 196.642
+ },
+ {
+  "text": "metal",
+  "start": 196.656,
+  "end": 196.989
+ },
+ {
+  "text": "is",
+  "start": 197.003,
+  "end": 197.323
+ },
+ {
+  "text": "The",
+  "start": 197.726,
+  "end": 197.92
+ },
+ {
+  "text": "black",
+  "start": 197.934,
+  "end": 198.281
+ },
+ {
+  "text": "hole\u2019s",
+  "start": 198.295,
+  "end": 198.573
+ },
+ {
+  "text": "gravitational",
+  "start": 198.587,
+  "end": 199.434
+ },
+ {
+  "text": "pull",
+  "start": 199.448,
+  "end": 199.795
+ },
+ {
+  "text": "is",
+  "start": 199.809,
+  "end": 199.962
+ },
+ {
+  "text": "like",
+  "start": 199.976,
+  "end": 200.114
+ },
+ {
+  "text": "a",
+  "start": 200.128,
+  "end": 200.17
+ },
+ {
+  "text": "magnet",
+  "start": 200.184,
+  "end": 200.781
+ },
+ {
+  "text": "that",
+  "start": 200.795,
+  "end": 201.017
+ },
+ {
+  "text": "reaches",
+  "start": 201.031,
+  "end": 201.42
+ },
+ {
+  "text": "out",
+  "start": 201.434,
+  "end": 201.601
+ },
+ {
+  "text": "across",
+  "start": 201.614,
+  "end": 201.976
+ },
+ {
+  "text": "the",
+  "start": 201.989,
+  "end": 202.087
+ },
+ {
+  "text": "solar",
+  "start": 202.101,
+  "end": 202.503
+ },
+ {
+  "text": "system",
+  "start": 202.517,
+  "end": 203.003
+ },
+ {
+  "text": "pulling",
+  "start": 203.364,
+  "end": 203.698
+ },
+ {
+  "text": "the",
+  "start": 203.712,
+  "end": 203.795
+ },
+ {
+  "text": "Earth",
+  "start": 203.809,
+  "end": 204.114
+ },
+ {
+  "text": "with",
+  "start": 204.128,
+  "end": 204.267
+ },
+ {
+  "text": "the",
+  "start": 204.281,
+  "end": 204.364
+ },
+ {
+  "text": "same",
+  "start": 204.378,
+  "end": 204.726
+ },
+ {
+  "text": "strength",
+  "start": 204.739,
+  "end": 205.226
+ },
+ {
+  "text": "as",
+  "start": 205.239,
+  "end": 205.364
+ },
+ {
+  "text": "the",
+  "start": 205.378,
+  "end": 205.462
+ },
+ {
+  "text": "Sun",
+  "start": 205.476,
+  "end": 205.906
+ },
+ {
+  "text": "The",
+  "start": 206.428,
+  "end": 206.636
+ },
+ {
+  "text": "distance",
+  "start": 206.65,
+  "end": 207.067
+ },
+ {
+  "text": "between",
+  "start": 207.081,
+  "end": 207.47
+ },
+ {
+  "text": "the",
+  "start": 207.484,
+  "end": 207.595
+ },
+ {
+  "text": "Earth",
+  "start": 207.622,
+  "end": 207.997
+ },
+ {
+  "text": "and",
+  "start": 208.011,
+  "end": 208.22
+ },
+ {
+  "text": "the",
+  "start": 208.234,
+  "end": 208.331
+ },
+ {
+  "text": "black",
+  "start": 208.345,
+  "end": 208.747
+ },
+ {
+  "text": "hole",
+  "start": 208.761,
+  "end": 209.095
+ },
+ {
+  "text": "would",
+  "start": 209.109,
+  "end": 209.234
+ },
+ {
+  "text": "remain",
+  "start": 209.247,
+  "end": 209.65
+ },
+ {
+  "text": "the",
+  "start": 209.664,
+  "end": 209.734
+ },
+ {
+  "text": "same",
+  "start": 209.747,
+  "end": 210.206
+ },
+ {
+  "text": "so",
+  "start": 210.581,
+  "end": 210.692
+ },
+ {
+  "text": "the",
+  "start": 210.706,
+  "end": 210.845
+ },
+ {
+  "text": "orbital",
+  "start": 210.859,
+  "end": 211.331
+ },
+ {
+  "text": "period",
+  "start": 211.345,
+  "end": 211.803
+ },
+ {
+  "text": "stays",
+  "start": 211.817,
+  "end": 212.234
+ },
+ {
+  "text": "unchanged",
+  "start": 212.247,
+  "end": 213.039
+ },
+ {
+  "text": "The",
+  "start": 213.447,
+  "end": 213.684
+ },
+ {
+  "text": "Earth",
+  "start": 213.697,
+  "end": 213.975
+ },
+ {
+  "text": "would",
+  "start": 213.989,
+  "end": 214.184
+ },
+ {
+  "text": "orbit",
+  "start": 214.197,
+  "end": 214.517
+ },
+ {
+  "text": "a",
+  "start": 214.531,
+  "end": 214.586
+ },
+ {
+  "text": "point",
+  "start": 214.6,
+  "end": 214.989
+ },
+ {
+  "text": "in",
+  "start": 215.003,
+  "end": 215.086
+ },
+ {
+  "text": "space",
+  "start": 215.1,
+  "end": 215.6
+ },
+ {
+  "text": "that",
+  "start": 215.614,
+  "end": 215.753
+ },
+ {
+  "text": "is",
+  "start": 215.767,
+  "end": 215.864
+ },
+ {
+  "text": "no",
+  "start": 215.878,
+  "end": 216.17
+ },
+ {
+  "text": "larger",
+  "start": 216.184,
+  "end": 216.656
+ },
+ {
+  "text": "than",
+  "start": 216.67,
+  "end": 216.795
+ },
+ {
+  "text": "a",
+  "start": 216.809,
+  "end": 216.878
+ },
+ {
+  "text": "coin",
+  "start": 216.892,
+  "end": 217.336
+ },
+ {
+  "text": "yet",
+  "start": 217.725,
+  "end": 217.822
+ },
+ {
+  "text": "its",
+  "start": 217.836,
+  "end": 217.975
+ },
+ {
+  "text": "path",
+  "start": 217.989,
+  "end": 218.364
+ },
+ {
+  "text": "would",
+  "start": 218.378,
+  "end": 218.489
+ },
+ {
+  "text": "be",
+  "start": 218.503,
+  "end": 218.642
+ },
+ {
+  "text": "identical",
+  "start": 218.656,
+  "end": 219.336
+ },
+ {
+  "text": "to",
+  "start": 219.35,
+  "end": 219.447
+ },
+ {
+  "text": "the",
+  "start": 219.461,
+  "end": 219.572
+ },
+ {
+  "text": "one",
+  "start": 219.586,
+  "end": 219.739
+ },
+ {
+  "text": "it",
+  "start": 219.753,
+  "end": 219.85
+ },
+ {
+  "text": "follows",
+  "start": 219.864,
+  "end": 220.336
+ },
+ {
+  "text": "around",
+  "start": 220.35,
+  "end": 220.614
+ },
+ {
+  "text": "the",
+  "start": 220.628,
+  "end": 220.684
+ },
+ {
+  "text": "Sun.",
+  "start": 220.697,
+  "end": 221.114
+ },
+ {
+  "text": "The",
+  "start": 221.517,
+  "end": 221.711
+ },
+ {
+  "text": "sky",
+  "start": 221.725,
+  "end": 222.031
+ },
+ {
+  "text": "would",
+  "start": 222.045,
+  "end": 222.17
+ },
+ {
+  "text": "look",
+  "start": 222.184,
+  "end": 222.336
+ },
+ {
+  "text": "the",
+  "start": 222.35,
+  "end": 222.434
+ },
+ {
+  "text": "same",
+  "start": 222.447,
+  "end": 222.892
+ },
+ {
+  "text": "the",
+  "start": 223.184,
+  "end": 223.281
+ },
+ {
+  "text": "seasons",
+  "start": 223.295,
+  "end": 223.753
+ },
+ {
+  "text": "would",
+  "start": 223.767,
+  "end": 223.906
+ },
+ {
+  "text": "stay",
+  "start": 223.92,
+  "end": 224.184
+ },
+ {
+  "text": "the",
+  "start": 224.197,
+  "end": 224.281
+ },
+ {
+  "text": "same",
+  "start": 224.295,
+  "end": 224.753
+ },
+ {
+  "text": "and",
+  "start": 225.156,
+  "end": 225.197
+ },
+ {
+  "text": "the",
+  "start": 225.211,
+  "end": 225.295
+ },
+ {
+  "text": "tides",
+  "start": 225.309,
+  "end": 225.684
+ },
+ {
+  "text": "would",
+  "start": 225.697,
+  "end": 225.809
+ },
+ {
+  "text": "continue",
+  "start": 225.822,
+  "end": 226.35
+ },
+ {
+  "text": "their",
+  "start": 226.364,
+  "end": 226.517
+ },
+ {
+  "text": "familiar",
+  "start": 226.531,
+  "end": 227.017
+ },
+ {
+  "text": "rhythm",
+  "start": 227.031,
+  "end": 227.364
+ },
+ {
+  "text": "The",
+  "start": 227.767,
+  "end": 227.989
+ },
+ {
+  "text": "only",
+  "start": 228.003,
+  "end": 228.253
+ },
+ {
+  "text": "difference",
+  "start": 228.267,
+  "end": 228.725
+ },
+ {
+  "text": "would",
+  "start": 228.739,
+  "end": 228.864
+ },
+ {
+  "text": "be",
+  "start": 228.878,
+  "end": 228.975
+ },
+ {
+  "text": "the",
+  "start": 228.989,
+  "end": 229.1
+ },
+ {
+  "text": "absence",
+  "start": 229.128,
+  "end": 229.684
+ },
+ {
+  "text": "of",
+  "start": 229.697,
+  "end": 229.781
+ },
+ {
+  "text": "sunlight",
+  "start": 229.795,
+  "end": 230.35
+ },
+ {
+  "text": "but",
+  "start": 230.753,
+  "end": 230.892
+ },
+ {
+  "text": "that",
+  "start": 230.906,
+  "end": 231.072
+ },
+ {
+  "text": "is",
+  "start": 231.086,
+  "end": 231.197
+ },
+ {
+  "text": "a",
+  "start": 231.211,
+  "end": 231.267
+ },
+ {
+  "text": "separate",
+  "start": 231.281,
+  "end": 231.697
+ },
+ {
+  "text": "story",
+  "start": 231.711,
+  "end": 232.184
+ },
+ {
+  "text": "If",
+  "start": 232.586,
+  "end": 232.781
+ },
+ {
+  "text": "you",
+  "start": 232.795,
+  "end": 232.892
+ },
+ {
+  "text": "find",
+  "start": 232.906,
+  "end": 233.225
+ },
+ {
+  "text": "this",
+  "start": 233.239,
+  "end": 233.406
+ },
+ {
+  "text": "idea",
+  "start": 233.42,
+  "end": 233.85
+ },
+ {
+  "text": "intriguing",
+  "start": 233.864,
+  "end": 234.545
+ },
+ {
+  "text": "like",
+  "start": 234.767,
+  "end": 234.906
+ },
+ {
+  "text": "this",
+  "start": 234.92,
+  "end": 235.1
+ },
+ {
+  "text": "video",
+  "start": 235.114,
+  "end": 235.614
+ },
+ {
+  "text": "and",
+  "start": 235.656,
+  "end": 235.809
+ },
+ {
+  "text": "subscribe",
+  "start": 235.822,
+  "end": 236.489
+ },
+ {
+  "text": "so",
+  "start": 236.614,
+  "end": 236.767
+ },
+ {
+  "text": "you",
+  "start": 236.781,
+  "end": 236.92
+ },
+ {
+  "text": "never",
+  "start": 236.934,
+  "end": 237.211
+ },
+ {
+  "text": "miss",
+  "start": 237.225,
+  "end": 237.434
+ },
+ {
+  "text": "the",
+  "start": 237.447,
+  "end": 237.545
+ },
+ {
+  "text": "next",
+  "start": 237.559,
+  "end": 237.906
+ },
+ {
+  "text": "chapter",
+  "start": 237.92,
+  "end": 238.35
+ },
+ {
+  "text": "of",
+  "start": 238.364,
+  "end": 238.434
+ },
+ {
+  "text": "the",
+  "start": 238.447,
+  "end": 238.517
+ },
+ {
+  "text": "story",
+  "start": 238.531,
+  "end": 238.989
+ },
+ {
+  "text": "In",
+  "start": 239.5,
+  "end": 239.708
+ },
+ {
+  "text": "the",
+  "start": 239.722,
+  "end": 239.806
+ },
+ {
+  "text": "next",
+  "start": 239.819,
+  "end": 240.056
+ },
+ {
+  "text": "part",
+  "start": 240.069,
+  "end": 240.333
+ },
+ {
+  "text": "we",
+  "start": 240.347,
+  "end": 240.458
+ },
+ {
+  "text": "explore",
+  "start": 240.472,
+  "end": 241.028
+ },
+ {
+  "text": "what",
+  "start": 241.042,
+  "end": 241.194
+ },
+ {
+  "text": "happens",
+  "start": 241.208,
+  "end": 241.694
+ },
+ {
+  "text": "when",
+  "start": 241.708,
+  "end": 241.819
+ },
+ {
+  "text": "the",
+  "start": 241.833,
+  "end": 241.931
+ },
+ {
+  "text": "black",
+  "start": 241.944,
+  "end": 242.347
+ },
+ {
+  "text": "hole\u2019s",
+  "start": 242.361,
+  "end": 242.639
+ },
+ {
+  "text": "event",
+  "start": 242.653,
+  "end": 242.889
+ },
+ {
+  "text": "horizon",
+  "start": 242.903,
+  "end": 243.597
+ },
+ {
+  "text": "actually",
+  "start": 243.639,
+  "end": 244.153
+ },
+ {
+  "text": "touches",
+  "start": 244.167,
+  "end": 244.569
+ },
+ {
+  "text": "the",
+  "start": 244.583,
+  "end": 244.708
+ },
+ {
+  "text": "Earth",
+  "start": 244.722,
+  "end": 245.167
+ },
+ {
+  "text": "The",
+  "start": 245.575,
+  "end": 245.756
+ },
+ {
+  "text": "event",
+  "start": 245.769,
+  "end": 246.047
+ },
+ {
+  "text": "horizon",
+  "start": 246.061,
+  "end": 246.658
+ },
+ {
+  "text": "is",
+  "start": 246.672,
+  "end": 246.797
+ },
+ {
+  "text": "the",
+  "start": 246.811,
+  "end": 246.922
+ },
+ {
+  "text": "point",
+  "start": 246.936,
+  "end": 247.339
+ },
+ {
+  "text": "of",
+  "start": 247.353,
+  "end": 247.436
+ },
+ {
+  "text": "no",
+  "start": 247.45,
+  "end": 247.714
+ },
+ {
+  "text": "return",
+  "start": 247.728,
+  "end": 248.269
+ },
+ {
+  "text": "the",
+  "start": 248.547,
+  "end": 248.644
+ },
+ {
+  "text": "boundary",
+  "start": 248.658,
+  "end": 249.075
+ },
+ {
+  "text": "beyond",
+  "start": 249.089,
+  "end": 249.589
+ },
+ {
+  "text": "which",
+  "start": 249.603,
+  "end": 249.783
+ },
+ {
+  "text": "nothing",
+  "start": 249.797,
+  "end": 250.172
+ },
+ {
+  "text": "can",
+  "start": 250.186,
+  "end": 250.311
+ },
+ {
+  "text": "escape",
+  "start": 250.325,
+  "end": 250.881
+ },
+ {
+  "text": "Imagine",
+  "start": 251.283,
+  "end": 251.853
+ },
+ {
+  "text": "a",
+  "start": 251.867,
+  "end": 251.922
+ },
+ {
+  "text": "balloon",
+  "start": 251.936,
+  "end": 252.297
+ },
+ {
+  "text": "that",
+  "start": 252.311,
+  "end": 252.436
+ },
+ {
+  "text": "expands",
+  "start": 252.45,
+  "end": 253.061
+ },
+ {
+  "text": "until",
+  "start": 253.075,
+  "end": 253.408
+ },
+ {
+  "text": "it",
+  "start": 253.422,
+  "end": 253.506
+ },
+ {
+  "text": "covers",
+  "start": 253.519,
+  "end": 253.908
+ },
+ {
+  "text": "the",
+  "start": 253.922,
+  "end": 254.033
+ },
+ {
+  "text": "Earth",
+  "start": 254.047,
+  "end": 254.478
+ },
+ {
+  "text": "When",
+  "start": 254.881,
+  "end": 255.103
+ },
+ {
+  "text": "that",
+  "start": 255.117,
+  "end": 255.311
+ },
+ {
+  "text": "boundary",
+  "start": 255.325,
+  "end": 255.769
+ },
+ {
+  "text": "meets",
+  "start": 255.783,
+  "end": 256.089
+ },
+ {
+  "text": "our",
+  "start": 256.103,
+  "end": 256.228
+ },
+ {
+  "text": "planet",
+  "start": 256.242,
+  "end": 256.7
+ },
+ {
+  "text": "the",
+  "start": 256.992,
+  "end": 257.089
+ },
+ {
+  "text": "familiar",
+  "start": 257.103,
+  "end": 257.617
+ },
+ {
+  "text": "laws",
+  "start": 257.631,
+  "end": 258.033
+ },
+ {
+  "text": "of",
+  "start": 258.047,
+  "end": 258.131
+ },
+ {
+  "text": "physics",
+  "start": 258.144,
+  "end": 258.603
+ },
+ {
+  "text": "start",
+  "start": 258.617,
+  "end": 258.908
+ },
+ {
+  "text": "to",
+  "start": 258.922,
+  "end": 259.006
+ },
+ {
+  "text": "bend",
+  "start": 259.019,
+  "end": 259.422
+ },
+ {
+  "text": "The",
+  "start": 259.825,
+  "end": 260.019
+ },
+ {
+  "text": "question",
+  "start": 260.033,
+  "end": 260.436
+ },
+ {
+  "text": "becomes",
+  "start": 260.45,
+  "end": 261.075
+ },
+ {
+  "text": "would",
+  "start": 261.367,
+  "end": 261.492
+ },
+ {
+  "text": "the",
+  "start": 261.506,
+  "end": 261.617
+ },
+ {
+  "text": "Earth",
+  "start": 261.644,
+  "end": 261.936
+ },
+ {
+  "text": "be",
+  "start": 261.95,
+  "end": 262.089
+ },
+ {
+  "text": "pulled",
+  "start": 262.103,
+  "end": 262.464
+ },
+ {
+  "text": "into",
+  "start": 262.478,
+  "end": 262.658
+ },
+ {
+  "text": "the",
+  "start": 262.672,
+  "end": 262.769
+ },
+ {
+  "text": "black",
+  "start": 262.783,
+  "end": 263.144
+ },
+ {
+  "text": "hole",
+  "start": 263.158,
+  "end": 263.506
+ },
+ {
+  "text": "or",
+  "start": 263.672,
+  "end": 263.742
+ },
+ {
+  "text": "would",
+  "start": 263.756,
+  "end": 263.881
+ },
+ {
+  "text": "it",
+  "start": 263.894,
+  "end": 263.964
+ },
+ {
+  "text": "survive",
+  "start": 263.978,
+  "end": 264.547
+ },
+ {
+  "text": "Stay",
+  "start": 264.95,
+  "end": 265.353
+ },
+ {
+  "text": "tuned",
+  "start": 265.367,
+  "end": 265.742
+ },
+ {
+  "text": "for",
+  "start": 265.756,
+  "end": 265.839
+ },
+ {
+  "text": "the",
+  "start": 265.853,
+  "end": 265.922
+ },
+ {
+  "text": "next",
+  "start": 265.936,
+  "end": 266.228
+ },
+ {
+  "text": "chapter",
+  "start": 266.242,
+  "end": 266.644
+ },
+ {
+  "text": "to",
+  "start": 266.658,
+  "end": 266.728
+ },
+ {
+  "text": "find",
+  "start": 266.742,
+  "end": 267.117
+ },
+ {
+  "text": "out",
+  "start": 267.131,
+  "end": 267.422
+ },
+ {
+  "text": "What",
+  "start": 267.825,
+  "end": 268.061
+ },
+ {
+  "text": "if",
+  "start": 268.075,
+  "end": 268.158
+ },
+ {
+  "text": "the",
+  "start": 268.172,
+  "end": 268.242
+ },
+ {
+  "text": "Sun",
+  "start": 268.256,
+  "end": 268.547
+ },
+ {
+  "text": "vanished",
+  "start": 268.561,
+  "end": 269.061
+ },
+ {
+  "text": "and",
+  "start": 269.283,
+  "end": 269.422
+ },
+ {
+  "text": "a",
+  "start": 269.436,
+  "end": 269.492
+ },
+ {
+  "text": "black",
+  "start": 269.506,
+  "end": 269.881
+ },
+ {
+  "text": "hole",
+  "start": 269.894,
+  "end": 270.144
+ },
+ {
+  "text": "appeared",
+  "start": 270.158,
+  "end": 270.533
+ },
+ {
+  "text": "in",
+  "start": 270.547,
+  "end": 270.631
+ },
+ {
+  "text": "its",
+  "start": 270.644,
+  "end": 270.769
+ },
+ {
+  "text": "place",
+  "start": 270.783,
+  "end": 271.339
+ },
+ {
+  "text": "Imagine",
+  "start": 271.852,
+  "end": 272.394
+ },
+ {
+  "text": "a",
+  "start": 272.408,
+  "end": 272.477
+ },
+ {
+  "text": "coin",
+  "start": 272.491,
+  "end": 272.852
+ },
+ {
+  "text": "that",
+  "start": 272.866,
+  "end": 273.005
+ },
+ {
+  "text": "fits",
+  "start": 273.019,
+  "end": 273.296
+ },
+ {
+  "text": "in",
+  "start": 273.31,
+  "end": 273.38
+ },
+ {
+  "text": "the",
+  "start": 273.394,
+  "end": 273.491
+ },
+ {
+  "text": "palm",
+  "start": 273.505,
+  "end": 273.796
+ },
+ {
+  "text": "of",
+  "start": 273.81,
+  "end": 273.88
+ },
+ {
+  "text": "your",
+  "start": 273.894,
+  "end": 274.033
+ },
+ {
+  "text": "hand",
+  "start": 274.046,
+  "end": 274.505
+ },
+ {
+  "text": "but",
+  "start": 274.588,
+  "end": 274.713
+ },
+ {
+  "text": "holds",
+  "start": 274.727,
+  "end": 275.06
+ },
+ {
+  "text": "the",
+  "start": 275.074,
+  "end": 275.144
+ },
+ {
+  "text": "mass",
+  "start": 275.158,
+  "end": 275.491
+ },
+ {
+  "text": "of",
+  "start": 275.505,
+  "end": 275.588
+ },
+ {
+  "text": "the",
+  "start": 275.602,
+  "end": 275.671
+ },
+ {
+  "text": "entire",
+  "start": 275.685,
+  "end": 276.255
+ },
+ {
+  "text": "Sun.",
+  "start": 276.269,
+  "end": 276.658
+ },
+ {
+  "text": "That",
+  "start": 277.066,
+  "end": 277.288
+ },
+ {
+  "text": "is",
+  "start": 277.302,
+  "end": 277.385
+ },
+ {
+  "text": "the",
+  "start": 277.399,
+  "end": 277.483
+ },
+ {
+  "text": "size",
+  "start": 277.496,
+  "end": 277.913
+ },
+ {
+  "text": "of",
+  "start": 277.927,
+  "end": 277.996
+ },
+ {
+  "text": "a",
+  "start": 278.01,
+  "end": 278.094
+ },
+ {
+  "text": "one-solar-mass",
+  "start": 278.108,
+  "end": 279.094
+ },
+ {
+  "text": "black",
+  "start": 279.108,
+  "end": 279.496
+ },
+ {
+  "text": "hole",
+  "start": 279.51,
+  "end": 279.871
+ },
+ {
+  "text": "only",
+  "start": 279.969,
+  "end": 280.177
+ },
+ {
+  "text": "about",
+  "start": 280.191,
+  "end": 280.469
+ },
+ {
+  "text": "six",
+  "start": 280.483,
+  "end": 280.816
+ },
+ {
+  "text": "kilometers",
+  "start": 280.83,
+  "end": 281.441
+ },
+ {
+  "text": "across",
+  "start": 281.455,
+  "end": 282.108
+ },
+ {
+  "text": "Yet",
+  "start": 282.51,
+  "end": 282.733
+ },
+ {
+  "text": "its",
+  "start": 282.746,
+  "end": 282.871
+ },
+ {
+  "text": "pull",
+  "start": 282.885,
+  "end": 283.205
+ },
+ {
+  "text": "on",
+  "start": 283.219,
+  "end": 283.371
+ },
+ {
+  "text": "Earth",
+  "start": 283.385,
+  "end": 283.649
+ },
+ {
+  "text": "would",
+  "start": 283.663,
+  "end": 283.788
+ },
+ {
+  "text": "be",
+  "start": 283.802,
+  "end": 283.955
+ },
+ {
+  "text": "unchanged",
+  "start": 283.969,
+  "end": 284.705
+ },
+ {
+  "text": "Gravity",
+  "start": 285.108,
+  "end": 285.621
+ },
+ {
+  "text": "depends",
+  "start": 285.635,
+  "end": 286.121
+ },
+ {
+  "text": "only",
+  "start": 286.135,
+  "end": 286.455
+ },
+ {
+  "text": "on",
+  "start": 286.469,
+  "end": 286.608
+ },
+ {
+  "text": "mass",
+  "start": 286.621,
+  "end": 287.177
+ },
+ {
+  "text": "not",
+  "start": 287.274,
+  "end": 287.524
+ },
+ {
+  "text": "on",
+  "start": 287.538,
+  "end": 287.663
+ },
+ {
+  "text": "size",
+  "start": 287.677,
+  "end": 288.191
+ },
+ {
+  "text": "so",
+  "start": 288.413,
+  "end": 288.51
+ },
+ {
+  "text": "the",
+  "start": 288.524,
+  "end": 288.621
+ },
+ {
+  "text": "force",
+  "start": 288.635,
+  "end": 289.01
+ },
+ {
+  "text": "the",
+  "start": 289.024,
+  "end": 289.149
+ },
+ {
+  "text": "Sun",
+  "start": 289.163,
+  "end": 289.413
+ },
+ {
+  "text": "exerts",
+  "start": 289.427,
+  "end": 289.871
+ },
+ {
+  "text": "on",
+  "start": 289.885,
+  "end": 290.066
+ },
+ {
+  "text": "Earth",
+  "start": 290.08,
+  "end": 290.371
+ },
+ {
+  "text": "would",
+  "start": 290.385,
+  "end": 290.524
+ },
+ {
+  "text": "be",
+  "start": 290.538,
+  "end": 290.663
+ },
+ {
+  "text": "the",
+  "start": 290.677,
+  "end": 290.774
+ },
+ {
+  "text": "same",
+  "start": 290.788,
+  "end": 291.205
+ },
+ {
+  "text": "as",
+  "start": 291.26,
+  "end": 291.371
+ },
+ {
+  "text": "the",
+  "start": 291.385,
+  "end": 291.483
+ },
+ {
+  "text": "force",
+  "start": 291.496,
+  "end": 291.885
+ },
+ {
+  "text": "a",
+  "start": 291.899,
+  "end": 291.955
+ },
+ {
+  "text": "tiny",
+  "start": 291.969,
+  "end": 292.399
+ },
+ {
+  "text": "black",
+  "start": 292.413,
+  "end": 292.816
+ },
+ {
+  "text": "hole",
+  "start": 292.83,
+  "end": 293.177
+ },
+ {
+  "text": "would",
+  "start": 293.205,
+  "end": 293.344
+ },
+ {
+  "text": "exert",
+  "start": 293.358,
+  "end": 293.719
+ },
+ {
+  "text": "from",
+  "start": 293.733,
+  "end": 293.885
+ },
+ {
+  "text": "the",
+  "start": 293.899,
+  "end": 293.969
+ },
+ {
+  "text": "same",
+  "start": 293.983,
+  "end": 294.302
+ },
+ {
+  "text": "distance",
+  "start": 294.316,
+  "end": 294.927
+ },
+ {
+  "text": "Picture",
+  "start": 295.33,
+  "end": 295.774
+ },
+ {
+  "text": "a",
+  "start": 295.788,
+  "end": 295.844
+ },
+ {
+  "text": "giant",
+  "start": 295.858,
+  "end": 296.288
+ },
+ {
+  "text": "marble",
+  "start": 296.302,
+  "end": 296.705
+ },
+ {
+  "text": "rolling",
+  "start": 296.719,
+  "end": 297.08
+ },
+ {
+  "text": "on",
+  "start": 297.094,
+  "end": 297.191
+ },
+ {
+  "text": "a",
+  "start": 297.205,
+  "end": 297.246
+ },
+ {
+  "text": "flat",
+  "start": 297.26,
+  "end": 297.594
+ },
+ {
+  "text": "surface",
+  "start": 297.608,
+  "end": 298.246
+ },
+ {
+  "text": "The",
+  "start": 298.649,
+  "end": 298.844
+ },
+ {
+  "text": "marble\u2019s",
+  "start": 298.858,
+  "end": 299.33
+ },
+ {
+  "text": "weight",
+  "start": 299.344,
+  "end": 299.594
+ },
+ {
+  "text": "determines",
+  "start": 299.608,
+  "end": 300.177
+ },
+ {
+  "text": "how",
+  "start": 300.191,
+  "end": 300.385
+ },
+ {
+  "text": "it",
+  "start": 300.399,
+  "end": 300.483
+ },
+ {
+  "text": "moves",
+  "start": 300.496,
+  "end": 300.983
+ },
+ {
+  "text": "not",
+  "start": 301.108,
+  "end": 301.344
+ },
+ {
+  "text": "how",
+  "start": 301.358,
+  "end": 301.524
+ },
+ {
+  "text": "thick",
+  "start": 301.538,
+  "end": 301.76
+ },
+ {
+  "text": "its",
+  "start": 301.774,
+  "end": 301.885
+ },
+ {
+  "text": "shell",
+  "start": 301.899,
+  "end": 302.205
+ },
+ {
+  "text": "is",
+  "start": 302.219,
+  "end": 302.51
+ },
+ {
+  "text": "If",
+  "start": 303.028,
+  "end": 303.25
+ },
+ {
+  "text": "you",
+  "start": 303.264,
+  "end": 303.347
+ },
+ {
+  "text": "replaced",
+  "start": 303.361,
+  "end": 303.834
+ },
+ {
+  "text": "the",
+  "start": 303.847,
+  "end": 303.931
+ },
+ {
+  "text": "marble",
+  "start": 303.945,
+  "end": 304.403
+ },
+ {
+  "text": "with",
+  "start": 304.417,
+  "end": 304.542
+ },
+ {
+  "text": "a",
+  "start": 304.556,
+  "end": 304.611
+ },
+ {
+  "text": "glass",
+  "start": 304.625,
+  "end": 305.056
+ },
+ {
+  "text": "ball",
+  "start": 305.07,
+  "end": 305.375
+ },
+ {
+  "text": "that",
+  "start": 305.389,
+  "end": 305.528
+ },
+ {
+  "text": "has",
+  "start": 305.542,
+  "end": 305.709
+ },
+ {
+  "text": "the",
+  "start": 305.722,
+  "end": 305.834
+ },
+ {
+  "text": "same",
+  "start": 305.847,
+  "end": 306.222
+ },
+ {
+  "text": "weight",
+  "start": 306.236,
+  "end": 306.514
+ },
+ {
+  "text": "but",
+  "start": 306.542,
+  "end": 306.667
+ },
+ {
+  "text": "is",
+  "start": 306.681,
+  "end": 306.778
+ },
+ {
+  "text": "much",
+  "start": 306.792,
+  "end": 307.097
+ },
+ {
+  "text": "smaller",
+  "start": 307.111,
+  "end": 307.709
+ },
+ {
+  "text": "the",
+  "start": 308.014,
+  "end": 308.084
+ },
+ {
+  "text": "marble",
+  "start": 308.097,
+  "end": 308.556
+ },
+ {
+  "text": "would",
+  "start": 308.57,
+  "end": 308.709
+ },
+ {
+  "text": "still",
+  "start": 308.722,
+  "end": 309.084
+ },
+ {
+  "text": "roll",
+  "start": 309.097,
+  "end": 309.306
+ },
+ {
+  "text": "the",
+  "start": 309.32,
+  "end": 309.403
+ },
+ {
+  "text": "same",
+  "start": 309.417,
+  "end": 309.764
+ },
+ {
+  "text": "way",
+  "start": 309.778,
+  "end": 310.07
+ },
+ {
+  "text": "That",
+  "start": 310.478,
+  "end": 310.7
+ },
+ {
+  "text": "is",
+  "start": 310.714,
+  "end": 310.811
+ },
+ {
+  "text": "what",
+  "start": 310.825,
+  "end": 310.95
+ },
+ {
+  "text": "happens",
+  "start": 310.964,
+  "end": 311.353
+ },
+ {
+  "text": "in",
+  "start": 311.367,
+  "end": 311.464
+ },
+ {
+  "text": "space",
+  "start": 311.478,
+  "end": 312.075
+ },
+ {
+  "text": "The",
+  "start": 312.478,
+  "end": 312.728
+ },
+ {
+  "text": "Earth\u2019s",
+  "start": 312.742,
+  "end": 313.047
+ },
+ {
+  "text": "orbit",
+  "start": 313.075,
+  "end": 313.395
+ },
+ {
+  "text": "is",
+  "start": 313.409,
+  "end": 313.52
+ },
+ {
+  "text": "governed",
+  "start": 313.534,
+  "end": 313.922
+ },
+ {
+  "text": "by",
+  "start": 313.936,
+  "end": 314.047
+ },
+ {
+  "text": "the",
+  "start": 314.061,
+  "end": 314.145
+ },
+ {
+  "text": "Sun\u2019s",
+  "start": 314.159,
+  "end": 314.506
+ },
+ {
+  "text": "mass",
+  "start": 314.52,
+  "end": 315.089
+ },
+ {
+  "text": "If",
+  "start": 315.492,
+  "end": 315.7
+ },
+ {
+  "text": "that",
+  "start": 315.714,
+  "end": 315.867
+ },
+ {
+  "text": "mass",
+  "start": 315.881,
+  "end": 316.186
+ },
+ {
+  "text": "were",
+  "start": 316.2,
+  "end": 316.325
+ },
+ {
+  "text": "packed",
+  "start": 316.339,
+  "end": 316.686
+ },
+ {
+  "text": "into",
+  "start": 316.7,
+  "end": 316.936
+ },
+ {
+  "text": "a",
+  "start": 316.95,
+  "end": 317.02
+ },
+ {
+  "text": "black",
+  "start": 317.034,
+  "end": 317.409
+ },
+ {
+  "text": "hole",
+  "start": 317.422,
+  "end": 317.811
+ },
+ {
+  "text": "the",
+  "start": 318.061,
+  "end": 318.2
+ },
+ {
+  "text": "orbital",
+  "start": 318.214,
+  "end": 318.686
+ },
+ {
+  "text": "path",
+  "start": 318.7,
+  "end": 319.075
+ },
+ {
+  "text": "would",
+  "start": 319.089,
+  "end": 319.2
+ },
+ {
+  "text": "remain",
+  "start": 319.214,
+  "end": 319.617
+ },
+ {
+  "text": "the",
+  "start": 319.631,
+  "end": 319.7
+ },
+ {
+  "text": "same",
+  "start": 319.714,
+  "end": 320.117
+ },
+ {
+  "text": "The",
+  "start": 320.52,
+  "end": 320.756
+ },
+ {
+  "text": "Earth",
+  "start": 320.77,
+  "end": 321.006
+ },
+ {
+  "text": "would",
+  "start": 321.02,
+  "end": 321.159
+ },
+ {
+  "text": "keep",
+  "start": 321.172,
+  "end": 321.422
+ },
+ {
+  "text": "circling",
+  "start": 321.436,
+  "end": 321.95
+ },
+ {
+  "text": "the",
+  "start": 321.964,
+  "end": 322.034
+ },
+ {
+  "text": "invisible",
+  "start": 322.047,
+  "end": 322.686
+ },
+ {
+  "text": "point",
+  "start": 322.7,
+  "end": 323.075
+ },
+ {
+  "text": "just",
+  "start": 323.089,
+  "end": 323.367
+ },
+ {
+  "text": "as",
+  "start": 323.381,
+  "end": 323.478
+ },
+ {
+  "text": "it",
+  "start": 323.492,
+  "end": 323.561
+ },
+ {
+  "text": "does",
+  "start": 323.575,
+  "end": 323.797
+ },
+ {
+  "text": "now",
+  "start": 323.811,
+  "end": 324.131
+ },
+ {
+  "text": "Now",
+  "start": 324.534,
+  "end": 324.825
+ },
+ {
+  "text": "think",
+  "start": 324.839,
+  "end": 325.075
+ },
+ {
+  "text": "about",
+  "start": 325.089,
+  "end": 325.325
+ },
+ {
+  "text": "a",
+  "start": 325.339,
+  "end": 325.395
+ },
+ {
+  "text": "fishing",
+  "start": 325.409,
+  "end": 325.797
+ },
+ {
+  "text": "net",
+  "start": 325.811,
+  "end": 326.075
+ },
+ {
+  "text": "The",
+  "start": 326.478,
+  "end": 326.659
+ },
+ {
+  "text": "net\u2019s",
+  "start": 326.672,
+  "end": 326.909
+ },
+ {
+  "text": "size",
+  "start": 326.922,
+  "end": 327.339
+ },
+ {
+  "text": "does",
+  "start": 327.353,
+  "end": 327.52
+ },
+ {
+  "text": "not",
+  "start": 327.534,
+  "end": 327.825
+ },
+ {
+  "text": "change",
+  "start": 327.839,
+  "end": 328.256
+ },
+ {
+  "text": "the",
+  "start": 328.27,
+  "end": 328.381
+ },
+ {
+  "text": "weight",
+  "start": 328.395,
+  "end": 328.631
+ },
+ {
+  "text": "of",
+  "start": 328.645,
+  "end": 328.714
+ },
+ {
+  "text": "the",
+  "start": 328.728,
+  "end": 328.797
+ },
+ {
+  "text": "fish",
+  "start": 328.811,
+  "end": 329.117
+ },
+ {
+  "text": "it",
+  "start": 329.131,
+  "end": 329.2
+ },
+ {
+  "text": "can",
+  "start": 329.214,
+  "end": 329.325
+ },
+ {
+  "text": "hold",
+  "start": 329.339,
+  "end": 329.784
+ },
+ {
+  "text": "Similarly",
+  "start": 330.186,
+  "end": 330.992
+ },
+ {
+  "text": "a",
+  "start": 331.159,
+  "end": 331.186
+ },
+ {
+  "text": "black",
+  "start": 331.2,
+  "end": 331.561
+ },
+ {
+  "text": "hole\u2019s",
+  "start": 331.575,
+  "end": 331.881
+ },
+ {
+  "text": "tiny",
+  "start": 331.895,
+  "end": 332.311
+ },
+ {
+  "text": "size",
+  "start": 332.325,
+  "end": 332.825
+ },
+ {
+  "text": "does",
+  "start": 332.839,
+  "end": 333.006
+ },
+ {
+  "text": "not",
+  "start": 333.02,
+  "end": 333.311
+ },
+ {
+  "text": "reduce",
+  "start": 333.325,
+  "end": 333.756
+ },
+ {
+  "text": "the",
+  "start": 333.77,
+  "end": 333.867
+ },
+ {
+  "text": "amount",
+  "start": 333.881,
+  "end": 334.27
+ },
+ {
+  "text": "of",
+  "start": 334.284,
+  "end": 334.367
+ },
+ {
+  "text": "space",
+  "start": 334.381,
+  "end": 334.77
+ },
+ {
+  "text": "it",
+  "start": 334.784,
+  "end": 334.881
+ },
+ {
+  "text": "warps",
+  "start": 334.895,
+  "end": 335.381
+ },
+ {
+  "text": "The",
+  "start": 335.884,
+  "end": 336.078
+ },
+ {
+  "text": "space",
+  "start": 336.092,
+  "end": 336.495
+ },
+ {
+  "text": "around",
+  "start": 336.509,
+  "end": 336.801
+ },
+ {
+  "text": "a",
+  "start": 336.815,
+  "end": 336.87
+ },
+ {
+  "text": "black",
+  "start": 336.884,
+  "end": 337.287
+ },
+ {
+  "text": "hole",
+  "start": 337.301,
+  "end": 337.578
+ },
+ {
+  "text": "of",
+  "start": 337.592,
+  "end": 337.676
+ },
+ {
+  "text": "the",
+  "start": 337.69,
+  "end": 337.759
+ },
+ {
+  "text": "Sun\u2019s",
+  "start": 337.773,
+  "end": 338.134
+ },
+ {
+  "text": "mass",
+  "start": 338.148,
+  "end": 338.453
+ },
+ {
+  "text": "curves",
+  "start": 338.467,
+  "end": 338.842
+ },
+ {
+  "text": "in",
+  "start": 338.856,
+  "end": 338.94
+ },
+ {
+  "text": "the",
+  "start": 338.953,
+  "end": 339.037
+ },
+ {
+  "text": "same",
+  "start": 339.051,
+  "end": 339.412
+ },
+ {
+  "text": "way",
+  "start": 339.426,
+  "end": 339.662
+ },
+ {
+  "text": "as",
+  "start": 339.676,
+  "end": 339.801
+ },
+ {
+  "text": "the",
+  "start": 339.815,
+  "end": 339.898
+ },
+ {
+  "text": "Sun\u2019s",
+  "start": 339.912,
+  "end": 340.245
+ },
+ {
+  "text": "space",
+  "start": 340.259,
+  "end": 340.856
+ },
+ {
+  "text": "That",
+  "start": 341.265,
+  "end": 341.515
+ },
+ {
+  "text": "curvature",
+  "start": 341.528,
+  "end": 342.098
+ },
+ {
+  "text": "is",
+  "start": 342.112,
+  "end": 342.251
+ },
+ {
+  "text": "what",
+  "start": 342.265,
+  "end": 342.417
+ },
+ {
+  "text": "keeps",
+  "start": 342.431,
+  "end": 342.737
+ },
+ {
+  "text": "Earth",
+  "start": 342.792,
+  "end": 343.07
+ },
+ {
+  "text": "in",
+  "start": 343.084,
+  "end": 343.153
+ },
+ {
+  "text": "its",
+  "start": 343.167,
+  "end": 343.32
+ },
+ {
+  "text": "orbit",
+  "start": 343.334,
+  "end": 343.765
+ },
+ {
+  "text": "The",
+  "start": 344.167,
+  "end": 344.39
+ },
+ {
+  "text": "only",
+  "start": 344.403,
+  "end": 344.64
+ },
+ {
+  "text": "difference",
+  "start": 344.653,
+  "end": 345.084
+ },
+ {
+  "text": "is",
+  "start": 345.098,
+  "end": 345.223
+ },
+ {
+  "text": "that",
+  "start": 345.237,
+  "end": 345.376
+ },
+ {
+  "text": "if",
+  "start": 345.39,
+  "end": 345.487
+ },
+ {
+  "text": "you",
+  "start": 345.501,
+  "end": 345.584
+ },
+ {
+  "text": "were",
+  "start": 345.598,
+  "end": 345.709
+ },
+ {
+  "text": "to",
+  "start": 345.723,
+  "end": 345.82
+ },
+ {
+  "text": "wander",
+  "start": 345.834,
+  "end": 346.223
+ },
+ {
+  "text": "too",
+  "start": 346.237,
+  "end": 346.473
+ },
+ {
+  "text": "close",
+  "start": 346.487,
+  "end": 347.042
+ },
+ {
+  "text": "you",
+  "start": 347.306,
+  "end": 347.39
+ },
+ {
+  "text": "would",
+  "start": 347.403,
+  "end": 347.528
+ },
+ {
+  "text": "cross",
+  "start": 347.542,
+  "end": 347.945
+ },
+ {
+  "text": "the",
+  "start": 347.959,
+  "end": 348.056
+ },
+ {
+  "text": "event",
+  "start": 348.07,
+  "end": 348.403
+ },
+ {
+  "text": "horizon",
+  "start": 348.417,
+  "end": 349.112
+ },
+ {
+  "text": "and",
+  "start": 349.292,
+  "end": 349.403
+ },
+ {
+  "text": "be",
+  "start": 349.417,
+  "end": 349.584
+ },
+ {
+  "text": "pulled",
+  "start": 349.598,
+  "end": 350.001
+ },
+ {
+  "text": "in",
+  "start": 350.015,
+  "end": 350.278
+ },
+ {
+  "text": "But",
+  "start": 350.681,
+  "end": 350.89
+ },
+ {
+  "text": "at",
+  "start": 350.903,
+  "end": 351.001
+ },
+ {
+  "text": "the",
+  "start": 351.015,
+  "end": 351.126
+ },
+ {
+  "text": "distance",
+  "start": 351.14,
+  "end": 351.57
+ },
+ {
+  "text": "of",
+  "start": 351.584,
+  "end": 351.695
+ },
+ {
+  "text": "Earth",
+  "start": 351.709,
+  "end": 352.07
+ },
+ {
+  "text": "the",
+  "start": 352.237,
+  "end": 352.32
+ },
+ {
+  "text": "event",
+  "start": 352.334,
+  "end": 352.626
+ },
+ {
+  "text": "horizon",
+  "start": 352.64,
+  "end": 353.292
+ },
+ {
+  "text": "is",
+  "start": 353.306,
+  "end": 353.487
+ },
+ {
+  "text": "far",
+  "start": 353.501,
+  "end": 353.89
+ },
+ {
+  "text": "beyond",
+  "start": 353.903,
+  "end": 354.306
+ },
+ {
+  "text": "the",
+  "start": 354.32,
+  "end": 354.39
+ },
+ {
+  "text": "orbit",
+  "start": 354.403,
+  "end": 354.862
+ },
+ {
+  "text": "Yet",
+  "start": 355.265,
+  "end": 355.515
+ },
+ {
+  "text": "something",
+  "start": 355.528,
+  "end": 355.903
+ },
+ {
+  "text": "still",
+  "start": 355.917,
+  "end": 356.181
+ },
+ {
+  "text": "feels",
+  "start": 356.195,
+  "end": 356.556
+ },
+ {
+  "text": "off",
+  "start": 356.57,
+  "end": 356.945
+ },
+ {
+  "text": "If",
+  "start": 357.348,
+  "end": 357.542
+ },
+ {
+  "text": "the",
+  "start": 357.556,
+  "end": 357.64
+ },
+ {
+  "text": "Sun",
+  "start": 357.653,
+  "end": 357.931
+ },
+ {
+  "text": "is",
+  "start": 357.945,
+  "end": 358.056
+ },
+ {
+  "text": "replaced",
+  "start": 358.07,
+  "end": 358.556
+ },
+ {
+  "text": "by",
+  "start": 358.57,
+  "end": 358.723
+ },
+ {
+  "text": "a",
+  "start": 358.737,
+  "end": 358.806
+ },
+ {
+  "text": "black",
+  "start": 358.82,
+  "end": 359.195
+ },
+ {
+  "text": "hole",
+  "start": 359.209,
+  "end": 359.556
+ },
+ {
+  "text": "would",
+  "start": 359.931,
+  "end": 360.042
+ },
+ {
+  "text": "the",
+  "start": 360.056,
+  "end": 360.153
+ },
+ {
+  "text": "light",
+  "start": 360.167,
+  "end": 360.403
+ },
+ {
+  "text": "from",
+  "start": 360.417,
+  "end": 360.57
+ },
+ {
+  "text": "the",
+  "start": 360.584,
+  "end": 360.653
+ },
+ {
+  "text": "Sun",
+  "start": 360.667,
+  "end": 360.917
+ },
+ {
+  "text": "disappear",
+  "start": 360.931,
+  "end": 361.515
+ },
+ {
+  "text": "Would",
+  "start": 361.917,
+  "end": 362.14
+ },
+ {
+  "text": "the",
+  "start": 362.153,
+  "end": 362.223
+ },
+ {
+  "text": "seasons",
+  "start": 362.237,
+  "end": 362.695
+ },
+ {
+  "text": "change",
+  "start": 362.709,
+  "end": 363.084
+ },
+ {
+  "text": "because",
+  "start": 363.098,
+  "end": 363.376
+ },
+ {
+  "text": "the",
+  "start": 363.39,
+  "end": 363.501
+ },
+ {
+  "text": "black",
+  "start": 363.515,
+  "end": 363.862
+ },
+ {
+  "text": "hole",
+  "start": 363.876,
+  "end": 364.098
+ },
+ {
+  "text": "cannot",
+  "start": 364.112,
+  "end": 364.445
+ },
+ {
+  "text": "shine",
+  "start": 364.459,
+  "end": 364.959
+ },
+ {
+  "text": "The",
+  "start": 365.362,
+  "end": 365.556
+ },
+ {
+  "text": "last",
+  "start": 365.57,
+  "end": 365.89
+ },
+ {
+  "text": "chapter",
+  "start": 365.903,
+  "end": 366.348
+ },
+ {
+  "text": "will",
+  "start": 366.362,
+  "end": 366.501
+ },
+ {
+  "text": "answer",
+  "start": 366.515,
+  "end": 366.848
+ },
+ {
+  "text": "these",
+  "start": 366.862,
+  "end": 367.098
+ },
+ {
+  "text": "lingering",
+  "start": 367.112,
+  "end": 367.515
+ },
+ {
+  "text": "questions",
+  "start": 367.528,
+  "end": 368.195
+ },
+ {
+  "text": "It",
+  "start": 368.716,
+  "end": 368.897
+ },
+ {
+  "text": "will",
+  "start": 368.91,
+  "end": 369.008
+ },
+ {
+  "text": "explain",
+  "start": 369.022,
+  "end": 369.48
+ },
+ {
+  "text": "how",
+  "start": 369.494,
+  "end": 369.633
+ },
+ {
+  "text": "the",
+  "start": 369.647,
+  "end": 369.744
+ },
+ {
+  "text": "black",
+  "start": 369.758,
+  "end": 370.147
+ },
+ {
+  "text": "hole\u2019s",
+  "start": 370.16,
+  "end": 370.452
+ },
+ {
+  "text": "gravity",
+  "start": 370.466,
+  "end": 370.938
+ },
+ {
+  "text": "still",
+  "start": 370.952,
+  "end": 371.299
+ },
+ {
+  "text": "bends",
+  "start": 371.313,
+  "end": 371.633
+ },
+ {
+  "text": "light",
+  "start": 371.647,
+  "end": 371.952
+ },
+ {
+  "text": "how",
+  "start": 372.355,
+  "end": 372.438
+ },
+ {
+  "text": "the",
+  "start": 372.452,
+  "end": 372.563
+ },
+ {
+  "text": "Earth\u2019s",
+  "start": 372.591,
+  "end": 372.897
+ },
+ {
+  "text": "climate",
+  "start": 372.91,
+  "end": 373.383
+ },
+ {
+  "text": "depends",
+  "start": 373.397,
+  "end": 373.785
+ },
+ {
+  "text": "on",
+  "start": 373.799,
+  "end": 373.883
+ },
+ {
+  "text": "the",
+  "start": 373.897,
+  "end": 373.966
+ },
+ {
+  "text": "Sun\u2019s",
+  "start": 373.98,
+  "end": 374.355
+ },
+ {
+  "text": "light",
+  "start": 374.369,
+  "end": 374.688
+ },
+ {
+  "text": "and",
+  "start": 375.188,
+  "end": 375.285
+ },
+ {
+  "text": "what",
+  "start": 375.299,
+  "end": 375.48
+ },
+ {
+  "text": "would",
+  "start": 375.494,
+  "end": 375.619
+ },
+ {
+  "text": "happen",
+  "start": 375.633,
+  "end": 376.035
+ },
+ {
+  "text": "if",
+  "start": 376.049,
+  "end": 376.133
+ },
+ {
+  "text": "the",
+  "start": 376.147,
+  "end": 376.244
+ },
+ {
+  "text": "black",
+  "start": 376.258,
+  "end": 376.619
+ },
+ {
+  "text": "hole",
+  "start": 376.633,
+  "end": 376.883
+ },
+ {
+  "text": "began",
+  "start": 376.897,
+  "end": 377.272
+ },
+ {
+  "text": "to",
+  "start": 377.285,
+  "end": 377.41
+ },
+ {
+  "text": "accrete",
+  "start": 377.424,
+  "end": 377.841
+ },
+ {
+  "text": "matter",
+  "start": 377.855,
+  "end": 378.299
+ },
+ {
+  "text": "Stay",
+  "start": 378.708,
+  "end": 379.11
+ },
+ {
+  "text": "tuned",
+  "start": 379.124,
+  "end": 379.61
+ },
+ {
+  "text": "because",
+  "start": 379.958,
+  "end": 380.277
+ },
+ {
+  "text": "the",
+  "start": 380.291,
+  "end": 380.374
+ },
+ {
+  "text": "next",
+  "start": 380.388,
+  "end": 380.68
+ },
+ {
+  "text": "part",
+  "start": 380.694,
+  "end": 380.972
+ },
+ {
+  "text": "will",
+  "start": 380.985,
+  "end": 381.097
+ },
+ {
+  "text": "reveal",
+  "start": 381.11,
+  "end": 381.527
+ },
+ {
+  "text": "whether",
+  "start": 381.541,
+  "end": 381.86
+ },
+ {
+  "text": "our",
+  "start": 381.874,
+  "end": 381.985
+ },
+ {
+  "text": "planet",
+  "start": 381.999,
+  "end": 382.444
+ },
+ {
+  "text": "will",
+  "start": 382.458,
+  "end": 382.555
+ },
+ {
+  "text": "survive",
+  "start": 382.569,
+  "end": 382.999
+ },
+ {
+  "text": "a",
+  "start": 383.013,
+  "end": 383.069
+ },
+ {
+  "text": "silent",
+  "start": 383.083,
+  "end": 383.638
+ },
+ {
+  "text": "invisible",
+  "start": 383.944,
+  "end": 384.485
+ },
+ {
+  "text": "replacement",
+  "start": 384.499,
+  "end": 385.166
+ },
+ {
+  "text": "for",
+  "start": 385.18,
+  "end": 385.305
+ },
+ {
+  "text": "the",
+  "start": 385.319,
+  "end": 385.388
+ },
+ {
+  "text": "Sun.",
+  "start": 385.402,
+  "end": 385.833
+ },
+ {
+  "text": "The",
+  "start": 386.235,
+  "end": 386.458
+ },
+ {
+  "text": "idea",
+  "start": 386.472,
+  "end": 386.916
+ },
+ {
+  "text": "that",
+  "start": 386.93,
+  "end": 387.083
+ },
+ {
+  "text": "a",
+  "start": 387.097,
+  "end": 387.152
+ },
+ {
+  "text": "black",
+  "start": 387.166,
+  "end": 387.569
+ },
+ {
+  "text": "hole",
+  "start": 387.583,
+  "end": 387.93
+ },
+ {
+  "text": "is",
+  "start": 387.944,
+  "end": 388.069
+ },
+ {
+  "text": "a",
+  "start": 388.083,
+  "end": 388.152
+ },
+ {
+  "text": "cosmic",
+  "start": 388.166,
+  "end": 388.694
+ },
+ {
+  "text": "vacuum",
+  "start": 388.708,
+  "end": 389.152
+ },
+ {
+  "text": "cleaner",
+  "start": 389.166,
+  "end": 389.597
+ },
+ {
+  "text": "is",
+  "start": 389.61,
+  "end": 389.791
+ },
+ {
+  "text": "wrong",
+  "start": 389.805,
+  "end": 390.249
+ },
+ {
+  "text": "A",
+  "start": 390.652,
+  "end": 390.819
+ },
+ {
+  "text": "black",
+  "start": 390.833,
+  "end": 391.152
+ },
+ {
+  "text": "hole",
+  "start": 391.166,
+  "end": 391.458
+ },
+ {
+  "text": "only",
+  "start": 391.472,
+  "end": 391.708
+ },
+ {
+  "text": "pulls",
+  "start": 391.722,
+  "end": 392.055
+ },
+ {
+  "text": "matter",
+  "start": 392.069,
+  "end": 392.472
+ },
+ {
+  "text": "that",
+  "start": 392.485,
+  "end": 392.624
+ },
+ {
+  "text": "comes",
+  "start": 392.638,
+  "end": 392.916
+ },
+ {
+  "text": "too",
+  "start": 392.93,
+  "end": 393.152
+ },
+ {
+  "text": "close",
+  "start": 393.166,
+  "end": 393.763
+ },
+ {
+  "text": "Think",
+  "start": 394.166,
+  "end": 394.458
+ },
+ {
+  "text": "of",
+  "start": 394.472,
+  "end": 394.541
+ },
+ {
+  "text": "a",
+  "start": 394.555,
+  "end": 394.61
+ },
+ {
+  "text": "magnet",
+  "start": 394.624,
+  "end": 395.194
+ },
+ {
+  "text": "The",
+  "start": 395.597,
+  "end": 395.777
+ },
+ {
+  "text": "magnet",
+  "start": 395.791,
+  "end": 396.291
+ },
+ {
+  "text": "pulls",
+  "start": 396.305,
+  "end": 396.61
+ },
+ {
+  "text": "metal",
+  "start": 396.624,
+  "end": 397.013
+ },
+ {
+  "text": "objects",
+  "start": 397.027,
+  "end": 397.597
+ },
+ {
+  "text": "that",
+  "start": 397.61,
+  "end": 397.763
+ },
+ {
+  "text": "come",
+  "start": 397.777,
+  "end": 397.999
+ },
+ {
+  "text": "within",
+  "start": 398.013,
+  "end": 398.305
+ },
+ {
+  "text": "a",
+  "start": 398.319,
+  "end": 398.36
+ },
+ {
+  "text": "few",
+  "start": 398.374,
+  "end": 398.652
+ },
+ {
+  "text": "inches",
+  "start": 398.666,
+  "end": 399.152
+ },
+ {
+  "text": "If",
+  "start": 399.555,
+  "end": 399.763
+ },
+ {
+  "text": "a",
+  "start": 399.777,
+  "end": 399.805
+ },
+ {
+  "text": "metal",
+  "start": 399.819,
+  "end": 400.138
+ },
+ {
+  "text": "plate",
+  "start": 400.152,
+  "end": 400.444
+ },
+ {
+  "text": "stays",
+  "start": 400.458,
+  "end": 400.86
+ },
+ {
+  "text": "outside",
+  "start": 400.888,
+  "end": 401.499
+ },
+ {
+  "text": "that",
+  "start": 401.513,
+  "end": 401.694
+ },
+ {
+  "text": "range",
+  "start": 401.708,
+  "end": 402.027
+ },
+ {
+  "text": "it",
+  "start": 402.041,
+  "end": 402.11
+ },
+ {
+  "text": "stays",
+  "start": 402.124,
+  "end": 402.485
+ },
+ {
+  "text": "free",
+  "start": 402.499,
+  "end": 402.916
+ },
+ {
+  "text": "A",
+  "start": 403.319,
+  "end": 403.485
+ },
+ {
+  "text": "black",
+  "start": 403.499,
+  "end": 403.805
+ },
+ {
+  "text": "hole",
+  "start": 403.819,
+  "end": 404.069
+ },
+ {
+  "text": "works",
+  "start": 404.083,
+  "end": 404.388
+ },
+ {
+  "text": "the",
+  "start": 404.402,
+  "end": 404.499
+ },
+ {
+  "text": "same",
+  "start": 404.513,
+  "end": 404.944
+ },
+ {
+  "text": "Its",
+  "start": 405.46,
+  "end": 405.71
+ },
+ {
+  "text": "gravity",
+  "start": 405.724,
+  "end": 406.127
+ },
+ {
+  "text": "pulls",
+  "start": 406.141,
+  "end": 406.516
+ },
+ {
+  "text": "anything",
+  "start": 406.529,
+  "end": 406.988
+ },
+ {
+  "text": "that",
+  "start": 407.002,
+  "end": 407.127
+ },
+ {
+  "text": "crosses",
+  "start": 407.141,
+  "end": 407.738
+ },
+ {
+  "text": "its",
+  "start": 407.752,
+  "end": 407.891
+ },
+ {
+  "text": "event",
+  "start": 407.904,
+  "end": 408.182
+ },
+ {
+  "text": "horizon",
+  "start": 408.196,
+  "end": 408.849
+ },
+ {
+  "text": "Anything",
+  "start": 409.257,
+  "end": 409.771
+ },
+ {
+  "text": "that",
+  "start": 409.785,
+  "end": 409.91
+ },
+ {
+  "text": "stays",
+  "start": 409.924,
+  "end": 410.327
+ },
+ {
+  "text": "outside",
+  "start": 410.341,
+  "end": 410.896
+ },
+ {
+  "text": "that",
+  "start": 410.91,
+  "end": 411.091
+ },
+ {
+  "text": "boundary",
+  "start": 411.104,
+  "end": 411.521
+ },
+ {
+  "text": "moves",
+  "start": 411.535,
+  "end": 411.924
+ },
+ {
+  "text": "just",
+  "start": 411.952,
+  "end": 412.202
+ },
+ {
+  "text": "like",
+  "start": 412.216,
+  "end": 412.368
+ },
+ {
+  "text": "it",
+  "start": 412.382,
+  "end": 412.479
+ },
+ {
+  "text": "does",
+  "start": 412.493,
+  "end": 412.674
+ },
+ {
+  "text": "around",
+  "start": 412.688,
+  "end": 412.993
+ },
+ {
+  "text": "a",
+  "start": 413.007,
+  "end": 413.035
+ },
+ {
+  "text": "normal",
+  "start": 413.049,
+  "end": 413.424
+ },
+ {
+  "text": "star",
+  "start": 413.438,
+  "end": 413.896
+ },
+ {
+  "text": "The",
+  "start": 414.299,
+  "end": 414.493
+ },
+ {
+  "text": "event",
+  "start": 414.507,
+  "end": 414.771
+ },
+ {
+  "text": "horizon",
+  "start": 414.785,
+  "end": 415.396
+ },
+ {
+  "text": "is",
+  "start": 415.41,
+  "end": 415.563
+ },
+ {
+  "text": "a",
+  "start": 415.577,
+  "end": 415.632
+ },
+ {
+  "text": "boundary",
+  "start": 415.646,
+  "end": 416.146
+ },
+ {
+  "text": "that",
+  "start": 416.16,
+  "end": 416.299
+ },
+ {
+  "text": "depends",
+  "start": 416.313,
+  "end": 416.757
+ },
+ {
+  "text": "on",
+  "start": 416.771,
+  "end": 416.841
+ },
+ {
+  "text": "the",
+  "start": 416.854,
+  "end": 416.924
+ },
+ {
+  "text": "mass",
+  "start": 416.938,
+  "end": 417.299
+ },
+ {
+  "text": "of",
+  "start": 417.313,
+  "end": 417.396
+ },
+ {
+  "text": "the",
+  "start": 417.41,
+  "end": 417.493
+ },
+ {
+  "text": "black",
+  "start": 417.507,
+  "end": 417.854
+ },
+ {
+  "text": "hole",
+  "start": 417.868,
+  "end": 418.243
+ },
+ {
+  "text": "For",
+  "start": 418.646,
+  "end": 418.924
+ },
+ {
+  "text": "a",
+  "start": 418.938,
+  "end": 419.007
+ },
+ {
+  "text": "black",
+  "start": 419.021,
+  "end": 419.396
+ },
+ {
+  "text": "hole",
+  "start": 419.41,
+  "end": 419.702
+ },
+ {
+  "text": "with",
+  "start": 419.716,
+  "end": 419.841
+ },
+ {
+  "text": "the",
+  "start": 419.854,
+  "end": 419.938
+ },
+ {
+  "text": "Sun's",
+  "start": 419.952,
+  "end": 420.313
+ },
+ {
+  "text": "mass",
+  "start": 420.327,
+  "end": 420.632
+ },
+ {
+  "text": "the",
+  "start": 420.646,
+  "end": 420.729
+ },
+ {
+  "text": "horizon",
+  "start": 420.743,
+  "end": 421.424
+ },
+ {
+  "text": "is",
+  "start": 421.438,
+  "end": 421.591
+ },
+ {
+  "text": "about",
+  "start": 421.604,
+  "end": 421.882
+ },
+ {
+  "text": "six",
+  "start": 421.896,
+  "end": 422.243
+ },
+ {
+  "text": "kilometers",
+  "start": 422.257,
+  "end": 422.841
+ },
+ {
+  "text": "across",
+  "start": 422.854,
+  "end": 423.535
+ },
+ {
+  "text": "That",
+  "start": 423.938,
+  "end": 424.174
+ },
+ {
+  "text": "is",
+  "start": 424.188,
+  "end": 424.271
+ },
+ {
+  "text": "the",
+  "start": 424.285,
+  "end": 424.396
+ },
+ {
+  "text": "distance",
+  "start": 424.41,
+  "end": 424.924
+ },
+ {
+  "text": "at",
+  "start": 424.938,
+  "end": 425.049
+ },
+ {
+  "text": "which",
+  "start": 425.063,
+  "end": 425.271
+ },
+ {
+  "text": "the",
+  "start": 425.285,
+  "end": 425.396
+ },
+ {
+  "text": "escape",
+  "start": 425.41,
+  "end": 425.938
+ },
+ {
+  "text": "velocity",
+  "start": 425.952,
+  "end": 426.674
+ },
+ {
+  "text": "reaches",
+  "start": 426.688,
+  "end": 427.091
+ },
+ {
+  "text": "the",
+  "start": 427.104,
+  "end": 427.188
+ },
+ {
+  "text": "speed",
+  "start": 427.202,
+  "end": 427.563
+ },
+ {
+  "text": "of",
+  "start": 427.577,
+  "end": 427.674
+ },
+ {
+  "text": "light",
+  "start": 427.688,
+  "end": 428.049
+ },
+ {
+  "text": "Anything",
+  "start": 428.452,
+  "end": 428.938
+ },
+ {
+  "text": "inside",
+  "start": 428.952,
+  "end": 429.438
+ },
+ {
+  "text": "that",
+  "start": 429.452,
+  "end": 429.577
+ },
+ {
+  "text": "sphere",
+  "start": 429.591,
+  "end": 430.049
+ },
+ {
+  "text": "can",
+  "start": 430.063,
+  "end": 430.243
+ },
+ {
+  "text": "no",
+  "start": 430.257,
+  "end": 430.479
+ },
+ {
+  "text": "longer",
+  "start": 430.493,
+  "end": 430.938
+ },
+ {
+  "text": "escape",
+  "start": 430.952,
+  "end": 431.507
+ },
+ {
+  "text": "Anything",
+  "start": 431.91,
+  "end": 432.507
+ },
+ {
+  "text": "outside",
+  "start": 432.521,
+  "end": 433.049
+ },
+ {
+  "text": "is",
+  "start": 433.063,
+  "end": 433.243
+ },
+ {
+  "text": "unaffected",
+  "start": 433.257,
+  "end": 433.938
+ },
+ {
+  "text": "by",
+  "start": 433.952,
+  "end": 434.091
+ },
+ {
+  "text": "the",
+  "start": 434.104,
+  "end": 434.202
+ },
+ {
+  "text": "black",
+  "start": 434.216,
+  "end": 434.591
+ },
+ {
+  "text": "hole\u2019s",
+  "start": 434.604,
+  "end": 434.91
+ },
+ {
+  "text": "size",
+  "start": 434.924,
+  "end": 435.466
+ },
+ {
+  "text": "The",
+  "start": 435.868,
+  "end": 436.077
+ },
+ {
+  "text": "Sun\u2019s",
+  "start": 436.091,
+  "end": 436.438
+ },
+ {
+  "text": "gravity",
+  "start": 436.452,
+  "end": 436.966
+ },
+ {
+  "text": "at",
+  "start": 436.979,
+  "end": 437.063
+ },
+ {
+  "text": "the",
+  "start": 437.077,
+  "end": 437.174
+ },
+ {
+  "text": "Earth\u2019s",
+  "start": 437.188,
+  "end": 437.493
+ },
+ {
+  "text": "distance",
+  "start": 437.507,
+  "end": 438.021
+ },
+ {
+  "text": "is",
+  "start": 438.049,
+  "end": 438.146
+ },
+ {
+  "text": "the",
+  "start": 438.16,
+  "end": 438.257
+ },
+ {
+  "text": "same",
+  "start": 438.271,
+  "end": 438.604
+ },
+ {
+  "text": "whether",
+  "start": 438.618,
+  "end": 438.882
+ },
+ {
+  "text": "the",
+  "start": 438.896,
+  "end": 438.993
+ },
+ {
+  "text": "Sun",
+  "start": 439.007,
+  "end": 439.341
+ },
+ {
+  "text": "is",
+  "start": 439.354,
+  "end": 439.507
+ },
+ {
+  "text": "a",
+  "start": 439.521,
+  "end": 439.591
+ },
+ {
+  "text": "bright",
+  "start": 439.604,
+  "end": 439.966
+ },
+ {
+  "text": "star",
+  "start": 439.979,
+  "end": 440.493
+ },
+ {
+  "text": "or",
+  "start": 440.549,
+  "end": 440.688
+ },
+ {
+  "text": "a",
+  "start": 440.702,
+  "end": 440.785
+ },
+ {
+  "text": "dense",
+  "start": 440.799,
+  "end": 441.118
+ },
+ {
+  "text": "black",
+  "start": 441.132,
+  "end": 441.452
+ },
+ {
+  "text": "hole",
+  "start": 441.466,
+  "end": 441.841
+ },
+ {
+  "text": "That",
+  "start": 442.348,
+  "end": 442.57
+ },
+ {
+  "text": "is",
+  "start": 442.584,
+  "end": 442.667
+ },
+ {
+  "text": "because",
+  "start": 442.681,
+  "end": 443.015
+ },
+ {
+  "text": "gravity",
+  "start": 443.029,
+  "end": 443.529
+ },
+ {
+  "text": "depends",
+  "start": 443.542,
+  "end": 444.042
+ },
+ {
+  "text": "only",
+  "start": 444.07,
+  "end": 444.404
+ },
+ {
+  "text": "on",
+  "start": 444.417,
+  "end": 444.556
+ },
+ {
+  "text": "mass",
+  "start": 444.57,
+  "end": 445.126
+ },
+ {
+  "text": "not",
+  "start": 445.209,
+  "end": 445.459
+ },
+ {
+  "text": "on",
+  "start": 445.473,
+  "end": 445.57
+ },
+ {
+  "text": "size",
+  "start": 445.584,
+  "end": 446.209
+ },
+ {
+  "text": "Imagine",
+  "start": 446.617,
+  "end": 447.201
+ },
+ {
+  "text": "a",
+  "start": 447.215,
+  "end": 447.284
+ },
+ {
+  "text": "coin",
+  "start": 447.298,
+  "end": 447.701
+ },
+ {
+  "text": "on",
+  "start": 447.715,
+  "end": 447.812
+ },
+ {
+  "text": "a",
+  "start": 447.826,
+  "end": 447.881
+ },
+ {
+  "text": "table",
+  "start": 447.895,
+  "end": 448.326
+ },
+ {
+  "text": "The",
+  "start": 448.729,
+  "end": 448.937
+ },
+ {
+  "text": "coin",
+  "start": 448.951,
+  "end": 449.284
+ },
+ {
+  "text": "has",
+  "start": 449.298,
+  "end": 449.479
+ },
+ {
+  "text": "a",
+  "start": 449.492,
+  "end": 449.548
+ },
+ {
+  "text": "small",
+  "start": 449.562,
+  "end": 450.02
+ },
+ {
+  "text": "mass",
+  "start": 450.034,
+  "end": 450.479
+ },
+ {
+  "text": "and",
+  "start": 450.492,
+  "end": 450.617
+ },
+ {
+  "text": "a",
+  "start": 450.631,
+  "end": 450.687
+ },
+ {
+  "text": "small",
+  "start": 450.701,
+  "end": 451.034
+ },
+ {
+  "text": "size",
+  "start": 451.048,
+  "end": 451.645
+ },
+ {
+  "text": "It",
+  "start": 452.048,
+  "end": 452.242
+ },
+ {
+  "text": "exerts",
+  "start": 452.256,
+  "end": 452.631
+ },
+ {
+  "text": "a",
+  "start": 452.645,
+  "end": 452.701
+ },
+ {
+  "text": "tiny",
+  "start": 452.715,
+  "end": 453.117
+ },
+ {
+  "text": "pull",
+  "start": 453.131,
+  "end": 453.465
+ },
+ {
+  "text": "on",
+  "start": 453.479,
+  "end": 453.59
+ },
+ {
+  "text": "a",
+  "start": 453.604,
+  "end": 453.631
+ },
+ {
+  "text": "nearby",
+  "start": 453.645,
+  "end": 454.09
+ },
+ {
+  "text": "ball",
+  "start": 454.104,
+  "end": 454.465
+ },
+ {
+  "text": "If",
+  "start": 454.867,
+  "end": 455.076
+ },
+ {
+  "text": "you",
+  "start": 455.09,
+  "end": 455.173
+ },
+ {
+  "text": "replace",
+  "start": 455.187,
+  "end": 455.631
+ },
+ {
+  "text": "the",
+  "start": 455.645,
+  "end": 455.756
+ },
+ {
+  "text": "coin",
+  "start": 455.77,
+  "end": 456.117
+ },
+ {
+  "text": "with",
+  "start": 456.131,
+  "end": 456.27
+ },
+ {
+  "text": "a",
+  "start": 456.284,
+  "end": 456.326
+ },
+ {
+  "text": "heavier",
+  "start": 456.34,
+  "end": 456.798
+ },
+ {
+  "text": "coin",
+  "start": 456.812,
+  "end": 457.145
+ },
+ {
+  "text": "of",
+  "start": 457.159,
+  "end": 457.229
+ },
+ {
+  "text": "the",
+  "start": 457.242,
+  "end": 457.312
+ },
+ {
+  "text": "same",
+  "start": 457.326,
+  "end": 457.687
+ },
+ {
+  "text": "weight",
+  "start": 457.701,
+  "end": 457.992
+ },
+ {
+  "text": "but",
+  "start": 458.034,
+  "end": 458.173
+ },
+ {
+  "text": "a",
+  "start": 458.187,
+  "end": 458.256
+ },
+ {
+  "text": "different",
+  "start": 458.27,
+  "end": 458.617
+ },
+ {
+  "text": "shape",
+  "start": 458.631,
+  "end": 459.034
+ },
+ {
+  "text": "the",
+  "start": 459.367,
+  "end": 459.465
+ },
+ {
+  "text": "ball",
+  "start": 459.479,
+  "end": 459.756
+ },
+ {
+  "text": "still",
+  "start": 459.77,
+  "end": 460.02
+ },
+ {
+  "text": "feels",
+  "start": 460.034,
+  "end": 460.409
+ },
+ {
+  "text": "the",
+  "start": 460.423,
+  "end": 460.506
+ },
+ {
+  "text": "same",
+  "start": 460.52,
+  "end": 460.84
+ },
+ {
+  "text": "pull",
+  "start": 460.854,
+  "end": 461.256
+ },
+ {
+  "text": "The",
+  "start": 461.659,
+  "end": 461.84
+ },
+ {
+  "text": "shape",
+  "start": 461.854,
+  "end": 462.187
+ },
+ {
+  "text": "does",
+  "start": 462.201,
+  "end": 462.367
+ },
+ {
+  "text": "not",
+  "start": 462.381,
+  "end": 462.617
+ },
+ {
+  "text": "matter",
+  "start": 462.631,
+  "end": 463.048
+ },
+ {
+  "text": "In",
+  "start": 463.451,
+  "end": 463.631
+ },
+ {
+  "text": "the",
+  "start": 463.645,
+  "end": 463.715
+ },
+ {
+  "text": "same",
+  "start": 463.729,
+  "end": 464.048
+ },
+ {
+  "text": "way",
+  "start": 464.062,
+  "end": 464.423
+ },
+ {
+  "text": "the",
+  "start": 464.506,
+  "end": 464.617
+ },
+ {
+  "text": "Sun\u2019s",
+  "start": 464.631,
+  "end": 464.979
+ },
+ {
+  "text": "mass",
+  "start": 464.992,
+  "end": 465.312
+ },
+ {
+  "text": "creates",
+  "start": 465.326,
+  "end": 465.77
+ },
+ {
+  "text": "a",
+  "start": 465.784,
+  "end": 465.84
+ },
+ {
+  "text": "gravitational",
+  "start": 465.854,
+  "end": 466.729
+ },
+ {
+  "text": "field",
+  "start": 466.742,
+  "end": 467.145
+ },
+ {
+  "text": "that",
+  "start": 467.159,
+  "end": 467.284
+ },
+ {
+  "text": "extends",
+  "start": 467.298,
+  "end": 467.812
+ },
+ {
+  "text": "out",
+  "start": 467.826,
+  "end": 468.006
+ },
+ {
+  "text": "to",
+  "start": 468.02,
+  "end": 468.117
+ },
+ {
+  "text": "the",
+  "start": 468.131,
+  "end": 468.242
+ },
+ {
+  "text": "Earth",
+  "start": 468.256,
+  "end": 468.687
+ },
+ {
+  "text": "Replacing",
+  "start": 469.09,
+  "end": 469.784
+ },
+ {
+  "text": "the",
+  "start": 469.798,
+  "end": 469.867
+ },
+ {
+  "text": "Sun",
+  "start": 469.881,
+  "end": 470.173
+ },
+ {
+  "text": "with",
+  "start": 470.187,
+  "end": 470.326
+ },
+ {
+  "text": "a",
+  "start": 470.34,
+  "end": 470.409
+ },
+ {
+  "text": "black",
+  "start": 470.423,
+  "end": 470.84
+ },
+ {
+  "text": "hole",
+  "start": 470.854,
+  "end": 471.145
+ },
+ {
+  "text": "of",
+  "start": 471.159,
+  "end": 471.229
+ },
+ {
+  "text": "the",
+  "start": 471.242,
+  "end": 471.312
+ },
+ {
+  "text": "same",
+  "start": 471.326,
+  "end": 471.701
+ },
+ {
+  "text": "mass",
+  "start": 471.715,
+  "end": 472.048
+ },
+ {
+  "text": "leaves",
+  "start": 472.062,
+  "end": 472.423
+ },
+ {
+  "text": "that",
+  "start": 472.437,
+  "end": 472.548
+ },
+ {
+  "text": "field",
+  "start": 472.562,
+  "end": 472.979
+ },
+ {
+  "text": "unchanged",
+  "start": 472.992,
+  "end": 473.77
+ },
+ {
+  "text": "The",
+  "start": 474.173,
+  "end": 474.423
+ },
+ {
+  "text": "Earth",
+  "start": 474.437,
+  "end": 474.687
+ },
+ {
+  "text": "continues",
+  "start": 474.701,
+  "end": 475.27
+ },
+ {
+  "text": "its",
+  "start": 475.284,
+  "end": 475.423
+ },
+ {
+  "text": "orbit",
+  "start": 475.437,
+  "end": 475.895
+ },
+ {
+  "text": "The",
+  "start": 476.298,
+  "end": 476.492
+ },
+ {
+  "text": "black",
+  "start": 476.506,
+  "end": 476.84
+ },
+ {
+  "text": "hole",
+  "start": 476.854,
+  "end": 477.159
+ },
+ {
+  "text": "does",
+  "start": 477.173,
+  "end": 477.34
+ },
+ {
+  "text": "not",
+  "start": 477.354,
+  "end": 477.604
+ },
+ {
+  "text": "suck",
+  "start": 477.617,
+  "end": 477.84
+ },
+ {
+  "text": "the",
+  "start": 477.854,
+  "end": 477.951
+ },
+ {
+  "text": "Earth",
+  "start": 477.965,
+  "end": 478.27
+ },
+ {
+  "text": "in",
+  "start": 478.284,
+  "end": 478.492
+ },
+ {
+  "text": "The",
+  "start": 479.02,
+  "end": 479.201
+ },
+ {
+  "text": "vacuum",
+  "start": 479.214,
+  "end": 479.673
+ },
+ {
+  "text": "cleaner",
+  "start": 479.687,
+  "end": 480.048
+ },
+ {
+  "text": "myth",
+  "start": 480.062,
+  "end": 480.27
+ },
+ {
+  "text": "comes",
+  "start": 480.284,
+  "end": 480.589
+ },
+ {
+  "text": "from",
+  "start": 480.603,
+  "end": 480.77
+ },
+ {
+  "text": "the",
+  "start": 480.784,
+  "end": 480.881
+ },
+ {
+  "text": "idea",
+  "start": 480.895,
+  "end": 481.423
+ },
+ {
+  "text": "that",
+  "start": 481.437,
+  "end": 481.589
+ },
+ {
+  "text": "a",
+  "start": 481.603,
+  "end": 481.659
+ },
+ {
+  "text": "black",
+  "start": 481.673,
+  "end": 482.062
+ },
+ {
+  "text": "hole",
+  "start": 482.076,
+  "end": 482.395
+ },
+ {
+  "text": "will",
+  "start": 482.423,
+  "end": 482.562
+ },
+ {
+  "text": "swallow",
+  "start": 482.576,
+  "end": 483.145
+ },
+ {
+  "text": "everything",
+  "start": 483.187,
+  "end": 483.645
+ },
+ {
+  "text": "that",
+  "start": 483.659,
+  "end": 483.798
+ },
+ {
+  "text": "passes",
+  "start": 483.812,
+  "end": 484.326
+ },
+ {
+  "text": "by",
+  "start": 484.339,
+  "end": 484.645
+ },
+ {
+  "text": "But",
+  "start": 485.053,
+  "end": 485.262
+ },
+ {
+  "text": "that",
+  "start": 485.276,
+  "end": 485.47
+ },
+ {
+  "text": "only",
+  "start": 485.484,
+  "end": 485.706
+ },
+ {
+  "text": "happens",
+  "start": 485.72,
+  "end": 486.151
+ },
+ {
+  "text": "if",
+  "start": 486.164,
+  "end": 486.248
+ },
+ {
+  "text": "matter",
+  "start": 486.262,
+  "end": 486.651
+ },
+ {
+  "text": "crosses",
+  "start": 486.664,
+  "end": 487.206
+ },
+ {
+  "text": "the",
+  "start": 487.22,
+  "end": 487.317
+ },
+ {
+  "text": "event",
+  "start": 487.331,
+  "end": 487.637
+ },
+ {
+  "text": "horizon",
+  "start": 487.651,
+  "end": 488.303
+ },
+ {
+  "text": "The",
+  "start": 488.706,
+  "end": 488.928
+ },
+ {
+  "text": "Earth",
+  "start": 488.942,
+  "end": 489.22
+ },
+ {
+  "text": "is",
+  "start": 489.234,
+  "end": 489.373
+ },
+ {
+  "text": "far",
+  "start": 489.387,
+  "end": 489.637
+ },
+ {
+  "text": "enough",
+  "start": 489.651,
+  "end": 489.97
+ },
+ {
+  "text": "away",
+  "start": 489.984,
+  "end": 490.276
+ },
+ {
+  "text": "that",
+  "start": 490.289,
+  "end": 490.442
+ },
+ {
+  "text": "its",
+  "start": 490.456,
+  "end": 490.595
+ },
+ {
+  "text": "atmosphere",
+  "start": 490.623,
+  "end": 491.359
+ },
+ {
+  "text": "oceans",
+  "start": 491.734,
+  "end": 492.22
+ },
+ {
+  "text": "and",
+  "start": 492.428,
+  "end": 492.539
+ },
+ {
+  "text": "continents",
+  "start": 492.553,
+  "end": 493.137
+ },
+ {
+  "text": "never",
+  "start": 493.151,
+  "end": 493.567
+ },
+ {
+  "text": "cross",
+  "start": 493.581,
+  "end": 493.928
+ },
+ {
+  "text": "the",
+  "start": 493.942,
+  "end": 494.026
+ },
+ {
+  "text": "horizon",
+  "start": 494.039,
+  "end": 494.664
+ },
+ {
+  "text": "The",
+  "start": 495.067,
+  "end": 495.262
+ },
+ {
+  "text": "black",
+  "start": 495.276,
+  "end": 495.581
+ },
+ {
+  "text": "hole\u2019s",
+  "start": 495.595,
+  "end": 495.887
+ },
+ {
+  "text": "gravity",
+  "start": 495.901,
+  "end": 496.442
+ },
+ {
+  "text": "at",
+  "start": 496.456,
+  "end": 496.539
+ },
+ {
+  "text": "the",
+  "start": 496.553,
+  "end": 496.651
+ },
+ {
+  "text": "Earth\u2019s",
+  "start": 496.664,
+  "end": 496.998
+ },
+ {
+  "text": "distance",
+  "start": 497.012,
+  "end": 497.498
+ },
+ {
+  "text": "is",
+  "start": 497.539,
+  "end": 497.623
+ },
+ {
+  "text": "the",
+  "start": 497.637,
+  "end": 497.734
+ },
+ {
+  "text": "same",
+  "start": 497.748,
+  "end": 498.081
+ },
+ {
+  "text": "as",
+  "start": 498.095,
+  "end": 498.178
+ },
+ {
+  "text": "the",
+  "start": 498.192,
+  "end": 498.262
+ },
+ {
+  "text": "Sun\u2019s",
+  "start": 498.276,
+  "end": 498.817
+ },
+ {
+  "text": "The",
+  "start": 499.22,
+  "end": 499.442
+ },
+ {
+  "text": "Earth",
+  "start": 499.456,
+  "end": 499.72
+ },
+ {
+  "text": "will",
+  "start": 499.734,
+  "end": 499.859
+ },
+ {
+  "text": "keep",
+  "start": 499.873,
+  "end": 500.164
+ },
+ {
+  "text": "orbiting",
+  "start": 500.178,
+  "end": 500.595
+ },
+ {
+  "text": "for",
+  "start": 500.609,
+  "end": 500.789
+ },
+ {
+  "text": "billions",
+  "start": 500.803,
+  "end": 501.289
+ },
+ {
+  "text": "of",
+  "start": 501.303,
+  "end": 501.401
+ },
+ {
+  "text": "years",
+  "start": 501.414,
+  "end": 501.859
+ },
+ {
+  "text": "just",
+  "start": 502.123,
+  "end": 502.345
+ },
+ {
+  "text": "as",
+  "start": 502.359,
+  "end": 502.456
+ },
+ {
+  "text": "it",
+  "start": 502.47,
+  "end": 502.539
+ },
+ {
+  "text": "does",
+  "start": 502.553,
+  "end": 502.762
+ },
+ {
+  "text": "now",
+  "start": 502.776,
+  "end": 503.095
+ },
+ {
+  "text": "So",
+  "start": 503.498,
+  "end": 503.734
+ },
+ {
+  "text": "the",
+  "start": 503.748,
+  "end": 503.831
+ },
+ {
+  "text": "next",
+  "start": 503.845,
+  "end": 504.095
+ },
+ {
+  "text": "time",
+  "start": 504.109,
+  "end": 504.331
+ },
+ {
+  "text": "someone",
+  "start": 504.345,
+  "end": 504.692
+ },
+ {
+  "text": "says",
+  "start": 504.706,
+  "end": 505.067
+ },
+ {
+  "text": "black",
+  "start": 505.109,
+  "end": 505.526
+ },
+ {
+  "text": "holes",
+  "start": 505.539,
+  "end": 505.817
+ },
+ {
+  "text": "devour",
+  "start": 505.831,
+  "end": 506.359
+ },
+ {
+  "text": "everything",
+  "start": 506.373,
+  "end": 506.914
+ },
+ {
+  "text": "remember",
+  "start": 507.331,
+  "end": 507.706
+ },
+ {
+  "text": "that",
+  "start": 507.72,
+  "end": 507.942
+ },
+ {
+  "text": "only",
+  "start": 507.984,
+  "end": 508.303
+ },
+ {
+  "text": "matter",
+  "start": 508.317,
+  "end": 508.72
+ },
+ {
+  "text": "that",
+  "start": 508.734,
+  "end": 508.873
+ },
+ {
+  "text": "crosses",
+  "start": 508.887,
+  "end": 509.484
+ },
+ {
+  "text": "the",
+  "start": 509.498,
+  "end": 509.609
+ },
+ {
+  "text": "event",
+  "start": 509.623,
+  "end": 509.956
+ },
+ {
+  "text": "horizon",
+  "start": 509.97,
+  "end": 510.553
+ },
+ {
+  "text": "is",
+  "start": 510.567,
+  "end": 510.734
+ },
+ {
+  "text": "lost",
+  "start": 510.748,
+  "end": 511.289
+ },
+ {
+  "text": "Anything",
+  "start": 511.804,
+  "end": 512.36
+ },
+ {
+  "text": "that",
+  "start": 512.373,
+  "end": 512.498
+ },
+ {
+  "text": "stays",
+  "start": 512.512,
+  "end": 512.915
+ },
+ {
+  "text": "outside",
+  "start": 512.929,
+  "end": 513.498
+ },
+ {
+  "text": "that",
+  "start": 513.512,
+  "end": 513.693
+ },
+ {
+  "text": "boundary",
+  "start": 513.707,
+  "end": 514.165
+ },
+ {
+  "text": "moves",
+  "start": 514.179,
+  "end": 514.582
+ },
+ {
+  "text": "just",
+  "start": 514.61,
+  "end": 514.873
+ },
+ {
+  "text": "as",
+  "start": 514.887,
+  "end": 514.998
+ },
+ {
+  "text": "it",
+  "start": 515.012,
+  "end": 515.11
+ },
+ {
+  "text": "does",
+  "start": 515.123,
+  "end": 515.304
+ },
+ {
+  "text": "around",
+  "start": 515.318,
+  "end": 515.623
+ },
+ {
+  "text": "a",
+  "start": 515.637,
+  "end": 515.665
+ },
+ {
+  "text": "normal",
+  "start": 515.679,
+  "end": 516.054
+ },
+ {
+  "text": "star",
+  "start": 516.068,
+  "end": 516.526
+ },
+ {
+  "text": "That",
+  "start": 516.935,
+  "end": 517.185
+ },
+ {
+  "text": "means",
+  "start": 517.198,
+  "end": 517.448
+ },
+ {
+  "text": "the",
+  "start": 517.462,
+  "end": 517.587
+ },
+ {
+  "text": "Earth",
+  "start": 517.615,
+  "end": 517.893
+ },
+ {
+  "text": "will",
+  "start": 517.907,
+  "end": 518.032
+ },
+ {
+  "text": "survive",
+  "start": 518.046,
+  "end": 518.462
+ },
+ {
+  "text": "a",
+  "start": 518.476,
+  "end": 518.532
+ },
+ {
+  "text": "silent",
+  "start": 518.546,
+  "end": 519.087
+ },
+ {
+  "text": "invisible",
+  "start": 519.393,
+  "end": 519.935
+ },
+ {
+  "text": "replacement",
+  "start": 519.948,
+  "end": 520.573
+ },
+ {
+  "text": "of",
+  "start": 520.587,
+  "end": 520.657
+ },
+ {
+  "text": "the",
+  "start": 520.671,
+  "end": 520.74
+ },
+ {
+  "text": "Sun.",
+  "start": 520.754,
+  "end": 521.171
+ },
+ {
+  "text": "If",
+  "start": 521.573,
+  "end": 521.782
+ },
+ {
+  "text": "you",
+  "start": 521.796,
+  "end": 521.893
+ },
+ {
+  "text": "found",
+  "start": 521.907,
+  "end": 522.212
+ },
+ {
+  "text": "this",
+  "start": 522.226,
+  "end": 522.393
+ },
+ {
+  "text": "explanation",
+  "start": 522.407,
+  "end": 523.101
+ },
+ {
+  "text": "clear",
+  "start": 523.115,
+  "end": 523.532
+ },
+ {
+  "text": "hit",
+  "start": 523.907,
+  "end": 524.032
+ },
+ {
+  "text": "like",
+  "start": 524.046,
+  "end": 524.323
+ },
+ {
+  "text": "and",
+  "start": 524.337,
+  "end": 524.435
+ },
+ {
+  "text": "subscribe",
+  "start": 524.448,
+  "end": 525.073
+ },
+ {
+  "text": "and",
+  "start": 525.198,
+  "end": 525.323
+ },
+ {
+  "text": "tap",
+  "start": 525.337,
+  "end": 525.657
+ },
+ {
+  "text": "the",
+  "start": 525.671,
+  "end": 525.768
+ },
+ {
+  "text": "bell",
+  "start": 525.782,
+  "end": 526.032
+ },
+ {
+  "text": "icon",
+  "start": 526.046,
+  "end": 526.56
+ },
+ {
+  "text": "so",
+  "start": 526.823,
+  "end": 526.976
+ },
+ {
+  "text": "you",
+  "start": 526.99,
+  "end": 527.115
+ },
+ {
+  "text": "never",
+  "start": 527.129,
+  "end": 527.407
+ },
+ {
+  "text": "miss",
+  "start": 527.421,
+  "end": 527.629
+ },
+ {
+  "text": "the",
+  "start": 527.643,
+  "end": 527.74
+ },
+ {
+  "text": "next",
+  "start": 527.754,
+  "end": 528.073
+ },
+ {
+  "text": "chapter",
+  "start": 528.087,
+  "end": 528.504
+ },
+ {
+  "text": "of",
+  "start": 528.518,
+  "end": 528.587
+ },
+ {
+  "text": "the",
+  "start": 528.601,
+  "end": 528.671
+ },
+ {
+  "text": "story",
+  "start": 528.685,
+  "end": 529.143
+ },
+ {
+  "text": "Leave",
+  "start": 529.546,
+  "end": 529.796
+ },
+ {
+  "text": "your",
+  "start": 529.81,
+  "end": 529.907
+ },
+ {
+  "text": "questions",
+  "start": 529.921,
+  "end": 530.393
+ },
+ {
+  "text": "in",
+  "start": 530.407,
+  "end": 530.476
+ },
+ {
+  "text": "the",
+  "start": 530.49,
+  "end": 530.573
+ },
+ {
+  "text": "comments",
+  "start": 530.587,
+  "end": 531.268
+ },
+ {
+  "text": "And",
+  "start": 531.671,
+  "end": 531.865
+ },
+ {
+  "text": "next",
+  "start": 531.879,
+  "end": 532.129
+ },
+ {
+  "text": "time",
+  "start": 532.143,
+  "end": 532.462
+ },
+ {
+  "text": "ever",
+  "start": 532.976,
+  "end": 533.157
+ },
+ {
+  "text": "wondered",
+  "start": 533.171,
+  "end": 533.421
+ },
+ {
+  "text": "how",
+  "start": 533.435,
+  "end": 533.56
+ },
+ {
+  "text": "two",
+  "start": 533.573,
+  "end": 533.754
+ },
+ {
+  "text": "particles",
+  "start": 533.768,
+  "end": 534.379
+ },
+ {
+  "text": "stay",
+  "start": 534.393,
+  "end": 534.643
+ },
+ {
+  "text": "connected",
+  "start": 534.657,
+  "end": 535.157
+ },
+ {
+  "text": "across",
+  "start": 535.171,
+  "end": 535.546
+ },
+ {
+  "text": "space",
+  "start": 535.56,
+  "end": 536.046
+ },
+ {
+  "text": "and",
+  "start": 536.06,
+  "end": 536.171
+ },
+ {
+  "text": "time",
+  "start": 536.185,
+  "end": 536.601
+ },
+ {
+  "text": "what",
+  "start": 537.032,
+  "end": 537.157
+ },
+ {
+  "text": "if",
+  "start": 537.171,
+  "end": 537.282
+ },
+ {
+  "text": "I",
+  "start": 537.296,
+  "end": 537.351
+ },
+ {
+  "text": "told",
+  "start": 537.365,
+  "end": 537.657
+ },
+ {
+  "text": "you",
+  "start": 537.671,
+  "end": 537.74
+ },
+ {
+  "text": "the",
+  "start": 537.754,
+  "end": 537.851
+ },
+ {
+  "text": "secret",
+  "start": 537.865,
+  "end": 538.31
+ },
+ {
+  "text": "behind",
+  "start": 538.323,
+  "end": 538.782
+ },
+ {
+  "text": "quantum",
+  "start": 538.796,
+  "end": 539.185
+ },
+ {
+  "text": "entanglement",
+  "start": 539.198,
+  "end": 539.893
+ }
+]
