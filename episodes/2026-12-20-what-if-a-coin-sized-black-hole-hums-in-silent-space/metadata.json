@@ -1,0 +1,33 @@
+{
+ "format": "compilation",
+ "title": "What If a Coin-Sized Black Hole Hums in Silent Space?",
+ "description": "The Planck length is the smallest meaningful distance in physics, about one point six times ten to the minus thirty five meters, a scale far beyond any particle we can probe. At this size space and time lose their familiar meaning and our best theories fall silent. We will explore how this number arises from fundamental constants and why it marks the frontier of known physics.\n\nSpace may be a vacuum, but black holes can generate sound waves that travel through hot gas in galaxy clusters. Astronomers have detected a deep, low\u2011frequency hum from a distant black hole, fifty seven octaves below middle C. We explain how pressure waves form in plasma, why we cannot hear them, and how they reveal the dynamics of the black hole\u2019s environment.\n\nFootage: Pixabay and NASA (public domain).\n\n#space #science #physics #universe #documentary",
+ "tags": [
+  "black hole",
+  "planck length",
+  "cosmic sound",
+  "vacuum",
+  "gravity",
+  "astronomy",
+  "physics",
+  "space",
+  "sound waves",
+  "galaxy cluster",
+  "quantum physics",
+  "general relativity",
+  "mass",
+  "density",
+  "cosmic frontier"
+ ],
+ "privacy": "private",
+ "publishAt": "2026-12-20T15:00:00Z",
+ "playlist": "docs",
+ "slot": "compilation",
+ "thumb_words": "Silent Cosmic Hum",
+ "parts": [
+  "2026-12-14-the-planck-length-where-physics-breaks-down",
+  "2026-12-15-space-is-silent-so-why-does-a-black-hole-hum",
+  "2026-12-19-black-holes-are-not-vacuum-cleaners"
+ ],
+ "generated_by": "llm-chain"
+}

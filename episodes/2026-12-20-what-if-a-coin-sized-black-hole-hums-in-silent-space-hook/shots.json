@@ -1,0 +1,190 @@
+[
+ {
+  "id": 1,
+  "at": "Imagine holding a coin",
+  "desc": "Imagine holding a coin that is six kilometers wide,",
+  "text": "Imagine holding a coin that is six kilometers wide,",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin macro"
+   ],
+   [
+    "pixabay_video",
+    "six kilometer black hole"
+   ],
+   [
+    "nasa_image",
+    "six kilometer black hole"
+   ]
+  ],
+  "pick": "px46934",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "dense enough to hold",
+  "desc": "dense enough to hold the mass of our Sun,",
+  "text": "dense enough to hold the mass of our Sun,",
+  "queries": [
+   [
+    "pixabay_video",
+    "sun mass"
+   ],
+   [
+    "pixabay_video",
+    "stellar mass black hole"
+   ],
+   [
+    "nasa_image",
+    "solar eruption"
+   ],
+   [
+    "nasa_image",
+    "stellar mass black hole"
+   ]
+  ],
+  "pick": "nasa_PIA22645",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "and listening to a",
+  "desc": "and listening to a note so deep it lies fifty seven octaves below middle C.",
+  "text": "and listening to a note so deep it lies fifty seven octaves below middle C.",
+  "queries": [
+   [
+    "pixabay_video",
+    "deep sound"
+   ],
+   [
+    "pixabay_video",
+    "low frequency vibration"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "That coin could be",
+  "desc": "That coin could be a black hole, a place where physics stops at the Planck lengt",
+  "text": "That coin could be a black hole, a place where physics stops at the Planck length,",
+  "queries": [
+   [
+    "pixabay_video",
+    "planck length"
+   ],
+   [
+    "pixabay_video",
+    "quantum gravity"
+   ]
+  ],
+  "pick": "px73425",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "a scale a hundred",
+  "desc": "a scale a hundred billion billion times smaller than a proton.",
+  "text": "a scale a hundred billion billion times smaller than a proton.",
+  "queries": [
+   [
+    "pixabay_video",
+    "proton scale"
+   ],
+   [
+    "pixabay_video",
+    "subatomic size"
+   ],
+   [
+    "nasa_image",
+    "subatomic size"
+   ]
+  ],
+  "pick": "px98111",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "In the same breath",
+  "desc": "In the same breath we will hear how a black hole can hum through empty space and",
+  "text": "In the same breath we will hear how a black hole can hum through empty space and",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole hum"
+   ],
+   [
+    "pixabay_video",
+    "gravitational wave"
+   ],
+   [
+    "nasa_image",
+    "black hole hum"
+   ]
+  ],
+  "pick": "px280939",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "why it does not",
+  "desc": "why it does not act like a cosmic vacuum cleaner.",
+  "text": "why it does not act like a cosmic vacuum cleaner.",
+  "queries": [
+   [
+    "pixabay_video",
+    "vacuum cleaner"
+   ],
+   [
+    "pixabay_video",
+    "black hole accretion"
+   ],
+   [
+    "nasa_image",
+    "black hole accretion"
+   ]
+  ],
+  "pick": "nasa_PIA23588",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Stay with us and",
+  "desc": "Stay with us and watch the three mysteries collide.",
+  "text": "Stay with us and watch the three mysteries collide.",
+  "queries": [
+   [
+    "pixabay_video",
+    "mysteries collide"
+   ],
+   [
+    "pixabay_video",
+    "cosmic collision"
+   ],
+   [
+    "nasa_image",
+    "cosmic collision"
+   ]
+  ],
+  "pick": "nasa_PIA00028",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ }
+]

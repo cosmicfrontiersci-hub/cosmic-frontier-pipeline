@@ -1,0 +1,18 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_nasa_behemoth-black-hole-found-in-an-unlikely-place_26209716511_o.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/behemoth-black-hole-found-in-an-unlikely-place_26209716511_o",
+  "credit": "GSFC"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_px137698.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-137698/",
+  "credit": "TimBasy"
+ }
+]
