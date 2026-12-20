@@ -1,0 +1,222 @@
+[
+ {
+  "id": 1,
+  "at": "What if your kitchen",
+  "desc": "What if your kitchen could make you cry without tears? Picture a crisp onion.",
+  "text": "What if your kitchen could make you cry without tears? Picture a crisp onion.",
+  "queries": [
+   [
+    "pixabay_video",
+    "onion slice"
+   ],
+   [
+    "pixabay_video",
+    "onion"
+   ]
+  ],
+  "pick": "px140728",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Slice it, and tiny",
+  "desc": "Slice it, and tiny cells burst. Inside they release a gas called syn\u2011propanethia",
+  "text": "Slice it, and tiny cells burst. Inside they release a gas called syn\u2011propanethial\u2011S\u2011oxide.",
+  "queries": [
+   [
+    "pixabay_video",
+    "molecule animation"
+   ],
+   [
+    "pixabay_video",
+    "gas cloud"
+   ]
+  ],
+  "pick": "px37783",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "It travels to your",
+  "desc": "It travels to your eyes like a silent messenger.",
+  "text": "It travels to your eyes like a silent messenger.",
+  "queries": [
+   [
+    "pixabay_video",
+    "messenger particle"
+   ],
+   [
+    "pixabay_video",
+    "light beam"
+   ],
+   [
+    "nasa_image",
+    "messenger particle"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "When it touches the",
+  "desc": "When it touches the surface of your eye,",
+  "text": "When it touches the surface of your eye,",
+  "queries": [
+   [
+    "pixabay_video",
+    "eye surface"
+   ],
+   [
+    "pixabay_video",
+    "tear drop"
+   ]
+  ],
+  "pick": "px180728",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "it triggers a tiny",
+  "desc": "it triggers a tiny chemical reaction that tells your brain,",
+  "text": "it triggers a tiny chemical reaction that tells your brain,",
+  "queries": [
+   [
+    "pixabay_video",
+    "chemical reaction"
+   ],
+   [
+    "pixabay_video",
+    "atom collision"
+   ],
+   [
+    "nasa_image",
+    "atom collision"
+   ]
+  ],
+  "pick": "nasa_PIA09653",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "\u201cWater is needed.\u201d Your",
+  "desc": "\u201cWater is needed.\u201d Your tear glands flood in response, flushing the irritant awa",
+  "text": "\u201cWater is needed.\u201d Your tear glands flood in response, flushing the irritant away.",
+  "queries": [
+   [
+    "pixabay_video",
+    "water molecule"
+   ],
+   [
+    "pixabay_video",
+    "tear drop"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "That is why chopping",
+  "desc": "That is why chopping onions feels like a tiny battlefield for your eyes.",
+  "text": "That is why chopping onions feels like a tiny battlefield for your eyes.",
+  "queries": [
+   [
+    "pixabay_video",
+    "battlefield nebula"
+   ],
+   [
+    "pixabay_video",
+    "supernova remnant"
+   ],
+   [
+    "nasa_image",
+    "nebula hubble"
+   ],
+   [
+    "nasa_image",
+    "supernova 1987a"
+   ]
+  ],
+  "pick": "nasa_PIA04249",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "subscribe button"
+   ],
+   [
+    "pixabay_video",
+    "notification bell"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "video thumbnail"
+   ],
+   [
+    "pixabay_video",
+    "play button"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. What if your kitchen could make you cry without tears?",
+  "text": "Ask it in the comments. What if your kitchen could make you cry without tears?",
+  "queries": [
+   [
+    "pixabay_video",
+    "question mark nebula"
+   ],
+   [
+    "pixabay_video",
+    "thought bubble"
+   ],
+   [
+    "nasa_image",
+    "question mark nebula"
+   ]
+  ],
+  "pick": "nasa_PIA04923",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
