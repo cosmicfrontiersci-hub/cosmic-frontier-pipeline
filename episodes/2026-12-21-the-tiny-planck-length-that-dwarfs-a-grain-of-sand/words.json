@@ -1,0 +1,652 @@
+[
+ {
+  "text": "A",
+  "start": 0.1,
+  "end": 0.281
+ },
+ {
+  "text": "single",
+  "start": 0.294,
+  "end": 0.697
+ },
+ {
+  "text": "grain",
+  "start": 0.711,
+  "end": 0.975
+ },
+ {
+  "text": "of",
+  "start": 0.989,
+  "end": 1.086
+ },
+ {
+  "text": "sand",
+  "start": 1.1,
+  "end": 1.544
+ },
+ {
+  "text": "is",
+  "start": 1.586,
+  "end": 1.781
+ },
+ {
+  "text": "unimaginably",
+  "start": 1.794,
+  "end": 2.656
+ },
+ {
+  "text": "larger",
+  "start": 2.669,
+  "end": 3.183
+ },
+ {
+  "text": "than",
+  "start": 3.197,
+  "end": 3.308
+ },
+ {
+  "text": "the",
+  "start": 3.322,
+  "end": 3.406
+ },
+ {
+  "text": "smallest",
+  "start": 3.419,
+  "end": 4.058
+ },
+ {
+  "text": "distance",
+  "start": 4.072,
+  "end": 4.489
+ },
+ {
+  "text": "physics",
+  "start": 4.503,
+  "end": 4.933
+ },
+ {
+  "text": "can",
+  "start": 4.947,
+  "end": 5.114
+ },
+ {
+  "text": "describe",
+  "start": 5.128,
+  "end": 5.683
+ },
+ {
+  "text": "That",
+  "start": 6.092,
+  "end": 6.356
+ },
+ {
+  "text": "distance",
+  "start": 6.369,
+  "end": 6.842
+ },
+ {
+  "text": "is",
+  "start": 6.856,
+  "end": 6.967
+ },
+ {
+  "text": "the",
+  "start": 6.981,
+  "end": 7.078
+ },
+ {
+  "text": "Planck",
+  "start": 7.092,
+  "end": 7.467
+ },
+ {
+  "text": "length",
+  "start": 7.481,
+  "end": 7.856
+ },
+ {
+  "text": "about",
+  "start": 8.147,
+  "end": 8.453
+ },
+ {
+  "text": "one",
+  "start": 8.467,
+  "end": 8.675
+ },
+ {
+  "text": "point",
+  "start": 8.689,
+  "end": 9.008
+ },
+ {
+  "text": "six",
+  "start": 9.022,
+  "end": 9.328
+ },
+ {
+  "text": "times",
+  "start": 9.342,
+  "end": 9.758
+ },
+ {
+  "text": "ten",
+  "start": 9.772,
+  "end": 10.119
+ },
+ {
+  "text": "to",
+  "start": 10.133,
+  "end": 10.244
+ },
+ {
+  "text": "the",
+  "start": 10.258,
+  "end": 10.369
+ },
+ {
+  "text": "minus",
+  "start": 10.383,
+  "end": 10.925
+ },
+ {
+  "text": "thirty\u2011five",
+  "start": 10.939,
+  "end": 11.592
+ },
+ {
+  "text": "meters",
+  "start": 11.606,
+  "end": 12.175
+ },
+ {
+  "text": "At",
+  "start": 12.578,
+  "end": 12.8
+ },
+ {
+  "text": "this",
+  "start": 12.814,
+  "end": 12.981
+ },
+ {
+  "text": "scale",
+  "start": 12.994,
+  "end": 13.356
+ },
+ {
+  "text": "our",
+  "start": 13.369,
+  "end": 13.494
+ },
+ {
+  "text": "current",
+  "start": 13.508,
+  "end": 13.897
+ },
+ {
+  "text": "theories",
+  "start": 13.911,
+  "end": 14.397
+ },
+ {
+  "text": "break",
+  "start": 14.411,
+  "end": 14.758
+ },
+ {
+  "text": "down",
+  "start": 14.772,
+  "end": 15.161
+ },
+ {
+  "text": "and",
+  "start": 15.189,
+  "end": 15.328
+ },
+ {
+  "text": "quantum",
+  "start": 15.342,
+  "end": 15.786
+ },
+ {
+  "text": "gravity",
+  "start": 15.8,
+  "end": 16.272
+ },
+ {
+  "text": "would",
+  "start": 16.286,
+  "end": 16.439
+ },
+ {
+  "text": "take",
+  "start": 16.453,
+  "end": 16.717
+ },
+ {
+  "text": "over",
+  "start": 16.731,
+  "end": 17.106
+ },
+ {
+  "text": "To",
+  "start": 17.508,
+  "end": 17.689
+ },
+ {
+  "text": "picture",
+  "start": 17.703,
+  "end": 18.133
+ },
+ {
+  "text": "it",
+  "start": 18.147,
+  "end": 18.258
+ },
+ {
+  "text": "think",
+  "start": 18.633,
+  "end": 18.814
+ },
+ {
+  "text": "of",
+  "start": 18.828,
+  "end": 18.897
+ },
+ {
+  "text": "a",
+  "start": 18.911,
+  "end": 18.994
+ },
+ {
+  "text": "proton",
+  "start": 19.008,
+  "end": 19.606
+ },
+ {
+  "text": "as",
+  "start": 19.619,
+  "end": 19.731
+ },
+ {
+  "text": "a",
+  "start": 19.744,
+  "end": 19.8
+ },
+ {
+  "text": "basketball",
+  "start": 19.814,
+  "end": 20.55
+ },
+ {
+  "text": "The",
+  "start": 20.953,
+  "end": 21.133
+ },
+ {
+  "text": "Planck",
+  "start": 21.147,
+  "end": 21.453
+ },
+ {
+  "text": "length",
+  "start": 21.467,
+  "end": 21.717
+ },
+ {
+  "text": "would",
+  "start": 21.731,
+  "end": 21.842
+ },
+ {
+  "text": "be",
+  "start": 21.856,
+  "end": 21.953
+ },
+ {
+  "text": "a",
+  "start": 21.967,
+  "end": 22.05
+ },
+ {
+  "text": "speck",
+  "start": 22.064,
+  "end": 22.439
+ },
+ {
+  "text": "of",
+  "start": 22.453,
+  "end": 22.522
+ },
+ {
+  "text": "dust",
+  "start": 22.536,
+  "end": 22.772
+ },
+ {
+  "text": "you",
+  "start": 22.786,
+  "end": 22.856
+ },
+ {
+  "text": "could",
+  "start": 22.869,
+  "end": 23.064
+ },
+ {
+  "text": "barely",
+  "start": 23.078,
+  "end": 23.453
+ },
+ {
+  "text": "see",
+  "start": 23.467,
+  "end": 23.772
+ },
+ {
+  "text": "at",
+  "start": 23.786,
+  "end": 23.869
+ },
+ {
+  "text": "the",
+  "start": 23.883,
+  "end": 23.953
+ },
+ {
+  "text": "center",
+  "start": 23.967,
+  "end": 24.328
+ },
+ {
+  "text": "of",
+  "start": 24.342,
+  "end": 24.411
+ },
+ {
+  "text": "that",
+  "start": 24.425,
+  "end": 24.647
+ },
+ {
+  "text": "ball",
+  "start": 24.661,
+  "end": 24.953
+ },
+ {
+  "text": "It",
+  "start": 25.356,
+  "end": 25.564
+ },
+ {
+  "text": "is",
+  "start": 25.578,
+  "end": 25.689
+ },
+ {
+  "text": "a",
+  "start": 25.703,
+  "end": 25.744
+ },
+ {
+  "text": "hundred",
+  "start": 25.758,
+  "end": 26.119
+ },
+ {
+  "text": "billion",
+  "start": 26.133,
+  "end": 26.522
+ },
+ {
+  "text": "billion",
+  "start": 26.536,
+  "end": 26.897
+ },
+ {
+  "text": "times",
+  "start": 26.911,
+  "end": 27.314
+ },
+ {
+  "text": "smaller",
+  "start": 27.328,
+  "end": 27.842
+ },
+ {
+  "text": "than",
+  "start": 27.856,
+  "end": 27.981
+ },
+ {
+  "text": "a",
+  "start": 27.994,
+  "end": 28.05
+ },
+ {
+  "text": "proton",
+  "start": 28.064,
+  "end": 28.717
+ },
+ {
+  "text": "a",
+  "start": 29.092,
+  "end": 29.133
+ },
+ {
+  "text": "scale",
+  "start": 29.147,
+  "end": 29.564
+ },
+ {
+  "text": "far",
+  "start": 29.578,
+  "end": 29.828
+ },
+ {
+  "text": "beyond",
+  "start": 29.842,
+  "end": 30.369
+ },
+ {
+  "text": "any",
+  "start": 30.467,
+  "end": 30.633
+ },
+ {
+  "text": "microscope",
+  "start": 30.647,
+  "end": 31.369
+ },
+ {
+  "text": "Like",
+  "start": 31.772,
+  "end": 32.05
+ },
+ {
+  "text": "this",
+  "start": 32.064,
+  "end": 32.481
+ },
+ {
+  "text": "subscribe",
+  "start": 32.703,
+  "end": 33.272
+ },
+ {
+  "text": "and",
+  "start": 33.633,
+  "end": 33.731
+ },
+ {
+  "text": "tap",
+  "start": 33.744,
+  "end": 34.064
+ },
+ {
+  "text": "the",
+  "start": 34.078,
+  "end": 34.175
+ },
+ {
+  "text": "bell",
+  "start": 34.189,
+  "end": 34.467
+ },
+ {
+  "text": "so",
+  "start": 34.522,
+  "end": 34.647
+ },
+ {
+  "text": "you",
+  "start": 34.661,
+  "end": 34.786
+ },
+ {
+  "text": "never",
+  "start": 34.8,
+  "end": 35.078
+ },
+ {
+  "text": "miss",
+  "start": 35.092,
+  "end": 35.3
+ },
+ {
+  "text": "the",
+  "start": 35.314,
+  "end": 35.411
+ },
+ {
+  "text": "next",
+  "start": 35.425,
+  "end": 35.717
+ },
+ {
+  "text": "mystery",
+  "start": 35.731,
+  "end": 36.244
+ },
+ {
+  "text": "Got",
+  "start": 36.772,
+  "end": 36.98
+ },
+ {
+  "text": "a",
+  "start": 36.994,
+  "end": 37.036
+ },
+ {
+  "text": "science",
+  "start": 37.05,
+  "end": 37.453
+ },
+ {
+  "text": "question",
+  "start": 37.466,
+  "end": 37.925
+ },
+ {
+  "text": "Ask",
+  "start": 38.333,
+  "end": 38.722
+ },
+ {
+  "text": "it",
+  "start": 38.736,
+  "end": 38.819
+ },
+ {
+  "text": "in",
+  "start": 38.833,
+  "end": 38.903
+ },
+ {
+  "text": "the",
+  "start": 38.916,
+  "end": 39.0
+ },
+ {
+  "text": "comments",
+  "start": 39.014,
+  "end": 39.694
+ },
+ {
+  "text": "And",
+  "start": 40.097,
+  "end": 40.291
+ },
+ {
+  "text": "that",
+  "start": 40.305,
+  "end": 40.458
+ },
+ {
+  "text": "is",
+  "start": 40.472,
+  "end": 40.555
+ },
+ {
+  "text": "why",
+  "start": 40.569,
+  "end": 40.75
+ },
+ {
+  "text": "a",
+  "start": 40.764,
+  "end": 40.861
+ },
+ {
+  "text": "grain",
+  "start": 40.875,
+  "end": 41.236
+ },
+ {
+  "text": "of",
+  "start": 41.25,
+  "end": 41.347
+ },
+ {
+  "text": "sand",
+  "start": 41.361,
+  "end": 41.764
+ },
+ {
+  "text": "dwarfs",
+  "start": 41.778,
+  "end": 42.208
+ },
+ {
+  "text": "the",
+  "start": 42.222,
+  "end": 42.319
+ },
+ {
+  "text": "tiniest",
+  "start": 42.333,
+  "end": 42.93
+ },
+ {
+  "text": "distance",
+  "start": 42.944,
+  "end": 43.389
+ },
+ {
+  "text": "physics",
+  "start": 43.403,
+  "end": 43.833
+ },
+ {
+  "text": "can",
+  "start": 43.847,
+  "end": 44.014
+ },
+ {
+  "text": "describe",
+  "start": 44.028,
+  "end": 44.597
+ }
+]
