@@ -1,0 +1,218 @@
+[
+ {
+  "id": 1,
+  "at": "You can\u2019t tickle yourself",
+  "desc": "You can\u2019t tickle yourself because your brain stops the feeling. Imagine a feathe",
+  "text": "You can\u2019t tickle yourself because your brain stops the feeling. Imagine a feather brushing your arm.",
+  "queries": [
+   [
+    "pixabay_video",
+    "feather brush"
+   ],
+   [
+    "pixabay_video",
+    "brain scan"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "As the feather moves,",
+  "desc": "As the feather moves, nerves send a signal to your brain at the same moment a",
+  "text": "As the feather moves, nerves send a signal to your brain at the same moment a",
+  "queries": [
+   [
+    "pixabay_video",
+    "neuron firing"
+   ],
+   [
+    "pixabay_video",
+    "electric pulse"
+   ]
+  ],
+  "pick": "px164369",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "prediction signal arrives saying",
+  "desc": "prediction signal arrives saying you caused the motion.",
+  "text": "prediction signal arrives saying you caused the motion.",
+  "queries": [
+   [
+    "pixabay_video",
+    "quantum prediction"
+   ],
+   [
+    "pixabay_video",
+    "wave function"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "The brain labels the",
+  "desc": "The brain labels the sensation as expected and turns the tickle down.",
+  "text": "The brain labels the sensation as expected and turns the tickle down.",
+  "queries": [
+   [
+    "pixabay_video",
+    "cosmic microwave background"
+   ],
+   [
+    "pixabay_video",
+    "CMB"
+   ],
+   [
+    "nasa_image",
+    "cosmic microwave background"
+   ]
+  ],
+  "pick": "nasa_KSC01pd1176",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "That is why the",
+  "desc": "That is why the same feather on a friend makes you squirm while on you it feels ",
+  "text": "That is why the same feather on a friend makes you squirm while on you it feels dull.",
+  "queries": [
+   [
+    "pixabay_video",
+    "feather drift"
+   ],
+   [
+    "pixabay_video",
+    "feather floating"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Your nervous system works",
+  "desc": "Your nervous system works like a prediction engine that cancels anything it can ",
+  "text": "Your nervous system works like a prediction engine that cancels anything it can foresee.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy simulation"
+   ],
+   [
+    "pixabay_video",
+    "black hole accretion"
+   ],
+   [
+    "nasa_image",
+    "galaxy hubble"
+   ],
+   [
+    "nasa_image",
+    "black hole accretion"
+   ]
+  ],
+  "pick": "nasa_bedin1",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "saturn rings"
+   ],
+   [
+    "pixabay_video",
+    "pulsar beacon"
+   ],
+   [
+    "nasa_image",
+    "saturn rings"
+   ],
+   [
+    "nasa_image",
+    "pulsar beacon"
+   ]
+  ],
+  "pick": "nasa_PIA09210",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "hubble deep field"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "hubble deep field"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ]
+  ],
+  "pick": "nasa_PIA07343",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. You can\u2019t tickle yourself because your brain stops the f",
+  "text": "Ask it in the comments. You can\u2019t tickle yourself because your brain stops the feeling.",
+  "queries": [
+   [
+    "pixabay_video",
+    "crab nebula"
+   ],
+   [
+    "pixabay_video",
+    "andromeda galaxy"
+   ],
+   [
+    "nasa_image",
+    "pillars of creation"
+   ],
+   [
+    "nasa_image",
+    "hubble deep field"
+   ]
+  ],
+  "pick": "nasa_PIA25433",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ }
+]
