@@ -1,0 +1,262 @@
+[
+ {
+  "id": 1,
+  "at": "Space is completely silent",
+  "desc": "Space is completely silent even though the universe is full of explosions.",
+  "text": "Space is completely silent even though the universe is full of explosions.",
+  "queries": [
+   [
+    "pixabay_video",
+    "supernova explosion"
+   ],
+   [
+    "pixabay_video",
+    "galaxy nebula"
+   ],
+   [
+    "nasa_image",
+    "crab nebula"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ]
+  ],
+  "pick": "nasa_PIA04210",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Hold a coin in",
+  "desc": "Hold a coin in your hand and drop it inside a vacuum chamber.",
+  "text": "Hold a coin in your hand and drop it inside a vacuum chamber.",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin"
+   ],
+   [
+    "pixabay_video",
+    "vacuum chamber"
+   ]
+  ],
+  "pick": "px166239",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "The coin thuds on",
+  "desc": "The coin thuds on the floor but you hear nothing because sound needs a material ",
+  "text": "The coin thuds on the floor but you hear nothing because sound needs a material like",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin falling"
+   ],
+   [
+    "pixabay_video",
+    "silence space"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ]
+  ],
+  "pick": "px65642",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "air to travel.",
+  "desc": "air to travel.",
+  "text": "air to travel.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space vacuum"
+   ],
+   [
+    "pixabay_video",
+    "airless environment"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ]
+  ],
+  "pick": "nasa_PIA04238",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "In space there is",
+  "desc": "In space there is almost no air, so the roar of supernovas and the crash of",
+  "text": "In space there is almost no air, so the roar of supernovas and the crash of",
+  "queries": [
+   [
+    "pixabay_video",
+    "supernova roar"
+   ],
+   [
+    "pixabay_video",
+    "stellar collision"
+   ],
+   [
+    "nasa_image",
+    "crab nebula"
+   ]
+  ],
+  "pick": "nasa_PIA01320",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "colliding stars never reach",
+  "desc": "colliding stars never reach our ears.",
+  "text": "colliding stars never reach our ears.",
+  "queries": [
+   [
+    "pixabay_video",
+    "colliding stars"
+   ],
+   [
+    "pixabay_video",
+    "stellar explosion"
+   ],
+   [
+    "nasa_image",
+    "pleiades"
+   ]
+  ],
+  "pick": "nasa_ARC-2008-ACD08-0272-006",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Astronauts communicate by radio,",
+  "desc": "Astronauts communicate by radio, which is actually light waves that our equipmen",
+  "text": "Astronauts communicate by radio, which is actually light waves that our equipment turns into sound.",
+  "queries": [
+   [
+    "pixabay_video",
+    "radio waves"
+   ],
+   [
+    "pixabay_video",
+    "space communication"
+   ],
+   [
+    "nasa_image",
+    "radio waves"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_KSC-2011-3267",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "subscribe button"
+   ],
+   [
+    "pixabay_video",
+    "notification bell"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "video description"
+   ],
+   [
+    "pixabay_video",
+    "science channel"
+   ]
+  ],
+  "pick": "px338079",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments.",
+  "text": "Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "science question"
+   ],
+   [
+    "pixabay_video",
+    "comment section"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ },
+ {
+  "id": 11,
+  "at": "Space is completely silent",
+  "desc": "Space is completely silent even though the universe is full of explosions.",
+  "text": "Space is completely silent even though the universe is full of explosions.",
+  "queries": [
+   [
+    "pixabay_video",
+    "supernova explosion"
+   ],
+   [
+    "pixabay_video",
+    "galaxy nebula"
+   ],
+   [
+    "nasa_image",
+    "supernova 1987a"
+   ],
+   [
+    "nasa_image",
+    "elliptical galaxy"
+   ]
+  ],
+  "pick": "nasa_stsci-h-p1708c-m-2000x2000",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 11
+ }
+]

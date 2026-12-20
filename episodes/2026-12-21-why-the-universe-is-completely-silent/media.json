@@ -1,0 +1,90 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_nasa_PIA04210.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA04210",
+  "credit": "JPL"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_px166239.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-166239/",
+  "credit": "u_6mx7wegfcr"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_px65642.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-65642/",
+  "credit": "amritraj96611"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_nasa_PIA04238.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA04238",
+  "credit": "JPL"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_nasa_PIA01320.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA01320",
+  "credit": "JPL"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_nasa_ARC-2008-ACD08-0272-006.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/ARC-2008-ACD08-0272-006",
+  "credit": "ARC"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_nasa_KSC-2011-3267.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/KSC-2011-3267",
+  "credit": "KSC"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_nasa_PIA04921.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA04921",
+  "credit": "JPL"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_px338079.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-338079/",
+  "credit": "nactivi"
+ },
+ {
+  "shot": 10,
+  "file": "media/shot10_nasa_PIA07906.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA07906",
+  "credit": "JPL"
+ },
+ {
+  "shot": 11,
+  "file": "media/shot11_nasa_stsci-h-p1708c-m-2000x2000.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/stsci-h-p1708c-m-2000x2000",
+  "credit": "GSFC"
+ }
+]
