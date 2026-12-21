@@ -1,0 +1,3118 @@
+[
+ {
+  "id": 1,
+  "at": "Imagine flipping a single",
+  "desc": "Imagine flipping a single penny and watching it land heads up on one side of the",
+  "text": "Imagine flipping a single penny and watching it land heads up on one side of the world",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ],
+   [
+    "nasa_image",
+    "star forming region"
+   ]
+  ],
+  "pick": "nasa_PIA14105",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "while a twin penny",
+  "desc": "while a twin penny lands tails up on the opposite side of the galaxy.",
+  "text": "while a twin penny lands tails up on the opposite side of the galaxy.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "hubble deep field"
+   ],
+   [
+    "nasa_image",
+    "hubble deep field"
+   ]
+  ],
+  "pick": "px71702",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "That is not a",
+  "desc": "That is not a magic trick it is the reality of quantum entanglement.",
+  "text": "That is not a magic trick it is the reality of quantum entanglement.",
+  "queries": [
+   [
+    "pixabay_video",
+    "abstract particles"
+   ],
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "nasa_image",
+    "abstract particles"
+   ],
+   [
+    "nasa_image",
+    "galactic center"
+   ]
+  ],
+  "pick": "nasa_PIA18010",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Two tiny particles can",
+  "desc": "Two tiny particles can become linked in such a way that the state of one instant",
+  "text": "Two tiny particles can become linked in such a way that the state of one instantly determines",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "carina nebula webb"
+   ],
+   [
+    "nasa_image",
+    "elliptical galaxy"
+   ]
+  ],
+  "pick": "nasa_hubble-views-a-young-elliptical-galaxy_22754376897_o",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "the state of the",
+  "desc": "the state of the other no matter how far apart they drift.",
+  "text": "the state of the other no matter how far apart they drift.",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet"
+   ],
+   [
+    "pixabay_video",
+    "earth from space"
+   ],
+   [
+    "nasa_image",
+    "neptune"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ]
+  ],
+  "pick": "nasa_PIA01539",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "The link does not",
+  "desc": "The link does not rely on any signal traveling between them.",
+  "text": "The link does not rely on any signal traveling between them.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "crab nebula"
+   ],
+   [
+    "nasa_image",
+    "pleiades"
+   ]
+  ],
+  "pick": "nasa_7995528",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "It is as if",
+  "desc": "It is as if the coins share a secret handshake that never needs a messenger.",
+  "text": "It is as if the coins share a secret handshake that never needs a messenger.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA10392",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "When scientists first created",
+  "desc": "When scientists first created pairs of entangled photons they set up detectors t",
+  "text": "When scientists first created pairs of entangled photons they set up detectors thousands of kilometers apart.",
+  "queries": [
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "milky way galactic center"
+   ],
+   [
+    "nasa_image",
+    "star forming region"
+   ]
+  ],
+  "pick": "nasa_PIA13995",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "They measured the spin",
+  "desc": "They measured the spin of each photon and found that the results always matched ",
+  "text": "They measured the spin of each photon and found that the results always matched the predictions of quantum theory.",
+  "queries": [
+   [
+    "pixabay_video",
+    "abstract particles"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "abstract particles"
+   ],
+   [
+    "nasa_image",
+    "pillars of creation"
+   ]
+  ],
+  "pick": "nasa_PIA24577",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "The particles behaved like",
+  "desc": "The particles behaved like perfectly synchronized coins, showing the same face e",
+  "text": "The particles behaved like perfectly synchronized coins, showing the same face every time they were examined.",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole"
+   ],
+   [
+    "pixabay_video",
+    "planet"
+   ],
+   [
+    "nasa_image",
+    "black hole chandra"
+   ],
+   [
+    "nasa_image",
+    "mars surface"
+   ]
+  ],
+  "pick": "nasa_PIA03806",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ },
+ {
+  "id": 11,
+  "at": "The astonishing part is",
+  "desc": "The astonishing part is that no known force can travel faster than light,",
+  "text": "The astonishing part is that no known force can travel faster than light,",
+  "queries": [
+   [
+    "pixabay_video",
+    "sun"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "solar prominence"
+   ],
+   [
+    "nasa_image",
+    "carina nebula webb"
+   ]
+  ],
+  "pick": "nasa_PIA21768",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 11
+ },
+ {
+  "id": 12,
+  "at": "yet the correlation persisted",
+  "desc": "yet the correlation persisted without any exchange of information.",
+  "text": "yet the correlation persisted without any exchange of information.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "nasa_image",
+    "colliding galaxies"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA18907",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 12
+ },
+ {
+  "id": 13,
+  "at": "To test whether a",
+  "desc": "To test whether a hidden signal could be sneaking between the particles research",
+  "text": "To test whether a hidden signal could be sneaking between the particles researchers designed Bell experiments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "milky way infrared"
+   ],
+   [
+    "nasa_image",
+    "pleiades"
+   ]
+  ],
+  "pick": "nasa_PIA15481",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 13
+ },
+ {
+  "id": 14,
+  "at": "They measured the particles",
+  "desc": "They measured the particles in random directions and compared the outcomes.",
+  "text": "They measured the particles in random directions and compared the outcomes.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "nebula hubble"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ]
+  ],
+  "pick": "nasa_PIA14098",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 14
+ },
+ {
+  "id": 15,
+  "at": "The statistical patterns broke",
+  "desc": "The statistical patterns broke the limits set by Bell\u2019s inequality,",
+  "text": "The statistical patterns broke the limits set by Bell\u2019s inequality,",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet"
+   ],
+   [
+    "pixabay_video",
+    "earth from space"
+   ],
+   [
+    "nasa_image",
+    "jupiter hubble"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ]
+  ],
+  "pick": "nasa_hubble-captures-vivid-auroras-in-jupiters-atmosphere_28000029525_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 15
+ },
+ {
+  "id": 16,
+  "at": "a rule that any",
+  "desc": "a rule that any theory based on hidden signals must obey.",
+  "text": "a rule that any theory based on hidden signals must obey.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "pillars of creation"
+   ],
+   [
+    "nasa_image",
+    "red giant star"
+   ]
+  ],
+  "pick": "nasa_jsc2025e042500",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 16
+ },
+ {
+  "id": 17,
+  "at": "The violation of that",
+  "desc": "The violation of that rule proved that no hidden communication can explain the p",
+  "text": "The violation of that rule proved that no hidden communication can explain the perfect match.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "nasa_image",
+    "andromeda galaxy"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA20970",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 17
+ },
+ {
+  "id": 18,
+  "at": "The universe itself seems",
+  "desc": "The universe itself seems to allow a kind of non\u2011local connection that defies ev",
+  "text": "The universe itself seems to allow a kind of non\u2011local connection that defies everyday intuition.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "nasa_image",
+    "carina nebula webb"
+   ],
+   [
+    "nasa_image",
+    "milky way spitzer"
+   ]
+  ],
+  "pick": "nasa_PIA03239",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 18
+ },
+ {
+  "id": 19,
+  "at": "Think of it like",
+  "desc": "Think of it like a pair of dice that always land on the same number even when",
+  "text": "Think of it like a pair of dice that always land on the same number even when",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "supernova remnant"
+   ],
+   [
+    "nasa_image",
+    "colliding galaxies"
+   ]
+  ],
+  "pick": "nasa_PIA06908",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 19
+ },
+ {
+  "id": 20,
+  "at": "rolled in separate rooms.",
+  "desc": "rolled in separate rooms. You would expect some invisible hand to adjust the dic",
+  "text": "rolled in separate rooms. You would expect some invisible hand to adjust the dice,",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet"
+   ],
+   [
+    "pixabay_video",
+    "earth from space"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ]
+  ],
+  "pick": "nasa_iss040e117941",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 20
+ },
+ {
+  "id": 21,
+  "at": "but the dice have",
+  "desc": "but the dice have no way to talk to each other. Yet the dice still match.",
+  "text": "but the dice have no way to talk to each other. Yet the dice still match.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "nebula hubble"
+   ],
+   [
+    "nasa_image",
+    "star cluster"
+   ]
+  ],
+  "pick": "nasa_PIA11986",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 21
+ },
+ {
+  "id": 22,
+  "at": "That is the essence",
+  "desc": "That is the essence of entanglement, a phenomenon that stretches the limits of w",
+  "text": "That is the essence of entanglement, a phenomenon that stretches the limits of what we thought possible in physics.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA19330",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 22
+ },
+ {
+  "id": 23,
+  "at": "Now here is the",
+  "desc": "Now here is the twist that keeps scientists up at night.",
+  "text": "Now here is the twist that keeps scientists up at night.",
+  "queries": [
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "galactic center"
+   ],
+   [
+    "nasa_image",
+    "red giant star"
+   ]
+  ],
+  "pick": "nasa_ACD26-0161-046",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 23
+ },
+ {
+  "id": 24,
+  "at": "If entangled particles remain",
+  "desc": "If entangled particles remain correlated over any distance without transmitting ",
+  "text": "If entangled particles remain correlated over any distance without transmitting signals,",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "orion nebula"
+   ],
+   [
+    "nasa_image",
+    "andromeda galaxy"
+   ]
+  ],
+  "pick": "nasa_PIA08656",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 24
+ },
+ {
+  "id": 25,
+  "at": "could we someday use",
+  "desc": "could we someday use this link to send information instantly across the cosmos?",
+  "text": "could we someday use this link to send information instantly across the cosmos?",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet"
+   ],
+   [
+    "pixabay_video",
+    "earth from space"
+   ],
+   [
+    "nasa_image",
+    "venus surface"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ]
+  ],
+  "pick": "nasa_PIA00109",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 25
+ },
+ {
+  "id": 26,
+  "at": "The answer remains elusive",
+  "desc": "The answer remains elusive and the question fuels the next generation of experim",
+  "text": "The answer remains elusive and the question fuels the next generation of experiments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "supernova remnant"
+   ],
+   [
+    "nasa_image",
+    "stellar nursery"
+   ]
+  ],
+  "pick": "nasa_PIA14884",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 26
+ },
+ {
+  "id": 27,
+  "at": "The mystery of the",
+  "desc": "The mystery of the coin\u2011sized link continues to challenge our understanding of r",
+  "text": "The mystery of the coin\u2011sized link continues to challenge our understanding of reality and beckons us to",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "galaxy hubble"
+   ]
+  ],
+  "pick": "px175735",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 27
+ },
+ {
+  "id": 28,
+  "at": "look deeper into the",
+  "desc": "look deeper into the quantum fabric of the universe.",
+  "text": "look deeper into the quantum fabric of the universe.",
+  "queries": [
+   [
+    "pixabay_video",
+    "abstract particles"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "abstract particles"
+   ],
+   [
+    "nasa_image",
+    "nebula hubble"
+   ]
+  ],
+  "pick": "nasa_0203044",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 28
+ },
+ {
+  "id": 29,
+  "at": "What if the universe",
+  "desc": "What if the universe refuses to send a single message between two coins,",
+  "text": "What if the universe refuses to send a single message between two coins,",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ]
+  ],
+  "pick": "nasa_9601394",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 29
+ },
+ {
+  "id": 30,
+  "at": "yet they still finish",
+  "desc": "yet they still finish the same way? Imagine two coins spinning in the air.",
+  "text": "yet they still finish the same way? Imagine two coins spinning in the air.",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet"
+   ],
+   [
+    "pixabay_video",
+    "earth from space"
+   ],
+   [
+    "nasa_image",
+    "saturn rings"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ]
+  ],
+  "pick": "nasa_PIA01531",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 30
+ },
+ {
+  "id": 31,
+  "at": "One lands heads, the",
+  "desc": "One lands heads, the other lands heads too.",
+  "text": "One lands heads, the other lands heads too.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "orion nebula"
+   ],
+   [
+    "nasa_image",
+    "white dwarf"
+   ]
+  ],
+  "pick": "nasa_PIA22352",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 31
+ },
+ {
+  "id": 32,
+  "at": "Even if one coin",
+  "desc": "Even if one coin is on a mountain and the other on the ocean floor, they still m",
+  "text": "Even if one coin is on a mountain and the other on the ocean floor, they still match.",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin"
+   ],
+   [
+    "pixabay_video",
+    "earth from space"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ]
+  ],
+  "pick": "px68559",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 32
+ },
+ {
+  "id": 33,
+  "at": "That is what quantum",
+  "desc": "That is what quantum entanglement looks like, but the mystery deepens when we as",
+  "text": "That is what quantum entanglement looks like, but the mystery deepens when we ask how.",
+  "queries": [
+   [
+    "pixabay_video",
+    "abstract particles"
+   ],
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "nasa_image",
+    "abstract particles"
+   ],
+   [
+    "nasa_image",
+    "milky way infrared"
+   ]
+  ],
+  "pick": "nasa_PIA14039",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 33
+ },
+ {
+  "id": 34,
+  "at": "Can a hidden signal",
+  "desc": "Can a hidden signal traveling at light speed explain the instant match?",
+  "text": "Can a hidden signal traveling at light speed explain the instant match?",
+  "queries": [
+   [
+    "pixabay_video",
+    "sun"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "solar dynamics observatory sun"
+   ],
+   [
+    "nasa_image",
+    "crab nebula"
+   ]
+  ],
+  "pick": "nasa_PIA21461",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 34
+ },
+ {
+  "id": 35,
+  "at": "The answer comes from",
+  "desc": "The answer comes from a test called Bell\u2019s inequality.",
+  "text": "The answer comes from a test called Bell\u2019s inequality.",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet"
+   ],
+   [
+    "pixabay_video",
+    "earth from space"
+   ],
+   [
+    "nasa_image",
+    "exoplanet"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ]
+  ],
+  "pick": "nasa_ACD20-0044-003",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 35
+ },
+ {
+  "id": 36,
+  "at": "In the 1960s a",
+  "desc": "In the 1960s a physicist named John Bell wrote a simple math rule.",
+  "text": "In the 1960s a physicist named John Bell wrote a simple math rule.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ],
+   [
+    "nasa_image",
+    "star forming region"
+   ]
+  ],
+  "pick": "nasa_9605592",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 36
+ },
+ {
+  "id": 37,
+  "at": "The rule said that",
+  "desc": "The rule said that if hidden signals were moving between two particles,",
+  "text": "The rule said that if hidden signals were moving between two particles,",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "nasa_image",
+    "hubble deep field"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA11984",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 37
+ },
+ {
+  "id": 38,
+  "at": "the correlation between them",
+  "desc": "the correlation between them could not exceed a certain limit.",
+  "text": "the correlation between them could not exceed a certain limit.",
+  "queries": [
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "milky way spitzer"
+   ],
+   [
+    "nasa_image",
+    "white dwarf"
+   ]
+  ],
+  "pick": "nasa_PIA15412",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 38
+ },
+ {
+  "id": 39,
+  "at": "Experiments over the last",
+  "desc": "Experiments over the last fifty years have repeated Bell\u2019s test with photons, el",
+  "text": "Experiments over the last fifty years have repeated Bell\u2019s test with photons, electrons, and even atoms.",
+  "queries": [
+   [
+    "pixabay_video",
+    "atom"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "atom"
+   ],
+   [
+    "nasa_image",
+    "carina nebula webb"
+   ]
+  ],
+  "pick": "nasa_PIA23862",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 39
+ },
+ {
+  "id": 40,
+  "at": "Each time the measured",
+  "desc": "Each time the measured correlation has gone beyond the limit.",
+  "text": "Each time the measured correlation has gone beyond the limit.",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole"
+   ],
+   [
+    "pixabay_video",
+    "planet"
+   ],
+   [
+    "nasa_image",
+    "black hole chandra"
+   ],
+   [
+    "nasa_image",
+    "neptune"
+   ]
+  ],
+  "pick": "nasa_0200206",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 40
+ },
+ {
+  "id": 41,
+  "at": "That means no hidden",
+  "desc": "That means no hidden signal can be the explanation.",
+  "text": "That means no hidden signal can be the explanation.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "crab nebula"
+   ],
+   [
+    "nasa_image",
+    "pleiades"
+   ]
+  ],
+  "pick": "nasa_8000103",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 41
+ },
+ {
+  "id": 42,
+  "at": "The particles are not",
+  "desc": "The particles are not exchanging messages; they are linked in a way that defies ",
+  "text": "The particles are not exchanging messages; they are linked in a way that defies classical ideas.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA14403",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 42
+ },
+ {
+  "id": 43,
+  "at": "The math behind Bell\u2019s",
+  "desc": "The math behind Bell\u2019s inequality is like a balance scale.",
+  "text": "The math behind Bell\u2019s inequality is like a balance scale.",
+  "queries": [
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "galactic center"
+   ],
+   [
+    "nasa_image",
+    "star forming region"
+   ]
+  ],
+  "pick": "nasa_PIA14105",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 43
+ },
+ {
+  "id": 44,
+  "at": "If a hidden messenger",
+  "desc": "If a hidden messenger tried to tip the scale, the scale would stay balanced.",
+  "text": "If a hidden messenger tried to tip the scale, the scale would stay balanced.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "pillars of creation"
+   ],
+   [
+    "nasa_image",
+    "hubble deep field"
+   ]
+  ],
+  "pick": "px71702",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 44
+ },
+ {
+  "id": 45,
+  "at": "But the experiments show",
+  "desc": "But the experiments show the scale tilts, proving the messenger does not exist.",
+  "text": "But the experiments show the scale tilts, proving the messenger does not exist.",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet"
+   ],
+   [
+    "pixabay_video",
+    "earth from space"
+   ],
+   [
+    "nasa_image",
+    "mars surface"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ]
+  ],
+  "pick": "nasa_PIA10738",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 45
+ },
+ {
+  "id": 46,
+  "at": "The implication is that",
+  "desc": "The implication is that the universe is non\u2011local.",
+  "text": "The implication is that the universe is non\u2011local.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "carina nebula webb"
+   ],
+   [
+    "nasa_image",
+    "carina nebula webb"
+   ]
+  ],
+  "pick": "px213484",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 46
+ },
+ {
+  "id": 47,
+  "at": "Information does not travel",
+  "desc": "Information does not travel through space in the way we think.",
+  "text": "Information does not travel through space in the way we think.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ],
+   [
+    "nasa_image",
+    "colliding galaxies"
+   ]
+  ],
+  "pick": "nasa_PIA17013",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 47
+ },
+ {
+  "id": 48,
+  "at": "Instead, entangled particles share",
+  "desc": "Instead, entangled particles share a single quantum state that exists across all",
+  "text": "Instead, entangled particles share a single quantum state that exists across all distances.",
+  "queries": [
+   [
+    "pixabay_video",
+    "abstract particles"
+   ],
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "nasa_image",
+    "abstract particles"
+   ],
+   [
+    "nasa_image",
+    "milky way galactic center"
+   ]
+  ],
+  "pick": "nasa_ACD26-0161-047",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 48
+ },
+ {
+  "id": 49,
+  "at": "This strange connection is",
+  "desc": "This strange connection is the foundation of quantum cryptography,",
+  "text": "This strange connection is the foundation of quantum cryptography,",
+  "queries": [
+   [
+    "pixabay_video",
+    "abstract particles"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "abstract particles"
+   ],
+   [
+    "nasa_image",
+    "nebula hubble"
+   ]
+  ],
+  "pick": "nasa_0203048",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 49
+ },
+ {
+  "id": 50,
+  "at": "where two users can",
+  "desc": "where two users can share a secret key that an eavesdropper cannot copy.",
+  "text": "where two users can share a secret key that an eavesdropper cannot copy.",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet"
+   ],
+   [
+    "pixabay_video",
+    "earth from space"
+   ],
+   [
+    "nasa_image",
+    "jupiter hubble"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ]
+  ],
+  "pick": "nasa_PIA01540",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 50
+ },
+ {
+  "id": 51,
+  "at": "It also opens the",
+  "desc": "It also opens the door to quantum computers that can solve certain problems expo",
+  "text": "It also opens the door to quantum computers that can solve certain problems exponentially faster than classical machines.",
+  "queries": [
+   [
+    "pixabay_video",
+    "abstract particles"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "abstract particles"
+   ],
+   [
+    "nasa_image",
+    "pillars of creation"
+   ]
+  ],
+  "pick": "nasa_PIA24577",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 51
+ },
+ {
+  "id": 52,
+  "at": "If you enjoy these",
+  "desc": "If you enjoy these mind\u2011bending twists, give this video a like and subscribe so ",
+  "text": "If you enjoy these mind\u2011bending twists, give this video a like and subscribe so you never miss",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "nasa_image",
+    "andromeda galaxy"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA12832",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 52
+ },
+ {
+  "id": 53,
+  "at": "the next chapter of",
+  "desc": "the next chapter of the story.",
+  "text": "the next chapter of the story.",
+  "queries": [
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "milky way infrared"
+   ],
+   [
+    "nasa_image",
+    "globular cluster"
+   ]
+  ],
+  "pick": "nasa_PIA03654",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 53
+ },
+ {
+  "id": 54,
+  "at": "The next twist asks:",
+  "desc": "The next twist asks: can we harness entanglement to send messages faster than li",
+  "text": "The next twist asks: can we harness entanglement to send messages faster than light?",
+  "queries": [
+   [
+    "pixabay_video",
+    "sun"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "solar flare"
+   ],
+   [
+    "nasa_image",
+    "supernova remnant"
+   ]
+  ],
+  "pick": "nasa_PIA22244",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 54
+ },
+ {
+  "id": 55,
+  "at": "The answer, for now,",
+  "desc": "The answer, for now, remains that we cannot. Yet the experiments keep pushing th",
+  "text": "The answer, for now, remains that we cannot. Yet the experiments keep pushing the limits.",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet"
+   ],
+   [
+    "pixabay_video",
+    "earth from space"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 55
+ },
+ {
+  "id": 56,
+  "at": "They keep showing that",
+  "desc": "They keep showing that the universe does not obey the rules we assume.",
+  "text": "They keep showing that the universe does not obey the rules we assume.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "nebula hubble"
+   ],
+   [
+    "nasa_image",
+    "nebula hubble"
+   ]
+  ],
+  "pick": "nasa_0203047",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 56
+ },
+ {
+  "id": 57,
+  "at": "The mystery of two",
+  "desc": "The mystery of two coins that always match continues to challenge our understand",
+  "text": "The mystery of two coins that always match continues to challenge our understanding of reality.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA16465",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 57
+ },
+ {
+  "id": 58,
+  "at": "The story is far",
+  "desc": "The story is far from finished, and the next chapter will reveal how entanglemen",
+  "text": "The story is far from finished, and the next chapter will reveal how entanglement is already shaping technology.",
+  "queries": [
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "milky way spitzer"
+   ],
+   [
+    "nasa_image",
+    "red giant star"
+   ]
+  ],
+  "pick": "nasa_PIA05734",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 58
+ },
+ {
+  "id": 59,
+  "at": "Imagine a single coin",
+  "desc": "Imagine a single coin split into two halves, each traveling to a different side ",
+  "text": "Imagine a single coin split into two halves, each traveling to a different side of the world.",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "orion nebula"
+   ]
+  ],
+  "pick": "nasa_PIA13959",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 59
+ },
+ {
+  "id": 60,
+  "at": "When one half lands",
+  "desc": "When one half lands heads, the other lands heads too. That is not just coinciden",
+  "text": "When one half lands heads, the other lands heads too. That is not just coincidence.",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet"
+   ],
+   [
+    "pixabay_video",
+    "earth from space"
+   ],
+   [
+    "nasa_image",
+    "venus surface"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ]
+  ],
+  "pick": "nasa_PIA00234",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 60
+ },
+ {
+  "id": 61,
+  "at": "That is entanglement. And",
+  "desc": "That is entanglement. And that strange link is the secret sauce behind the next ",
+  "text": "That is entanglement. And that strange link is the secret sauce behind the next generation of technology.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "supernova remnant"
+   ],
+   [
+    "nasa_image",
+    "stellar nursery"
+   ]
+  ],
+  "pick": "nasa_PIA06908",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 61
+ },
+ {
+  "id": 62,
+  "at": "Think of a pair",
+  "desc": "Think of a pair of gloves that always match no matter how far apart they are.",
+  "text": "Think of a pair of gloves that always match no matter how far apart they are.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "nasa_image",
+    "galaxy hubble"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 62
+ },
+ {
+  "id": 63,
+  "at": "If one glove turns",
+  "desc": "If one glove turns inside out, the other does the same instantaneously.",
+  "text": "If one glove turns inside out, the other does the same instantaneously.",
+  "queries": [
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "galactic center"
+   ],
+   [
+    "nasa_image",
+    "star cluster"
+   ]
+  ],
+  "pick": "nasa_PIA11986",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 63
+ },
+ {
+  "id": 64,
+  "at": "In quantum cryptography, this",
+  "desc": "In quantum cryptography, this principle keeps messages safe. Two devices share e",
+  "text": "In quantum cryptography, this principle keeps messages safe. Two devices share entangled particles.",
+  "queries": [
+   [
+    "pixabay_video",
+    "abstract particles"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "abstract particles"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ]
+  ],
+  "pick": "nasa_PIA11827",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 64
+ },
+ {
+  "id": 65,
+  "at": "When one side measures",
+  "desc": "When one side measures its particle, the result instantly determines the state o",
+  "text": "When one side measures its particle, the result instantly determines the state of the other.",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet"
+   ],
+   [
+    "pixabay_video",
+    "earth from space"
+   ],
+   [
+    "nasa_image",
+    "saturn rings"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ]
+  ],
+  "pick": "nasa_PIA02242",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 65
+ },
+ {
+  "id": 66,
+  "at": "An eavesdropper cannot intercept",
+  "desc": "An eavesdropper cannot intercept the link because measuring the particles distur",
+  "text": "An eavesdropper cannot intercept the link because measuring the particles disturbs them and reveals the intrusion.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "orion nebula"
+   ],
+   [
+    "nasa_image",
+    "white dwarf"
+   ]
+  ],
+  "pick": "nasa_PIA08656",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 66
+ },
+ {
+  "id": 67,
+  "at": "The security of the",
+  "desc": "The security of the key is guaranteed by the physics itself, not by complicated ",
+  "text": "The security of the key is guaranteed by the physics itself, not by complicated math.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "nasa_image",
+    "elliptical galaxy"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_hubble-views-a-young-elliptical-galaxy_22754376897_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 67
+ },
+ {
+  "id": 68,
+  "at": "Now picture a computer",
+  "desc": "Now picture a computer that uses coins instead of silicon chips.",
+  "text": "Now picture a computer that uses coins instead of silicon chips.",
+  "queries": [
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "milky way galactic center"
+   ],
+   [
+    "nasa_image",
+    "stellar nursery"
+   ]
+  ],
+  "pick": "nasa_PIA05732",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 68
+ },
+ {
+  "id": 69,
+  "at": "Classical computers flip bits",
+  "desc": "Classical computers flip bits between zero and one.",
+  "text": "Classical computers flip bits between zero and one.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "crab nebula"
+   ],
+   [
+    "nasa_image",
+    "galaxy hubble"
+   ]
+  ],
+  "pick": "nasa_7995528",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 69
+ },
+ {
+  "id": 70,
+  "at": "Quantum computers flip qubits",
+  "desc": "Quantum computers flip qubits between zero, one, and a blend of both.",
+  "text": "Quantum computers flip qubits between zero, one, and a blend of both.",
+  "queries": [
+   [
+    "pixabay_video",
+    "abstract particles"
+   ],
+   [
+    "pixabay_video",
+    "planet"
+   ],
+   [
+    "nasa_image",
+    "abstract particles"
+   ],
+   [
+    "nasa_image",
+    "exoplanet"
+   ]
+  ],
+  "pick": "nasa_PIA24372",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 70
+ },
+ {
+  "id": 71,
+  "at": "Entanglement lets qubits talk",
+  "desc": "Entanglement lets qubits talk to each other instantly, no matter how far apart t",
+  "text": "Entanglement lets qubits talk to each other instantly, no matter how far apart they sit on a chip.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ],
+   [
+    "nasa_image",
+    "star forming region"
+   ]
+  ],
+  "pick": "nasa_9601394",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 71
+ },
+ {
+  "id": 72,
+  "at": "This non\u2011local communication reduces",
+  "desc": "This non\u2011local communication reduces the time needed to solve certain problems.",
+  "text": "This non\u2011local communication reduces the time needed to solve certain problems.",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "black hole accretion disk"
+   ],
+   [
+    "nasa_image",
+    "hubble deep field"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 72
+ },
+ {
+  "id": 73,
+  "at": "It is not magic;",
+  "desc": "It is not magic; it is a direct consequence of particles that stay correlated ov",
+  "text": "It is not magic; it is a direct consequence of particles that stay correlated over any distance",
+  "queries": [
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "milky way infrared"
+   ],
+   [
+    "nasa_image",
+    "white dwarf"
+   ]
+  ],
+  "pick": "nasa_PIA22352",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 73
+ },
+ {
+  "id": 74,
+  "at": "without sending signals.",
+  "desc": "without sending signals.",
+  "text": "without sending signals.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "carina nebula webb"
+   ],
+   [
+    "nasa_image",
+    "elliptical galaxy"
+   ]
+  ],
+  "pick": "nasa_hubble-peers-through-the-elliptical-haze_23409704522_o",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 74
+ },
+ {
+  "id": 75,
+  "at": "The same entangled pairs",
+  "desc": "The same entangled pairs that secure a phone call also power quantum sensors tha",
+  "text": "The same entangled pairs that secure a phone call also power quantum sensors that detect minute changes",
+  "queries": [
+   [
+    "pixabay_video",
+    "abstract particles"
+   ],
+   [
+    "pixabay_video",
+    "planet"
+   ],
+   [
+    "nasa_image",
+    "abstract particles"
+   ],
+   [
+    "nasa_image",
+    "neptune"
+   ]
+  ],
+  "pick": "nasa_PIA01539",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 75
+ },
+ {
+  "id": 76,
+  "at": "in magnetic fields or",
+  "desc": "in magnetic fields or gravitational waves.",
+  "text": "in magnetic fields or gravitational waves.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "crab nebula"
+   ],
+   [
+    "nasa_image",
+    "pleiades"
+   ]
+  ],
+  "pick": "nasa_ARC-2008-ACD08-0272-004",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 76
+ },
+ {
+  "id": 77,
+  "at": "By comparing the correlated",
+  "desc": "By comparing the correlated states, these sensors can measure differences with e",
+  "text": "By comparing the correlated states, these sensors can measure differences with extraordinary precision.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA10392",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 77
+ },
+ {
+  "id": 78,
+  "at": "The technology turns a",
+  "desc": "The technology turns a weird quantum property into a practical tool that could m",
+  "text": "The technology turns a weird quantum property into a practical tool that could map the Earth\u2019s interior",
+  "queries": [
+   [
+    "pixabay_video",
+    "abstract particles"
+   ],
+   [
+    "pixabay_video",
+    "earth from space"
+   ],
+   [
+    "nasa_image",
+    "abstract particles"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ]
+  ],
+  "pick": "nasa_iss040e117941",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 78
+ },
+ {
+  "id": 79,
+  "at": "or test the limits",
+  "desc": "or test the limits of physics. Yet many questions remain.",
+  "text": "or test the limits of physics. Yet many questions remain.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "pillars of creation"
+   ],
+   [
+    "nasa_image",
+    "hubble deep field"
+   ]
+  ],
+  "pick": "nasa_jsc2025e042500",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 79
+ },
+ {
+  "id": 80,
+  "at": "How far can we",
+  "desc": "How far can we scale quantum networks while maintaining entanglement?",
+  "text": "How far can we scale quantum networks while maintaining entanglement?",
+  "queries": [
+   [
+    "pixabay_video",
+    "abstract particles"
+   ],
+   [
+    "pixabay_video",
+    "planet"
+   ],
+   [
+    "nasa_image",
+    "abstract particles"
+   ],
+   [
+    "nasa_image",
+    "mars surface"
+   ]
+  ],
+  "pick": "nasa_PIA03806",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 80
+ },
+ {
+  "id": 81,
+  "at": "Can we create a",
+  "desc": "Can we create a global internet that uses entangled pairs as its backbone?",
+  "text": "Can we create a global internet that uses entangled pairs as its backbone?",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "carina nebula webb"
+   ],
+   [
+    "nasa_image",
+    "globular cluster"
+   ]
+  ],
+  "pick": "nasa_hubble-checks-out-a-home-for-old-stars_23521659649_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 81
+ },
+ {
+  "id": 82,
+  "at": "The next chapter will",
+  "desc": "The next chapter will dive into these open puzzles and show how scientists are b",
+  "text": "The next chapter will dive into these open puzzles and show how scientists are building the bridge",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "nasa_image",
+    "colliding galaxies"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA18907",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 82
+ },
+ {
+  "id": 83,
+  "at": "between the coin-sized mystery",
+  "desc": "between the coin-sized mystery and the vast, connected world.",
+  "text": "between the coin-sized mystery and the vast, connected world.",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin"
+   ],
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "nasa_image",
+    "galactic center"
+   ]
+  ],
+  "pick": "nasa_PIA18010",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 83
+ },
+ {
+  "id": 84,
+  "at": "When the two coins",
+  "desc": "When the two coins first flipped, their heads and tails seemed to dance together",
+  "text": "When the two coins first flipped, their heads and tails seemed to dance together,",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "nebula hubble"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ]
+  ],
+  "pick": "nasa_PIA14098",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 84
+ },
+ {
+  "id": 85,
+  "at": "no matter how far",
+  "desc": "no matter how far apart they were.",
+  "text": "no matter how far apart they were.",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet"
+   ],
+   [
+    "pixabay_video",
+    "earth from space"
+   ],
+   [
+    "nasa_image",
+    "jupiter hubble"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ]
+  ],
+  "pick": "nasa_hubble-captures-vivid-auroras-in-jupiters-atmosphere_28000029525_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 85
+ },
+ {
+  "id": 86,
+  "at": "That simple trick hid",
+  "desc": "That simple trick hid a deeper truth: the coins were not acting on their own,",
+  "text": "That simple trick hid a deeper truth: the coins were not acting on their own,",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "pillars of creation"
+   ],
+   [
+    "nasa_image",
+    "red giant star"
+   ]
+  ],
+  "pick": "nasa_PIA23121",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 86
+ },
+ {
+  "id": 87,
+  "at": "but were part of",
+  "desc": "but were part of a pair that stayed linked across space.",
+  "text": "but were part of a pair that stayed linked across space.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ],
+   [
+    "nasa_image",
+    "andromeda galaxy"
+   ]
+  ],
+  "pick": "nasa_PIA20970",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 87
+ },
+ {
+  "id": 88,
+  "at": "That link is what",
+  "desc": "That link is what physicists call entanglement, and it rewrites how we think abo",
+  "text": "That link is what physicists call entanglement, and it rewrites how we think about cause and effect.",
+  "queries": [
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "milky way galactic center"
+   ],
+   [
+    "nasa_image",
+    "globular cluster"
+   ]
+  ],
+  "pick": "nasa_PIA13995",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 88
+ },
+ {
+  "id": 89,
+  "at": "Entangled particles keep a",
+  "desc": "Entangled particles keep a shared secret. If one flips to heads, the other flips",
+  "text": "Entangled particles keep a shared secret. If one flips to heads, the other flips to tails instantly,",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "supernova remnant"
+   ],
+   [
+    "nasa_image",
+    "colliding galaxies"
+   ]
+  ],
+  "pick": "nasa_PIA14884",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 89
+ },
+ {
+  "id": 90,
+  "at": "even if the distance",
+  "desc": "even if the distance between them is light years.",
+  "text": "even if the distance between them is light years.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sun"
+   ],
+   [
+    "pixabay_video",
+    "planet"
+   ],
+   [
+    "nasa_image",
+    "solar flare"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ]
+  ],
+  "pick": "nasa_0300802",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 90
+ },
+ {
+  "id": 91,
+  "at": "No radio signal or",
+  "desc": "No radio signal or hidden messenger travels from one to the other.",
+  "text": "No radio signal or hidden messenger travels from one to the other.",
+  "queries": [
+   [
+    "pixabay_video",
+    "radio telescope"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "radio telescope"
+   ],
+   [
+    "nasa_image",
+    "nebula hubble"
+   ]
+  ],
+  "pick": "nasa_PIA05736",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 91
+ },
+ {
+  "id": 92,
+  "at": "Experiments have shown that",
+  "desc": "Experiments have shown that when we test Bell\u2019s inequalities,",
+  "text": "Experiments have shown that when we test Bell\u2019s inequalities,",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA19330",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 92
+ },
+ {
+  "id": 93,
+  "at": "the results refuse to",
+  "desc": "the results refuse to fit any explanation that relies on local signals.",
+  "text": "the results refuse to fit any explanation that relies on local signals.",
+  "queries": [
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "milky way infrared"
+   ],
+   [
+    "nasa_image",
+    "red giant star"
+   ]
+  ],
+  "pick": "nasa_PIA15481",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 93
+ },
+ {
+  "id": 94,
+  "at": "The universe refuses to",
+  "desc": "The universe refuses to give up its secret that information can be shared withou",
+  "text": "The universe refuses to give up its secret that information can be shared without a physical messenger.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "orion nebula"
+   ],
+   [
+    "nasa_image",
+    "orion nebula"
+   ]
+  ],
+  "pick": "nasa_PIA17255",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 94
+ },
+ {
+  "id": 95,
+  "at": "Why does this matter?",
+  "desc": "Why does this matter?",
+  "text": "Why does this matter?",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet"
+   ],
+   [
+    "pixabay_video",
+    "earth from space"
+   ],
+   [
+    "nasa_image",
+    "venus surface"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ]
+  ],
+  "pick": "nasa_PIA00109",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 95
+ },
+ {
+  "id": 96,
+  "at": "For one, it means",
+  "desc": "For one, it means the world is less like a clockwork machine and more like a tap",
+  "text": "For one, it means the world is less like a clockwork machine and more like a tapestry",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "supernova remnant"
+   ],
+   [
+    "nasa_image",
+    "stellar nursery"
+   ]
+  ],
+  "pick": "nasa_PIA11213",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 96
+ },
+ {
+  "id": 97,
+  "at": "where threads reach out",
+  "desc": "where threads reach out beyond their immediate neighbors.",
+  "text": "where threads reach out beyond their immediate neighbors.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "nasa_image",
+    "galaxy hubble"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA11984",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 97
+ },
+ {
+  "id": 98,
+  "at": "It shows that the",
+  "desc": "It shows that the fundamental building blocks of reality do not live in isolatio",
+  "text": "It shows that the fundamental building blocks of reality do not live in isolation.",
+  "queries": [
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "milky way spitzer"
+   ],
+   [
+    "nasa_image",
+    "star cluster"
+   ]
+  ],
+  "pick": "nasa_PIA03239",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 98
+ },
+ {
+  "id": 99,
+  "at": "That realization forces us",
+  "desc": "That realization forces us to rethink the idea that objects are only defined by ",
+  "text": "That realization forces us to rethink the idea that objects are only defined by their local surroundings.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ]
+  ],
+  "pick": "nasa_PIA16465",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 99
+ },
+ {
+  "id": 100,
+  "at": "Entanglement tells us that",
+  "desc": "Entanglement tells us that the state of one particle can be part of a larger,",
+  "text": "Entanglement tells us that the state of one particle can be part of a larger,",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet"
+   ],
+   [
+    "pixabay_video",
+    "earth from space"
+   ],
+   [
+    "nasa_image",
+    "saturn rings"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ]
+  ],
+  "pick": "nasa_PIA01531",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 100
+ },
+ {
+  "id": 101,
+  "at": "global story that is",
+  "desc": "global story that is not bound by distance. The practical side is just as mind\u2011b",
+  "text": "global story that is not bound by distance. The practical side is just as mind\u2011blowing.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "orion nebula"
+   ],
+   [
+    "nasa_image",
+    "white dwarf"
+   ]
+  ],
+  "pick": "nasa_PIA13959",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 101
+ },
+ {
+  "id": 102,
+  "at": "Quantum cryptography uses entanglement",
+  "desc": "Quantum cryptography uses entanglement to create keys that are truly secure.",
+  "text": "Quantum cryptography uses entanglement to create keys that are truly secure.",
+  "queries": [
+   [
+    "pixabay_video",
+    "abstract particles"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "abstract particles"
+   ],
+   [
+    "nasa_image",
+    "elliptical galaxy"
+   ]
+  ],
+  "pick": "nasa_PIA10386",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 102
+ },
+ {
+  "id": 103,
+  "at": "Because any attempt to",
+  "desc": "Because any attempt to peek at the key changes the entangled state, a eavesdropp",
+  "text": "Because any attempt to peek at the key changes the entangled state, a eavesdropper would be instantly detected.",
+  "queries": [
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "galactic center"
+   ],
+   [
+    "nasa_image",
+    "stellar nursery"
+   ]
+  ],
+  "pick": "nasa_PIA05989",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 103
+ },
+ {
+  "id": 104,
+  "at": "Quantum computers, too, rely",
+  "desc": "Quantum computers, too, rely on entangled qubits to perform calculations that wo",
+  "text": "Quantum computers, too, rely on entangled qubits to perform calculations that would take ordinary computers millennia.",
+  "queries": [
+   [
+    "pixabay_video",
+    "abstract particles"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "abstract particles"
+   ],
+   [
+    "nasa_image",
+    "crab nebula"
+   ]
+  ],
+  "pick": "nasa_8000103",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 104
+ },
+ {
+  "id": 105,
+  "at": "The same mysterious link",
+  "desc": "The same mysterious link that surprised the two coins is now a tool that could s",
+  "text": "The same mysterious link that surprised the two coins is now a tool that could solve problems",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet"
+   ],
+   [
+    "pixabay_video",
+    "earth from space"
+   ],
+   [
+    "nasa_image",
+    "exoplanet"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ]
+  ],
+  "pick": "nasa_ACD20-0044-003",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 105
+ },
+ {
+  "id": 106,
+  "at": "in chemistry, materials science,",
+  "desc": "in chemistry, materials science, and medicine that are beyond reach today.",
+  "text": "in chemistry, materials science, and medicine that are beyond reach today.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ],
+   [
+    "nasa_image",
+    "star forming region"
+   ]
+  ],
+  "pick": "nasa_9605592",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 106
+ },
+ {
+  "id": 107,
+  "at": "And that is the",
+  "desc": "And that is the thread that ties the coin story back to the universe.",
+  "text": "And that is the thread that ties the coin story back to the universe.",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "pillars of creation"
+   ]
+  ],
+  "pick": "px175735",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 107
+ },
+ {
+  "id": 108,
+  "at": "The simple act of",
+  "desc": "The simple act of tossing two coins reminds us that even the smallest objects ca",
+  "text": "The simple act of tossing two coins reminds us that even the smallest objects can carry the",
+  "queries": [
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "milky way galactic center"
+   ],
+   [
+    "nasa_image",
+    "white dwarf"
+   ]
+  ],
+  "pick": "nasa_PIA16886",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 108
+ },
+ {
+  "id": 109,
+  "at": "weight of the cosmos.",
+  "desc": "weight of the cosmos. Entanglement shows us that the universe is a connected net",
+  "text": "weight of the cosmos. Entanglement shows us that the universe is a connected network,",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "carina nebula webb"
+   ],
+   [
+    "nasa_image",
+    "carina nebula webb"
+   ]
+  ],
+  "pick": "px71702",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 109
+ },
+ {
+  "id": 110,
+  "at": "where distant parts influence",
+  "desc": "where distant parts influence each other in ways that defy everyday intuition. S",
+  "text": "where distant parts influence each other in ways that defy everyday intuition. So keep wondering.",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet"
+   ],
+   [
+    "pixabay_video",
+    "earth from space"
+   ],
+   [
+    "nasa_image",
+    "neptune"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ]
+  ],
+  "pick": "nasa_PIA00048",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 110
+ },
+ {
+  "id": 111,
+  "at": "Like, subscribe, and tap",
+  "desc": "Like, subscribe, and tap the bell icon so you never miss the next chapter of thi",
+  "text": "Like, subscribe, and tap the bell icon so you never miss the next chapter of this story.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "stars"
+   ],
+   [
+    "nasa_image",
+    "crab nebula"
+   ],
+   [
+    "nasa_image",
+    "pleiades"
+   ]
+  ],
+  "pick": "nasa_ARC-2008-ACD08-0272-002",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 111
+ },
+ {
+  "id": 112,
+  "at": "And if you have",
+  "desc": "And if you have questions, drop them in the comments below.",
+  "text": "And if you have questions, drop them in the comments below.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA14403",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 112
+ }
+]
