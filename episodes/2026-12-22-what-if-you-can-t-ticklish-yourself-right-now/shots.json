@@ -1,0 +1,202 @@
+[
+ {
+  "id": 1,
+  "at": "Your brain stops you",
+  "desc": "Your brain stops you from feeling your own tickles.",
+  "text": "Your brain stops you from feeling your own tickles.",
+  "queries": [
+   [
+    "pixabay_video",
+    "brain activity"
+   ],
+   [
+    "pixabay_video",
+    "neural network"
+   ]
+  ],
+  "pick": "px191325",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "When you move a",
+  "desc": "When you move a hand, a copy of that motion runs ahead in your brain like a rehe",
+  "text": "When you move a hand, a copy of that motion runs ahead in your brain like a rehearsal.",
+  "queries": [
+   [
+    "pixabay_video",
+    "motor cortex"
+   ],
+   [
+    "pixabay_video",
+    "brain simulation"
+   ]
+  ],
+  "pick": "px217751",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "It predicts the coming",
+  "desc": "It predicts the coming sensation and tells the sensory nerves to mute it, so the",
+  "text": "It predicts the coming sensation and tells the sensory nerves to mute it, so the feeling is dulled.",
+  "queries": [
+   [
+    "pixabay_video",
+    "predictive coding"
+   ],
+   [
+    "pixabay_video",
+    "sensory inhibition"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Think of it as",
+  "desc": "Think of it as a noise\u2011canceling headphone for touch.",
+  "text": "Think of it as a noise\u2011canceling headphone for touch.",
+  "queries": [
+   [
+    "pixabay_video",
+    "noise cancelling"
+   ],
+   [
+    "pixabay_video",
+    "interference pattern"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "The brain does this",
+  "desc": "The brain does this to avoid flooding itself with self\u2011generated signals every d",
+  "text": "The brain does this to avoid flooding itself with self\u2011generated signals every day.",
+  "queries": [
+   [
+    "pixabay_video",
+    "signal filtering"
+   ],
+   [
+    "pixabay_video",
+    "brain self\u2011monitoring"
+   ]
+  ],
+  "pick": "nasa_PIA08646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Like this, like, subscribe,",
+  "desc": "Like this, like, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, like, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "space background"
+   ],
+   [
+    "pixabay_video",
+    "abstract nebula"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ],
+   [
+    "nasa_image",
+    "crab nebula"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd2182",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "cosmic background"
+   ],
+   [
+    "pixabay_video",
+    "deep space"
+   ],
+   [
+    "nasa_image",
+    "cosmic background"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA18854",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments.",
+  "text": "Ask it in the comments.",
+  "queries": [
+   [
+    "pixabay_video",
+    "comment section"
+   ],
+   [
+    "pixabay_video",
+    "galaxy swirl"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ]
+  ],
+  "pick": "nasa_0200207",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "And that is why",
+  "desc": "And that is why your brain stops you from feeling your own tickles.",
+  "text": "And that is why your brain stops you from feeling your own tickles.",
+  "queries": [
+   [
+    "pixabay_video",
+    "brain inhibition"
+   ],
+   [
+    "pixabay_video",
+    "neural pathways"
+   ]
+  ],
+  "pick": "nasa_PIA04624",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ }
+]
