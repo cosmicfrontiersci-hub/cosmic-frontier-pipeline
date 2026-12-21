@@ -1,0 +1,250 @@
+[
+ {
+  "id": 1,
+  "at": "Imagine shouting at a",
+  "desc": "Imagine shouting at a coin on Earth; the sound rides through air.",
+  "text": "Imagine shouting at a coin on Earth; the sound rides through air.",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin close-up"
+   ],
+   [
+    "pixabay_video",
+    "earth atmosphere"
+   ]
+  ],
+  "pick": "px108013",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "In space that shout",
+  "desc": "In space that shout never arrives because there is no air to carry vibrations.",
+  "text": "In space that shout never arrives because there is no air to carry vibrations.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space vacuum"
+   ],
+   [
+    "pixabay_video",
+    "empty space"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "Sound needs a material",
+  "desc": "Sound needs a material like air, just as a ripple needs water to move.",
+  "text": "Sound needs a material like air, just as a ripple needs water to move.",
+  "queries": [
+   [
+    "pixabay_video",
+    "water ripple"
+   ],
+   [
+    "pixabay_video",
+    "wave propagation"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "The vacuum of space",
+  "desc": "The vacuum of space is a mute.",
+  "text": "The vacuum of space is a mute.",
+  "queries": [
+   [
+    "pixabay_video",
+    "vacuum silence"
+   ],
+   [
+    "pixabay_video",
+    "dark space"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ]
+  ],
+  "pick": "nasa_PIA22314",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Astronauts talk, but they",
+  "desc": "Astronauts talk, but they use radio waves, which are a form of light that can tr",
+  "text": "Astronauts talk, but they use radio waves, which are a form of light that can travel through space.",
+  "queries": [
+   [
+    "pixabay_video",
+    "radio wave transmission"
+   ],
+   [
+    "pixabay_video",
+    "electromagnetic spectrum"
+   ],
+   [
+    "nasa_image",
+    "radio wave transmission"
+   ]
+  ],
+  "pick": "nasa_sts056-30-001",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Those signals bounce between",
+  "desc": "Those signals bounce between spacecraft and mission control like a flashlight cu",
+  "text": "Those signals bounce between spacecraft and mission control like a flashlight cutting through darkness.",
+  "queries": [
+   [
+    "pixabay_video",
+    "satellite communication"
+   ],
+   [
+    "pixabay_video",
+    "spacecraft antenna"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd2323",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy swirl"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ],
+   [
+    "nasa_image",
+    "nebula hubble"
+   ]
+  ],
+  "pick": "nasa_9700431",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch full video",
+  "desc": "and watch full video through link in description. Got a science question?",
+  "text": "and watch full video through link in description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "telescope view"
+   ],
+   [
+    "pixabay_video",
+    "deep space"
+   ],
+   [
+    "nasa_image",
+    "telescope view"
+   ],
+   [
+    "nasa_image",
+    "webb first deep field"
+   ]
+  ],
+  "pick": "nasa_PIA25628",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. So the next time you imagine a cosmic shout,",
+  "text": "Ask it in the comments. So the next time you imagine a cosmic shout,",
+  "queries": [
+   [
+    "pixabay_video",
+    "star field"
+   ],
+   [
+    "pixabay_video",
+    "cosmic background"
+   ],
+   [
+    "nasa_image",
+    "red giant star"
+   ],
+   [
+    "nasa_image",
+    "cosmic background"
+   ]
+  ],
+  "pick": "nasa_PIA07225",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "remember, in vacuum of",
+  "desc": "remember, in vacuum of space a shout cannot be heard.",
+  "text": "remember, in vacuum of space a shout cannot be heard.",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole silence"
+   ],
+   [
+    "pixabay_video",
+    "empty cosmos"
+   ],
+   [
+    "nasa_image",
+    "black hole silence"
+   ]
+  ],
+  "pick": "px22313",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
