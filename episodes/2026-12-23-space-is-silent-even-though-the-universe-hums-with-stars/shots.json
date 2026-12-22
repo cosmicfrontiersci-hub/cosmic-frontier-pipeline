@@ -1,0 +1,242 @@
+[
+ {
+  "id": 1,
+  "at": "Space is silent, even",
+  "desc": "Space is silent, even though the universe hums with stars.",
+  "text": "Space is silent, even though the universe hums with stars.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "pixabay_video",
+    "starfield"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ],
+   [
+    "nasa_image",
+    "star forming region"
+   ]
+  ],
+  "pick": "nasa_PIA10227",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Hold a coin and",
+  "desc": "Hold a coin and drop it in a vacuum chamber.",
+  "text": "Hold a coin and drop it in a vacuum chamber.",
+  "queries": [
+   [
+    "pixabay_video",
+    "vacuum chamber"
+   ],
+   [
+    "pixabay_video",
+    "atom"
+   ],
+   [
+    "nasa_image",
+    "atom"
+   ]
+  ],
+  "pick": "nasa_PIA11040",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "The coin falls, but",
+  "desc": "The coin falls, but no clink reaches your ears because sound needs air to travel",
+  "text": "The coin falls, but no clink reaches your ears because sound needs air to travel.",
+  "queries": [
+   [
+    "pixabay_video",
+    "vacuum chamber"
+   ],
+   [
+    "pixabay_video",
+    "particle"
+   ],
+   [
+    "nasa_image",
+    "particle"
+   ]
+  ],
+  "pick": "nasa_PIA16229",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Space is a near\u2011vacuum,",
+  "desc": "Space is a near\u2011vacuum, so there is no medium for sound waves.",
+  "text": "Space is a near\u2011vacuum, so there is no medium for sound waves.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space vacuum"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "deep space"
+   ],
+   [
+    "nasa_image",
+    "carina nebula webb"
+   ]
+  ],
+  "pick": "nasa_PIA04247",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Astronauts use radio waves,",
+  "desc": "Astronauts use radio waves, a type of light, to talk across the emptiness.",
+  "text": "Astronauts use radio waves, a type of light, to talk across the emptiness.",
+  "queries": [
+   [
+    "pixabay_video",
+    "radio waves"
+   ],
+   [
+    "pixabay_video",
+    "space"
+   ],
+   [
+    "nasa_image",
+    "radio waves"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ]
+  ],
+  "pick": "nasa_KSC-2011-3265",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Radio waves can move",
+  "desc": "Radio waves can move through the vacuum and reach the crew on the International ",
+  "text": "Radio waves can move through the vacuum and reach the crew on the International Space Station.",
+  "queries": [
+   [
+    "pixabay_video",
+    "radio waves"
+   ],
+   [
+    "pixabay_video",
+    "ISS"
+   ],
+   [
+    "nasa_image",
+    "radio waves"
+   ]
+  ],
+  "pick": "nasa_sts056-04-004",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "nebula hubble"
+   ],
+   [
+    "nasa_image",
+    "spiral galaxy"
+   ]
+  ],
+  "pick": "nasa_0302063",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "milky way galactic center"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ]
+  ],
+  "pick": "nasa_ACD26-0161-044",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. Space is silent, even though the universe hums with star",
+  "text": "Ask it in the comments. Space is silent, even though the universe hums with stars.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "pixabay_video",
+    "starfield"
+   ],
+   [
+    "nasa_image",
+    "hubble deep field"
+   ],
+   [
+    "nasa_image",
+    "red giant star"
+   ]
+  ],
+  "pick": "nasa_0300983",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "text": "Space",
+  "start": 0.1,
+  "end": 0.669
+ },
+ {
+  "text": "is",
+  "start": 0.683,
+  "end": 0.794
+ },
+ {
+  "text": "silent",
+  "start": 0.808,
+  "end": 1.336
+ },
+ {
+  "text": "even",
+  "start": 1.725,
+  "end": 1.892
+ },
+ {
+  "text": "though",
+  "start": 1.906,
+  "end": 2.003
+ },
+ {
+  "text": "the",
+  "start": 2.017,
+  "end": 2.1
+ },
+ {
+  "text": "universe",
+  "start": 2.114,
+  "end": 2.725
+ },
+ {
+  "text": "hums",
+  "start": 2.739,
+  "end": 3.017
+ },
+ {
+  "text": "with",
+  "start": 3.031,
+  "end": 3.169
+ },
+ {
+  "text": "stars",
+  "start": 3.183,
+  "end": 3.781
+ },
+ {
+  "text": "Hold",
+  "start": 4.189,
+  "end": 4.481
+ },
+ {
+  "text": "a",
+  "start": 4.494,
+  "end": 4.55
+ },
+ {
+  "text": "coin",
+  "start": 4.564,
+  "end": 5.147
+ },
+ {
+  "text": "and",
+  "start": 5.175,
+  "end": 5.272
+ },
+ {
+  "text": "drop",
+  "start": 5.286,
+  "end": 5.633
+ },
+ {
+  "text": "it",
+  "start": 5.647,
+  "end": 5.731
+ },
+ {
+  "text": "in",
+  "start": 5.744,
+  "end": 5.828
+ },
+ {
+  "text": "a",
+  "start": 5.842,
+  "end": 5.883
+ },
+ {
+  "text": "vacuum",
+  "start": 5.897,
+  "end": 6.314
+ },
+ {
+  "text": "chamber",
+  "start": 6.328,
+  "end": 6.8
+ },
+ {
+  "text": "The",
+  "start": 7.203,
+  "end": 7.383
+ },
+ {
+  "text": "coin",
+  "start": 7.397,
+  "end": 7.689
+ },
+ {
+  "text": "falls",
+  "start": 7.703,
+  "end": 8.231
+ },
+ {
+  "text": "but",
+  "start": 8.383,
+  "end": 8.536
+ },
+ {
+  "text": "no",
+  "start": 8.55,
+  "end": 8.744
+ },
+ {
+  "text": "clink",
+  "start": 8.758,
+  "end": 9.106
+ },
+ {
+  "text": "reaches",
+  "start": 9.119,
+  "end": 9.467
+ },
+ {
+  "text": "your",
+  "start": 9.481,
+  "end": 9.606
+ },
+ {
+  "text": "ears",
+  "start": 9.619,
+  "end": 9.911
+ },
+ {
+  "text": "because",
+  "start": 9.925,
+  "end": 10.258
+ },
+ {
+  "text": "sound",
+  "start": 10.272,
+  "end": 10.606
+ },
+ {
+  "text": "needs",
+  "start": 10.619,
+  "end": 10.981
+ },
+ {
+  "text": "air",
+  "start": 10.994,
+  "end": 11.119
+ },
+ {
+  "text": "to",
+  "start": 11.133,
+  "end": 11.217
+ },
+ {
+  "text": "travel",
+  "start": 11.231,
+  "end": 11.758
+ },
+ {
+  "text": "Space",
+  "start": 12.161,
+  "end": 12.772
+ },
+ {
+  "text": "is",
+  "start": 12.786,
+  "end": 12.925
+ },
+ {
+  "text": "a",
+  "start": 12.939,
+  "end": 12.967
+ },
+ {
+  "text": "near\u2011vacuum",
+  "start": 12.981,
+  "end": 13.744
+ },
+ {
+  "text": "so",
+  "start": 14.133,
+  "end": 14.231
+ },
+ {
+  "text": "there",
+  "start": 14.244,
+  "end": 14.397
+ },
+ {
+  "text": "is",
+  "start": 14.411,
+  "end": 14.508
+ },
+ {
+  "text": "no",
+  "start": 14.522,
+  "end": 14.786
+ },
+ {
+  "text": "medium",
+  "start": 14.8,
+  "end": 15.3
+ },
+ {
+  "text": "for",
+  "start": 15.314,
+  "end": 15.453
+ },
+ {
+  "text": "sound",
+  "start": 15.467,
+  "end": 15.786
+ },
+ {
+  "text": "waves",
+  "start": 15.8,
+  "end": 16.258
+ },
+ {
+  "text": "Astronauts",
+  "start": 16.661,
+  "end": 17.411
+ },
+ {
+  "text": "use",
+  "start": 17.425,
+  "end": 17.633
+ },
+ {
+  "text": "radio",
+  "start": 17.647,
+  "end": 18.119
+ },
+ {
+  "text": "waves",
+  "start": 18.133,
+  "end": 18.55
+ },
+ {
+  "text": "a",
+  "start": 18.772,
+  "end": 18.828
+ },
+ {
+  "text": "type",
+  "start": 18.842,
+  "end": 19.133
+ },
+ {
+  "text": "of",
+  "start": 19.147,
+  "end": 19.286
+ },
+ {
+  "text": "light",
+  "start": 19.3,
+  "end": 19.619
+ },
+ {
+  "text": "to",
+  "start": 19.939,
+  "end": 20.022
+ },
+ {
+  "text": "talk",
+  "start": 20.036,
+  "end": 20.356
+ },
+ {
+  "text": "across",
+  "start": 20.369,
+  "end": 20.703
+ },
+ {
+  "text": "the",
+  "start": 20.717,
+  "end": 20.814
+ },
+ {
+  "text": "emptiness",
+  "start": 20.828,
+  "end": 21.522
+ },
+ {
+  "text": "Radio",
+  "start": 21.925,
+  "end": 22.481
+ },
+ {
+  "text": "waves",
+  "start": 22.494,
+  "end": 22.786
+ },
+ {
+  "text": "can",
+  "start": 22.8,
+  "end": 22.994
+ },
+ {
+  "text": "move",
+  "start": 23.008,
+  "end": 23.314
+ },
+ {
+  "text": "through",
+  "start": 23.328,
+  "end": 23.453
+ },
+ {
+  "text": "the",
+  "start": 23.467,
+  "end": 23.55
+ },
+ {
+  "text": "vacuum",
+  "start": 23.564,
+  "end": 24.161
+ },
+ {
+  "text": "and",
+  "start": 24.231,
+  "end": 24.397
+ },
+ {
+  "text": "reach",
+  "start": 24.411,
+  "end": 24.689
+ },
+ {
+  "text": "the",
+  "start": 24.703,
+  "end": 24.814
+ },
+ {
+  "text": "crew",
+  "start": 24.828,
+  "end": 25.147
+ },
+ {
+  "text": "on",
+  "start": 25.161,
+  "end": 25.244
+ },
+ {
+  "text": "the",
+  "start": 25.258,
+  "end": 25.369
+ },
+ {
+  "text": "International",
+  "start": 25.383,
+  "end": 26.078
+ },
+ {
+  "text": "Space",
+  "start": 26.092,
+  "end": 26.439
+ },
+ {
+  "text": "Station",
+  "start": 26.453,
+  "end": 26.953
+ },
+ {
+  "text": "Like",
+  "start": 27.356,
+  "end": 27.633
+ },
+ {
+  "text": "this",
+  "start": 27.647,
+  "end": 28.078
+ },
+ {
+  "text": "subscribe",
+  "start": 28.328,
+  "end": 28.911
+ },
+ {
+  "text": "and",
+  "start": 29.272,
+  "end": 29.369
+ },
+ {
+  "text": "tap",
+  "start": 29.383,
+  "end": 29.703
+ },
+ {
+  "text": "the",
+  "start": 29.717,
+  "end": 29.814
+ },
+ {
+  "text": "bell",
+  "start": 29.828,
+  "end": 30.119
+ },
+ {
+  "text": "so",
+  "start": 30.175,
+  "end": 30.314
+ },
+ {
+  "text": "you",
+  "start": 30.328,
+  "end": 30.453
+ },
+ {
+  "text": "never",
+  "start": 30.467,
+  "end": 30.744
+ },
+ {
+  "text": "miss",
+  "start": 30.758,
+  "end": 30.967
+ },
+ {
+  "text": "the",
+  "start": 30.981,
+  "end": 31.078
+ },
+ {
+  "text": "next",
+  "start": 31.092,
+  "end": 31.439
+ },
+ {
+  "text": "mystery",
+  "start": 31.453,
+  "end": 32.008
+ },
+ {
+  "text": "and",
+  "start": 32.3,
+  "end": 32.467
+ },
+ {
+  "text": "watch",
+  "start": 32.481,
+  "end": 32.731
+ },
+ {
+  "text": "the",
+  "start": 32.744,
+  "end": 32.856
+ },
+ {
+  "text": "full",
+  "start": 32.869,
+  "end": 33.217
+ },
+ {
+  "text": "video",
+  "start": 33.231,
+  "end": 33.675
+ },
+ {
+  "text": "through",
+  "start": 33.689,
+  "end": 33.856
+ },
+ {
+  "text": "the",
+  "start": 33.869,
+  "end": 33.994
+ },
+ {
+  "text": "link",
+  "start": 34.008,
+  "end": 34.314
+ },
+ {
+  "text": "in",
+  "start": 34.328,
+  "end": 34.397
+ },
+ {
+  "text": "the",
+  "start": 34.411,
+  "end": 34.494
+ },
+ {
+  "text": "description",
+  "start": 34.508,
+  "end": 35.119
+ },
+ {
+  "text": "Got",
+  "start": 35.522,
+  "end": 35.731
+ },
+ {
+  "text": "a",
+  "start": 35.744,
+  "end": 35.786
+ },
+ {
+  "text": "science",
+  "start": 35.8,
+  "end": 36.203
+ },
+ {
+  "text": "question",
+  "start": 36.217,
+  "end": 36.675
+ },
+ {
+  "text": "Ask",
+  "start": 37.204,
+  "end": 37.593
+ },
+ {
+  "text": "it",
+  "start": 37.607,
+  "end": 37.69
+ },
+ {
+  "text": "in",
+  "start": 37.704,
+  "end": 37.773
+ },
+ {
+  "text": "the",
+  "start": 37.787,
+  "end": 37.871
+ },
+ {
+  "text": "comments",
+  "start": 37.885,
+  "end": 38.565
+ },
+ {
+  "text": "Space",
+  "start": 38.973,
+  "end": 39.543
+ },
+ {
+  "text": "is",
+  "start": 39.557,
+  "end": 39.668
+ },
+ {
+  "text": "silent",
+  "start": 39.682,
+  "end": 40.21
+ },
+ {
+  "text": "even",
+  "start": 40.598,
+  "end": 40.765
+ },
+ {
+  "text": "though",
+  "start": 40.779,
+  "end": 40.876
+ },
+ {
+  "text": "the",
+  "start": 40.89,
+  "end": 40.973
+ },
+ {
+  "text": "universe",
+  "start": 40.987,
+  "end": 41.598
+ },
+ {
+  "text": "hums",
+  "start": 41.612,
+  "end": 41.89
+ },
+ {
+  "text": "with",
+  "start": 41.904,
+  "end": 42.043
+ },
+ {
+  "text": "stars",
+  "start": 42.057,
+  "end": 42.654
+ }
+]
