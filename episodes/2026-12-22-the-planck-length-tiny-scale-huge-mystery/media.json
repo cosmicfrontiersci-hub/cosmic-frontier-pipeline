@@ -1,0 +1,90 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_nasa_KSC-08pd2339.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/KSC-08pd2339",
+  "credit": "KSC"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_nasa_PIA20726.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA20726",
+  "credit": "JPL"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_px209690.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-209690/",
+  "credit": "Andrey\u0421"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_px141478.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-141478/",
+  "credit": "Prxton"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_nasa_sts134-s-001.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/sts134-s-001",
+  "credit": "JSC"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_nasa_PIA04921.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA04921",
+  "credit": "JPL"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_nasa_0300724.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/0300724",
+  "credit": "MSFC"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_nasa_PIA07906.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA07906",
+  "credit": "JPL"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_px31613.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-31613/",
+  "credit": "Relaxing_Guru"
+ },
+ {
+  "shot": 10,
+  "file": "media/shot10_nasa_PIA08646.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA08646",
+  "credit": "JPL"
+ },
+ {
+  "shot": 11,
+  "file": "media/shot11_nasa_PIA04624.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA04624",
+  "credit": "JPL"
+ }
+]

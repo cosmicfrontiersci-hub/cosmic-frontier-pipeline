@@ -1,0 +1,652 @@
+[
+ {
+  "text": "What",
+  "start": 0.1,
+  "end": 0.322
+ },
+ {
+  "text": "if",
+  "start": 0.336,
+  "end": 0.419
+ },
+ {
+  "text": "the",
+  "start": 0.433,
+  "end": 0.517
+ },
+ {
+  "text": "tiniest",
+  "start": 0.531,
+  "end": 1.1
+ },
+ {
+  "text": "thing",
+  "start": 1.114,
+  "end": 1.281
+ },
+ {
+  "text": "you",
+  "start": 1.294,
+  "end": 1.406
+ },
+ {
+  "text": "can",
+  "start": 1.419,
+  "end": 1.572
+ },
+ {
+  "text": "picture",
+  "start": 1.586,
+  "end": 2.003
+ },
+ {
+  "text": "is",
+  "start": 2.017,
+  "end": 2.183
+ },
+ {
+  "text": "a",
+  "start": 2.197,
+  "end": 2.267
+ },
+ {
+  "text": "trillion",
+  "start": 2.281,
+  "end": 2.781
+ },
+ {
+  "text": "times",
+  "start": 2.794,
+  "end": 3.156
+ },
+ {
+  "text": "bigger",
+  "start": 3.169,
+  "end": 3.517
+ },
+ {
+  "text": "than",
+  "start": 3.531,
+  "end": 3.642
+ },
+ {
+  "text": "the",
+  "start": 3.656,
+  "end": 3.739
+ },
+ {
+  "text": "true",
+  "start": 3.753,
+  "end": 4.086
+ },
+ {
+  "text": "limit",
+  "start": 4.1,
+  "end": 4.392
+ },
+ {
+  "text": "of",
+  "start": 4.406,
+  "end": 4.475
+ },
+ {
+  "text": "reality",
+  "start": 4.489,
+  "end": 5.086
+ },
+ {
+  "text": "Grab",
+  "start": 5.494,
+  "end": 5.772
+ },
+ {
+  "text": "a",
+  "start": 5.786,
+  "end": 5.842
+ },
+ {
+  "text": "grain",
+  "start": 5.856,
+  "end": 6.119
+ },
+ {
+  "text": "of",
+  "start": 6.133,
+  "end": 6.231
+ },
+ {
+  "text": "sand",
+  "start": 6.244,
+  "end": 6.703
+ },
+ {
+  "text": "and",
+  "start": 6.717,
+  "end": 6.828
+ },
+ {
+  "text": "shrink",
+  "start": 6.842,
+  "end": 7.175
+ },
+ {
+  "text": "it",
+  "start": 7.189,
+  "end": 7.258
+ },
+ {
+  "text": "to",
+  "start": 7.272,
+  "end": 7.342
+ },
+ {
+  "text": "the",
+  "start": 7.356,
+  "end": 7.453
+ },
+ {
+  "text": "size",
+  "start": 7.467,
+  "end": 7.925
+ },
+ {
+  "text": "of",
+  "start": 7.939,
+  "end": 8.008
+ },
+ {
+  "text": "a",
+  "start": 8.022,
+  "end": 8.092
+ },
+ {
+  "text": "proton",
+  "start": 8.106,
+  "end": 8.689
+ },
+ {
+  "text": "Inside",
+  "start": 9.092,
+  "end": 9.619
+ },
+ {
+  "text": "that",
+  "start": 9.633,
+  "end": 9.758
+ },
+ {
+  "text": "proton",
+  "start": 9.772,
+  "end": 10.328
+ },
+ {
+  "text": "the",
+  "start": 10.342,
+  "end": 10.439
+ },
+ {
+  "text": "Planck",
+  "start": 10.453,
+  "end": 10.814
+ },
+ {
+  "text": "length",
+  "start": 10.828,
+  "end": 11.106
+ },
+ {
+  "text": "measures",
+  "start": 11.119,
+  "end": 11.564
+ },
+ {
+  "text": "about",
+  "start": 11.578,
+  "end": 11.869
+ },
+ {
+  "text": "one",
+  "start": 11.883,
+  "end": 12.106
+ },
+ {
+  "text": "point",
+  "start": 12.119,
+  "end": 12.453
+ },
+ {
+  "text": "six",
+  "start": 12.467,
+  "end": 12.772
+ },
+ {
+  "text": "times",
+  "start": 12.786,
+  "end": 13.231
+ },
+ {
+  "text": "ten",
+  "start": 13.244,
+  "end": 13.592
+ },
+ {
+  "text": "to",
+  "start": 13.619,
+  "end": 13.717
+ },
+ {
+  "text": "the",
+  "start": 13.731,
+  "end": 13.828
+ },
+ {
+  "text": "minus",
+  "start": 13.842,
+  "end": 14.369
+ },
+ {
+  "text": "thirty\u2011five",
+  "start": 14.383,
+  "end": 15.008
+ },
+ {
+  "text": "meters",
+  "start": 15.022,
+  "end": 15.592
+ },
+ {
+  "text": "That",
+  "start": 15.994,
+  "end": 16.217
+ },
+ {
+  "text": "is",
+  "start": 16.231,
+  "end": 16.342
+ },
+ {
+  "text": "roughly",
+  "start": 16.356,
+  "end": 16.689
+ },
+ {
+  "text": "fifty\u2011two",
+  "start": 16.703,
+  "end": 17.411
+ },
+ {
+  "text": "quintillion",
+  "start": 17.425,
+  "end": 18.092
+ },
+ {
+  "text": "times",
+  "start": 18.106,
+  "end": 18.481
+ },
+ {
+  "text": "smaller",
+  "start": 18.494,
+  "end": 19.078
+ },
+ {
+  "text": "than",
+  "start": 19.092,
+  "end": 19.217
+ },
+ {
+  "text": "the",
+  "start": 19.231,
+  "end": 19.314
+ },
+ {
+  "text": "proton",
+  "start": 19.328,
+  "end": 19.842
+ },
+ {
+  "text": "itself",
+  "start": 19.856,
+  "end": 20.411
+ },
+ {
+  "text": "At",
+  "start": 20.814,
+  "end": 21.036
+ },
+ {
+  "text": "this",
+  "start": 21.05,
+  "end": 21.231
+ },
+ {
+  "text": "scale",
+  "start": 21.244,
+  "end": 21.606
+ },
+ {
+  "text": "our",
+  "start": 21.619,
+  "end": 21.758
+ },
+ {
+  "text": "laws",
+  "start": 21.772,
+  "end": 22.217
+ },
+ {
+  "text": "of",
+  "start": 22.231,
+  "end": 22.314
+ },
+ {
+  "text": "physics",
+  "start": 22.328,
+  "end": 22.744
+ },
+ {
+  "text": "stop",
+  "start": 22.758,
+  "end": 23.092
+ },
+ {
+  "text": "working",
+  "start": 23.106,
+  "end": 23.619
+ },
+ {
+  "text": "and",
+  "start": 23.633,
+  "end": 23.731
+ },
+ {
+  "text": "space",
+  "start": 23.744,
+  "end": 24.286
+ },
+ {
+  "text": "may",
+  "start": 24.3,
+  "end": 24.564
+ },
+ {
+  "text": "act",
+  "start": 24.578,
+  "end": 24.869
+ },
+ {
+  "text": "like",
+  "start": 24.883,
+  "end": 25.008
+ },
+ {
+  "text": "a",
+  "start": 25.022,
+  "end": 25.078
+ },
+ {
+  "text": "frothy",
+  "start": 25.092,
+  "end": 25.606
+ },
+ {
+  "text": "sea",
+  "start": 25.619,
+  "end": 25.869
+ },
+ {
+  "text": "of",
+  "start": 25.883,
+  "end": 25.967
+ },
+ {
+  "text": "quantum",
+  "start": 25.981,
+  "end": 26.369
+ },
+ {
+  "text": "fluctuations",
+  "start": 26.383,
+  "end": 27.383
+ },
+ {
+  "text": "Like",
+  "start": 27.786,
+  "end": 28.05
+ },
+ {
+  "text": "this",
+  "start": 28.064,
+  "end": 28.481
+ },
+ {
+  "text": "subscribe",
+  "start": 28.731,
+  "end": 29.314
+ },
+ {
+  "text": "and",
+  "start": 29.675,
+  "end": 29.772
+ },
+ {
+  "text": "tap",
+  "start": 29.786,
+  "end": 30.092
+ },
+ {
+  "text": "the",
+  "start": 30.106,
+  "end": 30.189
+ },
+ {
+  "text": "bell",
+  "start": 30.203,
+  "end": 30.467
+ },
+ {
+  "text": "so",
+  "start": 30.55,
+  "end": 30.675
+ },
+ {
+  "text": "you",
+  "start": 30.689,
+  "end": 30.814
+ },
+ {
+  "text": "never",
+  "start": 30.828,
+  "end": 31.078
+ },
+ {
+  "text": "miss",
+  "start": 31.092,
+  "end": 31.328
+ },
+ {
+  "text": "next",
+  "start": 31.342,
+  "end": 31.647
+ },
+ {
+  "text": "mystery",
+  "start": 31.661,
+  "end": 32.203
+ },
+ {
+  "text": "and",
+  "start": 32.494,
+  "end": 32.647
+ },
+ {
+  "text": "watch",
+  "start": 32.661,
+  "end": 32.911
+ },
+ {
+  "text": "full",
+  "start": 32.925,
+  "end": 33.217
+ },
+ {
+  "text": "video",
+  "start": 33.231,
+  "end": 33.661
+ },
+ {
+  "text": "through",
+  "start": 33.675,
+  "end": 33.925
+ },
+ {
+  "text": "link",
+  "start": 33.939,
+  "end": 34.217
+ },
+ {
+  "text": "in",
+  "start": 34.231,
+  "end": 34.3
+ },
+ {
+  "text": "description",
+  "start": 34.314,
+  "end": 34.939
+ },
+ {
+  "text": "Got",
+  "start": 35.342,
+  "end": 35.55
+ },
+ {
+  "text": "a",
+  "start": 35.564,
+  "end": 35.606
+ },
+ {
+  "text": "science",
+  "start": 35.619,
+  "end": 36.022
+ },
+ {
+  "text": "question",
+  "start": 36.036,
+  "end": 36.494
+ },
+ {
+  "text": "Ask",
+  "start": 37.012,
+  "end": 37.401
+ },
+ {
+  "text": "it",
+  "start": 37.415,
+  "end": 37.498
+ },
+ {
+  "text": "in",
+  "start": 37.512,
+  "end": 37.581
+ },
+ {
+  "text": "the",
+  "start": 37.595,
+  "end": 37.679
+ },
+ {
+  "text": "comments",
+  "start": 37.693,
+  "end": 38.373
+ },
+ {
+  "text": "What",
+  "start": 38.781,
+  "end": 39.004
+ },
+ {
+  "text": "if",
+  "start": 39.018,
+  "end": 39.101
+ },
+ {
+  "text": "the",
+  "start": 39.115,
+  "end": 39.212
+ },
+ {
+  "text": "tiniest",
+  "start": 39.226,
+  "end": 39.795
+ },
+ {
+  "text": "thing",
+  "start": 39.809,
+  "end": 39.976
+ },
+ {
+  "text": "you",
+  "start": 39.99,
+  "end": 40.101
+ },
+ {
+  "text": "can",
+  "start": 40.115,
+  "end": 40.254
+ },
+ {
+  "text": "picture",
+  "start": 40.268,
+  "end": 40.684
+ },
+ {
+  "text": "is",
+  "start": 40.698,
+  "end": 40.865
+ },
+ {
+  "text": "a",
+  "start": 40.879,
+  "end": 40.948
+ },
+ {
+  "text": "trillion",
+  "start": 40.962,
+  "end": 41.462
+ },
+ {
+  "text": "times",
+  "start": 41.476,
+  "end": 41.837
+ },
+ {
+  "text": "bigger",
+  "start": 41.851,
+  "end": 42.198
+ },
+ {
+  "text": "than",
+  "start": 42.212,
+  "end": 42.337
+ },
+ {
+  "text": "true",
+  "start": 42.351,
+  "end": 42.684
+ },
+ {
+  "text": "limit",
+  "start": 42.698,
+  "end": 42.99
+ },
+ {
+  "text": "of",
+  "start": 43.004,
+  "end": 43.073
+ },
+ {
+  "text": "reality",
+  "start": 43.087,
+  "end": 43.67
+ }
+]
