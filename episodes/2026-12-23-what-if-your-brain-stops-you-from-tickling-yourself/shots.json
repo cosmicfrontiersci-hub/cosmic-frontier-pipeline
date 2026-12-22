@@ -1,0 +1,218 @@
+[
+ {
+  "id": 1,
+  "at": "Your brain stops you",
+  "desc": "Your brain stops you from feeling your own tickles.",
+  "text": "Your brain stops you from feeling your own tickles.",
+  "queries": [
+   [
+    "pixabay_video",
+    "brain neurons"
+   ],
+   [
+    "pixabay_video",
+    "nebula"
+   ],
+   [
+    "nasa_image",
+    "planetary nebula"
+   ]
+  ],
+  "pick": "nasa_ACD17-0168-001",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "When you try to",
+  "desc": "When you try to touch yourself, a prediction signal races ahead of the touch.",
+  "text": "When you try to touch yourself, a prediction signal races ahead of the touch.",
+  "queries": [
+   [
+    "pixabay_video",
+    "prediction signal"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "hubble deep field"
+   ]
+  ],
+  "pick": "px295178",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "That prediction tells the",
+  "desc": "That prediction tells the nervous system the sensation is expected, so the brain",
+  "text": "That prediction tells the nervous system the sensation is expected, so the brain dampens the response.",
+  "queries": [
+   [
+    "pixabay_video",
+    "dampened response"
+   ],
+   [
+    "pixabay_video",
+    "black hole"
+   ],
+   [
+    "nasa_image",
+    "event horizon telescope"
+   ]
+  ],
+  "pick": "nasa_KSC-08pd2693",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Imagine a phone that",
+  "desc": "Imagine a phone that knows a notification and mutes it before you hear it.",
+  "text": "Imagine a phone that knows a notification and mutes it before you hear it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "notification mute"
+   ],
+   [
+    "pixabay_video",
+    "star field"
+   ],
+   [
+    "nasa_image",
+    "globular cluster"
+   ]
+  ],
+  "pick": "nasa_hubble-catches-stellar-exodus-in-action_17644845341_o",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Because the brain knows",
+  "desc": "Because the brain knows the movement, the tickle loses its surprise and the nerv",
+  "text": "Because the brain knows the movement, the tickle loses its surprise and the nerves fire weakly.",
+  "queries": [
+   [
+    "pixabay_video",
+    "surprise loss"
+   ],
+   [
+    "pixabay_video",
+    "cosmic microwave background"
+   ],
+   [
+    "nasa_image",
+    "cosmic microwave background"
+   ]
+  ],
+  "pick": "nasa_01pp1175",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "This is why a",
+  "desc": "This is why a feather from a friend can make you squirm while your own hand feel",
+  "text": "This is why a feather from a friend can make you squirm while your own hand feels dull.",
+  "queries": [
+   [
+    "pixabay_video",
+    "feather"
+   ],
+   [
+    "pixabay_video",
+    "saturn rings"
+   ],
+   [
+    "nasa_image",
+    "saturn rings"
+   ]
+  ],
+  "pick": "nasa_PIA11142",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [
+   [
+    "pixabay_video",
+    "subscribe button"
+   ],
+   [
+    "pixabay_video",
+    "milky way"
+   ],
+   [
+    "nasa_image",
+    "galactic center"
+   ]
+  ],
+  "pick": "nasa_PIA12348",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [
+   [
+    "pixabay_video",
+    "video link"
+   ],
+   [
+    "pixabay_video",
+    "earth from space"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ]
+  ],
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. Your brain stops you from feeling your own tickles.",
+  "text": "Ask it in the comments. Your brain stops you from feeling your own tickles.",
+  "queries": [
+   [
+    "pixabay_video",
+    "comments section"
+   ],
+   [
+    "pixabay_video",
+    "andromeda galaxy"
+   ],
+   [
+    "nasa_image",
+    "hubble deep field"
+   ]
+  ],
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ }
+]
