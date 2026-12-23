@@ -1,0 +1,174 @@
+[
+ {
+  "id": 1,
+  "at": "Can a pot really",
+  "desc": "Can a pot really turn minutes into seconds?",
+  "text": "Can a pot really turn minutes into seconds?",
+  "queries": [],
+  "label": "Can pot speed time",
+  "pick": "card1",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Grab a sealed pressure",
+  "desc": "Grab a sealed pressure cooker and fill it with water and some pasta.",
+  "text": "Grab a sealed pressure cooker and fill it with water and some pasta.",
+  "queries": [
+   [
+    "pixabay_video",
+    "pressure cooker"
+   ],
+   [
+    "pixabay_video",
+    "pasta boiling"
+   ],
+   [
+    "pixabay_photo",
+    "pressure cooker"
+   ],
+   [
+    "pixabay_photo",
+    "pasta boiling"
+   ]
+  ],
+  "label": "Fill cooker with pasta",
+  "pick": "px145473",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "When the lid locks,",
+  "desc": "When the lid locks, steam cannot escape and the pressure inside climbs.",
+  "text": "When the lid locks, steam cannot escape and the pressure inside climbs.",
+  "queries": [
+   [
+    "pixabay_video",
+    "pressure cooker lid"
+   ],
+   [
+    "pixabay_photo",
+    "pressure cooker lid"
+   ]
+  ],
+  "label": "Lid locks steam",
+  "pick": "card3",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Higher pressure pushes water",
+  "desc": "Higher pressure pushes water molecules closer together, raising the boiling poin",
+  "text": "Higher pressure pushes water molecules closer together, raising the boiling point to about one hundred twenty degrees Celsius.",
+  "queries": [
+   [
+    "pixabay_video",
+    "boiling water"
+   ],
+   [
+    "pixabay_video",
+    "pressure heat"
+   ],
+   [
+    "pixabay_photo",
+    "boiling water"
+   ],
+   [
+    "pixabay_photo",
+    "pressure heat"
+   ]
+  ],
+  "label": "Higher pressure raises boil",
+  "pick": "px95471",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Hotter water cooks food",
+  "desc": "Hotter water cooks food faster, just like a sprint on a smooth track.",
+  "text": "Hotter water cooks food faster, just like a sprint on a smooth track.",
+  "queries": [
+   [
+    "pixabay_video",
+    "running track"
+   ],
+   [
+    "pixabay_photo",
+    "running track"
+   ]
+  ],
+  "label": "Hot water cooks fast",
+  "pick": "card5",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [],
+  "label": "Subscribe and bell",
+  "pick": "card6",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [],
+  "label": "Watch full video",
+  "pick": "card7",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments.",
+  "text": "Ask it in the comments.",
+  "queries": [],
+  "label": "Ask in comments",
+  "pick": "card8",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Tell us which experiment",
+  "desc": "Tell us which experiment or topic you want next, we read every comment.",
+  "text": "Tell us which experiment or topic you want next, we read every comment.",
+  "queries": [],
+  "label": "Suggest next experiment",
+  "pick": "card9",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "So remember, can a",
+  "desc": "So remember, can a pot really turn minutes into seconds?",
+  "text": "So remember, can a pot really turn minutes into seconds?",
+  "queries": [],
+  "label": "Can pot speed time",
+  "pick": "card10",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
