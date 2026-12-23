@@ -89,7 +89,34 @@ def nasa_image(q):
     return found[:NASA_PER]
 
 
-SOURCES = {"pixabay_video": pixabay_video, "nasa_image": nasa_image}
+PHOTO_BAD = {"ai", "generated", "midjourney", "diffusion", "illustration", "cartoon", "anime", "fantasy", "religion", "religious", "god", "portrait",
+             "selfie", "face", "woman", "man", "girl", "boy", "people", "person", "model", "logo", "text", "watermark", "poster", "wallpaper", "icon",
+             "cursor", "meme", "emoji", "greenscreen", "banner", "sign", "typography", "quote", "advertising", "brand", "gun", "weapon", "blood",
+             "cigarette", "alcohol", "beer", "wine", "nude", "sexy", "baby", "child", "children", "kid", "kids"}
+
+
+def _stems(text):
+    return {w[:5] for w in re.findall(r"[a-z]+", text.lower()) if len(w) > 2 and w not in STOP}
+
+
+def pixabay_photo(q):
+    """Real photographs that name the thing in the query (tags must match the query words). 1280 px wide."""
+    import math
+    url = "https://pixabay.com/api/?" + urllib.parse.urlencode({"key": pixabay_key(), "q": q, "image_type": "photo", "per_page": 30,
+                                                               "safesearch": "true", "min_width": 1280, "order": "popular"})
+    out, qs = [], _stems(q)
+    for h in http_json(url).get("hits", []):
+        tags = {t.strip().lower() for t in h.get("tags", "").split(",")}
+        tag_words = {w for t in tags for w in t.split()}
+        if tag_words & PHOTO_BAD or not (qs & _stems(" ".join(tags))):
+            continue  # must literally show what the query names
+        out.append({"src": "pixabay", "kind": "image", "id": f"pxi{h['id']}", "page": h["pageURL"], "url": h.get("largeImageURL") or h["webformatURL"],
+                    "w": 1280, "h": 853, "thumb": h.get("webformatURL"), "credit": h.get("user", ""), "tags": sorted(tags),
+                    "pop": math.log10(h.get("downloads", 0) + 1)})
+    return out[:12]
+
+
+SOURCES = {"pixabay_video": pixabay_video, "nasa_image": nasa_image, "pixabay_photo": pixabay_photo}
 
 
 def candidates(slug):
@@ -273,7 +300,7 @@ def sane(c):
 
 
 def vision_pick(pool, shot, title):
-    """Ask the vision model (picture editor) which of the best candidates really fits this narration; None if it is unavailable."""
+    """Picture editor. Returns the accepted candidate, False if the editor rejected every candidate, None if no vision model is available."""
     try:
         import vision
     except Exception:
@@ -287,21 +314,53 @@ def vision_pick(pool, shot, title):
         if ok:
             return group[ok[0] - 1]
         tried += 4
-    print(f"  (picture editor rejected all candidates for shot {shot['id']}; using the best rule-based pick)", flush=True)
-    return None
+    return False
+
+
+ASTRO = re.compile(r"galax|nebula|black hole|\bsun\b|solar|\bmoon\b|lunar|\bmars\b|jupiter|saturn|venus|mercury|neptune|uranus|pluto|planet|supernova|comet|"
+                   r"asteroid|milky way|aurora|hubble|webb|telescope|\bspace\b|cosmic|cosmos|universe|\bstars?\b|stellar|orbit|light-year|light year|pulsar|"
+                   r"quasar|eclipse|big bang|voyager|nasa|astronaut|exoplanet|neutron star|white dwarf|red giant|betelgeuse|andromeda|event horizon", re.I)
+CTA = re.compile(r"subscribe|tap the bell|the bell\b|in the comments|link in the description|full video", re.I)
+ASTRO_TAGS = SCI_OK - {"physics", "quantum", "atom", "atoms", "atomic", "molecule", "molecules", "particle", "particles", "electron", "laboratory", "lab",
+                       "chemistry", "chemical", "experiment", "science", "scientific", "microscope", "plasma"}
+
+
+def concept_card(ep, s):
+    """A branded card with the key idea in big words: always matches the sentence, used when no real picture clearly does."""
+    from cards import make_card
+    d = ep / "cards"
+    d.mkdir(exist_ok=True)
+    text = s.get("text") or s.get("desc", "")
+    if CTA.search(text):
+        head, sub = ("Like and subscribe", "Tap the bell") if re.search(r"subscribe|bell", text, re.I) else ("Ask your question", "In the comments")
+    else:
+        head, sub = s.get("label") or (s["queries"][0][1] if s["queries"] else "") or " ".join(text.split()[:3]), ""
+    f = d / f"card{s['id']:02d}.jpg"
+    make_card(f, head, sub, s["id"])
+    u = f.resolve().as_uri()
+    return {"src": "card", "kind": "image", "id": f"card{s['id']}", "page": "generated", "url": u, "thumb": u, "w": 2000, "h": 2000,
+            "credit": "Cosmic Frontier Science", "tags": [], "pop": 0}
+
+
+def relevant(c, s):
+    """The candidate's own words (tags / title) share a word with what this shot is about."""
+    want = _stems(" ".join(q for _, q in s["queries"]) + " " + (s.get("label") or ""))
+    have = _stems(" ".join(c.get("tags", [])) + " " + c.get("title", ""))
+    return bool(want & have)
 
 
 def auto(slug, fmt="short"):
-    """Pick footage for every shot by resolution, duration and tag match. Needs words.json (run tts.py first)."""
-    import random
+    """Pick footage for every shot. A picture is used only when it clearly matches the sentence (relevant words + the vision editor);
+    otherwise the shot becomes a concept card. Space footage is used only for sentences about space. Needs words.json (run tts.py first)."""
     sys.path.insert(0, str(pathlib.Path(__file__).parent))
     from prep import shot_times, probe_duration, TAIL
     ep = episode_dir(slug)
     shots = json.loads((ep / "shots.json").read_text())
     try:
-        title = json.loads((ep / "metadata.json").read_text()).get("title", slug)
+        meta = json.loads((ep / "metadata.json").read_text())
     except Exception:
-        title = slug
+        meta = {}
+    title, theme = meta.get("title", slug), meta.get("playlist", "")
     words = json.loads((ep / "words.json").read_text())
     total = round(probe_duration(ep / "voice.mp3") + TAIL, 2)
     times = shot_times(words, shots, total)
@@ -311,62 +370,60 @@ def auto(slug, fmt="short"):
             used |= {m["file"].split("_", 1)[1].rsplit(".", 1)[0] for m in json.loads(mj.read_text())}
         except Exception:
             pass
-    cache, cands_out, motions, here, count = {}, {}, ["in", "out", "in", "pan"], {}, {}
+    cache, cands_out, motions, here, count, ncards = {}, {}, ["in", "out", "in", "pan"], {}, {}, 0
+
+    def search(src, q):
+        if (src, q) not in cache:  # NASA and Pixabay results for the same words must not share a cache entry
+            try:
+                cache[(src, q)] = SOURCES[src](q) if src != "pixabay_video" else pixabay_search(q)
+            except Exception as e:
+                print(f"  ({src} search for {q!r} failed: {str(e)[:80]})", flush=True)
+                cache[(src, q)] = []
+        return cache[(src, q)]
+
     for shot_no, (s, (start, dur)) in enumerate(zip(shots, times)):
-        pool = []
-        for src, q in s["queries"]:
-            if (src, q) not in cache:  # NASA and Pixabay results for the same words must not share a cache entry
-                try:
-                    cache[(src, q)] = pixabay_search(q) if src == "pixabay_video" else nasa_image(q)
-                except Exception as e:
-                    print(f"  ({src} search for {q!r} failed: {str(e)[:80]})", flush=True)
-                    cache[(src, q)] = []
-            pool += [(score(c, q, dur), c) for c in cache[(src, q)]]
-        pool = [(sc, c) for sc, c in pool if c["id"] not in used and shot_no - here.get(c["id"], -99) > 40 and count.get(c["id"], 0) < 2]
-        if any(c["src"] == "nasa" for _, c in pool):
-            pool = [(sc, c) for sc, c in pool if c["src"] == "nasa"]  # real NASA / Hubble / Webb imagery whenever it exists
-        pool.sort(key=lambda x: -x[0])
-        good = []
-        for sc, c in pool:  # best-scoring clips whose preview image passes the sanity check
-            if sane(c):
-                good.append((sc, c))
-            if len(good) >= 5:
-                break
-        pool = good
-        if not pool:  # fall back to safe generic footage (same strict filters)
-            for q in ("space stars", "galaxy", "nebula", "milky way", "planet", "black hole", "supernova", "earth from space"):
-                if ("pixabay_video", q) not in cache:
-                    try:
-                        cache[("pixabay_video", q)] = pixabay_search(q)
-                    except Exception:
-                        cache[("pixabay_video", q)] = []
-                pool += [(score(c, q, dur), c) for c in cache[("pixabay_video", q)] if c["id"] not in used and shot_no - here.get(c["id"], -99) > 40 and sane(c)]
-                if len(pool) >= 3:
-                    break
+        text = s.get("text") or s.get("desc", "")
+        spacey = bool(ASTRO.search(text + " " + " ".join(q for _, q in s["queries"])))
+        best, pool = None, []
+        if not CTA.search(text):
+            def free(c):
+                return c["id"] not in used and shot_no - here.get(c["id"], -99) > 40 and count.get(c["id"], 0) < 2
+            for src, q in s["queries"]:
+                pool += [(score(c, q, dur), c) for c in search(src, q)]
+            pool = [(sc, c) for sc, c in pool if free(c)]
+            if not spacey:  # no space pictures for a sentence that is not about space
+                pool = [(sc, c) for sc, c in pool if c["src"] != "nasa" and not ({w for t in c.get("tags", []) for w in t.split()} & ASTRO_TAGS)]
+            pool = [(sc, c) for sc, c in pool if relevant(c, s)]  # the picture must literally name what the sentence is about
+            if spacey and any(c["src"] == "nasa" for _, c in pool):
+                pool = [(sc, c) for sc, c in pool if c["src"] == "nasa"]  # real NASA / Hubble / Webb imagery whenever it exists
             pool.sort(key=lambda x: -x[0])
-        if not pool:  # second fallback: generic NASA imagery, and clips used in recent episodes are allowed again
-            for src, q in [("nasa_image", x) for x in ("galaxy", "nebula", "star", "planet", "black hole", "earth", "sun")] + \
-                          [("pixabay_video", x) for x in ("space stars", "galaxy", "nebula", "planet", "earth from space", "science")]:
-                try:
-                    cache.setdefault((src, q), pixabay_search(q) if src == "pixabay_video" else nasa_image(q))
-                except Exception:
-                    cache[(src, q)] = []
-                pool += [(score(c, q, dur), c) for c in cache[(src, q)] if shot_no - here.get(c["id"], -99) > 8 and count.get(c["id"], 0) < 4 and sane(c)]
-                if len(pool) >= 3:
+            good = []
+            for sc, c in pool:  # best-scoring candidates whose preview image passes the sanity check
+                if c["kind"] == "image" and c["src"] == "pixabay" or sane(c):
+                    good.append((sc, c))
+                if len(good) >= 5:
                     break
-            pool.sort(key=lambda x: -x[0])
-        if not pool and cands_out:  # last resort: keep the previous shot's footage rather than losing the whole video
-            prev = next(reversed(cands_out.values()))
-            pool = [(0, prev[0])]
-            print(f"  no footage found for shot {s['id']}; reusing the previous shot's clip", flush=True)
-        if not pool:
-            raise SystemExit(f"No usable footage for shot {s['id']} ({s['queries']})")
-        best = vision_pick(pool, s, title) or pool[0][1]
+            pool = good
+            if not pool and spacey:  # a space sentence with no exact match: generic space backdrop (same strict filters)
+                for q in ("space stars", "galaxy", "nebula", "milky way", "planet", "black hole", "supernova", "earth from space"):
+                    pool += [(score(c, q, dur), c) for c in search("pixabay_video", q) if free(c) and sane(c)]
+                    if len(pool) >= 3:
+                        break
+                pool.sort(key=lambda x: -x[0])
+            if pool:
+                vp = vision_pick(pool, s, title)
+                best = pool[0][1] if vp is None else (vp or None)
+                if vp is False:
+                    print(f"  (picture editor rejected all candidates for shot {s['id']}: concept card)", flush=True)
+        if best is None:
+            best = concept_card(ep, s)
+            ncards += 1
         here[best["id"]] = shot_no  # a clip may come back only after 40 other shots, and at most twice
         count[best["id"]] = count.get(best["id"], 0) + 1
-        cands_out[str(s["id"])] = [c for _, c in pool[:5]]
+        cands_out[str(s["id"])] = [best] + [c for _, c in pool[:4] if c["id"] != best["id"]]
         s.update(pick=best["id"], fit="cover", motion=motions[(s["id"] - 1) % 4], pool=s["id"])
-        print(f"shot {s['id']:>3} {dur:4.1f}s  {best['id']:<14} {best.get('w')}x{best.get('h')}  {s['queries'][0][1]}")
+        print(f"shot {s['id']:>3} {dur:4.1f}s  {best['id']:<14} {best.get('src'):<7} {s.get('label') or (s['queries'][0][1] if s['queries'] else '')}")
+    print(f"{ncards} of {len(shots)} shots are concept cards", flush=True)
     (ep / "candidates.json").write_text(json.dumps(cands_out, indent=1))
     (ep / "shots.json").write_text(json.dumps(shots, indent=1))
 

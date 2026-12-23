@@ -28,6 +28,27 @@ Answer with one JSON object only."""
 FORBIDDEN = ("welcome back", "hello guys", "in this video", "smash that")
 
 
+def _words(x):
+    return {w[:5] for w in re.findall(r"[a-z]+", (x or "").lower()) if len(w) > 3}
+
+
+def repeats_earlier(data, fmt, n=200):
+    """True when this script's topic or title duplicates a video already made (any slot, last n episodes)."""
+    topic = (data.get("topic") or "").strip().lower()
+    tw = _words(data.get("title"))
+    for m in sorted(EPISODES.glob("*/metadata.json"), reverse=True)[:n]:
+        try:
+            d = json.loads(m.read_text())
+        except Exception:
+            continue
+        if topic and not topic.startswith("news:") and topic == (d.get("topic") or "").strip().lower() and d.get("format") == fmt:
+            return f"topic '{data.get('topic')}' was already published as '{d.get('title')}'"
+        ow = _words(d.get("title"))
+        if tw and ow and len(tw & ow) / len(tw | ow) >= 0.6:
+            return f"title is almost the same as the earlier video '{d.get('title')}'"
+    return ""
+
+
 def recent_titles(n=60):
     out = []
     for m in sorted(EPISODES.glob("*/metadata.json"), reverse=True)[:n]:
@@ -65,7 +86,16 @@ def topic_options(playlist, k=8, kind=None):
             pass
     used |= spare_topics()
     used |= {v["topic"] for kk, v in load_plans().items() if kk != kind}  # announced to viewers for another slot
-    free = [t for t in pool if t["topic"] not in used] or pool
+    free = [t for t in pool if t["topic"] not in used]
+    if not free:  # pool used up: never random repeats; the topic published longest ago comes back first
+        last = {}
+        for m in sorted(EPISODES.glob("*/metadata.json")):
+            try:
+                last[json.loads(m.read_text()).get("topic")] = m.parent.name
+            except Exception:
+                pass
+        free = sorted(pool, key=lambda t: last.get(t["topic"], ""))[:max(k, 8)]
+        print("WARNING: every vetted topic has been used; reusing the oldest ones (grow_topics.py should have refilled the bank)", flush=True)
     random.shuffle(free)
     dem_f = CFG_DIR / "topic_demand.json"
     if dem_f.exists():  # proven demand first (weekly YouTube scan of the last 30 days)
@@ -398,29 +428,36 @@ def fallback_queries(chunks):
 
 
 def shot_queries(chunks, title):
+    """-> list of (queries, label) per chunk. label = short on-screen headline used by the concept card."""
     try:
         return _llm_shot_queries(chunks, title)
-    except Exception as e:  # LLM down: pick footage by keywords so the slot still goes out
+    except Exception as e:  # LLM down: pick footage by keywords; shots without a keyword match become concept cards
         print(f"(footage queries by keyword fallback: {str(e)[:80]})", flush=True)
-        return fallback_queries(chunks)
+        return [(q, "") for q in fallback_queries(chunks)]
 
 
 def _llm_shot_queries(chunks, title):
     numbered = "\n".join(f"{i + 1}. {c}" for i, c in enumerate(chunks))
-    data, _ = chat_json("You choose stock footage for a science video. Answer with one JSON object only.", (
-        f"Video: {title}\nFor each numbered narration chunk give 2 stock-footage search queries of 1-3 words "
-        "that a free library like Pixabay or NASA would have. ONLY real space and science imagery: galaxies, nebulae, stars, black holes, "
-        "the Sun, planets, the Moon, Earth from space, telescopes, atoms, particles, laboratory scenes, or the specific everyday object the "
-        "narration names (ice, water drop, coin, balloon). NEVER people, animals, cities, buildings, vehicles, religion, text, logos or screens. "
-        "When the narration NAMES a real object or phenomenon, name it exactly (Andromeda galaxy, Ring Nebula, Hubble Deep Field, cosmic microwave background, Crab Nebula, Saturn rings). "
-        "When the narration is an abstract idea, a thought experiment or an analogy, choose the closest cosmic visual (nebula, galaxy, stars, "
-        "milky way, black hole). Concrete visual nouns only.\n"
-        f'Return {{"queries": [["q1","q2"], ...]}} with exactly {len(chunks)} items.\n\n{numbered}'),
-        max_tokens=4096, temperature=0.4)
-    q = data.get("queries", [])
-    while len(q) < len(chunks):
-        q.append(["space", "stars"])
-    return q[:len(chunks)]
+    data, _ = chat_json("You choose pictures for a science video so that every picture matches the sentence being spoken. Answer with one JSON object only.", (
+        f"Video: {title}\nFor each numbered narration chunk return:\n"
+        "- q: 1 or 2 search queries of 1-3 words for free stock footage or photos (Pixabay, NASA). Each query names the specific thing the "
+        "narration literally talks about: the object, material, instrument, planet, particle, body part or phenomenon "
+        "(feather, brain scan, popcorn kernel, lightning, magnet, laboratory, atom model, Saturn rings, Andromeda galaxy, Hubble Deep Field). "
+        "Use space imagery (galaxies, nebulae, stars, black holes, Sun, planets, Moon, Earth from space) ONLY when the narration is about space or astronomy. "
+        "For everyday physics, chemistry, biology or quantum topics use the real everyday object or lab scene, never galaxies as decoration. "
+        "NEVER people's faces, animals (unless named), cities, vehicles, religion, text, logos or screens. "
+        "If nothing concrete can be shown (abstract idea, analogy, thought experiment, a call to like/subscribe/comment, a question to the viewer), return q as an empty list.\n"
+        "- label: a 2-4 word on-screen headline for this chunk in plain words, no quotes (for example: Prediction signal, 8 minutes old, No air no sound).\n"
+        f'Return {{"shots": [{{"q": ["q1","q2"], "label": "..."}}, ...]}} with exactly {len(chunks)} items.\n\n{numbered}'),
+        max_tokens=4096, temperature=0.3)
+    items = data.get("shots") or []
+    out = []
+    for i in range(len(chunks)):
+        it = items[i] if i < len(items) and isinstance(items[i], dict) else {}
+        q = [str(x).strip() for x in (it.get("q") or []) if str(x).strip()][:2]
+        label = re.sub(r"[^A-Za-z0-9 ,'-]", "", str(it.get("label") or "")).strip()[:40]
+        out.append((q, label))
+    return out
 
 
 NASA_VARIANTS = {
@@ -449,14 +486,14 @@ def write_episode(slug, kind, data, publish_at, playlist, fmt):
     chunks = chunk_script(script, 12 if fmt == "short" else 13)
     qs = shot_queries(chunks, data.get("title", slug))
     shots = []
-    for i, (c, q) in enumerate(zip(chunks, qs), 1):
+    for i, (c, (q, label)) in enumerate(zip(chunks, qs), 1):
         at = " ".join(c.split()[:4])
-        qq = [["pixabay_video", x] for x in q[:2]]
-        for x in q[:2]:  # real NASA imagery first: a specific, varied NASA query for every cosmic query
+        qq = [["pixabay_video", x] for x in q[:2]] + [["pixabay_photo", x] for x in q[:2]]
+        for x in q[:2]:  # real NASA imagery: a specific, varied NASA query for every cosmic query
             if COSMIC.search(x.lower()):
                 v = next((vs for k, vs in NASA_VARIANTS.items() if k in x.lower()), None)
                 qq.append(["nasa_image", v[i % len(v)] if v and len(x.split()) <= 2 else x])
-        shots.append({"id": i, "at": at, "desc": c[:80], "text": c, "queries": qq})
+        shots.append({"id": i, "at": at, "desc": c[:80], "text": c, "queries": qq, "label": label or (q[0] if q else "")})
     (ep / "shots.json").write_text(json.dumps(shots, indent=1))
     tags_line = " ".join(dict.fromkeys(["#space", "#science", "#physics", "#universe"] +
                                        ["#" + re.sub(r"[^A-Za-z0-9]", "", h.lstrip("#")) for h in data.get("hashtags", [])][:3] +
@@ -505,7 +542,7 @@ def make_video(kind, publish_at, date):
               "proven YouTube demand in the last 30 days, so prefer the first ones. Each has verified facts, its recent demand and the "
               f"title of the best-performing recent video: learn from that video's angle but never copy its title. {json.dumps(options)}\n"
               "Do not add speculative or exaggerated claims; every statement must be true. The title must describe exactly what the script covers.\n"
-              f"Do not repeat or closely copy these recent titles: {json.dumps(recent_titles())}\n"
+              f"Do not repeat or closely copy these recent titles: {json.dumps(recent_titles(120))}\n"
               + (f"Fresh science headlines you may use if one fits the theme (otherwise pick a strong evergreen topic): {json.dumps(news)}\n" if news else "")
               + "description_p1: 2-3 sentences, the first one a punchy hook in plain words, keyword-rich. "
               "description_p2: 2-3 sentences that add one more fact and invite viewers to subscribe to Cosmic Frontier Science.")
@@ -521,11 +558,12 @@ def make_video(kind, publish_at, date):
                 data, prov = ask_long(STYLE, prompt, options)
             else:
                 data, prov = ask(STYLE, prompt, kind, hint, max_tokens=3000)
-            issues = fact_check(data["script"], kind, prov)
+            dup = None if forced else repeats_earlier(data, fmt)
+            issues = [f"REPEAT: {dup}. Choose a different topic from the list that has not been used"] if dup else fact_check(data["script"], kind, prov)
             if not issues:
                 break
-            prompt = base + "\nA fact-checker rejected your last script. These statements were false: " + "; ".join(issues) + \
-                ". Write a completely new script on a solid topic from the list, with only true statements."
+            prompt = base + "\nYour last script was rejected: " + "; ".join(issues) + \
+                (". Write a completely new script on a DIFFERENT, unused topic from the list. " if any(i.startswith("REPEAT") for i in issues) else ". Write a completely new script on a solid topic from the list, with only true statements.")
         if issues:
             raise SystemExit("Fact-check failed 4 times; nothing will be uploaded for this slot: " + "; ".join(issues))
     except (RuntimeError, SystemExit) as e:

@@ -199,13 +199,15 @@ jobs:
         if: needs.check.outputs.kind == 'spares'
         timeout-minutes: 15
         continue-on-error: true
-        run: python3 scripts/make_spares.py
+        run: |
+          python3 scripts/grow_topics.py || true
+          python3 scripts/make_spares.py
 
       - name: Save spare scripts
         if: always() && needs.check.outputs.kind == 'spares'
         run: |
-          git add config/spares
-          git diff --cached --quiet || git commit -m "Top up spare scripts"
+          git add config/spares config/topics.json
+          git diff --cached --quiet || git commit -m "Top up spare scripts and topic bank"
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
 
       - name: Weekly topic demand scan
