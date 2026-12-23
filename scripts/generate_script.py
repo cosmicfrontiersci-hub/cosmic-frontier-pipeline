@@ -25,6 +25,21 @@ RULES:
 TITLE (35-55 characters, no hashtags, at most one ALL-CAPS word), pick one formula: everyday object x cosmic extreme ("The Deadly Power of a Coin-Sized Black Hole"); "What If" + one concrete change ("What If Ice Sank Instead of Floating?"); impossible/shouldn't exist ("Why the Sun Shouldn't Be Shining at All"); exact big number + why; short object + feeling ("This Star Is Too Big to Exist"); fresh discovery reveal.
 Answer with one JSON object only."""
 
+ANGLES = [
+    "SCALE SHOCK: compare two sizes, ages or speeds the viewer can picture (a coin vs a galaxy, a second vs billions of years) and end on the biggest comparison.",
+    "WHAT IF: one concrete change to a familiar thing, then follow the real physics step by step to a surprising ending.",
+    "MYTH BUSTER: open with a belief most people hold, say plainly that it is wrong, then show what is really true.",
+    "UNSOLVED MYSTERY: show what science knows for certain, then the one question nobody can answer yet, and why it matters.",
+    "TRY IT YOURSELF: start from something a student can do or notice today at home or at school, then explain the science behind it.",
+    "YOU VS THE UNIVERSE: put the viewer's own body, hand or eye inside the story so the science feels personal.",
+    "HOW DO WE KNOW: explain the clever experiment or measurement that proved this, so viewers learn how scientists think.",
+    "TWO MINDS: give one simple everyday picture a child can understand, then one deeper line that a physics teacher or professor would nod at.",
+]
+AUDIENCE = ("AUDIENCE: curious people of every age, including school children, students, teachers and professors. Keep the language simple enough for a "
+            "twelve-year-old but never talk down and never say anything a professor would call wrong. Make people stuck: plant an open question in the "
+            "first ten seconds and pay it off only at the very end. Make it worth sharing: include one line a viewer would repeat to a friend or a classmate. "
+            "Ask for the viewer's own interest too: invite them to say in the comments which topic, planet, experiment or question they want next, and say we read every comment.")
+
 FORBIDDEN = ("welcome back", "hello guys", "in this video", "smash that")
 
 
@@ -73,6 +88,17 @@ def headlines(limit=12):
     return [t for t in items if t][:limit]
 
 
+def viewer_questions(n=6):
+    f = CFG_DIR / "viewer_requests.json"
+    try:
+        return [r["q"] for r in json.loads(f.read_text())[-n:]]
+    except Exception:
+        return []
+
+
+HOOKY = re.compile(r"\b(size|scale|wide|older|age|billion|million|coin|never|touch|weigh|float|fast|tiny|empty|silent|if|shrank|sugar|stardust|moving)\b", re.I)
+
+
 def topic_options(playlist, k=8, kind=None):
     import random
     allt = json.loads((CFG_DIR / "topics.json").read_text())
@@ -100,7 +126,7 @@ def topic_options(playlist, k=8, kind=None):
     dem_f = CFG_DIR / "topic_demand.json"
     if dem_f.exists():  # proven demand first (weekly YouTube scan of the last 30 days)
         dem = json.loads(dem_f.read_text()).get("topics", {})
-        free.sort(key=lambda t: -dem.get(t["topic"], {}).get("score", 0))
+        free.sort(key=lambda t: -(dem.get(t["topic"], {}).get("score", 0) + (15 if HOOKY.search(t["topic"]) else 0)))  # scale / what-if / paradox hooks won on this channel
         out = []
         for t in free[:k]:
             d = dem.get(t["topic"], {})
@@ -208,11 +234,12 @@ def add_next_teaser(data, kind, playlist, fmt, pool_playlist):
     data["description_p2"] = (data.get("description_p2", "").rstrip() + " Coming next: " + nxt["teaser"]).strip()
 
 
-ASK_SHORT = ["Got a science question? Ask it in the comments.", "Have a question about this? Drop it in the comments.",
-             "Curious about something else? Ask us in the comments."]
-ASK_LONG = ["Do you have a question about any of this? Ask it in the comments, and we will answer as many as we can.",
-            "Is there something here you still want explained? Ask your question in the comments, and we will answer the best ones.",
-            "What would you like to understand next? Ask your science question in the comments, and we will answer it."]
+ASK_SHORT = ["Got a science question? Ask it in the comments, and tell us what to explain next.",
+             "Curious about something else? Tell us in the comments and we will cover it.",
+             "Send this to a student or a teacher who loves science, and ask your question in the comments."]
+ASK_LONG = ["Do you have a question about any of this? Ask it in the comments, and tell us what you want explained next. We read every comment.",
+            "Is there something here you still want explained? Ask your question in the comments, and share this video with a student or a teacher who would enjoy it.",
+            "What would you like to understand next? Tell us your interest in the comments, whether it is planets, atoms or everyday science, and we will build a video for it."]
 
 
 def has_question_invite(script):
@@ -235,7 +262,7 @@ def ensure_question_invite(data, fmt):
         data["script"] = sc
     d2 = data.get("description_p2", "").rstrip()
     if "comments" not in d2.lower():
-        data["description_p2"] = (d2 + " Have a science question? Ask it in the comments and we will answer it.").strip()
+        data["description_p2"] = (d2 + " Have a science question or a topic you want next? Tell us in the comments and we will answer it. Share this with a student, a teacher or a curious kid.").strip()
 
 
 def slugify(t):
@@ -537,8 +564,12 @@ def make_video(kind, publish_at, date):
     if forced:
         options = [forced] + [o for o in options if o['topic'] != forced['topic']][:5]
     hint = hint[:-1] + ', "topic" (copy the chosen topic name exactly, or "news: <headline>")}'
-    prompt = (f"Slot theme: {theme}.\n{spec}\n"
-              "Build the whole video around ONE well-established core fact. Choose a topic from this vetted list. It is sorted by "
+    angle = ANGLES[(datetime.fromisoformat(date).toordinal() * 3 + sum(map(ord, kind))) % len(ANGLES)]
+    vq = viewer_questions()
+    prompt = (f"Slot theme: {theme}.\n{spec}\n{AUDIENCE}\nTODAY'S ANGLE (shape the whole script around it, even if the topic was used in another style before): {angle}\n"
+              + (f"Real questions from our viewers: {json.dumps(vq)}. If one of them fits the slot theme and you can answer it with established science, you may build the video around it: "
+                 "set topic to \"viewer: <the question in 8 words>\", put the facts you use in the script, say a viewer asked, and keep every statement true. Otherwise ignore them.\n" if vq else "")
+              + "Build the whole video around ONE well-established core fact. Choose a topic from this vetted list. It is sorted by "
               "proven YouTube demand in the last 30 days, so prefer the first ones. Each has verified facts, its recent demand and the "
               f"title of the best-performing recent video: learn from that video's angle but never copy its title. {json.dumps(options)}\n"
               "Do not add speculative or exaggerated claims; every statement must be true. The title must describe exactly what the script covers.\n"

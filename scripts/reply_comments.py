@@ -226,6 +226,24 @@ def problem(reply, comment, log):
 
 
 # ---------- main ----------
+REQ = ROOT / "config" / "viewer_requests.json"
+
+
+def save_requests(threads):
+    """Keep viewers' science questions / topic wishes (text only, no names) so new videos can answer them."""
+    try:
+        have = json.loads(REQ.read_text()) if REQ.exists() else []
+        seen = {r["id"] for r in have}
+        for c in threads:
+            t = " ".join(c["text"].split())
+            if c["id"] in seen or "?" not in t or len(t.split()) < 5 or len(t) > 220 or SPAM.search(t) or ABUSE.search(t) or "http" in t:
+                continue
+            have.append({"id": c["id"], "q": t[:200]})
+        REQ.write_text(json.dumps(have[-40:], indent=1, ensure_ascii=False))
+    except Exception as e:
+        print(f"(could not save viewer questions: {str(e)[:100]})")
+
+
 def main():
     dry = "--dry-run" in sys.argv
     arg = lambda k, d: int(sys.argv[sys.argv.index(k) + 1]) if k in sys.argv else d
@@ -241,6 +259,7 @@ def main():
     threads = fetch_threads(days)
     todo = [c for c in threads if c["id"] not in log["replied"] and now - c["when"] >= MIN_AGE
             and log["tries"].get(c["id"], 0) < MAX_TRIES and worth_replying(c)]
+    save_requests(threads)
     print(f"{len(threads)} unanswered comments, {len(todo)} worth a reply; room for {room} today.")
     if not todo:
         return
