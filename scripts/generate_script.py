@@ -26,7 +26,7 @@ TITLE (35-55 characters, no hashtags, at most one ALL-CAPS word), pick one formu
 Answer with one JSON object only."""
 
 ANGLES = [
-    "SCALE SHOCK: compare two sizes, ages or speeds the viewer can picture (a coin vs a galaxy, a second vs billions of years) and end on the biggest comparison.",
+    "SCALE SHOCK: compare two sizes, ages or speeds from the verified facts (or plain words like tiny and huge) and end on the biggest comparison. Never add a new number.",
     "WHAT IF: one concrete change to a familiar thing, then follow the real physics step by step to a surprising ending.",
     "MYTH BUSTER: open with a belief most people hold, say plainly that it is wrong, then show what is really true.",
     "UNSOLVED MYSTERY: show what science knows for certain, then the one question nobody can answer yet, and why it matters.",
@@ -38,6 +38,7 @@ ANGLES = [
 AUDIENCE = ("AUDIENCE: curious people of every age, including school children, students, teachers and professors. Keep the language simple enough for a "
             "twelve-year-old but never talk down and never say anything a professor would call wrong. Make people stuck: plant an open question in the "
             "first ten seconds and pay it off only at the very end. Make it worth sharing: include one line a viewer would repeat to a friend or a classmate. "
+            "HARD RULE: every number, size, count, date or percentage in the script must appear in the verified facts of the chosen topic. Analogies use plain words only (a grain of sand, a stadium) and never carry a new figure like 'a hundred million fit across a hair'. A fact-checker rejects any invented figure. "
             "Ask for the viewer's own interest too: invite them to say in the comments which topic, planet, experiment or question they want next, and say we read every comment.")
 
 FORBIDDEN = ("welcome back", "hello guys", "in this video", "smash that")
