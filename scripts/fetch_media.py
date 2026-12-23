@@ -317,6 +317,14 @@ def vision_pick(pool, shot, title):
     return False
 
 
+def vision_ready():
+    try:
+        import vision
+        return vision._client() is not None
+    except Exception:
+        return False
+
+
 ASTRO = re.compile(r"galax|nebula|black hole|\bsun\b|solar|\bmoon\b|lunar|\bmars\b|jupiter|saturn|venus|mercury|neptune|uranus|pluto|planet|supernova|comet|"
                    r"asteroid|milky way|aurora|hubble|webb|telescope|\bspace\b|cosmic|cosmos|universe|\bstars?\b|stellar|orbit|light-year|light year|pulsar|"
                    r"quasar|eclipse|big bang|voyager|nasa|astronaut|exoplanet|neutron star|white dwarf|red giant|betelgeuse|andromeda|event horizon", re.I)
@@ -394,6 +402,8 @@ def auto(slug, fmt="short"):
             if not spacey:  # no space pictures for a sentence that is not about space
                 pool = [(sc, c) for sc, c in pool if c["src"] != "nasa" and not ({w for t in c.get("tags", []) for w in t.split()} & ASTRO_TAGS)]
             pool = [(sc, c) for sc, c in pool if relevant(c, s)]  # the picture must literally name what the sentence is about
+            if pool and not vision_ready():  # tags alone cannot tell a carpet from a living room: no picture editor, no stock photos
+                pool = [(sc, c) for sc, c in pool if not (c["src"] == "pixabay" and c["kind"] == "image")]
             if spacey and any(c["src"] == "nasa" for _, c in pool):
                 pool = [(sc, c) for sc, c in pool if c["src"] == "nasa"]  # real NASA / Hubble / Webb imagery whenever it exists
             pool.sort(key=lambda x: -x[0])
