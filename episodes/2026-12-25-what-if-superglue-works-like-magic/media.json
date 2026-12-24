@@ -1,0 +1,82 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_card1.jpg",
+  "kind": "image",
+  "source": "card",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_px216230.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-216230/",
+  "credit": "AlexKopeykin"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_card3.jpg",
+  "kind": "image",
+  "source": "card",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_px34684.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-34684/",
+  "credit": "un-perfekt"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_card5.jpg",
+  "kind": "image",
+  "source": "card",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_card6.jpg",
+  "kind": "image",
+  "source": "card",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_card7.jpg",
+  "kind": "image",
+  "source": "card",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_card8.jpg",
+  "kind": "image",
+  "source": "card",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_card9.jpg",
+  "kind": "image",
+  "source": "card",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 10,
+  "file": "media/shot10_card10.jpg",
+  "kind": "image",
+  "source": "card",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ }
+]

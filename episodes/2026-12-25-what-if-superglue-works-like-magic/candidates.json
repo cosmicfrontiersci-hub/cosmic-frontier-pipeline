@@ -1,0 +1,302 @@
+{
+ "1": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card1",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-superglue-works-like-magic/cards/card01.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-superglue-works-like-magic/cards/card01.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "2": [
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px216230",
+   "page": "https://pixabay.com/videos/id-216230/",
+   "url": "https://cdn.pixabay.com/video/2024/06/11/216230_large.mp4",
+   "w": 3840,
+   "h": 2160,
+   "dur": 18,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/11/216230_large.jpg",
+   "credit": "AlexKopeykin",
+   "tags": [
+    "beaker",
+    "chemical",
+    "chemist",
+    "chemistry",
+    "experiment",
+    "flask",
+    "glassware",
+    "graduated cylinder",
+    "lab coat",
+    "laboratory",
+    "liquid",
+    "measurement",
+    "pipette",
+    "pouring",
+    "protective glove",
+    "research",
+    "science",
+    "scientist",
+    "solution",
+    "test tube",
+    "yellow liquid"
+   ],
+   "pop": 3.7090154169721172
+  },
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px34684",
+   "page": "https://pixabay.com/videos/id-34684/",
+   "url": "https://cdn.pixabay.com/video/2020/03/31/34684-403408155_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 37,
+   "thumb": "https://cdn.pixabay.com/video/2020/03/31/34684-403408155_large.jpg",
+   "credit": "un-perfekt",
+   "tags": [
+    "blue",
+    "bubble",
+    "carbonation",
+    "chemical reaction",
+    "clear water",
+    "close-up",
+    "dissolution",
+    "dissolving",
+    "drinking glass",
+    "effervescent tablet",
+    "fizz",
+    "health",
+    "hydration",
+    "macro",
+    "medication",
+    "medicine",
+    "pharmaceutical",
+    "supplement",
+    "tablet",
+    "water"
+   ],
+   "pop": 3.8377146682849115
+  },
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px76395",
+   "page": "https://pixabay.com/videos/id-76395/",
+   "url": "https://cdn.pixabay.com/video/2021/06/03/76395-559159183_large.mp4",
+   "w": 3840,
+   "h": 2160,
+   "dur": 13,
+   "thumb": "https://cdn.pixabay.com/video/2021/06/03/76395-559159183_large.jpg",
+   "credit": "lumosajans",
+   "tags": [
+    "analysis",
+    "automation",
+    "biotechnology",
+    "blue",
+    "chemistry",
+    "diagnostic-test",
+    "experiment",
+    "instrument",
+    "laboratory",
+    "laboratory-equipment",
+    "liquid",
+    "liquid-handling",
+    "medical-laboratory",
+    "microplate",
+    "pipette",
+    "precision",
+    "research",
+    "robotic",
+    "sample",
+    "science"
+   ],
+   "pop": 4.3383967241962615
+  },
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px197483",
+   "page": "https://pixabay.com/videos/id-197483/",
+   "url": "https://cdn.pixabay.com/video/2024/01/20/197483-905015011_large.mp4",
+   "w": 3840,
+   "h": 2160,
+   "dur": 8,
+   "thumb": "https://cdn.pixabay.com/video/2024/01/20/197483-905015011_large.jpg",
+   "credit": "Roque_dg",
+   "tags": [
+    "amber",
+    "analysis",
+    "chemical-solution",
+    "chemistry",
+    "erlenmeyer-flask",
+    "experiment",
+    "flask",
+    "lab-coat",
+    "laboratory",
+    "liquid",
+    "pipette",
+    "protective-glove",
+    "quality-control",
+    "research",
+    "researcher",
+    "safety-goggles",
+    "science",
+    "scientist",
+    "swirling",
+    "testing"
+   ],
+   "pop": 4.3217019695007375
+  }
+ ],
+ "3": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card3",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-superglue-works-like-magic/cards/card03.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-superglue-works-like-magic/cards/card03.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "4": [
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px34684",
+   "page": "https://pixabay.com/videos/id-34684/",
+   "url": "https://cdn.pixabay.com/video/2020/03/31/34684-403408155_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 37,
+   "thumb": "https://cdn.pixabay.com/video/2020/03/31/34684-403408155_large.jpg",
+   "credit": "un-perfekt",
+   "tags": [
+    "blue",
+    "bubble",
+    "carbonation",
+    "chemical reaction",
+    "clear water",
+    "close-up",
+    "dissolution",
+    "dissolving",
+    "drinking glass",
+    "effervescent tablet",
+    "fizz",
+    "health",
+    "hydration",
+    "macro",
+    "medication",
+    "medicine",
+    "pharmaceutical",
+    "supplement",
+    "tablet",
+    "water"
+   ],
+   "pop": 3.8377146682849115
+  }
+ ],
+ "5": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card5",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-superglue-works-like-magic/cards/card05.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-superglue-works-like-magic/cards/card05.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "6": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card6",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-superglue-works-like-magic/cards/card06.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-superglue-works-like-magic/cards/card06.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "7": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card7",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-superglue-works-like-magic/cards/card07.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-superglue-works-like-magic/cards/card07.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "8": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card8",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-superglue-works-like-magic/cards/card08.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-superglue-works-like-magic/cards/card08.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "9": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card9",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-superglue-works-like-magic/cards/card09.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-superglue-works-like-magic/cards/card09.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "10": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card10",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-superglue-works-like-magic/cards/card10.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-superglue-works-like-magic/cards/card10.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ]
+}

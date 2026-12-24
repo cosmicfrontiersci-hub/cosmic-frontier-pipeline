@@ -1,0 +1,632 @@
+[
+ {
+  "text": "Imagine",
+  "start": 0.1,
+  "end": 0.656
+ },
+ {
+  "text": "a",
+  "start": 0.669,
+  "end": 0.739
+ },
+ {
+  "text": "tiny",
+  "start": 0.753,
+  "end": 1.156
+ },
+ {
+  "text": "stick",
+  "start": 1.169,
+  "end": 1.447
+ },
+ {
+  "text": "of",
+  "start": 1.461,
+  "end": 1.544
+ },
+ {
+  "text": "glue",
+  "start": 1.558,
+  "end": 1.85
+ },
+ {
+  "text": "that",
+  "start": 1.864,
+  "end": 2.003
+ },
+ {
+  "text": "can",
+  "start": 2.017,
+  "end": 2.114
+ },
+ {
+  "text": "hold",
+  "start": 2.128,
+  "end": 2.419
+ },
+ {
+  "text": "a",
+  "start": 2.433,
+  "end": 2.475
+ },
+ {
+  "text": "paperclip",
+  "start": 2.489,
+  "end": 3.183
+ },
+ {
+  "text": "in",
+  "start": 3.197,
+  "end": 3.322
+ },
+ {
+  "text": "place",
+  "start": 3.336,
+  "end": 3.753
+ },
+ {
+  "text": "in",
+  "start": 3.767,
+  "end": 3.864
+ },
+ {
+  "text": "just",
+  "start": 3.878,
+  "end": 4.142
+ },
+ {
+  "text": "a",
+  "start": 4.156,
+  "end": 4.183
+ },
+ {
+  "text": "few",
+  "start": 4.197,
+  "end": 4.419
+ },
+ {
+  "text": "seconds",
+  "start": 4.433,
+  "end": 5.086
+ },
+ {
+  "text": "That\u2019s",
+  "start": 5.494,
+  "end": 5.786
+ },
+ {
+  "text": "superglue",
+  "start": 5.8,
+  "end": 6.383
+ },
+ {
+  "text": "It",
+  "start": 6.786,
+  "end": 6.981
+ },
+ {
+  "text": "is",
+  "start": 6.994,
+  "end": 7.092
+ },
+ {
+  "text": "made",
+  "start": 7.106,
+  "end": 7.328
+ },
+ {
+  "text": "of",
+  "start": 7.342,
+  "end": 7.425
+ },
+ {
+  "text": "a",
+  "start": 7.439,
+  "end": 7.508
+ },
+ {
+  "text": "chemical",
+  "start": 7.522,
+  "end": 7.994
+ },
+ {
+  "text": "called",
+  "start": 8.008,
+  "end": 8.328
+ },
+ {
+  "text": "cyanoacrylate",
+  "start": 8.342,
+  "end": 9.453
+ },
+ {
+  "text": "When",
+  "start": 9.856,
+  "end": 10.064
+ },
+ {
+  "text": "a",
+  "start": 10.078,
+  "end": 10.133
+ },
+ {
+  "text": "drop",
+  "start": 10.147,
+  "end": 10.508
+ },
+ {
+  "text": "lands",
+  "start": 10.522,
+  "end": 10.842
+ },
+ {
+  "text": "on",
+  "start": 10.856,
+  "end": 11.008
+ },
+ {
+  "text": "two",
+  "start": 11.022,
+  "end": 11.286
+ },
+ {
+  "text": "surfaces",
+  "start": 11.3,
+  "end": 12.008
+ },
+ {
+  "text": "tiny",
+  "start": 12.189,
+  "end": 12.564
+ },
+ {
+  "text": "bits",
+  "start": 12.578,
+  "end": 12.814
+ },
+ {
+  "text": "of",
+  "start": 12.828,
+  "end": 12.925
+ },
+ {
+  "text": "water",
+  "start": 12.939,
+  "end": 13.342
+ },
+ {
+  "text": "on",
+  "start": 13.356,
+  "end": 13.522
+ },
+ {
+  "text": "each",
+  "start": 13.536,
+  "end": 13.758
+ },
+ {
+  "text": "surface",
+  "start": 13.772,
+  "end": 14.286
+ },
+ {
+  "text": "start",
+  "start": 14.328,
+  "end": 14.592
+ },
+ {
+  "text": "a",
+  "start": 14.606,
+  "end": 14.633
+ },
+ {
+  "text": "chain",
+  "start": 14.647,
+  "end": 14.981
+ },
+ {
+  "text": "reaction",
+  "start": 14.994,
+  "end": 15.592
+ },
+ {
+  "text": "The",
+  "start": 15.994,
+  "end": 16.175
+ },
+ {
+  "text": "molecules",
+  "start": 16.189,
+  "end": 16.828
+ },
+ {
+  "text": "link",
+  "start": 16.842,
+  "end": 17.05
+ },
+ {
+  "text": "into",
+  "start": 17.064,
+  "end": 17.231
+ },
+ {
+  "text": "long",
+  "start": 17.244,
+  "end": 17.633
+ },
+ {
+  "text": "chains",
+  "start": 17.647,
+  "end": 18.036
+ },
+ {
+  "text": "that",
+  "start": 18.05,
+  "end": 18.161
+ },
+ {
+  "text": "harden",
+  "start": 18.175,
+  "end": 18.536
+ },
+ {
+  "text": "fast",
+  "start": 18.55,
+  "end": 19.106
+ },
+ {
+  "text": "The",
+  "start": 19.508,
+  "end": 19.689
+ },
+ {
+  "text": "chain",
+  "start": 19.703,
+  "end": 20.022
+ },
+ {
+  "text": "growth",
+  "start": 20.036,
+  "end": 20.439
+ },
+ {
+  "text": "is",
+  "start": 20.453,
+  "end": 20.592
+ },
+ {
+  "text": "like",
+  "start": 20.606,
+  "end": 20.731
+ },
+ {
+  "text": "a",
+  "start": 20.744,
+  "end": 20.8
+ },
+ {
+  "text": "string",
+  "start": 20.814,
+  "end": 21.217
+ },
+ {
+  "text": "of",
+  "start": 21.231,
+  "end": 21.342
+ },
+ {
+  "text": "beads",
+  "start": 21.356,
+  "end": 21.633
+ },
+ {
+  "text": "that",
+  "start": 21.647,
+  "end": 21.8
+ },
+ {
+  "text": "snaps",
+  "start": 21.814,
+  "end": 22.286
+ },
+ {
+  "text": "together",
+  "start": 22.3,
+  "end": 22.786
+ },
+ {
+  "text": "when",
+  "start": 22.814,
+  "end": 22.967
+ },
+ {
+  "text": "you",
+  "start": 22.981,
+  "end": 23.05
+ },
+ {
+  "text": "press",
+  "start": 23.064,
+  "end": 23.369
+ },
+ {
+  "text": "the",
+  "start": 23.383,
+  "end": 23.481
+ },
+ {
+  "text": "paperclip",
+  "start": 23.494,
+  "end": 24.147
+ },
+ {
+  "text": "This",
+  "start": 24.55,
+  "end": 24.842
+ },
+ {
+  "text": "happens",
+  "start": 24.856,
+  "end": 25.189
+ },
+ {
+  "text": "in",
+  "start": 25.203,
+  "end": 25.3
+ },
+ {
+  "text": "seconds",
+  "start": 25.314,
+  "end": 26.008
+ },
+ {
+  "text": "and",
+  "start": 26.189,
+  "end": 26.286
+ },
+ {
+  "text": "the",
+  "start": 26.3,
+  "end": 26.397
+ },
+ {
+  "text": "bond",
+  "start": 26.411,
+  "end": 26.8
+ },
+ {
+  "text": "is",
+  "start": 26.814,
+  "end": 26.925
+ },
+ {
+  "text": "stronger",
+  "start": 26.939,
+  "end": 27.481
+ },
+ {
+  "text": "than",
+  "start": 27.494,
+  "end": 27.619
+ },
+ {
+  "text": "a",
+  "start": 27.633,
+  "end": 27.675
+ },
+ {
+  "text": "hand\u2011squeezed",
+  "start": 27.689,
+  "end": 28.481
+ },
+ {
+  "text": "rubber",
+  "start": 28.494,
+  "end": 28.8
+ },
+ {
+  "text": "band",
+  "start": 28.814,
+  "end": 29.244
+ },
+ {
+  "text": "Like",
+  "start": 29.647,
+  "end": 29.925
+ },
+ {
+  "text": "this",
+  "start": 29.939,
+  "end": 30.356
+ },
+ {
+  "text": "subscribe",
+  "start": 30.578,
+  "end": 31.147
+ },
+ {
+  "text": "and",
+  "start": 31.508,
+  "end": 31.606
+ },
+ {
+  "text": "tap",
+  "start": 31.619,
+  "end": 31.939
+ },
+ {
+  "text": "the",
+  "start": 31.953,
+  "end": 32.05
+ },
+ {
+  "text": "bell",
+  "start": 32.064,
+  "end": 32.342
+ },
+ {
+  "text": "so",
+  "start": 32.397,
+  "end": 32.522
+ },
+ {
+  "text": "you",
+  "start": 32.536,
+  "end": 32.661
+ },
+ {
+  "text": "never",
+  "start": 32.675,
+  "end": 32.953
+ },
+ {
+  "text": "miss",
+  "start": 32.967,
+  "end": 33.175
+ },
+ {
+  "text": "the",
+  "start": 33.189,
+  "end": 33.286
+ },
+ {
+  "text": "next",
+  "start": 33.3,
+  "end": 33.592
+ },
+ {
+  "text": "mystery",
+  "start": 33.606,
+  "end": 34.119
+ },
+ {
+  "text": "Got",
+  "start": 34.522,
+  "end": 34.731
+ },
+ {
+  "text": "a",
+  "start": 34.744,
+  "end": 34.786
+ },
+ {
+  "text": "science",
+  "start": 34.8,
+  "end": 35.203
+ },
+ {
+  "text": "question",
+  "start": 35.217,
+  "end": 35.675
+ },
+ {
+  "text": "Ask",
+  "start": 36.078,
+  "end": 36.467
+ },
+ {
+  "text": "it",
+  "start": 36.481,
+  "end": 36.564
+ },
+ {
+  "text": "in",
+  "start": 36.578,
+  "end": 36.647
+ },
+ {
+  "text": "the",
+  "start": 36.661,
+  "end": 36.744
+ },
+ {
+  "text": "comments",
+  "start": 36.758,
+  "end": 37.439
+ },
+ {
+  "text": "What",
+  "start": 37.972,
+  "end": 38.222
+ },
+ {
+  "text": "if",
+  "start": 38.236,
+  "end": 38.319
+ },
+ {
+  "text": "superglue",
+  "start": 38.333,
+  "end": 38.875
+ },
+ {
+  "text": "could",
+  "start": 38.889,
+  "end": 39.083
+ },
+ {
+  "text": "be",
+  "start": 39.097,
+  "end": 39.236
+ },
+ {
+  "text": "used",
+  "start": 39.25,
+  "end": 39.569
+ },
+ {
+  "text": "to",
+  "start": 39.583,
+  "end": 39.68
+ },
+ {
+  "text": "repair",
+  "start": 39.694,
+  "end": 40.097
+ },
+ {
+  "text": "a",
+  "start": 40.111,
+  "end": 40.166
+ },
+ {
+  "text": "broken",
+  "start": 40.18,
+  "end": 40.555
+ },
+ {
+  "text": "heart",
+  "start": 40.569,
+  "end": 40.972
+ },
+ {
+  "text": "What",
+  "start": 41.38,
+  "end": 41.616
+ },
+ {
+  "text": "if",
+  "start": 41.63,
+  "end": 41.714
+ },
+ {
+  "text": "superglue",
+  "start": 41.728,
+  "end": 42.241
+ },
+ {
+  "text": "works",
+  "start": 42.255,
+  "end": 42.561
+ },
+ {
+  "text": "like",
+  "start": 42.575,
+  "end": 42.741
+ },
+ {
+  "text": "magic",
+  "start": 42.755,
+  "end": 43.269
+ }
+]

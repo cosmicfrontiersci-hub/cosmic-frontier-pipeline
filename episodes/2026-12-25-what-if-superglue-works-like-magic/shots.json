@@ -1,0 +1,184 @@
+[
+ {
+  "id": 1,
+  "at": "Imagine a tiny stick",
+  "desc": "Imagine a tiny stick of glue that can hold a paperclip in place in just a few se",
+  "text": "Imagine a tiny stick of glue that can hold a paperclip in place in just a few seconds.",
+  "queries": [
+   [
+    "pixabay_video",
+    "superglue"
+   ],
+   [
+    "pixabay_video",
+    "paperclip"
+   ],
+   [
+    "pixabay_photo",
+    "superglue"
+   ],
+   [
+    "pixabay_photo",
+    "paperclip"
+   ]
+  ],
+  "label": "Tiny glue hold",
+  "pick": "card1",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "That\u2019s superglue. It is",
+  "desc": "That\u2019s superglue. It is made of a chemical called cyanoacrylate.",
+  "text": "That\u2019s superglue. It is made of a chemical called cyanoacrylate.",
+  "queries": [
+   [
+    "pixabay_video",
+    "cyanoacrylate chemical"
+   ],
+   [
+    "pixabay_photo",
+    "cyanoacrylate chemical"
+   ]
+  ],
+  "label": "Cyanoacrylate formula",
+  "pick": "px216230",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "When a drop lands",
+  "desc": "When a drop lands on two surfaces, tiny bits of water on each surface start a ch",
+  "text": "When a drop lands on two surfaces, tiny bits of water on each surface start a chain reaction.",
+  "queries": [
+   [
+    "pixabay_video",
+    "water droplets surface"
+   ],
+   [
+    "pixabay_photo",
+    "water droplets surface"
+   ]
+  ],
+  "label": "Water droplets trigger",
+  "pick": "card3",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "The molecules link into",
+  "desc": "The molecules link into long chains that harden fast.",
+  "text": "The molecules link into long chains that harden fast.",
+  "queries": [
+   [
+    "pixabay_video",
+    "polymer chain reaction"
+   ],
+   [
+    "pixabay_photo",
+    "polymer chain reaction"
+   ]
+  ],
+  "label": "Molecule chain growth",
+  "pick": "px34684",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "The chain growth is",
+  "desc": "The chain growth is like a string of beads that snaps together when you press th",
+  "text": "The chain growth is like a string of beads that snaps together when you press the paperclip.",
+  "queries": [
+   [
+    "pixabay_video",
+    "bead chain snapping"
+   ],
+   [
+    "pixabay_photo",
+    "bead chain snapping"
+   ]
+  ],
+  "label": "Beads snapping together",
+  "pick": "card5",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "This happens in seconds,",
+  "desc": "This happens in seconds, and the bond is stronger than a hand\u2011squeezed rubber ba",
+  "text": "This happens in seconds, and the bond is stronger than a hand\u2011squeezed rubber band.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rubber band tension"
+   ],
+   [
+    "pixabay_photo",
+    "rubber band tension"
+   ]
+  ],
+  "label": "Stronger than rubber",
+  "pick": "card6",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery.",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery.",
+  "queries": [],
+  "label": "Subscribe reminder",
+  "pick": "card7",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Got a science question?",
+  "desc": "Got a science question? Ask it in the comments.",
+  "text": "Got a science question? Ask it in the comments.",
+  "queries": [],
+  "label": "Ask question prompt",
+  "pick": "card8",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "What if superglue could",
+  "desc": "What if superglue could be used to repair a broken heart?",
+  "text": "What if superglue could be used to repair a broken heart?",
+  "queries": [],
+  "label": "Repair broken heart",
+  "pick": "card9",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "What if superglue works",
+  "desc": "What if superglue works like magic?",
+  "text": "What if superglue works like magic?",
+  "queries": [],
+  "label": "Glue works like magic",
+  "pick": "card10",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
