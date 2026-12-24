@@ -1,0 +1,178 @@
+[
+ {
+  "id": 1,
+  "at": "What if empty space",
+  "desc": "What if empty space could pull two tiny metal plates together?",
+  "text": "What if empty space could pull two tiny metal plates together?",
+  "queries": [
+   [
+    "pixabay_video",
+    "metal plates"
+   ],
+   [
+    "pixabay_video",
+    "vacuum chamber"
+   ],
+   [
+    "pixabay_photo",
+    "metal plates"
+   ],
+   [
+    "pixabay_photo",
+    "vacuum chamber"
+   ]
+  ],
+  "label": "Metal plates in vacuum",
+  "pick": "px5032",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "In a perfect vacuum",
+  "desc": "In a perfect vacuum two uncharged metal sheets placed a hair\u2019s breadth apart fee",
+  "text": "In a perfect vacuum two uncharged metal sheets placed a hair\u2019s breadth apart feel a gentle squeeze.",
+  "queries": [
+   [
+    "pixabay_video",
+    "metal sheets close"
+   ],
+   [
+    "pixabay_video",
+    "hair spacing"
+   ],
+   [
+    "pixabay_photo",
+    "metal sheets close"
+   ],
+   [
+    "pixabay_photo",
+    "hair spacing"
+   ]
+  ],
+  "label": "Sheets a hair apart",
+  "pick": "card2",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "The squeeze comes from",
+  "desc": "The squeeze comes from quantum fluctuations\u2014tiny energy ripples that flicker in ",
+  "text": "The squeeze comes from quantum fluctuations\u2014tiny energy ripples that flicker in empty space.",
+  "queries": [
+   [
+    "pixabay_video",
+    "quantum fluctuations"
+   ],
+   [
+    "pixabay_video",
+    "vacuum energy"
+   ],
+   [
+    "pixabay_photo",
+    "quantum fluctuations"
+   ],
+   [
+    "pixabay_photo",
+    "vacuum energy"
+   ]
+  ],
+  "label": "Quantum vacuum ripples",
+  "pick": "px51313",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "In 1997 scientists measured",
+  "desc": "In 1997 scientists measured this pull with a delicate balance, confirming the Ca",
+  "text": "In 1997 scientists measured this pull with a delicate balance, confirming the Casimir effect.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Casimir experiment"
+   ],
+   [
+    "pixabay_video",
+    "delicate balance"
+   ],
+   [
+    "pixabay_photo",
+    "Casimir experiment"
+   ],
+   [
+    "pixabay_photo",
+    "delicate balance"
+   ]
+  ],
+  "label": "1997 Casimir measurement",
+  "pick": "px197486",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "The experiment shows that",
+  "desc": "The experiment shows that even nothing can exert force when you look close enoug",
+  "text": "The experiment shows that even nothing can exert force when you look close enough.",
+  "queries": [],
+  "label": "Nothing exerts force",
+  "pick": "card5",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [],
+  "label": "Subscribe and tap bell",
+  "pick": "card6",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [],
+  "label": "Watch full video link",
+  "pick": "card7",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. And that tiny pull is exactly what the Casimir effect sh",
+  "text": "Ask it in the comments. And that tiny pull is exactly what the Casimir effect shows,",
+  "queries": [],
+  "label": "Ask questions in comments",
+  "pick": "card8",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "what if empty space",
+  "desc": "what if empty space could pull two tiny metal plates together?",
+  "text": "what if empty space could pull two tiny metal plates together?",
+  "queries": [],
+  "label": "Revisit metal plates idea",
+  "pick": "card9",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ }
+]
