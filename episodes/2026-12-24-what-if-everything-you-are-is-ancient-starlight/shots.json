@@ -1,0 +1,306 @@
+[
+ {
+  "id": 1,
+  "at": "What if everything you",
+  "desc": "What if everything you are is actually ancient starlight?",
+  "text": "What if everything you are is actually ancient starlight?",
+  "queries": [
+   [
+    "pixabay_video",
+    "ancient starlight"
+   ],
+   [
+    "pixabay_video",
+    "galaxy nebula"
+   ],
+   [
+    "pixabay_photo",
+    "ancient starlight"
+   ],
+   [
+    "pixabay_photo",
+    "galaxy nebula"
+   ],
+   [
+    "nasa_image",
+    "star forming region"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ]
+  ],
+  "label": "Ancient starlight",
+  "pick": "nasa_PIA14415",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Most people think we",
+  "desc": "Most people think we are just carbon and water,",
+  "text": "Most people think we are just carbon and water,",
+  "queries": [
+   [
+    "pixabay_video",
+    "carbon atoms"
+   ],
+   [
+    "pixabay_video",
+    "water molecule"
+   ],
+   [
+    "pixabay_photo",
+    "carbon atoms"
+   ],
+   [
+    "pixabay_photo",
+    "water molecule"
+   ],
+   [
+    "nasa_image",
+    "carbon atoms"
+   ]
+  ],
+  "label": "Carbon and water",
+  "pick": "card2",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "but the atoms in",
+  "desc": "but the atoms in our bodies were forged inside stars.",
+  "text": "but the atoms in our bodies were forged inside stars.",
+  "queries": [
+   [
+    "pixabay_video",
+    "stellar nucleosynthesis"
+   ],
+   [
+    "pixabay_video",
+    "supernova explosion"
+   ],
+   [
+    "pixabay_photo",
+    "stellar nucleosynthesis"
+   ],
+   [
+    "pixabay_photo",
+    "supernova explosion"
+   ],
+   [
+    "nasa_image",
+    "supernova 1987a"
+   ]
+  ],
+  "label": "Atoms forged in stars",
+  "pick": "px95415",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Hydrogen atoms in your",
+  "desc": "Hydrogen atoms in your blood date back to the Big Bang.",
+  "text": "Hydrogen atoms in your blood date back to the Big Bang.",
+  "queries": [
+   [
+    "pixabay_video",
+    "hydrogen atom"
+   ],
+   [
+    "pixabay_photo",
+    "hydrogen atom"
+   ],
+   [
+    "nasa_image",
+    "hydrogen atom"
+   ]
+  ],
+  "label": "Hydrogen from Big Bang",
+  "pick": "nasa_PIA19809",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Carbon, oxygen and nitrogen",
+  "desc": "Carbon, oxygen and nitrogen were cooked in massive stellar furnaces and blown ou",
+  "text": "Carbon, oxygen and nitrogen were cooked in massive stellar furnaces and blown out when those stars died.",
+  "queries": [
+   [
+    "pixabay_video",
+    "stellar furnace"
+   ],
+   [
+    "pixabay_video",
+    "elemental nebula"
+   ],
+   [
+    "pixabay_photo",
+    "stellar furnace"
+   ],
+   [
+    "pixabay_photo",
+    "elemental nebula"
+   ],
+   [
+    "nasa_image",
+    "supernova remnant"
+   ]
+  ],
+  "label": "Elements cooked in stars",
+  "pick": "nasa_PIA15480",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Those scattered ingredients later",
+  "desc": "Those scattered ingredients later formed new suns, planets and eventually you.",
+  "text": "Those scattered ingredients later formed new suns, planets and eventually you.",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet formation"
+   ],
+   [
+    "pixabay_video",
+    "protostar birth"
+   ],
+   [
+    "pixabay_photo",
+    "planet formation"
+   ],
+   [
+    "pixabay_photo",
+    "protostar birth"
+   ],
+   [
+    "nasa_image",
+    "earth from space"
+   ],
+   [
+    "nasa_image",
+    "pleiades"
+   ]
+  ],
+  "label": "Ingredients form suns",
+  "pick": "px246760",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "The universe reuses its",
+  "desc": "The universe reuses its ingredients across time.",
+  "text": "The universe reuses its ingredients across time.",
+  "queries": [],
+  "label": "Cosmic recycling",
+  "pick": "px55990",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "A single grain of",
+  "desc": "A single grain of sand on a beach contains atoms that once shone in a supernova.",
+  "text": "A single grain of sand on a beach contains atoms that once shone in a supernova.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sand grain macro"
+   ],
+   [
+    "pixabay_video",
+    "supernova remnants"
+   ],
+   [
+    "pixabay_photo",
+    "sand grain macro"
+   ],
+   [
+    "pixabay_photo",
+    "supernova remnants"
+   ],
+   [
+    "nasa_image",
+    "supernova remnant"
+   ]
+  ],
+  "label": "Sand from supernova",
+  "pick": "card8",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery.",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery.",
+  "queries": [],
+  "label": "Subscribe call",
+  "pick": "card9",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Got a science question?",
+  "desc": "Got a science question? Ask it in the comments.",
+  "text": "Got a science question? Ask it in the comments.",
+  "queries": [],
+  "label": "Ask question",
+  "pick": "card10",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ },
+ {
+  "id": 11,
+  "at": "What if everything you",
+  "desc": "What if everything you are is actually ancient starlight?",
+  "text": "What if everything you are is actually ancient starlight?",
+  "queries": [
+   [
+    "pixabay_video",
+    "ancient starlight"
+   ],
+   [
+    "pixabay_video",
+    "galaxy nebula"
+   ],
+   [
+    "pixabay_photo",
+    "ancient starlight"
+   ],
+   [
+    "pixabay_photo",
+    "galaxy nebula"
+   ],
+   [
+    "nasa_image",
+    "globular cluster"
+   ],
+   [
+    "nasa_image",
+    "elliptical galaxy"
+   ]
+  ],
+  "label": "Ancient starlight",
+  "pick": "nasa_PIA09561",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 11
+ }
+]

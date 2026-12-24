@@ -1,0 +1,332 @@
+{
+ "1": [
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA14415",
+   "tags": [
+    "a",
+    "nebula",
+    "new",
+    "of",
+    "tarantula",
+    "the",
+    "view"
+   ],
+   "page": "https://images.nasa.gov/details/PIA14415",
+   "url": "https://images-assets.nasa.gov/image/PIA14415/PIA14415~large.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA14415/PIA14415~small.jpg",
+   "title": "A New View of the Tarantula Nebula",
+   "credit": "JPL"
+  },
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA13118",
+   "tags": [
+    "nebula",
+    "spies",
+    "tarantula",
+    "the",
+    "wise"
+   ],
+   "page": "https://images.nasa.gov/details/PIA13118",
+   "url": "https://images-assets.nasa.gov/image/PIA13118/PIA13118~large.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA13118/PIA13118~small.jpg",
+   "title": "WISE Spies the Tarantula Nebula",
+   "credit": "JPL"
+  },
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA15659",
+   "tags": [
+    "a",
+    "bursting",
+    "filament",
+    "star"
+   ],
+   "page": "https://images.nasa.gov/details/PIA15659",
+   "url": "https://images-assets.nasa.gov/image/PIA15659/PIA15659~large.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA15659/PIA15659~small.jpg",
+   "title": "A Star-Bursting Filament",
+   "credit": "JPL"
+  }
+ ],
+ "2": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card2",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-24-what-if-everything-you-are-is-ancient-starlight/cards/card02.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-24-what-if-everything-you-are-is-ancient-starlight/cards/card02.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "3": [
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px95415",
+   "page": "https://pixabay.com/videos/id-95415/",
+   "url": "https://cdn.pixabay.com/video/2021/11/10/95415-645704428_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 25,
+   "thumb": "https://cdn.pixabay.com/video/2021/11/10/95415-645704428_large.jpg",
+   "credit": "jodywhiteley",
+   "tags": [
+    "astronomy",
+    "astrophysics",
+    "burst",
+    "celestial",
+    "cosmos",
+    "energy",
+    "expansion",
+    "explosion",
+    "glow",
+    "light",
+    "nebula",
+    "orange",
+    "radiation",
+    "red",
+    "space",
+    "star",
+    "starfield",
+    "stellar",
+    "supernova",
+    "universe"
+   ],
+   "pop": 3.5525465479556604
+  },
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px119801",
+   "page": "https://pixabay.com/videos/id-119801/",
+   "url": "https://cdn.pixabay.com/video/2022/06/09/119801-718927537_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 25,
+   "thumb": "https://cdn.pixabay.com/video/2022/06/09/119801-718927537_large.jpg",
+   "credit": "jodywhiteley",
+   "tags": [
+    "cosmos",
+    "energy burst",
+    "explosion",
+    "nebula",
+    "nova",
+    "outer space",
+    "space",
+    "sun",
+    "supernova",
+    "universe"
+   ],
+   "pop": 2.952792443044092
+  },
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px222962",
+   "page": "https://pixabay.com/videos/id-222962/",
+   "url": "https://cdn.pixabay.com/video/2024/07/24/222962_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 18,
+   "thumb": "https://cdn.pixabay.com/video/2024/07/24/222962_large.jpg",
+   "credit": "olenchic",
+   "tags": [
+    "astral",
+    "astral-body",
+    "astro",
+    "astronomy",
+    "astrophotography",
+    "celestial",
+    "celestials",
+    "cosmic",
+    "cosmos",
+    "deep-space",
+    "galaxy",
+    "heavenly",
+    "infinite",
+    "interstellar",
+    "luminous",
+    "nebula",
+    "space",
+    "stars",
+    "stellar",
+    "universe"
+   ],
+   "pop": 4.5891338357230085
+  }
+ ],
+ "4": [
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA19809",
+   "tags": [
+    "area",
+    "curiosity",
+    "finds",
+    "hydrogen",
+    "mars",
+    "of",
+    "rich",
+    "subsurface"
+   ],
+   "page": "https://images.nasa.gov/details/PIA19809",
+   "url": "https://images-assets.nasa.gov/image/PIA19809/PIA19809~orig.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA19809/PIA19809~small.jpg",
+   "title": "Curiosity Finds Hydrogen-Rich Area of Mars Subsurface",
+   "credit": "JPL"
+  }
+ ],
+ "5": [
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA15480",
+   "tags": [
+    "a",
+    "echoes",
+    "ending",
+    "of",
+    "stellar"
+   ],
+   "page": "https://images.nasa.gov/details/PIA15480",
+   "url": "https://images-assets.nasa.gov/image/PIA15480/PIA15480~large.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA15480/PIA15480~small.jpg",
+   "title": "Echoes of a Stellar Ending",
+   "credit": "JPL"
+  }
+ ],
+ "6": [
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px246760",
+   "page": "https://pixabay.com/videos/id-246760/",
+   "url": "https://cdn.pixabay.com/video/2024/12/15/246760_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 20,
+   "thumb": "https://cdn.pixabay.com/video/2024/12/15/246760_large.jpg",
+   "credit": "Andrey\u0421",
+   "tags": [
+    "galaxy",
+    "planet",
+    "sky",
+    "space",
+    "stars",
+    "universe"
+   ],
+   "pop": 2.7649229846498886
+  }
+ ],
+ "7": [
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px55990",
+   "page": "https://pixabay.com/videos/id-55990/",
+   "url": "https://cdn.pixabay.com/video/2020/11/09/55990-478348906_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 77,
+   "thumb": "https://cdn.pixabay.com/video/2020/11/09/55990-478348906_large.jpg",
+   "credit": "Sachingh",
+   "tags": [
+    "astronomy",
+    "astrophotography",
+    "celestial",
+    "cosmos",
+    "earth",
+    "galaxy",
+    "globe",
+    "milky-way",
+    "moon",
+    "natural-satellite",
+    "night-lights",
+    "orbit",
+    "outer-space",
+    "planet",
+    "rotation",
+    "satellite",
+    "space",
+    "spacecraft",
+    "stars",
+    "universe"
+   ],
+   "pop": 5.194769570974779
+  }
+ ],
+ "8": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card8",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-24-what-if-everything-you-are-is-ancient-starlight/cards/card08.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-24-what-if-everything-you-are-is-ancient-starlight/cards/card08.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "9": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card9",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-24-what-if-everything-you-are-is-ancient-starlight/cards/card09.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-24-what-if-everything-you-are-is-ancient-starlight/cards/card09.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "10": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card10",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-24-what-if-everything-you-are-is-ancient-starlight/cards/card10.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-24-what-if-everything-you-are-is-ancient-starlight/cards/card10.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "11": [
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA09561",
+   "tags": [
+    "cluster",
+    "coma",
+    "dwarfs",
+    "in"
+   ],
+   "page": "https://images.nasa.gov/details/PIA09561",
+   "url": "https://images-assets.nasa.gov/image/PIA09561/PIA09561~large.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA09561/PIA09561~small.jpg",
+   "title": "Dwarfs in Coma Cluster",
+   "credit": "JPL"
+  }
+ ]
+}
