@@ -1,0 +1,184 @@
+{
+ "1": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card1",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-andromeda-rushed-into-your-hand/cards/card01.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-andromeda-rushed-into-your-hand/cards/card01.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "2": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card2",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-andromeda-rushed-into-your-hand/cards/card02.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-andromeda-rushed-into-your-hand/cards/card02.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "3": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card3",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-andromeda-rushed-into-your-hand/cards/card03.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-andromeda-rushed-into-your-hand/cards/card03.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "4": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card4",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-andromeda-rushed-into-your-hand/cards/card04.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-andromeda-rushed-into-your-hand/cards/card04.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "5": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card5",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-andromeda-rushed-into-your-hand/cards/card05.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-andromeda-rushed-into-your-hand/cards/card05.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "6": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card6",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-andromeda-rushed-into-your-hand/cards/card06.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-andromeda-rushed-into-your-hand/cards/card06.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "7": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card7",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-andromeda-rushed-into-your-hand/cards/card07.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-andromeda-rushed-into-your-hand/cards/card07.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "8": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card8",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-andromeda-rushed-into-your-hand/cards/card08.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-andromeda-rushed-into-your-hand/cards/card08.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "9": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card9",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-andromeda-rushed-into-your-hand/cards/card09.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-andromeda-rushed-into-your-hand/cards/card09.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "10": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card10",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-andromeda-rushed-into-your-hand/cards/card10.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-andromeda-rushed-into-your-hand/cards/card10.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "11": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card11",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-andromeda-rushed-into-your-hand/cards/card11.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-25-what-if-andromeda-rushed-into-your-hand/cards/card11.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "12": [
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA04213",
+   "tags": [
+    "edge",
+    "galaxy",
+    "on"
+   ],
+   "page": "https://images.nasa.gov/details/PIA04213",
+   "url": "https://images-assets.nasa.gov/image/PIA04213/PIA04213~orig.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA04213/PIA04213~small.jpg",
+   "title": "Edge-on Galaxy",
+   "credit": "JPL"
+  }
+ ]
+}

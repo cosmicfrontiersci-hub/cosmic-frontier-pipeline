@@ -1,0 +1,232 @@
+[
+ {
+  "id": 1,
+  "at": "What if the Andromeda",
+  "desc": "What if the Andromeda galaxy were rushing straight at your fingertips?",
+  "text": "What if the Andromeda galaxy were rushing straight at your fingertips?",
+  "queries": [
+   [
+    "pixabay_video",
+    "Andromeda galaxy"
+   ],
+   [
+    "pixabay_video",
+    "hand"
+   ],
+   [
+    "pixabay_photo",
+    "Andromeda galaxy"
+   ],
+   [
+    "pixabay_photo",
+    "hand"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ]
+  ],
+  "label": "Andromeda at fingertips",
+  "pick": "card1",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Imagine your hand feeling",
+  "desc": "Imagine your hand feeling a pull of one hundred ten kilometers per second as the",
+  "text": "Imagine your hand feeling a pull of one hundred ten kilometers per second as the spiral",
+  "queries": [
+   [
+    "pixabay_video",
+    "Andromeda galaxy speed"
+   ],
+   [
+    "pixabay_photo",
+    "Andromeda galaxy speed"
+   ],
+   [
+    "nasa_image",
+    "Andromeda galaxy speed"
+   ]
+  ],
+  "label": "110 km per second",
+  "pick": "card2",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "speeds toward us.",
+  "desc": "speeds toward us.",
+  "text": "speeds toward us.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Spiral galaxy motion"
+   ],
+   [
+    "pixabay_photo",
+    "Spiral galaxy motion"
+   ],
+   [
+    "nasa_image",
+    "Spiral galaxy motion"
+   ]
+  ],
+  "label": "Spiral rushing",
+  "pick": "card3",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "That motion means our",
+  "desc": "That motion means our two galaxies will meet in about four to five billion years",
+  "text": "That motion means our two galaxies will meet in about four to five billion years,",
+  "queries": [
+   [
+    "pixabay_video",
+    "Milky Way Andromeda collision"
+   ],
+   [
+    "pixabay_photo",
+    "Milky Way Andromeda collision"
+   ],
+   [
+    "nasa_image",
+    "Milky Way Andromeda collision"
+   ]
+  ],
+  "label": "Collision in billions",
+  "pick": "card4",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "a collision slower than",
+  "desc": "a collision slower than a heartbeat.",
+  "text": "a collision slower than a heartbeat.",
+  "queries": [],
+  "label": "Slow cosmic heartbeat",
+  "pick": "card5",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "The space between stars",
+  "desc": "The space between stars is so vast that suns will glide past each other like str",
+  "text": "The space between stars is so vast that suns will glide past each other like strangers",
+  "queries": [
+   [
+    "pixabay_video",
+    "stars passing"
+   ],
+   [
+    "pixabay_photo",
+    "stars passing"
+   ],
+   [
+    "nasa_image",
+    "pleiades"
+   ]
+  ],
+  "label": "Stars glide past",
+  "pick": "card6",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "in a stadium aisle.",
+  "desc": "in a stadium aisle.",
+  "text": "in a stadium aisle.",
+  "queries": [],
+  "label": "Stadium aisle analogy",
+  "pick": "card7",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss next mystery,",
+  "queries": [],
+  "label": "Subscribe and tap",
+  "pick": "card8",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "and watch full video",
+  "desc": "and watch full video through the link in description. Got a science question?",
+  "text": "and watch full video through the link in description. Got a science question?",
+  "queries": [],
+  "label": "Watch full video",
+  "pick": "card9",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments.",
+  "text": "Ask it in the comments.",
+  "queries": [],
+  "label": "Ask in comments",
+  "pick": "card10",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ },
+ {
+  "id": 11,
+  "at": "Tell us which cosmic",
+  "desc": "Tell us which cosmic wonder you want next and we read every comment.",
+  "text": "Tell us which cosmic wonder you want next and we read every comment.",
+  "queries": [],
+  "label": "Suggest next wonder",
+  "pick": "card11",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 11
+ },
+ {
+  "id": 12,
+  "at": "So next time you",
+  "desc": "So next time you look up remember a galaxy is rushing straight at your fingertip",
+  "text": "So next time you look up remember a galaxy is rushing straight at your fingertips?",
+  "queries": [
+   [
+    "pixabay_video",
+    "Andromeda galaxy"
+   ],
+   [
+    "pixabay_photo",
+    "Andromeda galaxy"
+   ],
+   [
+    "nasa_image",
+    "colliding galaxies"
+   ]
+  ],
+  "label": "Look up galaxy",
+  "pick": "nasa_PIA04213",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 12
+ }
+]
