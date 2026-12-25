@@ -1,0 +1,245 @@
+[
+ {
+  "id": 1,
+  "at": "What if a single",
+  "desc": "What if a single penny could keep time better than a galaxy?",
+  "text": "What if a single penny could keep time better than a galaxy?",
+  "queries": [
+   [
+    "pixabay_video",
+    "penny"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "pixabay_photo",
+    "penny"
+   ],
+   [
+    "pixabay_photo",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ]
+  ],
+  "label": "Penny vs Galaxy",
+  "pick": "nasa_PIA17253",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "A penny is metal,",
+  "desc": "A penny is metal, but the ultimate timer is an atom.",
+  "text": "A penny is metal, but the ultimate timer is an atom.",
+  "queries": [
+   [
+    "pixabay_video",
+    "penny"
+   ],
+   [
+    "pixabay_video",
+    "atom"
+   ],
+   [
+    "pixabay_photo",
+    "penny"
+   ],
+   [
+    "pixabay_photo",
+    "atom"
+   ],
+   [
+    "nasa_image",
+    "atom"
+   ]
+  ],
+  "label": "Penny as Atom Timer",
+  "pick": "px206170",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "The second is defined",
+  "desc": "The second is defined by exactly nine billion, one hundred ninety\u2011two million, s",
+  "text": "The second is defined by exactly nine billion, one hundred ninety\u2011two million, six hundred thirty\u2011one thousand,",
+  "queries": [
+   [
+    "pixabay_video",
+    "cesium atom"
+   ],
+   [
+    "pixabay_photo",
+    "cesium atom"
+   ],
+   [
+    "nasa_image",
+    "cesium atom"
+   ]
+  ],
+  "label": "Cesium Atom Cycle",
+  "pick": "card3",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "seven hundred seventy cycles",
+  "desc": "seven hundred seventy cycles of a cesium atom.",
+  "text": "seven hundred seventy cycles of a cesium atom.",
+  "queries": [
+   [
+    "pixabay_video",
+    "cesium atom"
+   ],
+   [
+    "pixabay_photo",
+    "cesium atom"
+   ],
+   [
+    "nasa_image",
+    "cesium atom"
+   ]
+  ],
+  "label": "Cesium Clock Definition",
+  "pick": "card4",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "The newest optical clocks",
+  "desc": "The newest optical clocks would lose less than a second over billions of years,",
+  "text": "The newest optical clocks would lose less than a second over billions of years,",
+  "queries": [
+   [
+    "pixabay_video",
+    "optical clock"
+   ],
+   [
+    "pixabay_photo",
+    "optical clock"
+   ]
+  ],
+  "label": "Optical Clock Precision",
+  "pick": "card5",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "staying accurate longer than",
+  "desc": "staying accurate longer than the age of the universe.",
+  "text": "staying accurate longer than the age of the universe.",
+  "queries": [
+   [
+    "pixabay_video",
+    "universe"
+   ],
+   [
+    "pixabay_photo",
+    "universe"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ]
+  ],
+  "label": "Beyond Universe Age",
+  "pick": "nasa_hubble-reveals-stellar-fireworks-in-skyrocket-galaxy_27946907106_o",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [],
+  "label": "Subscribe  Bell",
+  "pick": "card7",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [],
+  "label": "Watch Full Video",
+  "pick": "card8",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments.",
+  "text": "Ask it in the comments.",
+  "queries": [],
+  "label": "Ask Questions",
+  "pick": "card9",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Tell us which quantum",
+  "desc": "Tell us which quantum wonder you want next and we read every comment.",
+  "text": "Tell us which quantum wonder you want next and we read every comment.",
+  "queries": [],
+  "label": "Comment Requests",
+  "pick": "card10",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ },
+ {
+  "id": 11,
+  "at": "What if a single",
+  "desc": "What if a single penny could keep time better than a galaxy?",
+  "text": "What if a single penny could keep time better than a galaxy?",
+  "queries": [
+   [
+    "pixabay_video",
+    "penny"
+   ],
+   [
+    "pixabay_video",
+    "galaxy"
+   ],
+   [
+    "pixabay_photo",
+    "penny"
+   ],
+   [
+    "pixabay_photo",
+    "galaxy"
+   ],
+   [
+    "nasa_image",
+    "elliptical galaxy"
+   ]
+  ],
+  "label": "Penny vs Galaxy Reprise",
+  "pick": "px364278",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 11
+ }
+]

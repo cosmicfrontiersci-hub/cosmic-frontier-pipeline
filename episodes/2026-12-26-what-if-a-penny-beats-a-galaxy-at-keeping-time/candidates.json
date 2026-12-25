@@ -1,0 +1,229 @@
+{
+ "1": [
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA17253",
+   "tags": [
+    "brightest",
+    "cluster",
+    "galaxy",
+    "in",
+    "middle",
+    "monster",
+    "the"
+   ],
+   "page": "https://images.nasa.gov/details/PIA17253",
+   "url": "https://images-assets.nasa.gov/image/PIA17253/PIA17253~orig.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA17253/PIA17253~small.jpg",
+   "title": "Monster in the Middle: Brightest Cluster Galaxy",
+   "credit": "JPL"
+  },
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA20920",
+   "tags": [
+    "by",
+    "cluster",
+    "pandora",
+    "seen",
+    "spitzer"
+   ],
+   "page": "https://images.nasa.gov/details/PIA20920",
+   "url": "https://images-assets.nasa.gov/image/PIA20920/PIA20920~orig.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA20920/PIA20920~small.jpg",
+   "title": "Pandora Cluster Seen by Spitzer",
+   "credit": "JPL"
+  }
+ ],
+ "2": [
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px206170",
+   "page": "https://pixabay.com/videos/id-206170/",
+   "url": "https://cdn.pixabay.com/video/2024/03/30/206170_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 20,
+   "thumb": "https://cdn.pixabay.com/video/2024/03/30/206170_large.jpg",
+   "credit": "TiagoLevi351",
+   "tags": [
+    "atom",
+    "atomic",
+    "chemistry",
+    "electron",
+    "energy",
+    "explosion",
+    "molecule",
+    "nuclear",
+    "physics",
+    "science"
+   ],
+   "pop": 3.5474054596674898
+  }
+ ],
+ "3": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card3",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-26-what-if-a-penny-beats-a-galaxy-at-keeping-time/cards/card03.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-26-what-if-a-penny-beats-a-galaxy-at-keeping-time/cards/card03.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "4": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card4",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-26-what-if-a-penny-beats-a-galaxy-at-keeping-time/cards/card04.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-26-what-if-a-penny-beats-a-galaxy-at-keeping-time/cards/card04.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "5": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card5",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-26-what-if-a-penny-beats-a-galaxy-at-keeping-time/cards/card05.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-26-what-if-a-penny-beats-a-galaxy-at-keeping-time/cards/card05.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "6": [
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_hubble-reveals-stellar-fireworks-in-skyrocket-galaxy_27946907106_o",
+   "tags": [
+    "fireworks",
+    "galaxy",
+    "hubble",
+    "in",
+    "reveals",
+    "skyrocket",
+    "stellar"
+   ],
+   "page": "https://images.nasa.gov/details/hubble-reveals-stellar-fireworks-in-skyrocket-galaxy_27946907106_o",
+   "url": "https://images-assets.nasa.gov/image/hubble-reveals-stellar-fireworks-in-skyrocket-galaxy_27946907106_o/hubble-reveals-stellar-fireworks-in-skyrocket-galaxy_27946907106_o~orig.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/hubble-reveals-stellar-fireworks-in-skyrocket-galaxy_27946907106_o/hubble-reveals-stellar-fireworks-in-skyrocket-galaxy_27946907106_o~small.jpg",
+   "title": "Hubble Reveals Stellar Fireworks in \u2018Skyrocket\u2019 Galaxy",
+   "credit": "GSFC"
+  }
+ ],
+ "7": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card7",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-26-what-if-a-penny-beats-a-galaxy-at-keeping-time/cards/card07.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-26-what-if-a-penny-beats-a-galaxy-at-keeping-time/cards/card07.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "8": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card8",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-26-what-if-a-penny-beats-a-galaxy-at-keeping-time/cards/card08.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-26-what-if-a-penny-beats-a-galaxy-at-keeping-time/cards/card08.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "9": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card9",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-26-what-if-a-penny-beats-a-galaxy-at-keeping-time/cards/card09.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-26-what-if-a-penny-beats-a-galaxy-at-keeping-time/cards/card09.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "10": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card10",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-26-what-if-a-penny-beats-a-galaxy-at-keeping-time/cards/card10.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-26-what-if-a-penny-beats-a-galaxy-at-keeping-time/cards/card10.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "11": [
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px364278",
+   "page": "https://pixabay.com/videos/id-364278/",
+   "url": "https://cdn.pixabay.com/video/2026/07/15/364278_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 5,
+   "thumb": "https://cdn.pixabay.com/video/2026/07/15/364278_large.jpg",
+   "credit": "klaatubaradanikto",
+   "tags": [
+    "astronomy",
+    "blast",
+    "burst",
+    "celestial",
+    "cosmic",
+    "cosmos",
+    "energy",
+    "explosion",
+    "galaxy",
+    "light",
+    "nova",
+    "phenomenon",
+    "radiation",
+    "science",
+    "space",
+    "star",
+    "stellar",
+    "supernova",
+    "universe"
+   ],
+   "pop": 2.7075701760979363
+  }
+ ]
+}

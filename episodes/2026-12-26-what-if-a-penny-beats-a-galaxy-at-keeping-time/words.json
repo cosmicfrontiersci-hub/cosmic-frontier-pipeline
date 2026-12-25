@@ -1,0 +1,647 @@
+[
+ {
+  "text": "What",
+  "start": 0.1,
+  "end": 0.322
+ },
+ {
+  "text": "if",
+  "start": 0.336,
+  "end": 0.433
+ },
+ {
+  "text": "a",
+  "start": 0.447,
+  "end": 0.503
+ },
+ {
+  "text": "single",
+  "start": 0.517,
+  "end": 0.919
+ },
+ {
+  "text": "penny",
+  "start": 0.933,
+  "end": 1.281
+ },
+ {
+  "text": "could",
+  "start": 1.294,
+  "end": 1.503
+ },
+ {
+  "text": "keep",
+  "start": 1.517,
+  "end": 1.767
+ },
+ {
+  "text": "time",
+  "start": 1.781,
+  "end": 2.1
+ },
+ {
+  "text": "better",
+  "start": 2.114,
+  "end": 2.392
+ },
+ {
+  "text": "than",
+  "start": 2.406,
+  "end": 2.503
+ },
+ {
+  "text": "a",
+  "start": 2.517,
+  "end": 2.572
+ },
+ {
+  "text": "galaxy",
+  "start": 2.586,
+  "end": 3.267
+ },
+ {
+  "text": "A",
+  "start": 3.675,
+  "end": 3.883
+ },
+ {
+  "text": "penny",
+  "start": 3.897,
+  "end": 4.231
+ },
+ {
+  "text": "is",
+  "start": 4.244,
+  "end": 4.383
+ },
+ {
+  "text": "metal",
+  "start": 4.397,
+  "end": 4.814
+ },
+ {
+  "text": "but",
+  "start": 5.078,
+  "end": 5.217
+ },
+ {
+  "text": "the",
+  "start": 5.231,
+  "end": 5.342
+ },
+ {
+  "text": "ultimate",
+  "start": 5.356,
+  "end": 5.772
+ },
+ {
+  "text": "timer",
+  "start": 5.786,
+  "end": 6.244
+ },
+ {
+  "text": "is",
+  "start": 6.258,
+  "end": 6.397
+ },
+ {
+  "text": "an",
+  "start": 6.411,
+  "end": 6.536
+ },
+ {
+  "text": "atom",
+  "start": 6.55,
+  "end": 6.925
+ },
+ {
+  "text": "The",
+  "start": 7.328,
+  "end": 7.536
+ },
+ {
+  "text": "second",
+  "start": 7.55,
+  "end": 7.994
+ },
+ {
+  "text": "is",
+  "start": 8.008,
+  "end": 8.106
+ },
+ {
+  "text": "defined",
+  "start": 8.119,
+  "end": 8.703
+ },
+ {
+  "text": "by",
+  "start": 8.717,
+  "end": 8.869
+ },
+ {
+  "text": "exactly",
+  "start": 8.883,
+  "end": 9.508
+ },
+ {
+  "text": "nine",
+  "start": 9.522,
+  "end": 9.883
+ },
+ {
+  "text": "billion",
+  "start": 9.897,
+  "end": 10.342
+ },
+ {
+  "text": "one",
+  "start": 10.703,
+  "end": 10.828
+ },
+ {
+  "text": "hundred",
+  "start": 10.842,
+  "end": 11.217
+ },
+ {
+  "text": "ninety\u2011two",
+  "start": 11.231,
+  "end": 11.786
+ },
+ {
+  "text": "million",
+  "start": 11.8,
+  "end": 12.231
+ },
+ {
+  "text": "six",
+  "start": 12.578,
+  "end": 12.869
+ },
+ {
+  "text": "hundred",
+  "start": 12.883,
+  "end": 13.203
+ },
+ {
+  "text": "thirty\u2011one",
+  "start": 13.217,
+  "end": 13.744
+ },
+ {
+  "text": "thousand",
+  "start": 13.758,
+  "end": 14.258
+ },
+ {
+  "text": "seven",
+  "start": 14.647,
+  "end": 14.967
+ },
+ {
+  "text": "hundred",
+  "start": 14.981,
+  "end": 15.342
+ },
+ {
+  "text": "seventy",
+  "start": 15.356,
+  "end": 15.828
+ },
+ {
+  "text": "cycles",
+  "start": 15.842,
+  "end": 16.369
+ },
+ {
+  "text": "of",
+  "start": 16.383,
+  "end": 16.467
+ },
+ {
+  "text": "a",
+  "start": 16.481,
+  "end": 16.55
+ },
+ {
+  "text": "cesium",
+  "start": 16.564,
+  "end": 17.092
+ },
+ {
+  "text": "atom",
+  "start": 17.119,
+  "end": 17.494
+ },
+ {
+  "text": "The",
+  "start": 17.897,
+  "end": 18.078
+ },
+ {
+  "text": "newest",
+  "start": 18.092,
+  "end": 18.522
+ },
+ {
+  "text": "optical",
+  "start": 18.536,
+  "end": 19.022
+ },
+ {
+  "text": "clocks",
+  "start": 19.036,
+  "end": 19.481
+ },
+ {
+  "text": "would",
+  "start": 19.494,
+  "end": 19.675
+ },
+ {
+  "text": "lose",
+  "start": 19.689,
+  "end": 20.106
+ },
+ {
+  "text": "less",
+  "start": 20.119,
+  "end": 20.397
+ },
+ {
+  "text": "than",
+  "start": 20.411,
+  "end": 20.564
+ },
+ {
+  "text": "a",
+  "start": 20.578,
+  "end": 20.633
+ },
+ {
+  "text": "second",
+  "start": 20.647,
+  "end": 21.147
+ },
+ {
+  "text": "over",
+  "start": 21.161,
+  "end": 21.397
+ },
+ {
+  "text": "billions",
+  "start": 21.411,
+  "end": 21.925
+ },
+ {
+  "text": "of",
+  "start": 21.939,
+  "end": 22.022
+ },
+ {
+  "text": "years",
+  "start": 22.036,
+  "end": 22.508
+ },
+ {
+  "text": "staying",
+  "start": 22.786,
+  "end": 23.175
+ },
+ {
+  "text": "accurate",
+  "start": 23.189,
+  "end": 23.675
+ },
+ {
+  "text": "longer",
+  "start": 23.689,
+  "end": 24.106
+ },
+ {
+  "text": "than",
+  "start": 24.119,
+  "end": 24.244
+ },
+ {
+  "text": "the",
+  "start": 24.258,
+  "end": 24.356
+ },
+ {
+  "text": "age",
+  "start": 24.383,
+  "end": 24.731
+ },
+ {
+  "text": "of",
+  "start": 24.744,
+  "end": 24.814
+ },
+ {
+  "text": "the",
+  "start": 24.828,
+  "end": 24.883
+ },
+ {
+  "text": "universe",
+  "start": 24.897,
+  "end": 25.606
+ },
+ {
+  "text": "Like",
+  "start": 26.008,
+  "end": 26.286
+ },
+ {
+  "text": "this",
+  "start": 26.3,
+  "end": 26.731
+ },
+ {
+  "text": "subscribe",
+  "start": 26.981,
+  "end": 27.564
+ },
+ {
+  "text": "and",
+  "start": 27.925,
+  "end": 28.022
+ },
+ {
+  "text": "tap",
+  "start": 28.036,
+  "end": 28.356
+ },
+ {
+  "text": "the",
+  "start": 28.369,
+  "end": 28.467
+ },
+ {
+  "text": "bell",
+  "start": 28.481,
+  "end": 28.772
+ },
+ {
+  "text": "so",
+  "start": 28.828,
+  "end": 28.967
+ },
+ {
+  "text": "you",
+  "start": 28.981,
+  "end": 29.106
+ },
+ {
+  "text": "never",
+  "start": 29.119,
+  "end": 29.397
+ },
+ {
+  "text": "miss",
+  "start": 29.411,
+  "end": 29.619
+ },
+ {
+  "text": "the",
+  "start": 29.633,
+  "end": 29.731
+ },
+ {
+  "text": "next",
+  "start": 29.744,
+  "end": 30.092
+ },
+ {
+  "text": "mystery",
+  "start": 30.106,
+  "end": 30.661
+ },
+ {
+  "text": "and",
+  "start": 30.953,
+  "end": 31.119
+ },
+ {
+  "text": "watch",
+  "start": 31.133,
+  "end": 31.383
+ },
+ {
+  "text": "the",
+  "start": 31.397,
+  "end": 31.508
+ },
+ {
+  "text": "full",
+  "start": 31.522,
+  "end": 31.869
+ },
+ {
+  "text": "video",
+  "start": 31.883,
+  "end": 32.328
+ },
+ {
+  "text": "through",
+  "start": 32.342,
+  "end": 32.508
+ },
+ {
+  "text": "the",
+  "start": 32.522,
+  "end": 32.647
+ },
+ {
+  "text": "link",
+  "start": 32.661,
+  "end": 32.967
+ },
+ {
+  "text": "in",
+  "start": 32.981,
+  "end": 33.05
+ },
+ {
+  "text": "the",
+  "start": 33.064,
+  "end": 33.147
+ },
+ {
+  "text": "description",
+  "start": 33.161,
+  "end": 33.772
+ },
+ {
+  "text": "Got",
+  "start": 34.175,
+  "end": 34.383
+ },
+ {
+  "text": "a",
+  "start": 34.397,
+  "end": 34.439
+ },
+ {
+  "text": "science",
+  "start": 34.453,
+  "end": 34.856
+ },
+ {
+  "text": "question",
+  "start": 34.869,
+  "end": 35.328
+ },
+ {
+  "text": "Ask",
+  "start": 35.731,
+  "end": 36.119
+ },
+ {
+  "text": "it",
+  "start": 36.133,
+  "end": 36.217
+ },
+ {
+  "text": "in",
+  "start": 36.231,
+  "end": 36.3
+ },
+ {
+  "text": "the",
+  "start": 36.314,
+  "end": 36.397
+ },
+ {
+  "text": "comments",
+  "start": 36.411,
+  "end": 37.092
+ },
+ {
+  "text": "Tell",
+  "start": 37.612,
+  "end": 37.862
+ },
+ {
+  "text": "us",
+  "start": 37.876,
+  "end": 37.987
+ },
+ {
+  "text": "which",
+  "start": 38.001,
+  "end": 38.181
+ },
+ {
+  "text": "quantum",
+  "start": 38.195,
+  "end": 38.584
+ },
+ {
+  "text": "wonder",
+  "start": 38.598,
+  "end": 38.834
+ },
+ {
+  "text": "you",
+  "start": 38.848,
+  "end": 38.945
+ },
+ {
+  "text": "want",
+  "start": 38.959,
+  "end": 39.14
+ },
+ {
+  "text": "next",
+  "start": 39.154,
+  "end": 39.598
+ },
+ {
+  "text": "and",
+  "start": 39.737,
+  "end": 39.862
+ },
+ {
+  "text": "we",
+  "start": 39.876,
+  "end": 40.084
+ },
+ {
+  "text": "read",
+  "start": 40.098,
+  "end": 40.39
+ },
+ {
+  "text": "every",
+  "start": 40.418,
+  "end": 40.64
+ },
+ {
+  "text": "comment",
+  "start": 40.654,
+  "end": 41.181
+ },
+ {
+  "text": "What",
+  "start": 41.59,
+  "end": 41.812
+ },
+ {
+  "text": "if",
+  "start": 41.826,
+  "end": 41.923
+ },
+ {
+  "text": "a",
+  "start": 41.937,
+  "end": 41.993
+ },
+ {
+  "text": "single",
+  "start": 42.006,
+  "end": 42.409
+ },
+ {
+  "text": "penny",
+  "start": 42.423,
+  "end": 42.77
+ },
+ {
+  "text": "could",
+  "start": 42.784,
+  "end": 42.993
+ },
+ {
+  "text": "keep",
+  "start": 43.006,
+  "end": 43.256
+ },
+ {
+  "text": "time",
+  "start": 43.27,
+  "end": 43.59
+ },
+ {
+  "text": "better",
+  "start": 43.604,
+  "end": 43.881
+ },
+ {
+  "text": "than",
+  "start": 43.895,
+  "end": 43.993
+ },
+ {
+  "text": "a",
+  "start": 44.006,
+  "end": 44.062
+ },
+ {
+  "text": "galaxy",
+  "start": 44.076,
+  "end": 44.756
+ }
+]

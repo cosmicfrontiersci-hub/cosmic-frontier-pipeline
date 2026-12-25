@@ -1,0 +1,90 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_nasa_PIA17253.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA17253",
+  "credit": "JPL"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_px206170.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-206170/",
+  "credit": "TiagoLevi351"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_card3.jpg",
+  "kind": "image",
+  "source": "card",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_card4.jpg",
+  "kind": "image",
+  "source": "card",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_card5.jpg",
+  "kind": "image",
+  "source": "card",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_nasa_hubble-reveals-stellar-fireworks-in-skyrocket-galaxy_27946907106_o.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/hubble-reveals-stellar-fireworks-in-skyrocket-galaxy_27946907106_o",
+  "credit": "GSFC"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_card7.jpg",
+  "kind": "image",
+  "source": "card",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_card8.jpg",
+  "kind": "image",
+  "source": "card",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_card9.jpg",
+  "kind": "image",
+  "source": "card",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 10,
+  "file": "media/shot10_card10.jpg",
+  "kind": "image",
+  "source": "card",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 11,
+  "file": "media/shot11_px364278.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-364278/",
+  "credit": "klaatubaradanikto"
+ }
+]
