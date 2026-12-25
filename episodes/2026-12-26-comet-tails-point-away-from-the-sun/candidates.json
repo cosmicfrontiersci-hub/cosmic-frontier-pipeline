@@ -1,0 +1,343 @@
+{
+ "1": [
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_iss074e0480485",
+   "tags": [
+    "and",
+    "c",
+    "celestial",
+    "comet",
+    "faint",
+    "image",
+    "its",
+    "panstarrs",
+    "r",
+    "reveals",
+    "tail",
+    "this",
+    "vertical"
+   ],
+   "page": "https://images.nasa.gov/details/iss074e0480485",
+   "url": "https://images-assets.nasa.gov/image/iss074e0480485/iss074e0480485~large.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/iss074e0480485/iss074e0480485~small.jpg",
+   "title": "This celestial image reveals Comet C/2025 R3 (PANSTARRS) and its faint vertical tail",
+   "credit": "JSC"
+  },
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA17443",
+   "tags": [
+    "a",
+    "and",
+    "coma",
+    "comet",
+    "spies",
+    "spitzer",
+    "tail"
+   ],
+   "page": "https://images.nasa.gov/details/PIA17443",
+   "url": "https://images-assets.nasa.gov/image/PIA17443/PIA17443~large.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA17443/PIA17443~small.jpg",
+   "title": "Spitzer Spies a Comet Coma and Tail",
+   "credit": "JPL"
+  },
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA13115",
+   "tags": [
+    "catches",
+    "comet",
+    "gunn",
+    "p",
+    "wise"
+   ],
+   "page": "https://images.nasa.gov/details/PIA13115",
+   "url": "https://images-assets.nasa.gov/image/PIA13115/PIA13115~large.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA13115/PIA13115~small.jpg",
+   "title": "WISE Catches Comet 65P/Gunn",
+   "credit": "JPL"
+  },
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_AFRC2020-0073-1",
+   "tags": [
+    "above",
+    "at",
+    "captured",
+    "comet",
+    "dawn",
+    "lake",
+    "lone",
+    "neowise",
+    "pine"
+   ],
+   "page": "https://images.nasa.gov/details/AFRC2020-0073-1",
+   "url": "https://images-assets.nasa.gov/image/AFRC2020-0073-1/AFRC2020-0073-1~large.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/AFRC2020-0073-1/AFRC2020-0073-1~small.jpg",
+   "title": "Comet NEOWISE Captured Above Lone Pine Lake at Dawn ",
+   "credit": "AFRC"
+  }
+ ],
+ "2": [
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px127578",
+   "page": "https://pixabay.com/videos/id-127578/",
+   "url": "https://cdn.pixabay.com/video/2022/08/11/127578-738829608_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 10,
+   "thumb": "https://cdn.pixabay.com/video/2022/08/11/127578-738829608_large.jpg",
+   "credit": "Jemaver",
+   "tags": [
+    "asteroid",
+    "astral",
+    "astronomy",
+    "celestial",
+    "comet",
+    "cosmos",
+    "earth",
+    "galaxy",
+    "jupiter",
+    "meteorite",
+    "nebula",
+    "orbit",
+    "planet",
+    "rings",
+    "solar-system",
+    "space",
+    "space-dust",
+    "stars",
+    "sunlight",
+    "universe"
+   ],
+   "pop": 4.370605600938148
+  }
+ ],
+ "3": [
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA05334",
+   "tags": [
+    "crater",
+    "martian",
+    "meteor"
+   ],
+   "page": "https://images.nasa.gov/details/PIA05334",
+   "url": "https://images-assets.nasa.gov/image/PIA05334/PIA05334~large.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA05334/PIA05334~small.jpg",
+   "title": "Martian Meteor Crater",
+   "credit": "JPL"
+  },
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_iss074e0208832",
+   "tags": [
+    "arizona",
+    "crater",
+    "in",
+    "meteor"
+   ],
+   "page": "https://images.nasa.gov/details/iss074e0208832",
+   "url": "https://images-assets.nasa.gov/image/iss074e0208832/iss074e0208832~large.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/iss074e0208832/iss074e0208832~small.jpg",
+   "title": "Meteor Crater in Arizona",
+   "credit": "JSC"
+  },
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_iss047e126086",
+   "tags": [
+    "image",
+    "load",
+    "meteor",
+    "p",
+    "software",
+    "t"
+   ],
+   "page": "https://images.nasa.gov/details/iss047e126086",
+   "url": "https://images-assets.nasa.gov/image/iss047e126086/iss047e126086~large.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/iss047e126086/iss047e126086~small.jpg",
+   "title": "Meteor T61P Software Image Load",
+   "credit": "JSC"
+  }
+ ],
+ "4": [
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA13115",
+   "tags": [
+    "catches",
+    "comet",
+    "gunn",
+    "p",
+    "wise"
+   ],
+   "page": "https://images.nasa.gov/details/PIA13115",
+   "url": "https://images-assets.nasa.gov/image/PIA13115/PIA13115~large.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA13115/PIA13115~small.jpg",
+   "title": "WISE Catches Comet 65P/Gunn",
+   "credit": "JPL"
+  }
+ ],
+ "5": [
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px222962",
+   "page": "https://pixabay.com/videos/id-222962/",
+   "url": "https://cdn.pixabay.com/video/2024/07/24/222962_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 18,
+   "thumb": "https://cdn.pixabay.com/video/2024/07/24/222962_large.jpg",
+   "credit": "olenchic",
+   "tags": [
+    "astral",
+    "astral-body",
+    "astro",
+    "astronomy",
+    "astrophotography",
+    "celestial",
+    "celestials",
+    "cosmic",
+    "cosmos",
+    "deep-space",
+    "galaxy",
+    "heavenly",
+    "infinite",
+    "interstellar",
+    "luminous",
+    "nebula",
+    "space",
+    "stars",
+    "stellar",
+    "universe"
+   ],
+   "pop": 4.5891338357230085
+  }
+ ],
+ "6": [
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px42691",
+   "page": "https://pixabay.com/videos/id-42691/",
+   "url": "https://cdn.pixabay.com/video/2020/06/20/42691-432087082_large.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 20,
+   "thumb": "https://cdn.pixabay.com/video/2020/06/20/42691-432087082_large.jpg",
+   "credit": "mootlak",
+   "tags": [
+    "animation",
+    "astronomy",
+    "blue",
+    "brown",
+    "celestial body",
+    "cosmic dust",
+    "cosmos",
+    "deep space",
+    "gas giant",
+    "jupiter",
+    "nebula",
+    "orange",
+    "outer space",
+    "planet",
+    "planetary",
+    "science",
+    "solar system",
+    "space",
+    "starfield",
+    "universe",
+    "zoom"
+   ],
+   "pop": 4.2935172376638695
+  }
+ ],
+ "7": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card7",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-26-comet-tails-point-away-from-the-sun/cards/card07.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-26-comet-tails-point-away-from-the-sun/cards/card07.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "8": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card8",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-26-comet-tails-point-away-from-the-sun/cards/card08.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-26-comet-tails-point-away-from-the-sun/cards/card08.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "9": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card9",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-26-comet-tails-point-away-from-the-sun/cards/card09.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-26-comet-tails-point-away-from-the-sun/cards/card09.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "10": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card10",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-26-comet-tails-point-away-from-the-sun/cards/card10.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-26-comet-tails-point-away-from-the-sun/cards/card10.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "11": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card11",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-26-comet-tails-point-away-from-the-sun/cards/card11.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-26-comet-tails-point-away-from-the-sun/cards/card11.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ]
+}

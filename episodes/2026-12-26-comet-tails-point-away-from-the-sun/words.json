@@ -1,0 +1,632 @@
+[
+ {
+  "text": "A",
+  "start": 0.1,
+  "end": 0.281
+ },
+ {
+  "text": "comet",
+  "start": 0.294,
+  "end": 0.697
+ },
+ {
+  "text": "looks",
+  "start": 0.711,
+  "end": 0.919
+ },
+ {
+  "text": "like",
+  "start": 0.933,
+  "end": 1.072
+ },
+ {
+  "text": "a",
+  "start": 1.086,
+  "end": 1.142
+ },
+ {
+  "text": "glowing",
+  "start": 1.156,
+  "end": 1.628
+ },
+ {
+  "text": "balloon",
+  "start": 1.642,
+  "end": 1.961
+ },
+ {
+  "text": "drifting",
+  "start": 1.975,
+  "end": 2.406
+ },
+ {
+  "text": "through",
+  "start": 2.419,
+  "end": 2.572
+ },
+ {
+  "text": "space",
+  "start": 2.586,
+  "end": 3.211
+ },
+ {
+  "text": "The",
+  "start": 3.619,
+  "end": 3.814
+ },
+ {
+  "text": "balloon\u2019s",
+  "start": 3.828,
+  "end": 4.217
+ },
+ {
+  "text": "surface",
+  "start": 4.231,
+  "end": 4.717
+ },
+ {
+  "text": "is",
+  "start": 4.744,
+  "end": 4.953
+ },
+ {
+  "text": "ice",
+  "start": 4.967,
+  "end": 5.494
+ },
+ {
+  "text": "dust",
+  "start": 5.786,
+  "end": 6.175
+ },
+ {
+  "text": "and",
+  "start": 6.439,
+  "end": 6.564
+ },
+ {
+  "text": "rock",
+  "start": 6.578,
+  "end": 7.008
+ },
+ {
+  "text": "When",
+  "start": 7.411,
+  "end": 7.606
+ },
+ {
+  "text": "the",
+  "start": 7.619,
+  "end": 7.703
+ },
+ {
+  "text": "comet",
+  "start": 7.717,
+  "end": 8.078
+ },
+ {
+  "text": "passes",
+  "start": 8.092,
+  "end": 8.564
+ },
+ {
+  "text": "the",
+  "start": 8.578,
+  "end": 8.675
+ },
+ {
+  "text": "Sun",
+  "start": 8.689,
+  "end": 9.05
+ },
+ {
+  "text": "heat",
+  "start": 9.3,
+  "end": 9.508
+ },
+ {
+  "text": "turns",
+  "start": 9.522,
+  "end": 9.911
+ },
+ {
+  "text": "ice",
+  "start": 9.925,
+  "end": 10.231
+ },
+ {
+  "text": "into",
+  "start": 10.244,
+  "end": 10.425
+ },
+ {
+  "text": "gas",
+  "start": 10.439,
+  "end": 10.981
+ },
+ {
+  "text": "That",
+  "start": 11.383,
+  "end": 11.633
+ },
+ {
+  "text": "gas",
+  "start": 11.647,
+  "end": 11.939
+ },
+ {
+  "text": "carries",
+  "start": 11.953,
+  "end": 12.356
+ },
+ {
+  "text": "dust",
+  "start": 12.369,
+  "end": 12.606
+ },
+ {
+  "text": "away",
+  "start": 12.619,
+  "end": 13.022
+ },
+ {
+  "text": "forming",
+  "start": 13.258,
+  "end": 13.592
+ },
+ {
+  "text": "a",
+  "start": 13.606,
+  "end": 13.661
+ },
+ {
+  "text": "bright",
+  "start": 13.675,
+  "end": 13.981
+ },
+ {
+  "text": "tail",
+  "start": 13.994,
+  "end": 14.397
+ },
+ {
+  "text": "The",
+  "start": 14.8,
+  "end": 15.008
+ },
+ {
+  "text": "tail",
+  "start": 15.022,
+  "end": 15.314
+ },
+ {
+  "text": "always",
+  "start": 15.356,
+  "end": 15.731
+ },
+ {
+  "text": "points",
+  "start": 15.744,
+  "end": 16.106
+ },
+ {
+  "text": "away",
+  "start": 16.119,
+  "end": 16.328
+ },
+ {
+  "text": "from",
+  "start": 16.342,
+  "end": 16.522
+ },
+ {
+  "text": "the",
+  "start": 16.536,
+  "end": 16.606
+ },
+ {
+  "text": "Sun",
+  "start": 16.619,
+  "end": 16.994
+ },
+ {
+  "text": "not",
+  "start": 17.439,
+  "end": 17.606
+ },
+ {
+  "text": "toward",
+  "start": 17.619,
+  "end": 17.925
+ },
+ {
+  "text": "it",
+  "start": 17.939,
+  "end": 18.092
+ },
+ {
+  "text": "The",
+  "start": 18.494,
+  "end": 18.689
+ },
+ {
+  "text": "gas",
+  "start": 18.703,
+  "end": 19.106
+ },
+ {
+  "text": "is",
+  "start": 19.119,
+  "end": 19.258
+ },
+ {
+  "text": "pushed",
+  "start": 19.272,
+  "end": 19.578
+ },
+ {
+  "text": "by",
+  "start": 19.592,
+  "end": 19.717
+ },
+ {
+  "text": "the",
+  "start": 19.731,
+  "end": 19.8
+ },
+ {
+  "text": "solar",
+  "start": 19.814,
+  "end": 20.244
+ },
+ {
+  "text": "wind",
+  "start": 20.258,
+  "end": 20.564
+ },
+ {
+  "text": "while",
+  "start": 20.939,
+  "end": 21.092
+ },
+ {
+  "text": "the",
+  "start": 21.106,
+  "end": 21.203
+ },
+ {
+  "text": "dust",
+  "start": 21.217,
+  "end": 21.536
+ },
+ {
+  "text": "is",
+  "start": 21.55,
+  "end": 21.647
+ },
+ {
+  "text": "pushed",
+  "start": 21.661,
+  "end": 21.981
+ },
+ {
+  "text": "by",
+  "start": 21.994,
+  "end": 22.147
+ },
+ {
+  "text": "sunlight",
+  "start": 22.161,
+  "end": 22.8
+ },
+ {
+  "text": "That",
+  "start": 23.203,
+  "end": 23.425
+ },
+ {
+  "text": "is",
+  "start": 23.439,
+  "end": 23.536
+ },
+ {
+  "text": "why",
+  "start": 23.55,
+  "end": 23.744
+ },
+ {
+  "text": "every",
+  "start": 23.772,
+  "end": 24.064
+ },
+ {
+  "text": "comet",
+  "start": 24.078,
+  "end": 24.494
+ },
+ {
+  "text": "tail",
+  "start": 24.508,
+  "end": 24.8
+ },
+ {
+  "text": "stretches",
+  "start": 24.814,
+  "end": 25.328
+ },
+ {
+  "text": "opposite",
+  "start": 25.342,
+  "end": 25.856
+ },
+ {
+  "text": "the",
+  "start": 25.869,
+  "end": 25.953
+ },
+ {
+  "text": "Sun\u2019s",
+  "start": 25.967,
+  "end": 26.3
+ },
+ {
+  "text": "direction",
+  "start": 26.314,
+  "end": 26.897
+ },
+ {
+  "text": "Like",
+  "start": 27.3,
+  "end": 27.578
+ },
+ {
+  "text": "this",
+  "start": 27.592,
+  "end": 28.022
+ },
+ {
+  "text": "subscribe",
+  "start": 28.272,
+  "end": 28.856
+ },
+ {
+  "text": "and",
+  "start": 29.217,
+  "end": 29.314
+ },
+ {
+  "text": "tap",
+  "start": 29.328,
+  "end": 29.647
+ },
+ {
+  "text": "the",
+  "start": 29.661,
+  "end": 29.758
+ },
+ {
+  "text": "bell",
+  "start": 29.772,
+  "end": 30.064
+ },
+ {
+  "text": "so",
+  "start": 30.119,
+  "end": 30.258
+ },
+ {
+  "text": "you",
+  "start": 30.272,
+  "end": 30.397
+ },
+ {
+  "text": "never",
+  "start": 30.411,
+  "end": 30.689
+ },
+ {
+  "text": "miss",
+  "start": 30.703,
+  "end": 30.911
+ },
+ {
+  "text": "the",
+  "start": 30.925,
+  "end": 31.022
+ },
+ {
+  "text": "next",
+  "start": 31.036,
+  "end": 31.383
+ },
+ {
+  "text": "mystery",
+  "start": 31.397,
+  "end": 31.953
+ },
+ {
+  "text": "and",
+  "start": 32.244,
+  "end": 32.411
+ },
+ {
+  "text": "watch",
+  "start": 32.425,
+  "end": 32.675
+ },
+ {
+  "text": "the",
+  "start": 32.689,
+  "end": 32.8
+ },
+ {
+  "text": "full",
+  "start": 32.814,
+  "end": 33.161
+ },
+ {
+  "text": "video",
+  "start": 33.175,
+  "end": 33.619
+ },
+ {
+  "text": "through",
+  "start": 33.633,
+  "end": 33.8
+ },
+ {
+  "text": "the",
+  "start": 33.814,
+  "end": 33.939
+ },
+ {
+  "text": "link",
+  "start": 33.953,
+  "end": 34.258
+ },
+ {
+  "text": "in",
+  "start": 34.272,
+  "end": 34.342
+ },
+ {
+  "text": "the",
+  "start": 34.356,
+  "end": 34.439
+ },
+ {
+  "text": "description",
+  "start": 34.453,
+  "end": 35.064
+ },
+ {
+  "text": "Got",
+  "start": 35.467,
+  "end": 35.675
+ },
+ {
+  "text": "a",
+  "start": 35.689,
+  "end": 35.731
+ },
+ {
+  "text": "science",
+  "start": 35.744,
+  "end": 36.147
+ },
+ {
+  "text": "question",
+  "start": 36.161,
+  "end": 36.619
+ },
+ {
+  "text": "Ask",
+  "start": 37.022,
+  "end": 37.411
+ },
+ {
+  "text": "it",
+  "start": 37.425,
+  "end": 37.508
+ },
+ {
+  "text": "in",
+  "start": 37.522,
+  "end": 37.592
+ },
+ {
+  "text": "the",
+  "start": 37.606,
+  "end": 37.689
+ },
+ {
+  "text": "comments",
+  "start": 37.703,
+  "end": 38.383
+ },
+ {
+  "text": "What",
+  "start": 38.908,
+  "end": 39.144
+ },
+ {
+  "text": "if",
+  "start": 39.158,
+  "end": 39.241
+ },
+ {
+  "text": "a",
+  "start": 39.255,
+  "end": 39.311
+ },
+ {
+  "text": "comet\u2019s",
+  "start": 39.325,
+  "end": 39.727
+ },
+ {
+  "text": "tail",
+  "start": 39.741,
+  "end": 39.977
+ },
+ {
+  "text": "turned",
+  "start": 39.991,
+  "end": 40.297
+ },
+ {
+  "text": "back",
+  "start": 40.311,
+  "end": 40.672
+ },
+ {
+  "text": "It",
+  "start": 41.08,
+  "end": 41.316
+ },
+ {
+  "text": "never",
+  "start": 41.33,
+  "end": 41.58
+ },
+ {
+  "text": "does",
+  "start": 41.594,
+  "end": 42.052
+ },
+ {
+  "text": "because",
+  "start": 42.191,
+  "end": 42.483
+ },
+ {
+  "text": "the",
+  "start": 42.497,
+  "end": 42.608
+ },
+ {
+  "text": "Sun\u2019s",
+  "start": 42.622,
+  "end": 43.011
+ },
+ {
+  "text": "rays",
+  "start": 43.025,
+  "end": 43.358
+ },
+ {
+  "text": "push",
+  "start": 43.372,
+  "end": 43.608
+ },
+ {
+  "text": "it",
+  "start": 43.622,
+  "end": 43.691
+ },
+ {
+  "text": "away",
+  "start": 43.705,
+  "end": 44.08
+ }
+]

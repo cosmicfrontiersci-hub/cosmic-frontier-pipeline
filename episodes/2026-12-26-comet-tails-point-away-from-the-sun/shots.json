@@ -1,0 +1,257 @@
+[
+ {
+  "id": 1,
+  "at": "A comet looks like",
+  "desc": "A comet looks like a glowing balloon drifting through space.",
+  "text": "A comet looks like a glowing balloon drifting through space.",
+  "queries": [
+   [
+    "pixabay_video",
+    "comet glowing"
+   ],
+   [
+    "pixabay_video",
+    "space balloon"
+   ],
+   [
+    "pixabay_photo",
+    "comet glowing"
+   ],
+   [
+    "pixabay_photo",
+    "space balloon"
+   ],
+   [
+    "nasa_image",
+    "comet tail"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ]
+  ],
+  "label": "Comet like balloon",
+  "pick": "nasa_iss074e0480485",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "The balloon\u2019s surface is",
+  "desc": "The balloon\u2019s surface is ice, dust, and rock.",
+  "text": "The balloon\u2019s surface is ice, dust, and rock.",
+  "queries": [
+   [
+    "pixabay_video",
+    "comet surface ice dust rock"
+   ],
+   [
+    "pixabay_photo",
+    "comet surface ice dust rock"
+   ],
+   [
+    "nasa_image",
+    "comet surface ice dust rock"
+   ]
+  ],
+  "label": "Ice dust rock",
+  "pick": "px127578",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "When the comet passes",
+  "desc": "When the comet passes the Sun, heat turns ice into gas.",
+  "text": "When the comet passes the Sun, heat turns ice into gas.",
+  "queries": [
+   [
+    "pixabay_video",
+    "comet near sun heating"
+   ],
+   [
+    "pixabay_video",
+    "sublimation comet"
+   ],
+   [
+    "pixabay_photo",
+    "comet near sun heating"
+   ],
+   [
+    "pixabay_photo",
+    "sublimation comet"
+   ],
+   [
+    "nasa_image",
+    "comet near sun heating"
+   ],
+   [
+    "nasa_image",
+    "meteor"
+   ]
+  ],
+  "label": "Sun melts ice",
+  "pick": "nasa_PIA05334",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "That gas carries dust",
+  "desc": "That gas carries dust away, forming a bright tail.",
+  "text": "That gas carries dust away, forming a bright tail.",
+  "queries": [
+   [
+    "pixabay_video",
+    "comet dust tail formation"
+   ],
+   [
+    "pixabay_photo",
+    "comet dust tail formation"
+   ],
+   [
+    "nasa_image",
+    "comet dust tail formation"
+   ]
+  ],
+  "label": "Dust tail forms",
+  "pick": "nasa_PIA13115",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "The tail always points",
+  "desc": "The tail always points away from the Sun, not toward it.",
+  "text": "The tail always points away from the Sun, not toward it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "comet tail direction sun"
+   ],
+   [
+    "pixabay_photo",
+    "comet tail direction sun"
+   ],
+   [
+    "nasa_image",
+    "comet tail direction sun"
+   ]
+  ],
+  "label": "Tail points away",
+  "pick": "px222962",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "The gas is pushed",
+  "desc": "The gas is pushed by the solar wind, while the dust is pushed by sunlight.",
+  "text": "The gas is pushed by the solar wind, while the dust is pushed by sunlight.",
+  "queries": [
+   [
+    "pixabay_video",
+    "solar wind pushing gas"
+   ],
+   [
+    "pixabay_video",
+    "sunlight dust pressure"
+   ],
+   [
+    "pixabay_photo",
+    "solar wind pushing gas"
+   ],
+   [
+    "pixabay_photo",
+    "sunlight dust pressure"
+   ],
+   [
+    "nasa_image",
+    "solar wind pushing gas"
+   ]
+  ],
+  "label": "Wind pushes gas",
+  "pick": "px42691",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "That is why every",
+  "desc": "That is why every comet tail stretches opposite the Sun\u2019s direction.",
+  "text": "That is why every comet tail stretches opposite the Sun\u2019s direction.",
+  "queries": [
+   [
+    "pixabay_video",
+    "comet tail opposite sun"
+   ],
+   [
+    "pixabay_photo",
+    "comet tail opposite sun"
+   ],
+   [
+    "nasa_image",
+    "comet tail opposite sun"
+   ]
+  ],
+  "label": "Tail opposite Sun",
+  "pick": "card7",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [],
+  "label": "Subscribe and bell",
+  "pick": "card8",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [],
+  "label": "Watch full video",
+  "pick": "card9",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. What if a comet\u2019s tail turned back?",
+  "text": "Ask it in the comments. What if a comet\u2019s tail turned back?",
+  "queries": [],
+  "label": "Ask in comments",
+  "pick": "card10",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ },
+ {
+  "id": 11,
+  "at": "It never does, because",
+  "desc": "It never does, because the Sun\u2019s rays push it away.",
+  "text": "It never does, because the Sun\u2019s rays push it away.",
+  "queries": [],
+  "label": "Tail never reverses",
+  "pick": "card11",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 11
+ }
+]
