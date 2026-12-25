@@ -1,0 +1,270 @@
+[
+ {
+  "id": 1,
+  "at": "What if the ice",
+  "desc": "What if the ice you drop into a drink cracks and pops?",
+  "text": "What if the ice you drop into a drink cracks and pops?",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice cube"
+   ],
+   [
+    "pixabay_video",
+    "drink"
+   ],
+   [
+    "pixabay_photo",
+    "ice cube"
+   ],
+   [
+    "pixabay_photo",
+    "drink"
+   ]
+  ],
+  "label": "Ice cube drops",
+  "pick": "px79637",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "A cold cube sits",
+  "desc": "A cold cube sits in warm liquid. Warm liquid heats the outside faster than the i",
+  "text": "A cold cube sits in warm liquid. Warm liquid heats the outside faster than the inside.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice cube in warm liquid"
+   ],
+   [
+    "pixabay_video",
+    "melting ice"
+   ],
+   [
+    "pixabay_photo",
+    "ice cube in warm liquid"
+   ],
+   [
+    "pixabay_photo",
+    "melting ice"
+   ]
+  ],
+  "label": "Cold cube in warm liquid",
+  "pick": "px82601",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "The outer skin expands",
+  "desc": "The outer skin expands while the core stays cold.",
+  "text": "The outer skin expands while the core stays cold.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice expansion"
+   ],
+   [
+    "pixabay_video",
+    "melting surface"
+   ],
+   [
+    "pixabay_photo",
+    "ice expansion"
+   ],
+   [
+    "pixabay_photo",
+    "melting surface"
+   ]
+  ],
+  "label": "Outer skin expands",
+  "pick": "card3",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "That mismatch builds stress",
+  "desc": "That mismatch builds stress and makes the ice snap.",
+  "text": "That mismatch builds stress and makes the ice snap.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice stress crack"
+   ],
+   [
+    "pixabay_video",
+    "ice fracture"
+   ],
+   [
+    "pixabay_photo",
+    "ice stress crack"
+   ],
+   [
+    "pixabay_photo",
+    "ice fracture"
+   ]
+  ],
+  "label": "Stress builds",
+  "pick": "card4",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "The snap sends a",
+  "desc": "The snap sends a tiny pop, like an explosion.",
+  "text": "The snap sends a tiny pop, like an explosion.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice pop sound"
+   ],
+   [
+    "pixabay_video",
+    "tiny explosion"
+   ],
+   [
+    "pixabay_photo",
+    "ice pop sound"
+   ],
+   [
+    "pixabay_photo",
+    "tiny explosion"
+   ]
+  ],
+  "label": "Tiny pop explosion",
+  "pick": "card5",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "The crack lets hot",
+  "desc": "The crack lets hot liquid rush in, forcing the ice to split.",
+  "text": "The crack lets hot liquid rush in, forcing the ice to split.",
+  "queries": [
+   [
+    "pixabay_video",
+    "liquid rushing into crack"
+   ],
+   [
+    "pixabay_video",
+    "ice splitting"
+   ],
+   [
+    "pixabay_photo",
+    "liquid rushing into crack"
+   ],
+   [
+    "pixabay_photo",
+    "ice splitting"
+   ]
+  ],
+  "label": "Liquid rushes in",
+  "pick": "px46989",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like a paper crane",
+  "desc": "Like a paper crane that folds too tight and snaps, the ice can\u2019t hold the strain",
+  "text": "Like a paper crane that folds too tight and snaps, the ice can\u2019t hold the strain.",
+  "queries": [
+   [
+    "pixabay_video",
+    "paper crane snapping"
+   ],
+   [
+    "pixabay_video",
+    "folded paper break"
+   ],
+   [
+    "pixabay_photo",
+    "paper crane snapping"
+   ],
+   [
+    "pixabay_photo",
+    "folded paper break"
+   ]
+  ],
+  "label": "Paper crane analogy",
+  "pick": "card7",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [],
+  "label": "Subscribe reminder",
+  "pick": "card8",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [],
+  "label": "Watch full video",
+  "pick": "card9",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments.",
+  "text": "Ask it in the comments.",
+  "queries": [],
+  "label": "Ask in comments",
+  "pick": "card10",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ },
+ {
+  "id": 11,
+  "at": "What if the ice",
+  "desc": "What if the ice you drop into a drink cracks and pops?",
+  "text": "What if the ice you drop into a drink cracks and pops?",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice cube"
+   ],
+   [
+    "pixabay_video",
+    "drink"
+   ],
+   [
+    "pixabay_photo",
+    "ice cube"
+   ],
+   [
+    "pixabay_photo",
+    "drink"
+   ]
+  ],
+  "label": "Ice crack question",
+  "pick": "px80136",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 11
+ }
+]
