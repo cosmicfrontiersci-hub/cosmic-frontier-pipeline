@@ -410,6 +410,42 @@
     "NASA's Kepler and TESS telescopes found many of them."
    ],
    "source": "hand-written, 23 Dec 2026"
+  },
+  {
+   "topic": "Ganymede\u2019s own magnetic field",
+   "facts": [
+    "Ganymede is the only moon known to generate a magnetic field",
+    "Its field is about 1/1800 of Earth\u2019s strength",
+    "Discovered by the Galileo spacecraft in 1996"
+   ],
+   "source": "auto-grown 2026-12-25, fact-checked"
+  },
+  {
+   "topic": "Hubble measured the universe\u2019s expansion rate",
+   "facts": [
+    "In 1998 Hubble observations of distant supernovae revealed accelerating expansion",
+    "The Hubble constant is roughly 73 km s\u207b\u00b9 Mpc\u207b\u00b9",
+    "This discovery earned the 2011 Nobel Prize in Physics"
+   ],
+   "source": "auto-grown 2026-12-25, fact-checked"
+  },
+  {
+   "topic": "Kepler\u2019s Earth\u2011size planet in the habitable zone",
+   "facts": [
+    "Kepler\u2011186f, discovered in 2014, is 1.1 R\u2295 and orbits within its star\u2019s habitable zone",
+    "Its orbital period is 130 days around a red dwarf star",
+    "It receives about one\u2011third the solar flux Earth gets"
+   ],
+   "source": "auto-grown 2026-12-25, fact-checked"
+  },
+  {
+   "topic": "New Horizons\u2019 flyby of Pluto\u2019s icy plains",
+   "facts": [
+    "On July 14 2015 New Horizons passed within 12,500 km of Pluto",
+    "It revealed the smooth, nitrogen\u2011ice plains called Sputnik Planitia",
+    "Surface temperatures there are about -230 \u00b0C"
+   ],
+   "source": "auto-grown 2026-12-25, fact-checked"
   }
  ],
  "quantum": [
@@ -812,6 +848,24 @@
     "It helps explain why the universe looks so smooth and uniform on large scales."
    ],
    "source": "hand-written, 23 Dec 2026"
+  },
+  {
+   "topic": "Gravitational lensing by galaxy clusters",
+   "facts": [
+    "Abell 2218 creates multiple images of a single background galaxy, separated by up to 30 arcseconds",
+    "The lensing mass of the cluster is \u224810\u00b9\u2075 M\u2609, far exceeding its luminous matter",
+    "Einstein\u2019s deflection angle for light passing near the Sun is 1.75 arcseconds, a tiny version of this effect"
+   ],
+   "source": "auto-grown 2026-12-25, fact-checked"
+  },
+  {
+   "topic": "Age of the oldest star measured by nucleocosmochronology",
+   "facts": [
+    "The metal\u2011poor star HD 140283 has an age of 14.5 \u00b1 0.7 billion years, determined from uranium\u2011thorium ratios",
+    "This age is consistent with the universe\u2019s age of 13.8 billion years from Planck data within uncertainties",
+    "Such dating uses decay half\u2011lives: \u2074\u2074Ti 60 years, \u00b2\u00b3\u2078U 4.47 billion years"
+   ],
+   "source": "auto-grown 2026-12-25, fact-checked"
   }
  ],
  "everyday": [
@@ -1183,6 +1237,15 @@
     "Red colors come from anthocyanins, which the leaf makes in autumn."
    ],
    "source": "hand-written, 23 Dec 2026"
+  },
+  {
+   "topic": "The Science of Smartphone Touchscreens",
+   "facts": [
+    "Capacitive screens detect a change of ~0.5 pF when a finger touches",
+    "A typical smartphone screen refreshes at 60\u2013120 Hz",
+    "The human finger conducts ~10\u207b\u2076 S, enough to register a touch"
+   ],
+   "source": "auto-grown 2026-12-25, fact-checked"
   }
  ]
 }
