@@ -446,6 +446,33 @@
     "Surface temperatures there are about -230 \u00b0C"
    ],
    "source": "auto-grown 2026-12-25, fact-checked"
+  },
+  {
+   "topic": "How Fast the Moon Recedes",
+   "facts": [
+    "The Moon drifts away ~3.8 cm per year",
+    "In 4.5 billion years it will be ~1.5 times farther",
+    "Lunar laser ranging measures this with millimeter precision"
+   ],
+   "source": "auto-grown 2026-12-26, fact-checked"
+  },
+  {
+   "topic": "First Image of a Black Hole",
+   "facts": [
+    "Captured by Event Horizon Telescope in April 2019",
+    "Shows supermassive black hole in galaxy M87",
+    "Shadow diameter ~40 microarcseconds, about 2.5 times the event horizon"
+   ],
+   "source": "auto-grown 2026-12-26, fact-checked"
+  },
+  {
+   "topic": "Kepler's Discovery of Kepler-186f",
+   "facts": [
+    "Announced February 2014 as the first Earth\u2011size planet in habitable zone",
+    "Orbits a red dwarf 490 light\u2011years away",
+    "Orbital period 130 days, receiving ~32% of Earth's sunlight"
+   ],
+   "source": "auto-grown 2026-12-26, fact-checked"
   }
  ],
  "quantum": [
@@ -866,6 +893,15 @@
     "Such dating uses decay half\u2011lives: \u2074\u2074Ti 60 years, \u00b2\u00b3\u2078U 4.47 billion years"
    ],
    "source": "auto-grown 2026-12-25, fact-checked"
+  },
+  {
+   "topic": "Hubble Constant Tension",
+   "facts": [
+    "Local measurements using Cepheids give H\u2080\u224873.2 km\u00b7s\u207b\u00b9\u00b7Mpc\u207b\u00b9",
+    "Cosmic\u2011microwave\u2011background analysis (Planck 2018) yields H\u2080\u224867.4 km\u00b7s\u207b\u00b9\u00b7Mpc\u207b\u00b9",
+    "The 9% discrepancy is statistically >4\u03c3, sparking new physics proposals"
+   ],
+   "source": "auto-grown 2026-12-26, fact-checked"
   }
  ],
  "everyday": [
