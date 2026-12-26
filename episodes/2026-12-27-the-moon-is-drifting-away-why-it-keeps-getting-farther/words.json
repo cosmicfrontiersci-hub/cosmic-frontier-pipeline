@@ -1,0 +1,607 @@
+[
+ {
+  "text": "The",
+  "start": 0.1,
+  "end": 0.267
+ },
+ {
+  "text": "Moon",
+  "start": 0.281,
+  "end": 0.531
+ },
+ {
+  "text": "is",
+  "start": 0.544,
+  "end": 0.683
+ },
+ {
+  "text": "not",
+  "start": 0.697,
+  "end": 0.933
+ },
+ {
+  "text": "stuck",
+  "start": 0.947,
+  "end": 1.336
+ },
+ {
+  "text": "in",
+  "start": 1.35,
+  "end": 1.447
+ },
+ {
+  "text": "place",
+  "start": 1.461,
+  "end": 1.989
+ },
+ {
+  "text": "It",
+  "start": 2.397,
+  "end": 2.606
+ },
+ {
+  "text": "is",
+  "start": 2.619,
+  "end": 2.717
+ },
+ {
+  "text": "moving",
+  "start": 2.731,
+  "end": 3.05
+ },
+ {
+  "text": "3.8",
+  "start": 3.064,
+  "end": 3.981
+ },
+ {
+  "text": "centimeters",
+  "start": 3.994,
+  "end": 4.675
+ },
+ {
+  "text": "farther",
+  "start": 4.689,
+  "end": 5.175
+ },
+ {
+  "text": "from",
+  "start": 5.189,
+  "end": 5.356
+ },
+ {
+  "text": "Earth",
+  "start": 5.383,
+  "end": 5.647
+ },
+ {
+  "text": "every",
+  "start": 5.717,
+  "end": 5.939
+ },
+ {
+  "text": "year",
+  "start": 5.953,
+  "end": 6.3
+ },
+ {
+  "text": "Scientists",
+  "start": 6.703,
+  "end": 7.411
+ },
+ {
+  "text": "measure",
+  "start": 7.425,
+  "end": 7.8
+ },
+ {
+  "text": "this",
+  "start": 7.814,
+  "end": 7.981
+ },
+ {
+  "text": "with",
+  "start": 7.994,
+  "end": 8.147
+ },
+ {
+  "text": "lasers",
+  "start": 8.161,
+  "end": 8.675
+ },
+ {
+  "text": "that",
+  "start": 8.689,
+  "end": 8.869
+ },
+ {
+  "text": "bounce",
+  "start": 8.883,
+  "end": 9.203
+ },
+ {
+  "text": "off",
+  "start": 9.217,
+  "end": 9.453
+ },
+ {
+  "text": "mirrors",
+  "start": 9.467,
+  "end": 9.939
+ },
+ {
+  "text": "left",
+  "start": 9.953,
+  "end": 10.272
+ },
+ {
+  "text": "by",
+  "start": 10.286,
+  "end": 10.439
+ },
+ {
+  "text": "Apollo",
+  "start": 10.453,
+  "end": 10.939
+ },
+ {
+  "text": "astronauts",
+  "start": 10.953,
+  "end": 11.744
+ },
+ {
+  "text": "The",
+  "start": 12.147,
+  "end": 12.383
+ },
+ {
+  "text": "Earth\u2019s",
+  "start": 12.397,
+  "end": 12.703
+ },
+ {
+  "text": "tides",
+  "start": 12.717,
+  "end": 13.064
+ },
+ {
+  "text": "slowly",
+  "start": 13.078,
+  "end": 13.564
+ },
+ {
+  "text": "give",
+  "start": 13.578,
+  "end": 13.8
+ },
+ {
+  "text": "energy",
+  "start": 13.828,
+  "end": 14.175
+ },
+ {
+  "text": "to",
+  "start": 14.189,
+  "end": 14.272
+ },
+ {
+  "text": "the",
+  "start": 14.286,
+  "end": 14.369
+ },
+ {
+  "text": "Moon\u2019s",
+  "start": 14.383,
+  "end": 14.786
+ },
+ {
+  "text": "orbit",
+  "start": 14.8,
+  "end": 15.147
+ },
+ {
+  "text": "pushing",
+  "start": 15.397,
+  "end": 15.786
+ },
+ {
+  "text": "it",
+  "start": 15.8,
+  "end": 15.869
+ },
+ {
+  "text": "out",
+  "start": 15.883,
+  "end": 16.175
+ },
+ {
+  "text": "Imagine",
+  "start": 16.578,
+  "end": 17.106
+ },
+ {
+  "text": "a",
+  "start": 17.119,
+  "end": 17.147
+ },
+ {
+  "text": "child",
+  "start": 17.161,
+  "end": 17.619
+ },
+ {
+  "text": "on",
+  "start": 17.633,
+  "end": 17.731
+ },
+ {
+  "text": "a",
+  "start": 17.744,
+  "end": 17.814
+ },
+ {
+  "text": "swing",
+  "start": 17.828,
+  "end": 18.258
+ },
+ {
+  "text": "that",
+  "start": 18.272,
+  "end": 18.411
+ },
+ {
+  "text": "keeps",
+  "start": 18.425,
+  "end": 18.689
+ },
+ {
+  "text": "moving",
+  "start": 18.703,
+  "end": 19.022
+ },
+ {
+  "text": "farther",
+  "start": 19.036,
+  "end": 19.522
+ },
+ {
+  "text": "from",
+  "start": 19.536,
+  "end": 19.689
+ },
+ {
+  "text": "the",
+  "start": 19.703,
+  "end": 19.786
+ },
+ {
+  "text": "ground",
+  "start": 19.8,
+  "end": 20.161
+ },
+ {
+  "text": "with",
+  "start": 20.175,
+  "end": 20.314
+ },
+ {
+  "text": "each",
+  "start": 20.328,
+  "end": 20.508
+ },
+ {
+  "text": "push",
+  "start": 20.522,
+  "end": 21.022
+ },
+ {
+  "text": "That\u2019s",
+  "start": 21.425,
+  "end": 21.703
+ },
+ {
+  "text": "what",
+  "start": 21.717,
+  "end": 21.828
+ },
+ {
+  "text": "happens",
+  "start": 21.842,
+  "end": 22.244
+ },
+ {
+  "text": "on",
+  "start": 22.258,
+  "end": 22.369
+ },
+ {
+  "text": "a",
+  "start": 22.383,
+  "end": 22.453
+ },
+ {
+  "text": "cosmic",
+  "start": 22.467,
+  "end": 22.925
+ },
+ {
+  "text": "scale",
+  "start": 22.939,
+  "end": 23.342
+ },
+ {
+  "text": "The",
+  "start": 23.744,
+  "end": 23.925
+ },
+ {
+  "text": "Moon",
+  "start": 23.939,
+  "end": 24.161
+ },
+ {
+  "text": "will",
+  "start": 24.175,
+  "end": 24.3
+ },
+ {
+  "text": "be",
+  "start": 24.314,
+  "end": 24.425
+ },
+ {
+  "text": "farther",
+  "start": 24.439,
+  "end": 24.981
+ },
+ {
+  "text": "than",
+  "start": 24.994,
+  "end": 25.133
+ },
+ {
+  "text": "it",
+  "start": 25.147,
+  "end": 25.203
+ },
+ {
+  "text": "was",
+  "start": 25.217,
+  "end": 25.342
+ },
+ {
+  "text": "when",
+  "start": 25.356,
+  "end": 25.467
+ },
+ {
+  "text": "it",
+  "start": 25.481,
+  "end": 25.564
+ },
+ {
+  "text": "first",
+  "start": 25.578,
+  "end": 25.994
+ },
+ {
+  "text": "formed",
+  "start": 26.008,
+  "end": 26.411
+ },
+ {
+  "text": "Like",
+  "start": 26.814,
+  "end": 27.092
+ },
+ {
+  "text": "this",
+  "start": 27.106,
+  "end": 27.536
+ },
+ {
+  "text": "subscribe",
+  "start": 27.786,
+  "end": 28.369
+ },
+ {
+  "text": "and",
+  "start": 28.731,
+  "end": 28.828
+ },
+ {
+  "text": "tap",
+  "start": 28.842,
+  "end": 29.161
+ },
+ {
+  "text": "the",
+  "start": 29.175,
+  "end": 29.272
+ },
+ {
+  "text": "bell",
+  "start": 29.286,
+  "end": 29.578
+ },
+ {
+  "text": "so",
+  "start": 29.633,
+  "end": 29.772
+ },
+ {
+  "text": "you",
+  "start": 29.786,
+  "end": 29.911
+ },
+ {
+  "text": "never",
+  "start": 29.925,
+  "end": 30.203
+ },
+ {
+  "text": "miss",
+  "start": 30.217,
+  "end": 30.425
+ },
+ {
+  "text": "the",
+  "start": 30.439,
+  "end": 30.536
+ },
+ {
+  "text": "next",
+  "start": 30.55,
+  "end": 30.897
+ },
+ {
+  "text": "mystery",
+  "start": 30.911,
+  "end": 31.467
+ },
+ {
+  "text": "and",
+  "start": 31.758,
+  "end": 31.925
+ },
+ {
+  "text": "watch",
+  "start": 31.939,
+  "end": 32.189
+ },
+ {
+  "text": "the",
+  "start": 32.203,
+  "end": 32.314
+ },
+ {
+  "text": "full",
+  "start": 32.328,
+  "end": 32.675
+ },
+ {
+  "text": "video",
+  "start": 32.689,
+  "end": 33.133
+ },
+ {
+  "text": "through",
+  "start": 33.147,
+  "end": 33.314
+ },
+ {
+  "text": "the",
+  "start": 33.328,
+  "end": 33.453
+ },
+ {
+  "text": "link",
+  "start": 33.467,
+  "end": 33.772
+ },
+ {
+  "text": "in",
+  "start": 33.786,
+  "end": 33.856
+ },
+ {
+  "text": "the",
+  "start": 33.869,
+  "end": 33.953
+ },
+ {
+  "text": "description",
+  "start": 33.967,
+  "end": 34.578
+ },
+ {
+  "text": "Got",
+  "start": 34.981,
+  "end": 35.189
+ },
+ {
+  "text": "a",
+  "start": 35.203,
+  "end": 35.244
+ },
+ {
+  "text": "science",
+  "start": 35.258,
+  "end": 35.661
+ },
+ {
+  "text": "question",
+  "start": 35.675,
+  "end": 36.133
+ },
+ {
+  "text": "Ask",
+  "start": 36.652,
+  "end": 37.041
+ },
+ {
+  "text": "it",
+  "start": 37.055,
+  "end": 37.138
+ },
+ {
+  "text": "in",
+  "start": 37.152,
+  "end": 37.221
+ },
+ {
+  "text": "the",
+  "start": 37.235,
+  "end": 37.319
+ },
+ {
+  "text": "comments",
+  "start": 37.333,
+  "end": 38.013
+ },
+ {
+  "text": "The",
+  "start": 38.421,
+  "end": 38.602
+ },
+ {
+  "text": "Moon",
+  "start": 38.616,
+  "end": 38.81
+ },
+ {
+  "text": "is",
+  "start": 38.824,
+  "end": 38.935
+ },
+ {
+  "text": "not",
+  "start": 38.949,
+  "end": 39.171
+ },
+ {
+  "text": "stuck",
+  "start": 39.185,
+  "end": 39.63
+ },
+ {
+  "text": "it",
+  "start": 39.977,
+  "end": 40.06
+ },
+ {
+  "text": "keeps",
+  "start": 40.074,
+  "end": 40.366
+ },
+ {
+  "text": "drifting",
+  "start": 40.38,
+  "end": 40.81
+ },
+ {
+  "text": "away",
+  "start": 40.824,
+  "end": 41.199
+ }
+]

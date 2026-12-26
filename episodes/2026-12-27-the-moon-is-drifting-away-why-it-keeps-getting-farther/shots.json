@@ -1,0 +1,192 @@
+[
+ {
+  "id": 1,
+  "at": "The Moon is not",
+  "desc": "The Moon is not stuck in place.",
+  "text": "The Moon is not stuck in place.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Moon orbit"
+   ],
+   [
+    "pixabay_photo",
+    "Moon orbit"
+   ],
+   [
+    "nasa_image",
+    "full moon"
+   ]
+  ],
+  "label": "Moon not fixed",
+  "pick": "nasa_PIA08005",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "It is moving 3.8",
+  "desc": "It is moving 3.8 centimeters farther from Earth every year.",
+  "text": "It is moving 3.8 centimeters farther from Earth every year.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Moon distance"
+   ],
+   [
+    "pixabay_photo",
+    "Moon distance"
+   ],
+   [
+    "nasa_image",
+    "lunar crater"
+   ]
+  ],
+  "label": "Drifting farther",
+  "pick": "nasa_as16-121-19407",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "Scientists measure this with",
+  "desc": "Scientists measure this with lasers that bounce off mirrors left by Apollo astro",
+  "text": "Scientists measure this with lasers that bounce off mirrors left by Apollo astronauts.",
+  "queries": [
+   [
+    "pixabay_video",
+    "laser ranging moon"
+   ],
+   [
+    "pixabay_photo",
+    "laser ranging moon"
+   ],
+   [
+    "nasa_image",
+    "laser ranging moon"
+   ]
+  ],
+  "label": "Laser measurement",
+  "pick": "nasa_as14-66-09277",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "The Earth\u2019s tides slowly",
+  "desc": "The Earth\u2019s tides slowly give energy to the Moon\u2019s orbit, pushing it out.",
+  "text": "The Earth\u2019s tides slowly give energy to the Moon\u2019s orbit, pushing it out.",
+  "queries": [
+   [
+    "pixabay_video",
+    "tidal forces Earth"
+   ],
+   [
+    "pixabay_photo",
+    "tidal forces Earth"
+   ]
+  ],
+  "label": "Tides add energy",
+  "pick": "px388219",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Imagine a child on",
+  "desc": "Imagine a child on a swing that keeps moving farther from the ground with each p",
+  "text": "Imagine a child on a swing that keeps moving farther from the ground with each push.",
+  "queries": [
+   [
+    "pixabay_video",
+    "child swing"
+   ],
+   [
+    "pixabay_photo",
+    "child swing"
+   ]
+  ],
+  "label": "Swing analogy",
+  "pick": "card5",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "That\u2019s what happens on",
+  "desc": "That\u2019s what happens on a cosmic scale.",
+  "text": "That\u2019s what happens on a cosmic scale.",
+  "queries": [],
+  "label": "Cosmic scale",
+  "pick": "px137084",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "The Moon will be",
+  "desc": "The Moon will be farther than it was when it first formed.",
+  "text": "The Moon will be farther than it was when it first formed.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ancient Moon"
+   ],
+   [
+    "pixabay_photo",
+    "ancient Moon"
+   ],
+   [
+    "nasa_image",
+    "moon apollo"
+   ]
+  ],
+  "label": "Moon then vs now",
+  "pick": "nasa_as11-44-6551",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [],
+  "label": "Subscribe reminder",
+  "pick": "nasa_as11-44-6551",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [],
+  "label": "Watch full video",
+  "pick": "nasa_as11-44-6551",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. The Moon is not stuck\u2014it keeps drifting away.",
+  "text": "Ask it in the comments. The Moon is not stuck\u2014it keeps drifting away.",
+  "queries": [],
+  "label": "Ask questions",
+  "pick": "nasa_as11-44-6551",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
