@@ -1,0 +1,218 @@
+[
+ {
+  "id": 1,
+  "at": "What if a flashlight",
+  "desc": "What if a flashlight can hide a secret that light is both a wave and a particle?",
+  "text": "What if a flashlight can hide a secret that light is both a wave and a particle?",
+  "queries": [
+   [
+    "pixabay_video",
+    "flashlight"
+   ],
+   [
+    "pixabay_photo",
+    "flashlight"
+   ]
+  ],
+  "label": "Light dual secret",
+  "pick": "pxi2145770",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Turn on a flashlight",
+  "desc": "Turn on a flashlight and shine it on a wall.",
+  "text": "Turn on a flashlight and shine it on a wall.",
+  "queries": [
+   [
+    "pixabay_video",
+    "flashlight shining wall"
+   ],
+   [
+    "pixabay_video",
+    "wall illumination"
+   ],
+   [
+    "pixabay_photo",
+    "flashlight shining wall"
+   ],
+   [
+    "pixabay_photo",
+    "wall illumination"
+   ]
+  ],
+  "label": "Flashlight on wall",
+  "pick": "pxi3104355",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "See the glow and",
+  "desc": "See the glow and picture a pond ripple spreading outward\u2014that is the wave side,",
+  "text": "See the glow and picture a pond ripple spreading outward\u2014that is the wave side,",
+  "queries": [
+   [
+    "pixabay_video",
+    "pond ripple"
+   ],
+   [
+    "pixabay_photo",
+    "pond ripple"
+   ]
+  ],
+  "label": "Wave analogy",
+  "pick": "pxi3698073",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "letting light bend around",
+  "desc": "letting light bend around corners.",
+  "text": "letting light bend around corners.",
+  "queries": [
+   [
+    "pixabay_video",
+    "light diffraction"
+   ],
+   [
+    "pixabay_photo",
+    "light diffraction"
+   ]
+  ],
+  "label": "Light bending",
+  "pick": "pxi2738631",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Now imagine tiny bullets",
+  "desc": "Now imagine tiny bullets flying straight, each carrying a packet of energy.",
+  "text": "Now imagine tiny bullets flying straight, each carrying a packet of energy.",
+  "queries": [
+   [
+    "pixabay_video",
+    "photon illustration"
+   ],
+   [
+    "pixabay_photo",
+    "photon illustration"
+   ]
+  ],
+  "label": "Photon bullets",
+  "pick": "card5",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Those bullets are photons,",
+  "desc": "Those bullets are photons, the particle side that can knock electrons loose in s",
+  "text": "Those bullets are photons, the particle side that can knock electrons loose in solar panels.",
+  "queries": [
+   [
+    "pixabay_video",
+    "solar panel electrons"
+   ],
+   [
+    "pixabay_video",
+    "photons solar panel"
+   ],
+   [
+    "pixabay_photo",
+    "solar panel electrons"
+   ],
+   [
+    "pixabay_photo",
+    "photons solar panel"
+   ],
+   [
+    "nasa_image",
+    "solar panel electrons"
+   ],
+   [
+    "nasa_image",
+    "photons solar panel"
+   ]
+  ],
+  "label": "Photons in solar panel",
+  "pick": "nasa_s89e5190",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "When you aim the",
+  "desc": "When you aim the light at a metal foil you can feel a warmth as photons transfer",
+  "text": "When you aim the light at a metal foil you can feel a warmth as photons transfer energy.",
+  "queries": [
+   [
+    "pixabay_video",
+    "metal foil heating light"
+   ],
+   [
+    "pixabay_photo",
+    "metal foil heating light"
+   ]
+  ],
+  "label": "Metal foil warmth",
+  "pick": "card7",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery.",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery.",
+  "queries": [],
+  "label": "Subscribe reminder",
+  "pick": "card8",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Got a science question?",
+  "desc": "Got a science question? Ask it in the comments.",
+  "text": "Got a science question? Ask it in the comments.",
+  "queries": [],
+  "label": "Ask your question",
+  "pick": "card9",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "So a flashlight can",
+  "desc": "So a flashlight can hide a secret that light is both a wave and a particle.",
+  "text": "So a flashlight can hide a secret that light is both a wave and a particle.",
+  "queries": [
+   [
+    "pixabay_video",
+    "flashlight"
+   ],
+   [
+    "pixabay_photo",
+    "flashlight"
+   ]
+  ],
+  "label": "Dual nature recap",
+  "pick": "pxi4800010",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]

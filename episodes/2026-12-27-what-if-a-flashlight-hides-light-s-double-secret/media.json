@@ -1,0 +1,82 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_pxi2145770.jpg",
+  "kind": "image",
+  "source": "pixabay",
+  "page": "https://pixabay.com/photos/tools-work-repair-a-hammer-2145770/",
+  "credit": "Maria_Domnina"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_pxi3104355.jpg",
+  "kind": "image",
+  "source": "pixabay",
+  "page": "https://pixabay.com/photos/lightbulb-idea-creativity-base-3104355/",
+  "credit": "ColiN00B"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_pxi3698073.jpg",
+  "kind": "image",
+  "source": "pixabay",
+  "page": "https://pixabay.com/photos/drop-splash-water-liquid-wallpaper-3698073/",
+  "credit": "qimono"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_pxi2738631.jpg",
+  "kind": "image",
+  "source": "pixabay",
+  "page": "https://pixabay.com/photos/cloud-iridescent-rainbow-white-blue-2738631/",
+  "credit": "sandid"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_card5.jpg",
+  "kind": "image",
+  "source": "card",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_nasa_s89e5190.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/s89e5190",
+  "credit": "JSC"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_card7.jpg",
+  "kind": "image",
+  "source": "card",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_card8.jpg",
+  "kind": "image",
+  "source": "card",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_card9.jpg",
+  "kind": "image",
+  "source": "card",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 10,
+  "file": "media/shot10_pxi4800010.jpg",
+  "kind": "image",
+  "source": "pixabay",
+  "page": "https://pixabay.com/photos/battery-energy-electricity-4800010/",
+  "credit": "fotoblend"
+ }
+]
