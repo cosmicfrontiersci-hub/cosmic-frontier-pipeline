@@ -56,6 +56,8 @@ def nasa_image(q):
         d = it["data"][0]
         nid = d["nasa_id"]
         title = d.get("title", "")
+        if re.match(r"(KSC|MAF|SSC|GRC|LRC|ARC|AFRC|JSC20|S\d\d-)", nid, re.I) or re.search(r"barrel|tank|rocket|booster|engine|\bsls\b|core stage|weld|assembl|manufactur|michoud|cleanroom|processing|stacking|hangar|test stand|facility|crawler|pad\b|technician|workers?", title, re.I):
+            return None  # factory / launch-site / hardware photos
         if d.get("center") == "HQ" or nid.startswith("NHQ") or "_Archive_" in nid:
             return None  # headquarters event photos (people at podiums) and video stills
         if re.search(r"astronaut|cosmonaut|crew|expedition|training|commander|engineer|scientist|portrait|press|conference|ceremony|visit|team|employee|"
