@@ -53,7 +53,7 @@ def make_card(path, headline, sub="", seed=0):
     words = headline.upper().split()[:6] or ["SCIENCE"]
     f, lines = _fit(d, words)
     lh = int(f.size * 1.2)
-    top = SIZE // 2 - lh * len(lines) // 2 - (60 if sub else 0)
+    top = 640 - lh * len(lines) // 2 - (60 if sub else 0)  # upper third: the spoken captions sit lower down
     for i, ln in enumerate(lines):  # soft shadow, then white / cyan words
         w = d.textlength(ln, font=f)
         x, y = (SIZE - w) / 2, top + i * lh

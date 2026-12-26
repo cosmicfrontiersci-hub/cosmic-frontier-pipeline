@@ -373,26 +373,34 @@ def auto(slug, fmt="short"):
     total = round(probe_duration(ep / "voice.mp3") + TAIL, 2)
     times = shot_times(words, shots, total)
     used = set()
-    for mj in sorted(EPISODES.glob("*/media.json"), reverse=True)[:40]:  # don't reuse recent clips
+    for mj in sorted(EPISODES.glob("*/media.json"), reverse=True)[:6]:  # don't reuse the last few videos' clips
         try:
             used |= {m["file"].split("_", 1)[1].rsplit(".", 1)[0] for m in json.loads(mj.read_text())}
         except Exception:
             pass
-    cache, cands_out, motions, here, count, ncards = {}, {}, ["in", "out", "in", "pan"], {}, {}, 0
+    cache, cands_out, motions, here, count, ncards, prev = {}, {}, ["in", "out", "in", "pan"], {}, {}, 0, None
 
     def search(src, q):
         if (src, q) not in cache:  # NASA and Pixabay results for the same words must not share a cache entry
-            try:
-                cache[(src, q)] = SOURCES[src](q) if src != "pixabay_video" else pixabay_search(q)
-            except Exception as e:
-                print(f"  ({src} search for {q!r} failed: {str(e)[:80]})", flush=True)
-                cache[(src, q)] = []
+            res = []
+            ws = q.split()
+            for qq in dict.fromkeys([q, " ".join(ws[:2]), ws[0]] if len(ws) > 1 else [q]):  # drop trailing words until something is found
+                try:
+                    res = SOURCES[src](qq) if src != "pixabay_video" else pixabay_search(qq)
+                except Exception as e:
+                    print(f"  ({src} search for {qq!r} failed: {str(e)[:80]})", flush=True)
+                    res = []
+                if len(res) >= 3:
+                    break
+            cache[(src, q)] = res
         return cache[(src, q)]
 
     for shot_no, (s, (start, dur)) in enumerate(zip(shots, times)):
         text = s.get("text") or s.get("desc", "")
         spacey = bool(ASTRO.search(text + " " + " ".join(q for _, q in s["queries"])))
         best, pool = None, []
+        if CTA.search(text) and prev and prev["src"] != "card":
+            best = prev  # the caption already says it; keep the previous real picture running
         if not CTA.search(text):
             def free(c):
                 return c["id"] not in used and shot_no - here.get(c["id"], -99) > 40 and count.get(c["id"], 0) < 2
@@ -402,8 +410,11 @@ def auto(slug, fmt="short"):
             if not spacey:  # no space pictures for a sentence that is not about space
                 pool = [(sc, c) for sc, c in pool if c["src"] != "nasa" and not ({w for t in c.get("tags", []) for w in t.split()} & ASTRO_TAGS)]
             pool = [(sc, c) for sc, c in pool if relevant(c, s)]  # the picture must literally name what the sentence is about
-            if pool and not vision_ready():  # tags alone cannot tell a carpet from a living room: no picture editor, no stock photos
-                pool = [(sc, c) for sc, c in pool if not (c["src"] == "pixabay" and c["kind"] == "image")]
+            if pool and not vision_ready():  # no picture editor: a stock photo must carry ALL words of one of this shot's queries in its tags
+                def covers(c):
+                    have = _stems(" ".join(c.get("tags", [])))
+                    return any(_stems(q) and _stems(q) <= have for _, q in s["queries"])
+                pool = [(sc, c) for sc, c in pool if not (c["src"] == "pixabay" and c["kind"] == "image") or covers(c)]
             if spacey and any(c["src"] == "nasa" for _, c in pool):
                 pool = [(sc, c) for sc, c in pool if c["src"] == "nasa"]  # real NASA / Hubble / Webb imagery whenever it exists
             pool.sort(key=lambda x: -x[0])
@@ -428,6 +439,7 @@ def auto(slug, fmt="short"):
         if best is None:
             best = concept_card(ep, s)
             ncards += 1
+        prev = best
         here[best["id"]] = shot_no  # a clip may come back only after 40 other shots, and at most twice
         count[best["id"]] = count.get(best["id"], 0) + 1
         cands_out[str(s["id"])] = [best] + [c for _, c in pool[:4] if c["id"] != best["id"]]
