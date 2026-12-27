@@ -1,0 +1,577 @@
+[
+ {
+  "text": "Space",
+  "start": 0.1,
+  "end": 0.753
+ },
+ {
+  "text": "is",
+  "start": 0.794,
+  "end": 0.892
+ },
+ {
+  "text": "supposed",
+  "start": 0.906,
+  "end": 1.336
+ },
+ {
+  "text": "to",
+  "start": 1.35,
+  "end": 1.406
+ },
+ {
+  "text": "be",
+  "start": 1.419,
+  "end": 1.544
+ },
+ {
+  "text": "silent",
+  "start": 1.558,
+  "end": 2.1
+ },
+ {
+  "text": "a",
+  "start": 2.517,
+  "end": 2.558
+ },
+ {
+  "text": "vacuum",
+  "start": 2.572,
+  "end": 3.044
+ },
+ {
+  "text": "where",
+  "start": 3.058,
+  "end": 3.197
+ },
+ {
+  "text": "no",
+  "start": 3.211,
+  "end": 3.447
+ },
+ {
+  "text": "sound",
+  "start": 3.461,
+  "end": 3.822
+ },
+ {
+  "text": "can",
+  "start": 3.836,
+  "end": 3.947
+ },
+ {
+  "text": "travel",
+  "start": 3.961,
+  "end": 4.433
+ },
+ {
+  "text": "Yet",
+  "start": 4.842,
+  "end": 5.064
+ },
+ {
+  "text": "a",
+  "start": 5.078,
+  "end": 5.133
+ },
+ {
+  "text": "black",
+  "start": 5.147,
+  "end": 5.494
+ },
+ {
+  "text": "hole",
+  "start": 5.508,
+  "end": 5.772
+ },
+ {
+  "text": "billions",
+  "start": 5.786,
+  "end": 6.272
+ },
+ {
+  "text": "of",
+  "start": 6.286,
+  "end": 6.397
+ },
+ {
+  "text": "light",
+  "start": 6.411,
+  "end": 6.689
+ },
+ {
+  "text": "years",
+  "start": 6.703,
+  "end": 6.925
+ },
+ {
+  "text": "away",
+  "start": 6.953,
+  "end": 7.342
+ },
+ {
+  "text": "is",
+  "start": 7.369,
+  "end": 7.536
+ },
+ {
+  "text": "sending",
+  "start": 7.55,
+  "end": 7.925
+ },
+ {
+  "text": "out",
+  "start": 7.939,
+  "end": 8.064
+ },
+ {
+  "text": "a",
+  "start": 8.078,
+  "end": 8.147
+ },
+ {
+  "text": "deep",
+  "start": 8.161,
+  "end": 8.508
+ },
+ {
+  "text": "low",
+  "start": 8.925,
+  "end": 9.147
+ },
+ {
+  "text": "note",
+  "start": 9.161,
+  "end": 9.481
+ },
+ {
+  "text": "that",
+  "start": 9.494,
+  "end": 9.592
+ },
+ {
+  "text": "would",
+  "start": 9.606,
+  "end": 9.717
+ },
+ {
+  "text": "sit",
+  "start": 9.731,
+  "end": 9.981
+ },
+ {
+  "text": "fifty",
+  "start": 9.994,
+  "end": 10.356
+ },
+ {
+  "text": "seven",
+  "start": 10.369,
+  "end": 10.731
+ },
+ {
+  "text": "octaves",
+  "start": 10.744,
+  "end": 11.258
+ },
+ {
+  "text": "below",
+  "start": 11.272,
+  "end": 11.592
+ },
+ {
+  "text": "middle",
+  "start": 11.606,
+  "end": 11.883
+ },
+ {
+  "text": "C",
+  "start": 11.897,
+  "end": 12.161
+ },
+ {
+  "text": "if",
+  "start": 12.175,
+  "end": 12.314
+ },
+ {
+  "text": "we",
+  "start": 12.328,
+  "end": 12.425
+ },
+ {
+  "text": "could",
+  "start": 12.439,
+  "end": 12.564
+ },
+ {
+  "text": "hear",
+  "start": 12.578,
+  "end": 12.828
+ },
+ {
+  "text": "it",
+  "start": 12.842,
+  "end": 12.981
+ },
+ {
+  "text": "At",
+  "start": 13.383,
+  "end": 13.592
+ },
+ {
+  "text": "the",
+  "start": 13.606,
+  "end": 13.675
+ },
+ {
+  "text": "same",
+  "start": 13.689,
+  "end": 13.994
+ },
+ {
+  "text": "time",
+  "start": 14.008,
+  "end": 14.314
+ },
+ {
+  "text": "that",
+  "start": 14.328,
+  "end": 14.481
+ },
+ {
+  "text": "same",
+  "start": 14.494,
+  "end": 14.842
+ },
+ {
+  "text": "tiny",
+  "start": 14.856,
+  "end": 15.272
+ },
+ {
+  "text": "black",
+  "start": 15.286,
+  "end": 15.675
+ },
+ {
+  "text": "hole",
+  "start": 15.689,
+  "end": 16.064
+ },
+ {
+  "text": "can",
+  "start": 16.092,
+  "end": 16.258
+ },
+ {
+  "text": "pack",
+  "start": 16.272,
+  "end": 16.578
+ },
+ {
+  "text": "the",
+  "start": 16.592,
+  "end": 16.675
+ },
+ {
+  "text": "mass",
+  "start": 16.689,
+  "end": 17.008
+ },
+ {
+  "text": "of",
+  "start": 17.022,
+  "end": 17.106
+ },
+ {
+  "text": "our",
+  "start": 17.119,
+  "end": 17.231
+ },
+ {
+  "text": "Sun",
+  "start": 17.244,
+  "end": 17.536
+ },
+ {
+  "text": "into",
+  "start": 17.55,
+  "end": 17.8
+ },
+ {
+  "text": "a",
+  "start": 17.814,
+  "end": 17.911
+ },
+ {
+  "text": "city\u2011block",
+  "start": 17.925,
+  "end": 18.55
+ },
+ {
+  "text": "size",
+  "start": 18.564,
+  "end": 18.939
+ },
+ {
+  "text": "sphere",
+  "start": 18.953,
+  "end": 19.383
+ },
+ {
+  "text": "defying",
+  "start": 19.786,
+  "end": 20.286
+ },
+ {
+  "text": "everyday",
+  "start": 20.3,
+  "end": 20.8
+ },
+ {
+  "text": "intuition",
+  "start": 20.814,
+  "end": 21.383
+ },
+ {
+  "text": "about",
+  "start": 21.397,
+  "end": 21.647
+ },
+ {
+  "text": "gravity",
+  "start": 21.661,
+  "end": 22.203
+ },
+ {
+  "text": "And",
+  "start": 22.606,
+  "end": 22.828
+ },
+ {
+  "text": "deep",
+  "start": 22.842,
+  "end": 23.078
+ },
+ {
+  "text": "down",
+  "start": 23.092,
+  "end": 23.342
+ },
+ {
+  "text": "in",
+  "start": 23.356,
+  "end": 23.425
+ },
+ {
+  "text": "the",
+  "start": 23.439,
+  "end": 23.522
+ },
+ {
+  "text": "quantum",
+  "start": 23.536,
+  "end": 23.939
+ },
+ {
+  "text": "realm",
+  "start": 23.953,
+  "end": 24.3
+ },
+ {
+  "text": "two",
+  "start": 24.592,
+  "end": 24.772
+ },
+ {
+  "text": "coins",
+  "start": 24.786,
+  "end": 25.272
+ },
+ {
+  "text": "could",
+  "start": 25.286,
+  "end": 25.467
+ },
+ {
+  "text": "stay",
+  "start": 25.481,
+  "end": 25.744
+ },
+ {
+  "text": "perfectly",
+  "start": 25.758,
+  "end": 26.383
+ },
+ {
+  "text": "matched",
+  "start": 26.397,
+  "end": 26.842
+ },
+ {
+  "text": "across",
+  "start": 26.856,
+  "end": 27.217
+ },
+ {
+  "text": "the",
+  "start": 27.231,
+  "end": 27.342
+ },
+ {
+  "text": "galaxy",
+  "start": 27.356,
+  "end": 27.981
+ },
+ {
+  "text": "their",
+  "start": 28.356,
+  "end": 28.508
+ },
+ {
+  "text": "spins",
+  "start": 28.522,
+  "end": 28.939
+ },
+ {
+  "text": "linked",
+  "start": 28.953,
+  "end": 29.217
+ },
+ {
+  "text": "like",
+  "start": 29.231,
+  "end": 29.342
+ },
+ {
+  "text": "a",
+  "start": 29.356,
+  "end": 29.411
+ },
+ {
+  "text": "secret",
+  "start": 29.425,
+  "end": 29.842
+ },
+ {
+  "text": "handshake",
+  "start": 29.856,
+  "end": 30.578
+ },
+ {
+  "text": "Stay",
+  "start": 31.084,
+  "end": 31.473
+ },
+ {
+  "text": "with",
+  "start": 31.487,
+  "end": 31.667
+ },
+ {
+  "text": "us",
+  "start": 31.681,
+  "end": 31.89
+ },
+ {
+  "text": "as",
+  "start": 31.903,
+  "end": 32.056
+ },
+ {
+  "text": "we",
+  "start": 32.07,
+  "end": 32.181
+ },
+ {
+  "text": "explore",
+  "start": 32.195,
+  "end": 32.737
+ },
+ {
+  "text": "the",
+  "start": 32.751,
+  "end": 32.82
+ },
+ {
+  "text": "hum",
+  "start": 32.834,
+  "end": 33.278
+ },
+ {
+  "text": "the",
+  "start": 33.626,
+  "end": 33.723
+ },
+ {
+  "text": "weight",
+  "start": 33.737,
+  "end": 34.084
+ },
+ {
+  "text": "and",
+  "start": 34.528,
+  "end": 34.584
+ },
+ {
+  "text": "the",
+  "start": 34.598,
+  "end": 34.681
+ },
+ {
+  "text": "entanglement",
+  "start": 34.695,
+  "end": 35.473
+ },
+ {
+  "text": "that",
+  "start": 35.487,
+  "end": 35.64
+ },
+ {
+  "text": "challenge",
+  "start": 35.653,
+  "end": 36.278
+ },
+ {
+  "text": "everything",
+  "start": 36.403,
+  "end": 36.862
+ },
+ {
+  "text": "we",
+  "start": 36.876,
+  "end": 37.001
+ },
+ {
+  "text": "thought",
+  "start": 37.015,
+  "end": 37.348
+ },
+ {
+  "text": "we",
+  "start": 37.362,
+  "end": 37.487
+ },
+ {
+  "text": "knew",
+  "start": 37.501,
+  "end": 37.765
+ },
+ {
+  "text": "about",
+  "start": 37.778,
+  "end": 38.015
+ },
+ {
+  "text": "the",
+  "start": 38.028,
+  "end": 38.084
+ },
+ {
+  "text": "universe",
+  "start": 38.098,
+  "end": 38.82
+ }
+]

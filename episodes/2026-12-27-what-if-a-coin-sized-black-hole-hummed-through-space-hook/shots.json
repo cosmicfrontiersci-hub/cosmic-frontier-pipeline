@@ -1,0 +1,186 @@
+[
+ {
+  "id": 1,
+  "at": "Space is supposed to",
+  "desc": "Space is supposed to be silent, a vacuum where no sound can travel.",
+  "text": "Space is supposed to be silent, a vacuum where no sound can travel.",
+  "queries": [
+   [
+    "pixabay_video",
+    "space vacuum"
+   ],
+   [
+    "pixabay_photo",
+    "space vacuum"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ]
+  ],
+  "label": "Silent vacuum",
+  "pick": "nasa_PIA16524",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Yet a black hole",
+  "desc": "Yet a black hole billions of light years away is sending out a deep,",
+  "text": "Yet a black hole billions of light years away is sending out a deep,",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole"
+   ],
+   [
+    "pixabay_photo",
+    "black hole"
+   ],
+   [
+    "nasa_image",
+    "black hole jet"
+   ]
+  ],
+  "label": "Black hole hum",
+  "pick": "nasa_PIA18462",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "low note that would",
+  "desc": "low note that would sit fifty seven octaves below middle C if we could hear it.",
+  "text": "low note that would sit fifty seven octaves below middle C if we could hear it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "low frequency sound"
+   ],
+   [
+    "pixabay_photo",
+    "low frequency sound"
+   ]
+  ],
+  "label": "Ultra low note",
+  "pick": "card3",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "At the same time",
+  "desc": "At the same time that same tiny black hole can pack the mass of our Sun into",
+  "text": "At the same time that same tiny black hole can pack the mass of our Sun into",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole size"
+   ],
+   [
+    "pixabay_photo",
+    "black hole size"
+   ],
+   [
+    "nasa_image",
+    "black hole size"
+   ]
+  ],
+  "label": "Sun mass sphere",
+  "pick": "px139586",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "a city\u2011block size sphere,",
+  "desc": "a city\u2011block size sphere, defying everyday intuition about gravity.",
+  "text": "a city\u2011block size sphere, defying everyday intuition about gravity.",
+  "queries": [
+   [
+    "pixabay_video",
+    "gravity field"
+   ],
+   [
+    "pixabay_photo",
+    "gravity field"
+   ]
+  ],
+  "label": "Gravity paradox",
+  "pick": "px71758",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "And deep down in",
+  "desc": "And deep down in the quantum realm, two coins could stay perfectly matched acros",
+  "text": "And deep down in the quantum realm, two coins could stay perfectly matched across the galaxy,",
+  "queries": [
+   [
+    "pixabay_video",
+    "quantum entanglement"
+   ],
+   [
+    "pixabay_photo",
+    "quantum entanglement"
+   ]
+  ],
+  "label": "Entangled coins",
+  "pick": "px18741",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "their spins linked like",
+  "desc": "their spins linked like a secret handshake. Stay with us as we explore the hum,",
+  "text": "their spins linked like a secret handshake. Stay with us as we explore the hum,",
+  "queries": [
+   [
+    "pixabay_video",
+    "spinning electron"
+   ],
+   [
+    "pixabay_photo",
+    "spinning electron"
+   ]
+  ],
+  "label": "Linked spins",
+  "pick": "card7",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "the weight, and the",
+  "desc": "the weight, and the entanglement that challenge everything we thought we knew ab",
+  "text": "the weight, and the entanglement that challenge everything we thought we knew about the universe.",
+  "queries": [
+   [
+    "pixabay_video",
+    "galaxy view"
+   ],
+   [
+    "pixabay_photo",
+    "galaxy view"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster"
+   ]
+  ],
+  "label": "Exploring the hum",
+  "pick": "nasa_PIA07906",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ }
+]
