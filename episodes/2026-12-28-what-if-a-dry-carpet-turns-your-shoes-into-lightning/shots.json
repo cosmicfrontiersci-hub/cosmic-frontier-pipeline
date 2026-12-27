@@ -1,0 +1,225 @@
+[
+ {
+  "id": 1,
+  "at": "How a dry carpet",
+  "desc": "How a dry carpet can turn your shoes into a lightning show?",
+  "text": "How a dry carpet can turn your shoes into a lightning show?",
+  "queries": [
+   [
+    "pixabay_video",
+    "dry carpet"
+   ],
+   [
+    "pixabay_video",
+    "shoes static"
+   ],
+   [
+    "pixabay_photo",
+    "dry carpet"
+   ],
+   [
+    "pixabay_photo",
+    "shoes static"
+   ]
+  ],
+  "label": "Carpet static spark",
+  "pick": "pxi940401",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Picture a towel that",
+  "desc": "Picture a towel that steals electrons from your socks like a hungry dog.",
+  "text": "Picture a towel that steals electrons from your socks like a hungry dog.",
+  "queries": [
+   [
+    "pixabay_video",
+    "towel static"
+   ],
+   [
+    "pixabay_video",
+    "socks static"
+   ],
+   [
+    "pixabay_photo",
+    "towel static"
+   ],
+   [
+    "pixabay_photo",
+    "socks static"
+   ]
+  ],
+  "label": "Towel steals electrons",
+  "pick": "card2",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "Those electrons pile up",
+  "desc": "Those electrons pile up on your foot, creating a tiny electric cloud.",
+  "text": "Those electrons pile up on your foot, creating a tiny electric cloud.",
+  "queries": [
+   [
+    "pixabay_video",
+    "foot static charge"
+   ],
+   [
+    "pixabay_video",
+    "electric cloud"
+   ],
+   [
+    "pixabay_photo",
+    "foot static charge"
+   ],
+   [
+    "pixabay_photo",
+    "electric cloud"
+   ]
+  ],
+  "label": "Charge buildup foot",
+  "pick": "pxi953118",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "When you reach for",
+  "desc": "When you reach for a metal doorknob, the cloud bursts and zaps you.",
+  "text": "When you reach for a metal doorknob, the cloud bursts and zaps you.",
+  "queries": [
+   [
+    "pixabay_video",
+    "metal doorknob spark"
+   ],
+   [
+    "pixabay_video",
+    "hand touching knob"
+   ],
+   [
+    "pixabay_photo",
+    "metal doorknob spark"
+   ],
+   [
+    "pixabay_photo",
+    "hand touching knob"
+   ]
+  ],
+  "label": "Doorknob discharge",
+  "pick": "card4",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "The spark happens because",
+  "desc": "The spark happens because the charge needs a path to equalize.",
+  "text": "The spark happens because the charge needs a path to equalize.",
+  "queries": [
+   [
+    "pixabay_video",
+    "electric discharge path"
+   ],
+   [
+    "pixabay_photo",
+    "electric discharge path"
+   ]
+  ],
+  "label": "Charge equalizing",
+  "pick": "px131518",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Like a balloon that",
+  "desc": "Like a balloon that shocks your hair when you pull it, the burst is harmless.",
+  "text": "Like a balloon that shocks your hair when you pull it, the burst is harmless.",
+  "queries": [
+   [
+    "pixabay_video",
+    "balloon hair static"
+   ],
+   [
+    "pixabay_photo",
+    "balloon hair static"
+   ]
+  ],
+  "label": "Balloon hair shock",
+  "pick": "card6",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, like, subscribe,",
+  "desc": "Like this, like, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, like, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [],
+  "label": "Like subscribe bell",
+  "pick": "card7",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [],
+  "label": "Watch full video",
+  "pick": "card8",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments.",
+  "text": "Ask it in the comments.",
+  "queries": [],
+  "label": "Ask in comments",
+  "pick": "card9",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "How a dry carpet",
+  "desc": "How a dry carpet can turn your shoes into a lightning show?",
+  "text": "How a dry carpet can turn your shoes into a lightning show?",
+  "queries": [
+   [
+    "pixabay_video",
+    "dry carpet"
+   ],
+   [
+    "pixabay_video",
+    "shoes static"
+   ],
+   [
+    "pixabay_photo",
+    "dry carpet"
+   ],
+   [
+    "pixabay_photo",
+    "shoes static"
+   ]
+  ],
+  "label": "Carpet static recap",
+  "pick": "pxi1107966",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
