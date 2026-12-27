@@ -1,0 +1,592 @@
+[
+ {
+  "text": "What",
+  "start": 0.1,
+  "end": 0.322
+ },
+ {
+  "text": "if",
+  "start": 0.336,
+  "end": 0.433
+ },
+ {
+  "text": "a",
+  "start": 0.447,
+  "end": 0.517
+ },
+ {
+  "text": "tiny",
+  "start": 0.531,
+  "end": 0.906
+ },
+ {
+  "text": "particle",
+  "start": 0.919,
+  "end": 1.447
+ },
+ {
+  "text": "born",
+  "start": 1.461,
+  "end": 1.725
+ },
+ {
+  "text": "high",
+  "start": 1.739,
+  "end": 2.031
+ },
+ {
+  "text": "in",
+  "start": 2.044,
+  "end": 2.128
+ },
+ {
+  "text": "the",
+  "start": 2.142,
+  "end": 2.211
+ },
+ {
+  "text": "sky",
+  "start": 2.225,
+  "end": 2.6
+ },
+ {
+  "text": "outlives",
+  "start": 2.614,
+  "end": 2.975
+ },
+ {
+  "text": "its",
+  "start": 2.989,
+  "end": 3.142
+ },
+ {
+  "text": "own",
+  "start": 3.156,
+  "end": 3.322
+ },
+ {
+  "text": "clock",
+  "start": 3.336,
+  "end": 3.781
+ },
+ {
+  "text": "Picture",
+  "start": 4.189,
+  "end": 4.606
+ },
+ {
+  "text": "a",
+  "start": 4.619,
+  "end": 4.675
+ },
+ {
+  "text": "speck",
+  "start": 4.689,
+  "end": 5.05
+ },
+ {
+  "text": "of",
+  "start": 5.064,
+  "end": 5.175
+ },
+ {
+  "text": "dust",
+  "start": 5.189,
+  "end": 5.578
+ },
+ {
+  "text": "a",
+  "start": 5.869,
+  "end": 5.897
+ },
+ {
+  "text": "muon",
+  "start": 5.911,
+  "end": 6.383
+ },
+ {
+  "text": "racing",
+  "start": 6.744,
+  "end": 7.106
+ },
+ {
+  "text": "from",
+  "start": 7.119,
+  "end": 7.272
+ },
+ {
+  "text": "the",
+  "start": 7.286,
+  "end": 7.397
+ },
+ {
+  "text": "upper",
+  "start": 7.411,
+  "end": 7.758
+ },
+ {
+  "text": "atmosphere",
+  "start": 7.772,
+  "end": 8.314
+ },
+ {
+  "text": "toward",
+  "start": 8.328,
+  "end": 8.619
+ },
+ {
+  "text": "the",
+  "start": 8.633,
+  "end": 8.689
+ },
+ {
+  "text": "ground",
+  "start": 8.703,
+  "end": 9.175
+ },
+ {
+  "text": "A",
+  "start": 9.578,
+  "end": 9.731
+ },
+ {
+  "text": "muon",
+  "start": 9.744,
+  "end": 10.161
+ },
+ {
+  "text": "lives",
+  "start": 10.175,
+  "end": 10.439
+ },
+ {
+  "text": "only",
+  "start": 10.467,
+  "end": 10.786
+ },
+ {
+  "text": "about",
+  "start": 10.8,
+  "end": 11.092
+ },
+ {
+  "text": "two",
+  "start": 11.106,
+  "end": 11.383
+ },
+ {
+  "text": "microseconds",
+  "start": 11.397,
+  "end": 12.328
+ },
+ {
+  "text": "yet",
+  "start": 12.592,
+  "end": 12.731
+ },
+ {
+  "text": "many",
+  "start": 12.744,
+  "end": 13.175
+ },
+ {
+  "text": "reach",
+  "start": 13.189,
+  "end": 13.425
+ },
+ {
+  "text": "sea",
+  "start": 13.439,
+  "end": 13.675
+ },
+ {
+  "text": "level",
+  "start": 13.689,
+  "end": 14.064
+ },
+ {
+  "text": "That\u2019s",
+  "start": 14.467,
+  "end": 14.772
+ },
+ {
+  "text": "because",
+  "start": 14.786,
+  "end": 15.078
+ },
+ {
+  "text": "they",
+  "start": 15.092,
+  "end": 15.189
+ },
+ {
+  "text": "move",
+  "start": 15.203,
+  "end": 15.522
+ },
+ {
+  "text": "near",
+  "start": 15.536,
+  "end": 15.744
+ },
+ {
+  "text": "light",
+  "start": 15.758,
+  "end": 16.022
+ },
+ {
+  "text": "speed",
+  "start": 16.036,
+  "end": 16.439
+ },
+ {
+  "text": "and",
+  "start": 16.8,
+  "end": 16.897
+ },
+ {
+  "text": "their",
+  "start": 16.911,
+  "end": 17.05
+ },
+ {
+  "text": "internal",
+  "start": 17.064,
+  "end": 17.564
+ },
+ {
+  "text": "clocks",
+  "start": 17.578,
+  "end": 17.994
+ },
+ {
+  "text": "run",
+  "start": 18.008,
+  "end": 18.203
+ },
+ {
+  "text": "slow",
+  "start": 18.217,
+  "end": 18.689
+ },
+ {
+  "text": "a",
+  "start": 18.967,
+  "end": 18.994
+ },
+ {
+  "text": "trick",
+  "start": 19.008,
+  "end": 19.314
+ },
+ {
+  "text": "called",
+  "start": 19.328,
+  "end": 19.606
+ },
+ {
+  "text": "time",
+  "start": 19.619,
+  "end": 19.897
+ },
+ {
+  "text": "dilation",
+  "start": 19.911,
+  "end": 20.536
+ },
+ {
+  "text": "Think",
+  "start": 20.939,
+  "end": 21.231
+ },
+ {
+  "text": "of",
+  "start": 21.244,
+  "end": 21.314
+ },
+ {
+  "text": "a",
+  "start": 21.328,
+  "end": 21.369
+ },
+ {
+  "text": "runner",
+  "start": 21.383,
+  "end": 21.703
+ },
+ {
+  "text": "with",
+  "start": 21.717,
+  "end": 21.842
+ },
+ {
+  "text": "a",
+  "start": 21.856,
+  "end": 21.911
+ },
+ {
+  "text": "watch",
+  "start": 21.925,
+  "end": 22.356
+ },
+ {
+  "text": "that",
+  "start": 22.369,
+  "end": 22.55
+ },
+ {
+  "text": "ticks",
+  "start": 22.564,
+  "end": 22.883
+ },
+ {
+  "text": "slower",
+  "start": 22.897,
+  "end": 23.244
+ },
+ {
+  "text": "the",
+  "start": 23.258,
+  "end": 23.342
+ },
+ {
+  "text": "faster",
+  "start": 23.356,
+  "end": 23.869
+ },
+ {
+  "text": "they",
+  "start": 23.883,
+  "end": 24.022
+ },
+ {
+  "text": "run",
+  "start": 24.036,
+  "end": 24.383
+ },
+ {
+  "text": "This",
+  "start": 24.786,
+  "end": 25.064
+ },
+ {
+  "text": "explains",
+  "start": 25.078,
+  "end": 25.578
+ },
+ {
+  "text": "why",
+  "start": 25.592,
+  "end": 25.717
+ },
+ {
+  "text": "the",
+  "start": 25.731,
+  "end": 25.814
+ },
+ {
+  "text": "muon",
+  "start": 25.828,
+  "end": 26.272
+ },
+ {
+  "text": "survives",
+  "start": 26.286,
+  "end": 26.869
+ },
+ {
+  "text": "the",
+  "start": 26.883,
+  "end": 26.953
+ },
+ {
+  "text": "trip",
+  "start": 26.967,
+  "end": 27.383
+ },
+ {
+  "text": "Like",
+  "start": 27.786,
+  "end": 28.064
+ },
+ {
+  "text": "this",
+  "start": 28.078,
+  "end": 28.494
+ },
+ {
+  "text": "subscribe",
+  "start": 28.717,
+  "end": 29.286
+ },
+ {
+  "text": "and",
+  "start": 29.647,
+  "end": 29.744
+ },
+ {
+  "text": "tap",
+  "start": 29.758,
+  "end": 30.078
+ },
+ {
+  "text": "the",
+  "start": 30.092,
+  "end": 30.189
+ },
+ {
+  "text": "bell",
+  "start": 30.203,
+  "end": 30.481
+ },
+ {
+  "text": "so",
+  "start": 30.536,
+  "end": 30.661
+ },
+ {
+  "text": "you",
+  "start": 30.675,
+  "end": 30.8
+ },
+ {
+  "text": "never",
+  "start": 30.814,
+  "end": 31.092
+ },
+ {
+  "text": "miss",
+  "start": 31.106,
+  "end": 31.314
+ },
+ {
+  "text": "the",
+  "start": 31.328,
+  "end": 31.425
+ },
+ {
+  "text": "next",
+  "start": 31.439,
+  "end": 31.731
+ },
+ {
+  "text": "mystery",
+  "start": 31.744,
+  "end": 32.258
+ },
+ {
+  "text": "Got",
+  "start": 32.661,
+  "end": 32.869
+ },
+ {
+  "text": "a",
+  "start": 32.883,
+  "end": 32.925
+ },
+ {
+  "text": "science",
+  "start": 32.939,
+  "end": 33.342
+ },
+ {
+  "text": "question",
+  "start": 33.356,
+  "end": 33.814
+ },
+ {
+  "text": "Ask",
+  "start": 34.217,
+  "end": 34.606
+ },
+ {
+  "text": "it",
+  "start": 34.619,
+  "end": 34.703
+ },
+ {
+  "text": "in",
+  "start": 34.717,
+  "end": 34.786
+ },
+ {
+  "text": "the",
+  "start": 34.8,
+  "end": 34.883
+ },
+ {
+  "text": "comments",
+  "start": 34.897,
+  "end": 35.578
+ },
+ {
+  "text": "What",
+  "start": 36.1,
+  "end": 36.322
+ },
+ {
+  "text": "if",
+  "start": 36.336,
+  "end": 36.433
+ },
+ {
+  "text": "a",
+  "start": 36.447,
+  "end": 36.517
+ },
+ {
+  "text": "tiny",
+  "start": 36.531,
+  "end": 36.906
+ },
+ {
+  "text": "particle",
+  "start": 36.919,
+  "end": 37.447
+ },
+ {
+  "text": "born",
+  "start": 37.461,
+  "end": 37.725
+ },
+ {
+  "text": "high",
+  "start": 37.739,
+  "end": 38.031
+ },
+ {
+  "text": "in",
+  "start": 38.044,
+  "end": 38.128
+ },
+ {
+  "text": "the",
+  "start": 38.142,
+  "end": 38.211
+ },
+ {
+  "text": "sky",
+  "start": 38.225,
+  "end": 38.6
+ },
+ {
+  "text": "outlives",
+  "start": 38.614,
+  "end": 38.975
+ },
+ {
+  "text": "its",
+  "start": 38.989,
+  "end": 39.142
+ },
+ {
+  "text": "own",
+  "start": 39.156,
+  "end": 39.322
+ },
+ {
+  "text": "clock",
+  "start": 39.336,
+  "end": 39.781
+ }
+]
