@@ -1,0 +1,652 @@
+[
+ {
+  "text": "What",
+  "start": 0.1,
+  "end": 0.336
+ },
+ {
+  "text": "if",
+  "start": 0.35,
+  "end": 0.433
+ },
+ {
+  "text": "the",
+  "start": 0.447,
+  "end": 0.517
+ },
+ {
+  "text": "mirror",
+  "start": 0.531,
+  "end": 0.864
+ },
+ {
+  "text": "in",
+  "start": 0.878,
+  "end": 0.975
+ },
+ {
+  "text": "your",
+  "start": 0.989,
+  "end": 1.114
+ },
+ {
+  "text": "bathroom",
+  "start": 1.128,
+  "end": 1.669
+ },
+ {
+  "text": "could",
+  "start": 1.697,
+  "end": 1.878
+ },
+ {
+  "text": "show",
+  "start": 1.892,
+  "end": 2.156
+ },
+ {
+  "text": "you",
+  "start": 2.169,
+  "end": 2.281
+ },
+ {
+  "text": "the",
+  "start": 2.294,
+  "end": 2.392
+ },
+ {
+  "text": "back",
+  "start": 2.406,
+  "end": 2.711
+ },
+ {
+  "text": "of",
+  "start": 2.725,
+  "end": 2.781
+ },
+ {
+  "text": "the",
+  "start": 2.794,
+  "end": 2.85
+ },
+ {
+  "text": "universe",
+  "start": 2.864,
+  "end": 3.586
+ },
+ {
+  "text": "When",
+  "start": 3.994,
+  "end": 4.231
+ },
+ {
+  "text": "you",
+  "start": 4.244,
+  "end": 4.342
+ },
+ {
+  "text": "raise",
+  "start": 4.356,
+  "end": 4.606
+ },
+ {
+  "text": "your",
+  "start": 4.619,
+  "end": 4.744
+ },
+ {
+  "text": "right",
+  "start": 4.758,
+  "end": 4.925
+ },
+ {
+  "text": "hand",
+  "start": 4.939,
+  "end": 5.439
+ },
+ {
+  "text": "the",
+  "start": 5.786,
+  "end": 5.869
+ },
+ {
+  "text": "reflection",
+  "start": 5.883,
+  "end": 6.453
+ },
+ {
+  "text": "seems",
+  "start": 6.467,
+  "end": 6.814
+ },
+ {
+  "text": "to",
+  "start": 6.828,
+  "end": 6.939
+ },
+ {
+  "text": "raise",
+  "start": 6.953,
+  "end": 7.258
+ },
+ {
+  "text": "its",
+  "start": 7.272,
+  "end": 7.411
+ },
+ {
+  "text": "left",
+  "start": 7.425,
+  "end": 7.814
+ },
+ {
+  "text": "A",
+  "start": 8.217,
+  "end": 8.369
+ },
+ {
+  "text": "mirror",
+  "start": 8.383,
+  "end": 8.703
+ },
+ {
+  "text": "does",
+  "start": 8.717,
+  "end": 8.869
+ },
+ {
+  "text": "not",
+  "start": 8.883,
+  "end": 9.119
+ },
+ {
+  "text": "swap",
+  "start": 9.133,
+  "end": 9.508
+ },
+ {
+  "text": "left",
+  "start": 9.522,
+  "end": 9.856
+ },
+ {
+  "text": "and",
+  "start": 9.897,
+  "end": 10.05
+ },
+ {
+  "text": "right",
+  "start": 10.064,
+  "end": 10.3
+ },
+ {
+  "text": "at",
+  "start": 10.314,
+  "end": 10.411
+ },
+ {
+  "text": "all",
+  "start": 10.425,
+  "end": 10.758
+ },
+ {
+  "text": "It",
+  "start": 11.161,
+  "end": 11.356
+ },
+ {
+  "text": "flips",
+  "start": 11.369,
+  "end": 11.717
+ },
+ {
+  "text": "front",
+  "start": 11.731,
+  "end": 12.05
+ },
+ {
+  "text": "and",
+  "start": 12.147,
+  "end": 12.258
+ },
+ {
+  "text": "back",
+  "start": 12.272,
+  "end": 12.744
+ },
+ {
+  "text": "like",
+  "start": 13.078,
+  "end": 13.217
+ },
+ {
+  "text": "turning",
+  "start": 13.231,
+  "end": 13.564
+ },
+ {
+  "text": "a",
+  "start": 13.578,
+  "end": 13.647
+ },
+ {
+  "text": "page",
+  "start": 13.661,
+  "end": 14.147
+ },
+ {
+  "text": "Your",
+  "start": 14.55,
+  "end": 14.772
+ },
+ {
+  "text": "brain",
+  "start": 14.786,
+  "end": 15.064
+ },
+ {
+  "text": "expects",
+  "start": 15.078,
+  "end": 15.55
+ },
+ {
+  "text": "left",
+  "start": 15.564,
+  "end": 15.8
+ },
+ {
+  "text": "to",
+  "start": 15.814,
+  "end": 15.883
+ },
+ {
+  "text": "stay",
+  "start": 15.897,
+  "end": 16.203
+ },
+ {
+  "text": "left",
+  "start": 16.217,
+  "end": 16.633
+ },
+ {
+  "text": "so",
+  "start": 16.911,
+  "end": 17.064
+ },
+ {
+  "text": "it",
+  "start": 17.078,
+  "end": 17.161
+ },
+ {
+  "text": "rewrites",
+  "start": 17.175,
+  "end": 17.633
+ },
+ {
+  "text": "the",
+  "start": 17.647,
+  "end": 17.744
+ },
+ {
+  "text": "scene",
+  "start": 17.758,
+  "end": 18.106
+ },
+ {
+  "text": "as",
+  "start": 18.119,
+  "end": 18.244
+ },
+ {
+  "text": "a",
+  "start": 18.258,
+  "end": 18.314
+ },
+ {
+  "text": "left\u2011right",
+  "start": 18.328,
+  "end": 18.883
+ },
+ {
+  "text": "flip",
+  "start": 18.897,
+  "end": 19.3
+ },
+ {
+  "text": "That",
+  "start": 19.703,
+  "end": 19.994
+ },
+ {
+  "text": "brain",
+  "start": 20.008,
+  "end": 20.286
+ },
+ {
+  "text": "trick",
+  "start": 20.3,
+  "end": 20.633
+ },
+ {
+  "text": "makes",
+  "start": 20.647,
+  "end": 20.897
+ },
+ {
+  "text": "you",
+  "start": 20.911,
+  "end": 21.022
+ },
+ {
+  "text": "feel",
+  "start": 21.036,
+  "end": 21.328
+ },
+ {
+  "text": "a",
+  "start": 21.342,
+  "end": 21.383
+ },
+ {
+  "text": "reversal",
+  "start": 21.397,
+  "end": 22.036
+ },
+ {
+  "text": "even",
+  "start": 22.064,
+  "end": 22.314
+ },
+ {
+  "text": "though",
+  "start": 22.328,
+  "end": 22.425
+ },
+ {
+  "text": "the",
+  "start": 22.439,
+  "end": 22.536
+ },
+ {
+  "text": "physics",
+  "start": 22.55,
+  "end": 22.981
+ },
+ {
+  "text": "never",
+  "start": 22.994,
+  "end": 23.272
+ },
+ {
+  "text": "changed",
+  "start": 23.286,
+  "end": 23.883
+ },
+ {
+  "text": "Like",
+  "start": 24.286,
+  "end": 24.55
+ },
+ {
+  "text": "this",
+  "start": 24.564,
+  "end": 24.981
+ },
+ {
+  "text": "subscribe",
+  "start": 25.231,
+  "end": 25.8
+ },
+ {
+  "text": "and",
+  "start": 26.161,
+  "end": 26.258
+ },
+ {
+  "text": "tap",
+  "start": 26.272,
+  "end": 26.578
+ },
+ {
+  "text": "the",
+  "start": 26.592,
+  "end": 26.675
+ },
+ {
+  "text": "bell",
+  "start": 26.689,
+  "end": 26.967
+ },
+ {
+  "text": "so",
+  "start": 27.036,
+  "end": 27.175
+ },
+ {
+  "text": "you",
+  "start": 27.189,
+  "end": 27.314
+ },
+ {
+  "text": "never",
+  "start": 27.328,
+  "end": 27.592
+ },
+ {
+  "text": "miss",
+  "start": 27.606,
+  "end": 27.814
+ },
+ {
+  "text": "the",
+  "start": 27.828,
+  "end": 27.925
+ },
+ {
+  "text": "next",
+  "start": 27.939,
+  "end": 28.258
+ },
+ {
+  "text": "mystery",
+  "start": 28.272,
+  "end": 28.814
+ },
+ {
+  "text": "and",
+  "start": 29.106,
+  "end": 29.258
+ },
+ {
+  "text": "watch",
+  "start": 29.272,
+  "end": 29.522
+ },
+ {
+  "text": "full",
+  "start": 29.536,
+  "end": 29.828
+ },
+ {
+  "text": "video",
+  "start": 29.842,
+  "end": 30.272
+ },
+ {
+  "text": "through",
+  "start": 30.286,
+  "end": 30.536
+ },
+ {
+  "text": "link",
+  "start": 30.55,
+  "end": 30.842
+ },
+ {
+  "text": "in",
+  "start": 30.856,
+  "end": 30.925
+ },
+ {
+  "text": "description",
+  "start": 30.939,
+  "end": 31.55
+ },
+ {
+  "text": "Got",
+  "start": 31.953,
+  "end": 32.161
+ },
+ {
+  "text": "a",
+  "start": 32.175,
+  "end": 32.217
+ },
+ {
+  "text": "science",
+  "start": 32.231,
+  "end": 32.633
+ },
+ {
+  "text": "question",
+  "start": 32.647,
+  "end": 33.106
+ },
+ {
+  "text": "Ask",
+  "start": 33.508,
+  "end": 33.897
+ },
+ {
+  "text": "it",
+  "start": 33.911,
+  "end": 33.994
+ },
+ {
+  "text": "in",
+  "start": 34.008,
+  "end": 34.078
+ },
+ {
+  "text": "the",
+  "start": 34.092,
+  "end": 34.175
+ },
+ {
+  "text": "comments",
+  "start": 34.189,
+  "end": 34.869
+ },
+ {
+  "text": "Which",
+  "start": 35.38,
+  "end": 35.658
+ },
+ {
+  "text": "everyday",
+  "start": 35.672,
+  "end": 36.005
+ },
+ {
+  "text": "mystery",
+  "start": 36.019,
+  "end": 36.477
+ },
+ {
+  "text": "should",
+  "start": 36.505,
+  "end": 36.699
+ },
+ {
+  "text": "we",
+  "start": 36.713,
+  "end": 36.811
+ },
+ {
+  "text": "explore",
+  "start": 36.824,
+  "end": 37.311
+ },
+ {
+  "text": "next",
+  "start": 37.324,
+  "end": 37.866
+ },
+ {
+  "text": "What",
+  "start": 38.274,
+  "end": 38.511
+ },
+ {
+  "text": "if",
+  "start": 38.524,
+  "end": 38.608
+ },
+ {
+  "text": "the",
+  "start": 38.622,
+  "end": 38.691
+ },
+ {
+  "text": "mirror",
+  "start": 38.705,
+  "end": 39.038
+ },
+ {
+  "text": "in",
+  "start": 39.052,
+  "end": 39.149
+ },
+ {
+  "text": "your",
+  "start": 39.163,
+  "end": 39.288
+ },
+ {
+  "text": "bathroom",
+  "start": 39.302,
+  "end": 39.844
+ },
+ {
+  "text": "could",
+  "start": 39.872,
+  "end": 40.052
+ },
+ {
+  "text": "show",
+  "start": 40.066,
+  "end": 40.33
+ },
+ {
+  "text": "you",
+  "start": 40.344,
+  "end": 40.455
+ },
+ {
+  "text": "the",
+  "start": 40.469,
+  "end": 40.566
+ },
+ {
+  "text": "back",
+  "start": 40.58,
+  "end": 40.886
+ },
+ {
+  "text": "of",
+  "start": 40.899,
+  "end": 40.955
+ },
+ {
+  "text": "the",
+  "start": 40.969,
+  "end": 41.024
+ },
+ {
+  "text": "universe",
+  "start": 41.038,
+  "end": 41.761
+ }
+]
