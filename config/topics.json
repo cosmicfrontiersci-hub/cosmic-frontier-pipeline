@@ -489,6 +489,24 @@
      "channel": "Explore with Tinesh"
     }
    ]
+  },
+  {
+   "topic": "Mars' Thin Atmosphere Pressure",
+   "facts": [
+    "Surface pressure averages 610 pascals, less than 1% of Earth's.",
+    "At this pressure, liquid water is unstable and quickly evaporates.",
+    "The pressure corresponds to the altitude of about 35 km on Earth."
+   ],
+   "source": "auto-grown 2026-12-27, fact-checked"
+  },
+  {
+   "topic": "How Long Light Takes to Cross the Milky Way",
+   "facts": [
+    "The Milky Way's diameter is about 100,000 light-years.",
+    "A photon traveling straight across would need roughly 100,000 years.",
+    "Our Sun is located ~27,000 light-years from the galactic center."
+   ],
+   "source": "auto-grown 2026-12-27, fact-checked"
   }
  ],
  "quantum": [
@@ -934,6 +952,24 @@
      "channel": "Quantum Sigm"
     }
    ]
+  },
+  {
+   "topic": "Hubble Space Telescope Redshift Limit",
+   "facts": [
+    "HST measured galaxy GN\u2011z11 at redshift z=11.1 in 2016",
+    "That corresponds to 13.4 billion years look\u2011back time",
+    "Its light was emitted when the universe was only 400 million years old"
+   ],
+   "source": "auto-grown 2026-12-27, fact-checked"
+  },
+  {
+   "topic": "Planck Satellite Age of the Universe",
+   "facts": [
+    "Planck 2018 results give age 13.797\u00b10.023 billion years",
+    "Hubble constant from Planck is 67.4\u00b10.5 km s\u207b\u00b9 Mpc\u207b\u00b9",
+    "Density parameters: \u03a9\u039b=0.688\u00b10.010, \u03a9m=0.312\u00b10.010"
+   ],
+   "source": "auto-grown 2026-12-27, fact-checked"
   }
  ],
  "everyday": [
@@ -1314,6 +1350,15 @@
     "The human finger conducts ~10\u207b\u2076 S, enough to register a touch"
    ],
    "source": "auto-grown 2026-12-25, fact-checked"
+  },
+  {
+   "topic": "The hidden power of everyday magnets",
+   "facts": [
+    "Neodymium magnets can produce a surface field of 1.4 tesla, 28,000 times Earth's magnetic field.",
+    "A 5 mm cube of NdFeB can lift roughly 1 kg of steel at room temperature.",
+    "The coercivity of neodymium magnets exceeds 1 MA/m, preventing demagnetization in household devices."
+   ],
+   "source": "auto-grown 2026-12-27, fact-checked"
   }
  ]
 }
