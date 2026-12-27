@@ -1,0 +1,197 @@
+[
+ {
+  "id": 1,
+  "at": "What happens when a",
+  "desc": "What happens when a coin dives toward a black hole?",
+  "text": "What happens when a coin dives toward a black hole?",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin"
+   ],
+   [
+    "pixabay_video",
+    "black hole"
+   ],
+   [
+    "pixabay_photo",
+    "coin"
+   ],
+   [
+    "pixabay_photo",
+    "black hole"
+   ],
+   [
+    "nasa_image",
+    "supermassive black hole"
+   ]
+  ],
+  "label": "Coin approaches black hole",
+  "pick": "nasa_PIA18918",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Imagine a coin held",
+  "desc": "Imagine a coin held in a hand.",
+  "text": "Imagine a coin held in a hand.",
+  "queries": [
+   [
+    "pixabay_video",
+    "coin"
+   ],
+   [
+    "pixabay_photo",
+    "coin"
+   ]
+  ],
+  "label": "Coin in hand",
+  "pick": "px175735",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "The side closer to",
+  "desc": "The side closer to the black hole feels a stronger pull than the far side.",
+  "text": "The side closer to the black hole feels a stronger pull than the far side.",
+  "queries": [
+   [
+    "pixabay_video",
+    "tidal force"
+   ],
+   [
+    "pixabay_photo",
+    "tidal force"
+   ]
+  ],
+  "label": "Unequal pull",
+  "pick": "px388213",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "That difference is a",
+  "desc": "That difference is a tidal force that stretches the coin into a long, thin shape",
+  "text": "That difference is a tidal force that stretches the coin into a long, thin shape.",
+  "queries": [
+   [
+    "pixabay_video",
+    "stretched coin"
+   ],
+   [
+    "pixabay_photo",
+    "stretched coin"
+   ]
+  ],
+  "label": "Coin elongates",
+  "pick": "px108013",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Astronomers call this spaghettification.",
+  "desc": "Astronomers call this spaghettification.",
+  "text": "Astronomers call this spaghettification.",
+  "queries": [
+   [
+    "pixabay_video",
+    "spaghettification"
+   ],
+   [
+    "pixabay_photo",
+    "spaghettification"
+   ]
+  ],
+  "label": "Spaghettification",
+  "pick": "card5",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "The event horizon is",
+  "desc": "The event horizon is the point of no return; once crossed, nothing can escape.",
+  "text": "The event horizon is the point of no return; once crossed, nothing can escape.",
+  "queries": [
+   [
+    "pixabay_video",
+    "event horizon"
+   ],
+   [
+    "pixabay_photo",
+    "event horizon"
+   ]
+  ],
+  "label": "Event horizon",
+  "pick": "px165894",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Scientists can calculate exactly",
+  "desc": "Scientists can calculate exactly how the pull changes with distance.",
+  "text": "Scientists can calculate exactly how the pull changes with distance.",
+  "queries": [
+   [
+    "pixabay_video",
+    "gravity curve"
+   ],
+   [
+    "pixabay_photo",
+    "gravity curve"
+   ]
+  ],
+  "label": "Pull vs distance",
+  "pick": "pxi406856",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [],
+  "label": "Subscribe reminder",
+  "pick": "pxi406856",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [],
+  "label": "Watch full video",
+  "pick": "pxi406856",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. What happens when a coin dives toward a black hole?",
+  "text": "Ask it in the comments. What happens when a coin dives toward a black hole?",
+  "queries": [],
+  "label": "Ask a question",
+  "pick": "pxi406856",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]

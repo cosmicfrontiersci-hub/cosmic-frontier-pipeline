@@ -1,0 +1,82 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_nasa_PIA18918.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA18918",
+  "credit": "JPL"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_px175735.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-175735/",
+  "credit": "Eartvideos"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_px388213.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-388213/",
+  "credit": "mirerek8"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_px108013.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-108013/",
+  "credit": "cryptoblender"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_card5.jpg",
+  "kind": "image",
+  "source": "card",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_px165894.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-165894/",
+  "credit": "AdisResic"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_pxi406856.jpg",
+  "kind": "image",
+  "source": "pixabay",
+  "page": "https://pixabay.com/photos/donation-funnel-gravity-funnel-406856/",
+  "credit": "Hans"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_pxi406856.jpg",
+  "kind": "image",
+  "source": "pixabay",
+  "page": "https://pixabay.com/photos/donation-funnel-gravity-funnel-406856/",
+  "credit": "Hans"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_pxi406856.jpg",
+  "kind": "image",
+  "source": "pixabay",
+  "page": "https://pixabay.com/photos/donation-funnel-gravity-funnel-406856/",
+  "credit": "Hans"
+ },
+ {
+  "shot": 10,
+  "file": "media/shot10_pxi406856.jpg",
+  "kind": "image",
+  "source": "pixabay",
+  "page": "https://pixabay.com/photos/donation-funnel-gravity-funnel-406856/",
+  "credit": "Hans"
+ }
+]
