@@ -970,6 +970,24 @@
     "Density parameters: \u03a9\u039b=0.688\u00b10.010, \u03a9m=0.312\u00b10.010"
    ],
    "source": "auto-grown 2026-12-27, fact-checked"
+  },
+  {
+   "topic": "Mass of the Photon is Zero",
+   "facts": [
+    "Experiments constrain the photon rest mass to less than 10\u207b\u2075\u2074 kg (\u224810\u207b\u00b9\u2078 eV/c\u00b2).",
+    "A non\u2011zero photon mass would cause light to disperse in vacuum, which has never been observed.",
+    "The limit comes from measurements of planetary magnetic fields and galactic radio waves."
+   ],
+   "source": "auto-grown 2026-12-28, fact-checked"
+  },
+  {
+   "topic": "The Shortest Measured Particle Lifetime",
+   "facts": [
+    "The top quark decays in roughly 5 \u00d7 10\u207b\u00b2\u2075 seconds, the briefest directly measured lifetime.",
+    "It was discovered at Fermilab in 1995 with a mass of 173 GeV/c\u00b2.",
+    "Its rapid decay prevents it from forming bound states like other quarks."
+   ],
+   "source": "auto-grown 2026-12-28, fact-checked"
   }
  ],
  "everyday": [
@@ -1359,6 +1377,24 @@
     "The coercivity of neodymium magnets exceeds 1 MA/m, preventing demagnetization in household devices."
    ],
    "source": "auto-grown 2026-12-27, fact-checked"
+  },
+  {
+   "topic": "How a microwave makes popcorn pop",
+   "facts": [
+    "Each kernel contains ~14 % water that turns to steam at 180 \u00b0C causing the hull to burst",
+    "The popcorn kernel\u2019s internal pressure reaches ~9 atm before popping",
+    "A standard 1000 W microwave heats a 30 g bag of kernels in about 2 minutes"
+   ],
+   "source": "auto-grown 2026-12-28, fact-checked"
+  },
+  {
+   "topic": "The hidden chemistry of a lemon battery",
+   "facts": [
+    "A single lemon can produce ~0.9 V using zinc and copper electrodes",
+    "The electrolyte is citric acid, typically ~5 % by weight in the juice",
+    "Connecting eight lemons in series yields enough voltage to power a small LED (\u22482 V)"
+   ],
+   "source": "auto-grown 2026-12-28, fact-checked"
   }
  ]
 }
