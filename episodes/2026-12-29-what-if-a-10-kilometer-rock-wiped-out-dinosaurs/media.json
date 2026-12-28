@@ -1,0 +1,82 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_nasa_PIA24566.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA24566",
+  "credit": "JPL"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_pxi2928289.jpg",
+  "kind": "image",
+  "source": "pixabay",
+  "page": "https://pixabay.com/photos/meteor-crater-arizona-meteor-crater-2928289/",
+  "credit": "mattcaz"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_card3.jpg",
+  "kind": "image",
+  "source": "card",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_pxi7396466.jpg",
+  "kind": "image",
+  "source": "pixabay",
+  "page": "https://pixabay.com/photos/volcano-lava-iceland-nature-7396466/",
+  "credit": "Gylfi"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_px273085.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-273085/",
+  "credit": "iwsky"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_pxi7054431.jpg",
+  "kind": "image",
+  "source": "pixabay",
+  "page": "https://pixabay.com/photos/dinosaurs-pterosaur-t-rex-river-7054431/",
+  "credit": "Mollyroselee"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_pxi7054431.jpg",
+  "kind": "image",
+  "source": "pixabay",
+  "page": "https://pixabay.com/photos/dinosaurs-pterosaur-t-rex-river-7054431/",
+  "credit": "Mollyroselee"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_pxi7054431.jpg",
+  "kind": "image",
+  "source": "pixabay",
+  "page": "https://pixabay.com/photos/dinosaurs-pterosaur-t-rex-river-7054431/",
+  "credit": "Mollyroselee"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_pxi7054431.jpg",
+  "kind": "image",
+  "source": "pixabay",
+  "page": "https://pixabay.com/photos/dinosaurs-pterosaur-t-rex-river-7054431/",
+  "credit": "Mollyroselee"
+ },
+ {
+  "shot": 10,
+  "file": "media/shot10_nasa_PIA20043.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA20043",
+  "credit": "JPL"
+ }
+]

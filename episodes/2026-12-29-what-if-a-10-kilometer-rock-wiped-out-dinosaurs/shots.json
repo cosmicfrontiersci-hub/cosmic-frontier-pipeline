@@ -1,0 +1,257 @@
+[
+ {
+  "id": 1,
+  "at": "What if a 10-kilometer",
+  "desc": "What if a 10-kilometer rock from space could wipe out every non-bird dinosaur?",
+  "text": "What if a 10-kilometer rock from space could wipe out every non-bird dinosaur?",
+  "queries": [
+   [
+    "pixabay_video",
+    "10 kilometer asteroid"
+   ],
+   [
+    "pixabay_video",
+    "space rock"
+   ],
+   [
+    "pixabay_photo",
+    "10 kilometer asteroid"
+   ],
+   [
+    "pixabay_photo",
+    "space rock"
+   ],
+   [
+    "nasa_image",
+    "10 kilometer asteroid"
+   ],
+   [
+    "nasa_image",
+    "cosmic web"
+   ]
+  ],
+  "label": "Massive impact threat",
+  "pick": "nasa_PIA24566",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Imagine a stone the",
+  "desc": "Imagine a stone the size of a small mountain hitting Earth.",
+  "text": "Imagine a stone the size of a small mountain hitting Earth.",
+  "queries": [
+   [
+    "pixabay_video",
+    "mountain sized meteor"
+   ],
+   [
+    "pixabay_video",
+    "impact crater"
+   ],
+   [
+    "pixabay_photo",
+    "mountain sized meteor"
+   ],
+   [
+    "pixabay_photo",
+    "impact crater"
+   ]
+  ],
+  "label": "Mountain sized stone",
+  "pick": "pxi2928289",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "About 66 million years",
+  "desc": "About 66 million years ago that stone slammed into what is now the Yucatan Penin",
+  "text": "About 66 million years ago that stone slammed into what is now the Yucatan Peninsula and",
+  "queries": [
+   [
+    "pixabay_video",
+    "66 million years ago"
+   ],
+   [
+    "pixabay_video",
+    "Yucatan impact"
+   ],
+   [
+    "pixabay_photo",
+    "66 million years ago"
+   ],
+   [
+    "pixabay_photo",
+    "Yucatan impact"
+   ]
+  ],
+  "label": "Impact 66Mya",
+  "pick": "card3",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "carved a hole 180",
+  "desc": "carved a hole 180 kilometers wide called the Chicxulub crater.",
+  "text": "carved a hole 180 kilometers wide called the Chicxulub crater.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Chicxulub crater"
+   ],
+   [
+    "pixabay_video",
+    "180 km crater"
+   ],
+   [
+    "pixabay_photo",
+    "Chicxulub crater"
+   ],
+   [
+    "pixabay_photo",
+    "180 km crater"
+   ]
+  ],
+  "label": "Chicxulub crater",
+  "pick": "pxi7396466",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "The blast sent dust",
+  "desc": "The blast sent dust so thick it darkened the sky for months.",
+  "text": "The blast sent dust so thick it darkened the sky for months.",
+  "queries": [
+   [
+    "pixabay_video",
+    "impact dust cloud"
+   ],
+   [
+    "pixabay_video",
+    "darkened sky"
+   ],
+   [
+    "pixabay_photo",
+    "impact dust cloud"
+   ],
+   [
+    "pixabay_photo",
+    "darkened sky"
+   ]
+  ],
+  "label": "Dustfilled sky",
+  "pick": "px273085",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Plants stopped making food,",
+  "desc": "Plants stopped making food, the food chain collapsed, and the non-bird dinosaurs",
+  "text": "Plants stopped making food, the food chain collapsed, and the non-bird dinosaurs vanished.",
+  "queries": [
+   [
+    "pixabay_video",
+    "extinct dinosaurs"
+   ],
+   [
+    "pixabay_video",
+    "collapsed food chain"
+   ],
+   [
+    "pixabay_photo",
+    "extinct dinosaurs"
+   ],
+   [
+    "pixabay_photo",
+    "collapsed food chain"
+   ]
+  ],
+  "label": "Dinosaurs vanish",
+  "pick": "pxi7054431",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [],
+  "label": "Subscribe now",
+  "pick": "pxi7054431",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [],
+  "label": "Watch full video",
+  "pick": "pxi7054431",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments.",
+  "text": "Ask it in the comments.",
+  "queries": [],
+  "label": "Ask questions",
+  "pick": "pxi7054431",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "What if a 10-kilometer",
+  "desc": "What if a 10-kilometer rock from space could wipe out every non-bird dinosaur?",
+  "text": "What if a 10-kilometer rock from space could wipe out every non-bird dinosaur?",
+  "queries": [
+   [
+    "pixabay_video",
+    "10 kilometer asteroid"
+   ],
+   [
+    "pixabay_video",
+    "space rock"
+   ],
+   [
+    "pixabay_photo",
+    "10 kilometer asteroid"
+   ],
+   [
+    "pixabay_photo",
+    "space rock"
+   ],
+   [
+    "nasa_image",
+    "10 kilometer asteroid"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ]
+  ],
+  "label": "What if impact",
+  "pick": "nasa_PIA20043",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "text": "What",
+  "start": 0.1,
+  "end": 0.336
+ },
+ {
+  "text": "if",
+  "start": 0.35,
+  "end": 0.447
+ },
+ {
+  "text": "a",
+  "start": 0.461,
+  "end": 0.517
+ },
+ {
+  "text": "10-kilometer",
+  "start": 0.531,
+  "end": 1.336
+ },
+ {
+  "text": "rock",
+  "start": 1.35,
+  "end": 1.6
+ },
+ {
+  "text": "from",
+  "start": 1.614,
+  "end": 1.781
+ },
+ {
+  "text": "space",
+  "start": 1.794,
+  "end": 2.308
+ },
+ {
+  "text": "could",
+  "start": 2.322,
+  "end": 2.531
+ },
+ {
+  "text": "wipe",
+  "start": 2.544,
+  "end": 2.85
+ },
+ {
+  "text": "out",
+  "start": 2.864,
+  "end": 3.044
+ },
+ {
+  "text": "every",
+  "start": 3.114,
+  "end": 3.392
+ },
+ {
+  "text": "non-bird",
+  "start": 3.406,
+  "end": 3.919
+ },
+ {
+  "text": "dinosaur",
+  "start": 3.933,
+  "end": 4.6
+ },
+ {
+  "text": "Imagine",
+  "start": 5.008,
+  "end": 5.564
+ },
+ {
+  "text": "a",
+  "start": 5.578,
+  "end": 5.619
+ },
+ {
+  "text": "stone",
+  "start": 5.633,
+  "end": 6.022
+ },
+ {
+  "text": "the",
+  "start": 6.036,
+  "end": 6.119
+ },
+ {
+  "text": "size",
+  "start": 6.133,
+  "end": 6.55
+ },
+ {
+  "text": "of",
+  "start": 6.564,
+  "end": 6.633
+ },
+ {
+  "text": "a",
+  "start": 6.647,
+  "end": 6.717
+ },
+ {
+  "text": "small",
+  "start": 6.731,
+  "end": 7.217
+ },
+ {
+  "text": "mountain",
+  "start": 7.231,
+  "end": 7.606
+ },
+ {
+  "text": "hitting",
+  "start": 7.619,
+  "end": 7.911
+ },
+ {
+  "text": "Earth",
+  "start": 7.925,
+  "end": 8.314
+ },
+ {
+  "text": "About",
+  "start": 8.717,
+  "end": 9.078
+ },
+ {
+  "text": "66 million years",
+  "start": 9.092,
+  "end": 10.619
+ },
+ {
+  "text": "ago",
+  "start": 10.633,
+  "end": 10.911
+ },
+ {
+  "text": "that",
+  "start": 10.925,
+  "end": 11.078
+ },
+ {
+  "text": "stone",
+  "start": 11.092,
+  "end": 11.55
+ },
+ {
+  "text": "slammed",
+  "start": 11.564,
+  "end": 11.981
+ },
+ {
+  "text": "into",
+  "start": 11.994,
+  "end": 12.217
+ },
+ {
+  "text": "what",
+  "start": 12.231,
+  "end": 12.425
+ },
+ {
+  "text": "is",
+  "start": 12.453,
+  "end": 12.564
+ },
+ {
+  "text": "now",
+  "start": 12.578,
+  "end": 12.856
+ },
+ {
+  "text": "the",
+  "start": 12.869,
+  "end": 12.939
+ },
+ {
+  "text": "Yucatan",
+  "start": 12.953,
+  "end": 13.592
+ },
+ {
+  "text": "Peninsula",
+  "start": 13.606,
+  "end": 14.314
+ },
+ {
+  "text": "and",
+  "start": 14.383,
+  "end": 14.494
+ },
+ {
+  "text": "carved",
+  "start": 14.508,
+  "end": 14.842
+ },
+ {
+  "text": "a",
+  "start": 14.856,
+  "end": 14.897
+ },
+ {
+  "text": "hole",
+  "start": 14.911,
+  "end": 15.342
+ },
+ {
+  "text": "180",
+  "start": 15.356,
+  "end": 16.231
+ },
+ {
+  "text": "kilometers",
+  "start": 16.244,
+  "end": 16.911
+ },
+ {
+  "text": "wide",
+  "start": 16.925,
+  "end": 17.286
+ },
+ {
+  "text": "called",
+  "start": 17.3,
+  "end": 17.592
+ },
+ {
+  "text": "the",
+  "start": 17.606,
+  "end": 17.661
+ },
+ {
+  "text": "Chicxulub",
+  "start": 17.675,
+  "end": 18.244
+ },
+ {
+  "text": "crater",
+  "start": 18.258,
+  "end": 18.731
+ },
+ {
+  "text": "The",
+  "start": 19.133,
+  "end": 19.328
+ },
+ {
+  "text": "blast",
+  "start": 19.342,
+  "end": 19.717
+ },
+ {
+  "text": "sent",
+  "start": 19.731,
+  "end": 19.981
+ },
+ {
+  "text": "dust",
+  "start": 19.994,
+  "end": 20.231
+ },
+ {
+  "text": "so",
+  "start": 20.244,
+  "end": 20.397
+ },
+ {
+  "text": "thick",
+  "start": 20.411,
+  "end": 20.647
+ },
+ {
+  "text": "it",
+  "start": 20.661,
+  "end": 20.758
+ },
+ {
+  "text": "darkened",
+  "start": 20.772,
+  "end": 21.175
+ },
+ {
+  "text": "the",
+  "start": 21.189,
+  "end": 21.244
+ },
+ {
+  "text": "sky",
+  "start": 21.258,
+  "end": 21.578
+ },
+ {
+  "text": "for",
+  "start": 21.592,
+  "end": 21.758
+ },
+ {
+  "text": "months",
+  "start": 21.772,
+  "end": 22.314
+ },
+ {
+  "text": "Plants",
+  "start": 22.717,
+  "end": 23.106
+ },
+ {
+  "text": "stopped",
+  "start": 23.119,
+  "end": 23.425
+ },
+ {
+  "text": "making",
+  "start": 23.439,
+  "end": 23.8
+ },
+ {
+  "text": "food",
+  "start": 23.814,
+  "end": 24.217
+ },
+ {
+  "text": "the",
+  "start": 24.564,
+  "end": 24.661
+ },
+ {
+  "text": "food",
+  "start": 24.675,
+  "end": 24.953
+ },
+ {
+  "text": "chain",
+  "start": 24.967,
+  "end": 25.258
+ },
+ {
+  "text": "collapsed",
+  "start": 25.272,
+  "end": 25.911
+ },
+ {
+  "text": "and",
+  "start": 26.286,
+  "end": 26.342
+ },
+ {
+  "text": "the",
+  "start": 26.356,
+  "end": 26.425
+ },
+ {
+  "text": "non-bird",
+  "start": 26.439,
+  "end": 27.008
+ },
+ {
+  "text": "dinosaurs",
+  "start": 27.022,
+  "end": 27.661
+ },
+ {
+  "text": "vanished",
+  "start": 27.675,
+  "end": 28.203
+ },
+ {
+  "text": "Like",
+  "start": 28.606,
+  "end": 28.883
+ },
+ {
+  "text": "this",
+  "start": 28.897,
+  "end": 29.328
+ },
+ {
+  "text": "subscribe",
+  "start": 29.578,
+  "end": 30.161
+ },
+ {
+  "text": "and",
+  "start": 30.522,
+  "end": 30.619
+ },
+ {
+  "text": "tap",
+  "start": 30.633,
+  "end": 30.953
+ },
+ {
+  "text": "the",
+  "start": 30.967,
+  "end": 31.064
+ },
+ {
+  "text": "bell",
+  "start": 31.078,
+  "end": 31.369
+ },
+ {
+  "text": "so",
+  "start": 31.425,
+  "end": 31.564
+ },
+ {
+  "text": "you",
+  "start": 31.578,
+  "end": 31.703
+ },
+ {
+  "text": "never",
+  "start": 31.717,
+  "end": 31.994
+ },
+ {
+  "text": "miss",
+  "start": 32.008,
+  "end": 32.217
+ },
+ {
+  "text": "the",
+  "start": 32.231,
+  "end": 32.328
+ },
+ {
+  "text": "next",
+  "start": 32.342,
+  "end": 32.689
+ },
+ {
+  "text": "mystery",
+  "start": 32.703,
+  "end": 33.258
+ },
+ {
+  "text": "and",
+  "start": 33.55,
+  "end": 33.717
+ },
+ {
+  "text": "watch",
+  "start": 33.731,
+  "end": 33.981
+ },
+ {
+  "text": "the",
+  "start": 33.994,
+  "end": 34.106
+ },
+ {
+  "text": "full",
+  "start": 34.119,
+  "end": 34.467
+ },
+ {
+  "text": "video",
+  "start": 34.481,
+  "end": 34.925
+ },
+ {
+  "text": "through",
+  "start": 34.939,
+  "end": 35.106
+ },
+ {
+  "text": "the",
+  "start": 35.119,
+  "end": 35.244
+ },
+ {
+  "text": "link",
+  "start": 35.258,
+  "end": 35.564
+ },
+ {
+  "text": "in",
+  "start": 35.578,
+  "end": 35.647
+ },
+ {
+  "text": "the",
+  "start": 35.661,
+  "end": 35.744
+ },
+ {
+  "text": "description",
+  "start": 35.758,
+  "end": 36.369
+ },
+ {
+  "text": "Got",
+  "start": 36.892,
+  "end": 37.1
+ },
+ {
+  "text": "a",
+  "start": 37.114,
+  "end": 37.156
+ },
+ {
+  "text": "science",
+  "start": 37.17,
+  "end": 37.573
+ },
+ {
+  "text": "question",
+  "start": 37.586,
+  "end": 38.045
+ },
+ {
+  "text": "Ask",
+  "start": 38.453,
+  "end": 38.842
+ },
+ {
+  "text": "it",
+  "start": 38.856,
+  "end": 38.939
+ },
+ {
+  "text": "in",
+  "start": 38.953,
+  "end": 39.023
+ },
+ {
+  "text": "the",
+  "start": 39.036,
+  "end": 39.12
+ },
+ {
+  "text": "comments",
+  "start": 39.134,
+  "end": 39.814
+ },
+ {
+  "text": "What",
+  "start": 40.217,
+  "end": 40.453
+ },
+ {
+  "text": "if",
+  "start": 40.467,
+  "end": 40.564
+ },
+ {
+  "text": "a",
+  "start": 40.578,
+  "end": 40.634
+ },
+ {
+  "text": "10-kilometer",
+  "start": 40.648,
+  "end": 41.453
+ },
+ {
+  "text": "rock",
+  "start": 41.467,
+  "end": 41.717
+ },
+ {
+  "text": "from",
+  "start": 41.731,
+  "end": 41.898
+ },
+ {
+  "text": "space",
+  "start": 41.911,
+  "end": 42.425
+ },
+ {
+  "text": "could",
+  "start": 42.439,
+  "end": 42.648
+ },
+ {
+  "text": "wipe",
+  "start": 42.661,
+  "end": 42.967
+ },
+ {
+  "text": "out",
+  "start": 42.981,
+  "end": 43.161
+ },
+ {
+  "text": "every",
+  "start": 43.231,
+  "end": 43.509
+ },
+ {
+  "text": "non-bird",
+  "start": 43.523,
+  "end": 44.036
+ },
+ {
+  "text": "dinosaur",
+  "start": 44.05,
+  "end": 44.717
+ }
+]

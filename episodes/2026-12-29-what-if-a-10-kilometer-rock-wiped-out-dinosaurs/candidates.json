@@ -1,0 +1,515 @@
+{
+ "1": [
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA24566",
+   "tags": [
+    "asteroid",
+    "nereus",
+    "observations",
+    "of",
+    "radar"
+   ],
+   "page": "https://images.nasa.gov/details/PIA24566",
+   "url": "https://images-assets.nasa.gov/image/PIA24566/PIA24566~large.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA24566/PIA24566~small.jpg",
+   "title": "Radar Observations of Asteroid 4660 Nereus",
+   "credit": "JPL"
+  },
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA20043",
+   "tags": [
+    "asteroid",
+    "halloween",
+    "rotation"
+   ],
+   "page": "https://images.nasa.gov/details/PIA20043",
+   "url": "https://images-assets.nasa.gov/image/PIA20043/PIA20043~orig.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA20043/PIA20043~small.jpg",
+   "title": "Halloween Asteroid Rotation",
+   "credit": "JPL"
+  },
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA26383",
+   "tags": [
+    "asteroid",
+    "detailed",
+    "mk",
+    "observations",
+    "of",
+    "planetary",
+    "radar"
+   ],
+   "page": "https://images.nasa.gov/details/PIA26383",
+   "url": "https://images-assets.nasa.gov/image/PIA26383/PIA26383~large.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA26383/PIA26383~small.jpg",
+   "title": "Detailed Planetary Radar Observations of Asteroid 2024 MK",
+   "credit": "JPL"
+  },
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA24168",
+   "tags": [
+    "apophis",
+    "asteroid",
+    "observations",
+    "of",
+    "radar"
+   ],
+   "page": "https://images.nasa.gov/details/PIA24168",
+   "url": "https://images-assets.nasa.gov/image/PIA24168/PIA24168~orig.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA24168/PIA24168~small.jpg",
+   "title": "Radar Observations of Asteroid 99942 Apophis",
+   "credit": "JPL"
+  }
+ ],
+ "2": [
+  {
+   "src": "pixabay",
+   "kind": "image",
+   "id": "pxi2928289",
+   "page": "https://pixabay.com/photos/meteor-crater-arizona-meteor-crater-2928289/",
+   "url": "https://pixabay.com/get/g15593007309961a6a9c904fa9e4767be6e4dbfa6f7f27e93e53dec6dc008b533f3670ca0ae152161b8593a9fce821fe019743612a2e4b392efcfeb9903008ed7_1280.jpg",
+   "w": 1280,
+   "h": 853,
+   "thumb": "https://pixabay.com/get/g8ca33aae6d28870c1bd53fa30a24cb70c819b20af57ecce84dd809e3116efe2323dd6bf7d8ca909430a5bbd230213f88c374bea8cee38d05310dcf5f243a41cb_640.jpg",
+   "credit": "mattcaz",
+   "tags": [
+    "arizona",
+    "barren",
+    "desert",
+    "erosion",
+    "geology",
+    "impact-crater",
+    "landform",
+    "landscape",
+    "meteor-crater",
+    "natural",
+    "outdoor",
+    "panorama",
+    "rim",
+    "rock",
+    "scenic",
+    "southwest",
+    "tourism",
+    "travel",
+    "usa",
+    "volcanic"
+   ],
+   "pop": 3.7912694809102687
+  }
+ ],
+ "3": [
+  {
+   "src": "card",
+   "kind": "image",
+   "id": "card3",
+   "page": "generated",
+   "url": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-29-what-if-a-10-kilometer-rock-wiped-out-dinosaurs/cards/card03.jpg",
+   "thumb": "file:///home/runner/work/cosmic-frontier-pipeline/cosmic-frontier-pipeline/episodes/2026-12-29-what-if-a-10-kilometer-rock-wiped-out-dinosaurs/cards/card03.jpg",
+   "w": 2000,
+   "h": 2000,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "4": [
+  {
+   "src": "pixabay",
+   "kind": "image",
+   "id": "pxi7396466",
+   "page": "https://pixabay.com/photos/volcano-lava-iceland-nature-7396466/",
+   "url": "https://pixabay.com/get/g25dad30a89ce5df72a1aa6f3d5f4f077a27cfe4d8c7bcc7411e31a9a62d6eeba57114fc80654c914c7acf956b0c6db03f53f62d539f0140bc956d08dcdac5c24_1280.jpg",
+   "w": 1280,
+   "h": 853,
+   "thumb": "https://pixabay.com/get/g198e1efb724afcdece200569bc2788157af9403cb6ece00ab364ef50c777970b165d5670f6feac9b3773962c537368274928507deca1b0b8b9b6664c832504ed_640.jpg",
+   "credit": "Gylfi",
+   "tags": [
+    "crater",
+    "dark",
+    "dramatic",
+    "eruption",
+    "fire",
+    "fissure",
+    "geology",
+    "glow",
+    "hazard",
+    "heat",
+    "iceland",
+    "landscape",
+    "lava",
+    "magma",
+    "molten",
+    "nature",
+    "night",
+    "rock",
+    "smoke",
+    "volcano"
+   ],
+   "pop": 5.345530558034622
+  },
+  {
+   "src": "pixabay",
+   "kind": "image",
+   "id": "pxi2262295",
+   "page": "https://pixabay.com/photos/volcano-hawaii-lava-cloud-ash-2262295/",
+   "url": "https://pixabay.com/get/gdf41daa09541c5cc7e0ca1eb32d2a1b87c1b3eaa7b41db376b3a76abb9f782a2261a2a0b379ba6adb5d3e540d65c06ac875210bce22d18ab0b6a28931326c91e_1280.jpg",
+   "w": 1280,
+   "h": 853,
+   "thumb": "https://pixabay.com/get/ge27864d1ed036661283889739240d1f9d62fd84a50bf3f81e216a54e464115191575033f80c38d255793f69ba5b82bc9044fe9f5d9c2d4969d4ceeb699c1d08e_640.jpg",
+   "credit": "doctor-a",
+   "tags": [
+    "ash",
+    "coast",
+    "crater",
+    "danger",
+    "eruption",
+    "fire",
+    "geology",
+    "glow",
+    "hawaii",
+    "hazard",
+    "heat",
+    "landscape",
+    "lava",
+    "molten",
+    "nature",
+    "night",
+    "plume",
+    "smoke",
+    "volcanic",
+    "volcano"
+   ],
+   "pop": 5.297447531292302
+  },
+  {
+   "src": "pixabay",
+   "kind": "image",
+   "id": "pxi2262295",
+   "page": "https://pixabay.com/photos/volcano-hawaii-lava-cloud-ash-2262295/",
+   "url": "https://pixabay.com/get/g76f214b7bd0ec945f6ee38d3d477f567cad4170337ccea95b2c90f71dfa981207a25ffc65e9adcc23fb8d87ca6b64e89f8aa2fa48c44376ee373b38e0078d8ee_1280.jpg",
+   "w": 1280,
+   "h": 853,
+   "thumb": "https://pixabay.com/get/ge9b93321920fb1a879d39f739b89c64114a8c5dab26345ae9a305b36937c8fd1c7d46a86d7da89a6eecf9cc1658071f082055f9d1d3264a7cdd091321565e6f8_640.jpg",
+   "credit": "doctor-a",
+   "tags": [
+    "ash",
+    "coast",
+    "crater",
+    "danger",
+    "eruption",
+    "fire",
+    "geology",
+    "glow",
+    "hawaii",
+    "hazard",
+    "heat",
+    "landscape",
+    "lava",
+    "molten",
+    "nature",
+    "night",
+    "plume",
+    "smoke",
+    "volcanic",
+    "volcano"
+   ],
+   "pop": 5.297447531292302
+  }
+ ],
+ "5": [
+  {
+   "src": "pixabay",
+   "kind": "video",
+   "id": "px273085",
+   "page": "https://pixabay.com/videos/id-273085/",
+   "url": "https://cdn.pixabay.com/video/2025/04/20/273085_large.mp4",
+   "w": 3840,
+   "h": 2160,
+   "dur": 5,
+   "thumb": "https://cdn.pixabay.com/video/2025/04/20/273085_large.jpg",
+   "credit": "iwsky",
+   "tags": [
+    "3d-render",
+    "animation",
+    "blast",
+    "cinematic",
+    "collapse",
+    "dark-background",
+    "debris",
+    "destruction",
+    "dust",
+    "explosion",
+    "fragment",
+    "geology",
+    "glow",
+    "impact",
+    "motion",
+    "particle",
+    "rock",
+    "rubble",
+    "shattering",
+    "spark",
+    "stone"
+   ],
+   "pop": 2.7283537820212285
+  }
+ ],
+ "6": [
+  {
+   "src": "pixabay",
+   "kind": "image",
+   "id": "pxi7054431",
+   "page": "https://pixabay.com/photos/dinosaurs-pterosaur-t-rex-river-7054431/",
+   "url": "https://pixabay.com/get/g8807dac5c1ebdbf3e89ed2e38951cc292b9cf33f0d5e70edcafa79424d8cb174f0a88e356a3b4f3f45a94a362b5471a0e0317268300839aff914bdfbb5d844df_1280.jpg",
+   "w": 1280,
+   "h": 853,
+   "thumb": "https://pixabay.com/get/gdcc51b565ff7618f89dd0b9fea856d126bddc5d8dabd628c71a1f340fe3a1f3ecdcdf14e04b506c61765659aea65fe7ad6d6961a593fadc98a5f0dd179a811c0_640.jpg",
+   "credit": "Mollyroselee",
+   "tags": [
+    "dinosaurs",
+    "eggs",
+    "extinct",
+    "geothermal spring",
+    "geyser",
+    "hot springs",
+    "prehistoric",
+    "pterosaur",
+    "river",
+    "science fiction",
+    "t-rex"
+   ],
+   "pop": 4.326929537043505
+  },
+  {
+   "src": "pixabay",
+   "kind": "image",
+   "id": "pxi5082786",
+   "page": "https://pixabay.com/photos/museum-dinosaur-dino-fossil-5082786/",
+   "url": "https://pixabay.com/get/gabd8d349dcc1af09e35671398f79e9d233b8f262c03994f849c07db6a00e4c38ea82fe5fb1955c243e369456fc59f6bca3240a8432efe1d565215a54cef1c6a9_1280.jpg",
+   "w": 1280,
+   "h": 853,
+   "thumb": "https://pixabay.com/get/gdb04ffbc5a1f81934bf0d0501540079908d12a60acf00439f9051733d858f96f419641c9b20168018a898d9abc4601e55fdfa8a353aed4e963d37822dfacc552_640.jpg",
+   "credit": "adventurous_blondine",
+   "tags": [
+    "ancient",
+    "archeology",
+    "bones",
+    "brown dinosaur",
+    "dino",
+    "dinosaur",
+    "educational",
+    "evolution",
+    "extinct",
+    "fossil",
+    "history",
+    "jurassic",
+    "museum",
+    "paleontology",
+    "predator",
+    "prehistoric",
+    "tourism"
+   ],
+   "pop": 4.837720978824386
+  },
+  {
+   "src": "pixabay",
+   "kind": "image",
+   "id": "pxi2730569",
+   "page": "https://pixabay.com/photos/t-rex-prehistoric-dinosaur-jurassic-2730569/",
+   "url": "https://pixabay.com/get/g5028a8e8e9c5a3ba275c8e02c6d2b980121b1a8d371f94ce38fda0c549d31dbed37bd8e3fd7153b6f6252bdcc6a85864acd26a86d24540babfcc4269768e270f_1280.png",
+   "w": 1280,
+   "h": 853,
+   "thumb": "https://pixabay.com/get/g3f22375dd677393a57936abc363b2860218f6e376b6119bbabbaa06696bc5b06b1128898681c79987c4b1164bff16045083ae84462d8db41cd1a7e431dfc9f92_640.png",
+   "credit": "tony241969",
+   "tags": [
+    "dinosaur",
+    "extinct",
+    "jurassic",
+    "predator",
+    "prehistoric",
+    "reptile",
+    "t-rex",
+    "tyrannosaurus"
+   ],
+   "pop": 4.709710817474448
+  },
+  {
+   "src": "pixabay",
+   "kind": "image",
+   "id": "pxi2730570",
+   "page": "https://pixabay.com/photos/t-rex-prehistoric-jurassic-2730570/",
+   "url": "https://pixabay.com/get/gc08eea6a879c903a8d097245e3ab21a3d04ac28d24c65a6e90169479c7cf6e6aec2bb289d7187869f21abdcf42b90c33e8a88b0e08fdd592e8ac9c12a3c6c5ac_1280.png",
+   "w": 1280,
+   "h": 853,
+   "thumb": "https://pixabay.com/get/g846943afd3ec8484a4046c7239c695d8a11aeae5ae89b5e384b28dc35e8fb4452fb900fa8c24194bd88eb6de9f84c25c1aee09bca5dc21129648e7efc58d30af_640.png",
+   "credit": "tony241969",
+   "tags": [
+    "dinosaur",
+    "extinct",
+    "jurassic",
+    "predator",
+    "prehistoric",
+    "reptile",
+    "t-rex",
+    "tyrannosaurus"
+   ],
+   "pop": 4.700729670223037
+  }
+ ],
+ "7": [
+  {
+   "src": "pixabay",
+   "kind": "image",
+   "id": "pxi7054431",
+   "page": "https://pixabay.com/photos/dinosaurs-pterosaur-t-rex-river-7054431/",
+   "url": "https://pixabay.com/get/g8807dac5c1ebdbf3e89ed2e38951cc292b9cf33f0d5e70edcafa79424d8cb174f0a88e356a3b4f3f45a94a362b5471a0e0317268300839aff914bdfbb5d844df_1280.jpg",
+   "w": 1280,
+   "h": 853,
+   "thumb": "https://pixabay.com/get/gdcc51b565ff7618f89dd0b9fea856d126bddc5d8dabd628c71a1f340fe3a1f3ecdcdf14e04b506c61765659aea65fe7ad6d6961a593fadc98a5f0dd179a811c0_640.jpg",
+   "credit": "Mollyroselee",
+   "tags": [
+    "dinosaurs",
+    "eggs",
+    "extinct",
+    "geothermal spring",
+    "geyser",
+    "hot springs",
+    "prehistoric",
+    "pterosaur",
+    "river",
+    "science fiction",
+    "t-rex"
+   ],
+   "pop": 4.326929537043505
+  }
+ ],
+ "8": [
+  {
+   "src": "pixabay",
+   "kind": "image",
+   "id": "pxi7054431",
+   "page": "https://pixabay.com/photos/dinosaurs-pterosaur-t-rex-river-7054431/",
+   "url": "https://pixabay.com/get/g8807dac5c1ebdbf3e89ed2e38951cc292b9cf33f0d5e70edcafa79424d8cb174f0a88e356a3b4f3f45a94a362b5471a0e0317268300839aff914bdfbb5d844df_1280.jpg",
+   "w": 1280,
+   "h": 853,
+   "thumb": "https://pixabay.com/get/gdcc51b565ff7618f89dd0b9fea856d126bddc5d8dabd628c71a1f340fe3a1f3ecdcdf14e04b506c61765659aea65fe7ad6d6961a593fadc98a5f0dd179a811c0_640.jpg",
+   "credit": "Mollyroselee",
+   "tags": [
+    "dinosaurs",
+    "eggs",
+    "extinct",
+    "geothermal spring",
+    "geyser",
+    "hot springs",
+    "prehistoric",
+    "pterosaur",
+    "river",
+    "science fiction",
+    "t-rex"
+   ],
+   "pop": 4.326929537043505
+  }
+ ],
+ "9": [
+  {
+   "src": "pixabay",
+   "kind": "image",
+   "id": "pxi7054431",
+   "page": "https://pixabay.com/photos/dinosaurs-pterosaur-t-rex-river-7054431/",
+   "url": "https://pixabay.com/get/g8807dac5c1ebdbf3e89ed2e38951cc292b9cf33f0d5e70edcafa79424d8cb174f0a88e356a3b4f3f45a94a362b5471a0e0317268300839aff914bdfbb5d844df_1280.jpg",
+   "w": 1280,
+   "h": 853,
+   "thumb": "https://pixabay.com/get/gdcc51b565ff7618f89dd0b9fea856d126bddc5d8dabd628c71a1f340fe3a1f3ecdcdf14e04b506c61765659aea65fe7ad6d6961a593fadc98a5f0dd179a811c0_640.jpg",
+   "credit": "Mollyroselee",
+   "tags": [
+    "dinosaurs",
+    "eggs",
+    "extinct",
+    "geothermal spring",
+    "geyser",
+    "hot springs",
+    "prehistoric",
+    "pterosaur",
+    "river",
+    "science fiction",
+    "t-rex"
+   ],
+   "pop": 4.326929537043505
+  }
+ ],
+ "10": [
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA20043",
+   "tags": [
+    "asteroid",
+    "halloween",
+    "rotation"
+   ],
+   "page": "https://images.nasa.gov/details/PIA20043",
+   "url": "https://images-assets.nasa.gov/image/PIA20043/PIA20043~orig.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA20043/PIA20043~small.jpg",
+   "title": "Halloween Asteroid Rotation",
+   "credit": "JPL"
+  },
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA26383",
+   "tags": [
+    "asteroid",
+    "detailed",
+    "mk",
+    "observations",
+    "of",
+    "planetary",
+    "radar"
+   ],
+   "page": "https://images.nasa.gov/details/PIA26383",
+   "url": "https://images-assets.nasa.gov/image/PIA26383/PIA26383~large.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA26383/PIA26383~small.jpg",
+   "title": "Detailed Planetary Radar Observations of Asteroid 2024 MK",
+   "credit": "JPL"
+  },
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA24168",
+   "tags": [
+    "apophis",
+    "asteroid",
+    "observations",
+    "of",
+    "radar"
+   ],
+   "page": "https://images.nasa.gov/details/PIA24168",
+   "url": "https://images-assets.nasa.gov/image/PIA24168/PIA24168~orig.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA24168/PIA24168~small.jpg",
+   "title": "Radar Observations of Asteroid 99942 Apophis",
+   "credit": "JPL"
+  },
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_0202886",
+   "tags": [
+    "science",
+    "space"
+   ],
+   "page": "https://images.nasa.gov/details/0202886",
+   "url": "https://images-assets.nasa.gov/image/0202886/0202886~large.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/0202886/0202886~small.jpg",
+   "title": "Space Science",
+   "credit": "MSFC"
+  }
+ ]
+}
