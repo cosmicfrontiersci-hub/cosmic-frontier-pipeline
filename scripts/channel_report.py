@@ -54,6 +54,11 @@ def main():
             per.setdefault(r["video"], {}).update(r)
     traffic = analytics({**base, "metrics": "views,estimatedMinutesWatched", "dimensions": "insightTrafficSourceType", "sort": "-views"})
     total = analytics({**base, "metrics": "views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained,subscribersLost"})
+    day0 = (datetime.now(timezone.utc) - timedelta(days=36)).date().isoformat()
+    b36 = {**base, "startDate": day0}
+    daily = rows(analytics({**b36, "metrics": "views,engagedViews,estimatedMinutesWatched,averageViewPercentage,subscribersGained", "dimensions": "day", "sort": "day"}))
+    src = rows(analytics({**b36, "metrics": "views", "dimensions": "day,insightTrafficSourceType", "sort": "day"}))
+    kinds = rows(analytics({**base, "metrics": "views,estimatedMinutesWatched,averageViewDuration", "dimensions": "creatorContentType"}))
     ep = {}
     for st in EPISODES.glob("*/status.json"):
         s = json.loads(st.read_text())
@@ -73,6 +78,18 @@ def main():
         fmt = "short" if dur <= 61 else "long"
         out.append(f"| {v['snippet']['title'][:48]} | {fmt} {dur}s | {v['status']['privacyStatus']} | {v['statistics'].get('viewCount', 0)} | {v['statistics'].get('likeCount', 0)} | "
                    f"{round(a['averageViewPercentage'], 1) if 'averageViewPercentage' in a else '-'} | {round(a['averageViewDuration']) if 'averageViewDuration' in a else '-'} | {a.get('subscribersGained', '-')} |")
+    feed = {}
+    for r in src:
+        feed.setdefault(r["day"], {})[r["insightTrafficSourceType"]] = r["views"]
+    out += ["", "## Day by day", "", "| Day | Views | Engaged | Minutes | Avg % | Subs | Shorts feed | Other sources |", "|---|---|---|---|---|---|---|---|"]
+    for r in daily:
+        f = feed.get(r["day"], {})
+        out.append(f"| {r['day']} | {r['views']} | {r.get('engagedViews')} | {r['estimatedMinutesWatched']} | {round(r['averageViewPercentage'])} | {r['subscribersGained']} | {f.get('SHORTS', 0)} | {sum(v for k, v in f.items() if k != 'SHORTS')} |")
+    out += ["", "## By publish time (newest first)", "", "| Published (UTC) | Video | Sec | Views | Avg view % |", "|---|---|---|---|---|"]
+    for v in sorted((v for v in vids if v["status"]["privacyStatus"] == "public"), key=lambda v: v["snippet"]["publishedAt"], reverse=True):
+        a = per.get(v["id"], {})
+        out.append(f"| {v['snippet']['publishedAt'][:16]} | {v['snippet']['title'][:60]} | {yt.iso_seconds(v['contentDetails']['duration'])} | {v['statistics'].get('viewCount', 0)} | {round(a['averageViewPercentage']) if 'averageViewPercentage' in a else '-'} |")
+    out += ["", "## Shorts vs long", ""] + [json.dumps(k) for k in kinds]
     out += ["", "## Traffic sources (views)", ""]
     out += [f"- {r['insightTrafficSourceType']}: {r['views']}" for r in rows(traffic)] if "error" not in traffic else [traffic["error"]]
     if per.get("_errors"):
