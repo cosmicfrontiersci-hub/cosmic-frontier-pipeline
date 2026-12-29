@@ -49,3 +49,42 @@ jobs:
             episodes/*/media.json
             episodes/*/script.txt
           retention-days: 14
+
+  upload:
+    if: inputs.upload_run != '' && inputs.publish_at != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libegl1 libgl1 libgles2 libfontconfig1 > /dev/null
+          pip install -q -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: special-${{ inputs.name }}
+          run-id: ${{ inputs.upload_run }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: episodes
+      - name: Upload as private + scheduled
+        env:
+          NAME: ${{ inputs.name }}
+          PUBLISH_AT: ${{ inputs.publish_at }}
+          CLIENT_SECRET_JSON: ${{ secrets.CLIENT_SECRET_JSON }}
+          TOKEN_COSMIC_JSON: ${{ secrets.TOKEN_COSMIC_JSON }}
+        run: |
+          mkdir -p secrets && chmod 700 secrets
+          printf '%s' "$CLIENT_SECRET_JSON" > secrets/client_secret.json
+          printf '%s' "$TOKEN_COSMIC_JSON" > secrets/token_cosmic_frontier.json
+          chmod 600 secrets/*
+          python3 scripts/youtube.py whoami
+          python3 scripts/special.py "$NAME" upload --publish-at "$PUBLISH_AT"
+          git config user.name "cosmic-frontier-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add episodes/*/{script.txt,shots.json,metadata.json,words.json,media.json,status.json,chapters.json}
+          git commit -m "Special long video $NAME scheduled $PUBLISH_AT" || true
+          git pull --rebase -q && git push -q
+      - if: always()
+        run: rm -rf secrets

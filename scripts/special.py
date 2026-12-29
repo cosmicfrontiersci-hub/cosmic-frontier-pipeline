@@ -70,13 +70,24 @@ def build(name, publish_at):
     print("SPECIAL READY:", slug)
 
 
+def upload(name, publish_at):
+    """The reviewed build (artifact) -> YouTube, private + scheduled. Title, description and thumbnail come from the current files."""
+    meta = json.loads((ROOT / "specials" / f"{name}.json").read_text()); slug = meta.pop("slug"); ep = EPISODES / slug
+    meta.update(format="long", privacy="private", publishAt=publish_at, slot="long"); (ep / "metadata.json").write_text(json.dumps(meta, indent=1))
+    py = lambda *a: subprocess.run([sys.executable, *a], cwd=ROOT / "scripts", check=True)
+    py("thumbnail.py", slug, meta["thumb_words"], "--image", str(thumb_bg(ep / "thumb_bg_src.png")))
+    py("youtube.py", "upload", slug, str(ep / "final.mp4"))
+
+
 def thumb_bg(path):
-    s = skia.Surface(1280, 720); zoom.draw(scenes.S(s.getCanvas(), 1280, 720, 3, 5, None, 17), 89.35, hud=False, person_x=.555, tall=.88); s.makeImageSnapshot().save(str(path), skia.kPNG); return path
+    s = skia.Surface(1280, 720); zoom.draw(scenes.S(s.getCanvas(), 1280, 720, 3, 5, None, 17), 89.35, hud=False, person_x=.52, tall=.80); s.makeImageSnapshot().save(str(path), skia.kPNG); return path
 
 
 if __name__ == "__main__":
     if sys.argv[2] == "build":
         build(sys.argv[1], sys.argv[sys.argv.index("--publish-at") + 1] if "--publish-at" in sys.argv else "")
+    elif sys.argv[2] == "upload":
+        upload(sys.argv[1], sys.argv[sys.argv.index("--publish-at") + 1])
     else:
         from PIL import Image
         S = {s["id"]: s for s in load(sys.argv[1])}; ks = [int(k) for k in sys.argv[4:]] or [k for k, s in S.items() if "a" in s and (s["a"] != s["b"])]
