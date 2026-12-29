@@ -2,3 +2,5 @@ edge-tts>=7.0
 openai>=1.40
 pillow>=10.0
 playwright>=1.45
+skia-python>=138
+numpy>=1.26

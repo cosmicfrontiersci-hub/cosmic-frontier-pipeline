@@ -238,6 +238,17 @@ jobs:
           retention-days: 3
           if-no-files-found: ignore
 
+      - name: Keep a test video for review
+        if: success() && inputs.dry_run == true
+        uses: actions/upload-artifact@v4
+        with:
+          name: dryrun-${{ needs.check.outputs.kind }}-${{ github.run_id }}
+          path: |
+            episodes/*/final.mp4
+            episodes/*/thumbnail.jpg
+          retention-days: 3
+          if-no-files-found: ignore
+
       - name: Remove secrets
         if: always()
         run: rm -rf secrets

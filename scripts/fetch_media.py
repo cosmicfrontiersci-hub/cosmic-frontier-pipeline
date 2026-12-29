@@ -192,6 +192,13 @@ def download(slug):
             path.write_bytes(http_bytes(c["url"], 300))
         return s["id"], c, path
 
+    todo = [(str(p), c["scene"], c["dur"], c["w"], c["h"], c["seed"]) for _, c, p in chosen if c["src"] == "scene" and not p.exists()]
+    if todo:  # draw the animated scenes (one process per CPU core)
+        import multiprocessing as mp
+        from concurrent.futures import ProcessPoolExecutor
+        with ProcessPoolExecutor(2, mp_context=mp.get_context("spawn")) as ex:
+            list(ex.map(_render_scene, todo))
+
     with ThreadPoolExecutor(3) as pool:
         done = list(pool.map(fetch, chosen))
     manifest = [{"shot": sid, "file": str(p.relative_to(ep)), "kind": c["kind"], "source": c["src"], "page": c["page"], "credit": c.get("credit", "")} for sid, c, p in done]
@@ -335,21 +342,43 @@ ASTRO_TAGS = SCI_OK - {"physics", "quantum", "atom", "atoms", "atomic", "molecul
                        "chemistry", "chemical", "experiment", "science", "scientific", "microscope", "plasma"}
 
 
-def concept_card(ep, s):
-    """A branded card with the key idea in big words: always matches the sentence, used when no real picture clearly does."""
-    from cards import make_card
-    d = ep / "cards"
-    d.mkdir(exist_ok=True)
+THEME_SCENES = {"space": ["galaxy:spiral", "star:burn", "expansion:stretch", "spacetime:steady", "planet:earth"],
+                "quantum": ["atom:steady", "wave:light", "vacuum:steady", "doubleslit:steady", "stream:through"],
+                "everyday": ["atom:steady", "gas:hot", "crystal:steady", "touch:repel", "bond:join"]}
+
+
+def scene_for(s, title, theme, dur, fmt, seen):
+    """An animated science scene for this shot: the LLM's choice, then keywords in the sentence, then the video's topic. Never the same one twice in a row."""
+    import scenes
     text = s.get("text") or s.get("desc", "")
-    if CTA.search(text):
-        head, sub = ("Like and subscribe", "Tap the bell") if re.search(r"subscribe|bell", text, re.I) else ("Ask your question", "In the comments")
-    else:
-        head, sub = s.get("label") or (s["queries"][0][1] if s["queries"] else "") or " ".join(text.split()[:3]), ""
-    f = d / f"card{s['id']:02d}.jpg"
-    make_card(f, head, sub, s["id"])
-    u = f.resolve().as_uri()
-    return {"src": "card", "kind": "image", "id": f"card{s['id']}", "page": "generated", "url": u, "thumb": u, "w": 2000, "h": 2000,
-            "credit": "Cosmic Frontier Science", "tags": [], "pop": 0}
+    cta = bool(CTA.search(text))
+    opts = [] if cta else [scenes.clean(s.get("scene")), scenes.pick(text), scenes.pick((s.get("label") or "") + " " + " ".join(q for _, q in s["queries"]))]
+    main = scenes.pick(title)  # the video's own subject
+    opts = [o for o in opts if o]
+    opts += [main] if main else []
+    for o in list(opts[:1]) + [main]:
+        opts += scenes.related(o)
+    if not opts:
+        key = next((k for k in THEME_SCENES if k in (theme or "").lower()), "everyday")
+        opts = [scenes.clean(x) for x in THEME_SCENES[key]]
+    opts = [o for i, o in enumerate(opts) if o and o not in opts[:i]]
+    gap = 2 if fmt == "short" else 5
+    names = [o["type"] + ":" + o["mode"] for o in opts]
+    types = [x.split(":")[0] for x in seen[-gap:]]
+    i = next((i for i, n in enumerate(names) if n.split(":")[0] not in types), None)
+    if i is None:  # every option was used recently: take the one shown longest ago
+        i = min(range(len(names)), key=lambda k: max([j for j, x in enumerate(seen) if x == names[k]], default=-1))
+    seen.append(names[i])
+    w, h = (1080, 1920) if fmt == "short" else (1280, 720)
+    return {"src": "scene", "kind": "video", "id": f"scene{s['id']}-{opts[i]['type']}-{opts[i]['mode'].replace('_', '')}", "page": "generated", "url": "", "thumb": "", "w": w, "h": h,
+            "scene": opts[i], "dur": round(dur + 1.0, 2), "seed": sum(map(ord, title)) % 90 + s["id"] * 7, "credit": "Cosmic Frontier Science", "tags": [], "pop": 0}
+
+
+def _render_scene(args):
+    import scenes
+    path, sc, dur, w, h, seed = args
+    scenes.render(path, sc, dur, w, h, seed)
+    return path
 
 
 def relevant(c, s):
@@ -361,7 +390,7 @@ def relevant(c, s):
 
 def auto(slug, fmt="short"):
     """Pick footage for every shot. A picture is used only when it clearly matches the sentence (relevant words + the vision editor);
-    otherwise the shot becomes a concept card. Space footage is used only for sentences about space. Needs words.json (run tts.py first)."""
+    otherwise the shot becomes an animated science scene (scenes.py), never a text card. Space footage is used only for sentences about space. Needs words.json (run tts.py first)."""
     sys.path.insert(0, str(pathlib.Path(__file__).parent))
     from prep import shot_times, probe_duration, TAIL
     ep = episode_dir(slug)
@@ -380,7 +409,7 @@ def auto(slug, fmt="short"):
             used |= {m["file"].split("_", 1)[1].rsplit(".", 1)[0] for m in json.loads(mj.read_text())}
         except Exception:
             pass
-    cache, cands_out, motions, here, count, ncards, prev = {}, {}, ["in", "out", "in", "pan"], {}, {}, 0, None
+    cache, cands_out, motions, here, count, nscenes, seen = {}, {}, ["in", "out", "in", "pan"], {}, {}, 0, []
 
     def search(src, q):
         if (src, q) not in cache:  # NASA and Pixabay results for the same words must not share a cache entry
@@ -401,9 +430,7 @@ def auto(slug, fmt="short"):
         text = s.get("text") or s.get("desc", "")
         spacey = bool(ASTRO.search(text + " " + " ".join(q for _, q in s["queries"])))
         best, pool = None, []
-        if CTA.search(text) and prev and prev["src"] != "card":
-            best = prev  # the caption already says it; keep the previous real picture running
-        if not CTA.search(text):
+        if not CTA.search(text) and s.get("use", "footage") == "footage" and s["queries"]:
             def free(c):
                 return c["id"] not in used and shot_no - here.get(c["id"], -99) > 40 and count.get(c["id"], 0) < 2
             for src, q in s["queries"]:
@@ -416,7 +443,7 @@ def auto(slug, fmt="short"):
                 def covers(c):
                     have = _stems(" ".join(c.get("tags", [])))
                     return any(_stems(q) and _stems(q) <= have for _, q in s["queries"])
-                pool = [(sc, c) for sc, c in pool if not (c["src"] == "pixabay" and c["kind"] == "image") or covers(c)]
+                pool = [(sc, c) for sc, c in pool if c["src"] != "pixabay" or covers(c)]
             if spacey and any(c["src"] == "nasa" for _, c in pool):
                 pool = [(sc, c) for sc, c in pool if c["src"] == "nasa"]  # real NASA / Hubble / Webb imagery whenever it exists
             pool.sort(key=lambda x: -x[0])
@@ -427,30 +454,27 @@ def auto(slug, fmt="short"):
                 if len(good) >= 5:
                     break
             pool = good
-            if not pool and spacey:  # a space sentence with no exact match: generic space backdrop (same strict filters)
-                for q in ("space stars", "galaxy", "nebula", "milky way", "planet", "black hole", "supernova", "earth from space"):
-                    pool += [(score(c, q, dur), c) for c in search("pixabay_video", q) if free(c) and sane(c)]
-                    if len(pool) >= 3:
-                        break
-                pool.sort(key=lambda x: -x[0])
             if pool:
                 vp = vision_pick(pool, s, title)
                 best = pool[0][1] if vp is None else (vp or None)
                 if vp is False:
-                    print(f"  (picture editor rejected all candidates for shot {s['id']}: concept card)", flush=True)
+                    print(f"  (picture editor rejected all candidates for shot {s['id']}: animated scene)", flush=True)
+        if shot_no == 0 and best and best["kind"] == "image":
+            best = None  # the first second decides whether people stay: open on something that moves
         if best is None:
-            best = concept_card(ep, s)
-            ncards += 1
-        prev = best
+            best = scene_for(s, title, theme, dur, fmt, seen)
+            nscenes += 1
+        else:
+            seen.append("footage")
         here[best["id"]] = shot_no  # a clip may come back only after 40 other shots, and at most twice
         count[best["id"]] = count.get(best["id"], 0) + 1
         cands_out[str(s["id"])] = [best] + [c for _, c in pool[:4] if c["id"] != best["id"]]
         s.update(pick=best["id"], fit="cover", motion=motions[(s["id"] - 1) % 4], pool=s["id"])
         print(f"shot {s['id']:>3} {dur:4.1f}s  {best['id']:<14} {best.get('src'):<7} {s.get('label') or (s['queries'][0][1] if s['queries'] else '')}")
-    print(f"{ncards} of {len(shots)} shots are concept cards", flush=True)
+    print(f"{nscenes} of {len(shots)} shots are animated science scenes", flush=True)
     (ep / "candidates.json").write_text(json.dumps(cands_out, indent=1))
     (ep / "shots.json").write_text(json.dumps(shots, indent=1))
 
 
 if __name__ == "__main__":
-    {"candidates": candidates, "download": download, "auto": auto}[sys.argv[1]](sys.argv[2])
+    {"candidates": candidates, "download": download, "auto": auto}[sys.argv[1]](*sys.argv[2:4])

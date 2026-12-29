@@ -87,7 +87,7 @@ def render(slug, fmt):
 
 def build(slug, fmt):
     py("tts.py", slug)
-    py("fetch_media.py", "auto", slug)
+    py("fetch_media.py", "auto", slug, fmt)
     py("fetch_media.py", "download", slug)
     render(slug, fmt)
 
@@ -97,7 +97,7 @@ def thumb(slug, image=None):
     words = (meta.get("thumb_words") or " ".join(meta["title"].split()[:3])).replace("?", "").split()[:4]
     if len(words) < 2:
         words = meta["title"].split()[:3]
-    args = ["thumbnail.py", slug, " ".join(words)] + (["--image", image] if image else ["--shot", "1", "--at", "1"])
+    args = ["thumbnail.py", slug, " ".join(words[:3])]  # hero picture: an animated-scene frame that shows the topic
     try:
         py(*args)
     except subprocess.CalledProcessError:
@@ -156,10 +156,7 @@ def main(kind, dry=False, do_push=True, check_only=False):
         for k in ("hook", "bridge1", "bridge2"):
             build(f"{comp}-{k}", "long")
         py("compile_week.py", comp, *json.loads((EPISODES / comp / "metadata.json").read_text())["parts"])
-        frame = EPISODES / comp / "thumb_src.jpg"
-        sh("ffmpeg", "-y", "-v", "error", "-ss", "8", "-i", EPISODES / f"{comp}-hook" / "media" / sorted(os.listdir(EPISODES / f"{comp}-hook" / "media"))[0],
-           "-frames:v", "1", frame, cwd=ROOT)
-        thumb(comp, str(frame))
+        thumb(comp)
         slug, segs = comp, [f"{comp}-{k}" for k in ("hook", "bridge1", "bridge2")]
     else:
         slug = generate(kind, "--publish-at", publish_at, "--date", date)

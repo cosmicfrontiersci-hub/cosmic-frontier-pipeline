@@ -6,39 +6,42 @@
 import base64, io, json, os, re, sys, urllib.request
 from PIL import Image, ImageDraw
 
-MODELS = ["meta-llama/llama-4-scout-17b-16e-instruct", "meta-llama/llama-4-maverick-17b-128e-instruct"]
+PROVIDERS = [  # free models that can see pictures (Dec 2026; Groq retired Llama 4). The first one that answers is used; the next takes over when it is out of budget.
+    {"name": "groq", "base": "https://api.groq.com/openai/v1", "key": "GROQ_API_KEY", "models": ["qwen/qwen3.8-27b", "qwen/qwen3.6-27b", "meta-models/muse-spark-open"]},
+    {"name": "openrouter", "base": "https://openrouter.ai/api/v1", "key": "OPENROUTER_API_KEY",
+     "models": ["nvidia/nemotron-3.5-super-vl:free", "google/gemma-4-31b-it:free", "google/gemma-4-26b-a4b-it:free"]},
+]
 UA = {"User-Agent": "CosmicFrontierScience/1.0"}
-_state = {"client": None, "model": "", "calls": 0, "dead": False}
+_state = {"client": None, "model": "", "calls": 0, "dead": False, "next": 0, "name": ""}
 MAX_CALLS = int(os.environ.get("VISION_MAX_CALLS", "400"))
 
 RULES = ("You are the picture editor of an educational science YouTube channel. A narrator is saying the sentence below, and the picture "
          "shown with it must be a real, accurate illustration of what is being said (real astronomy photos, real science imagery, or the exact "
-         "object named). ACCEPT only pictures that clearly relate to the narration. REJECT: people or faces, animals (unless the narration is about "
-         "them), cities, buildings, religion or mythology, fantasy art, AI art, cartoons, icons, logos, readable text, screens, abstract neon or "
+         "object named). ACCEPT only pictures that clearly relate to the narration. REJECT: people, animals, cities or buildings unless the narration is about them, "
+         " religion or mythology, fantasy art, AI art, cartoons, icons, logos, readable text, screens, abstract neon or "
          "psychedelic patterns, plain colour frames, and anything unrelated to the narration.")
 
 
 def _client():
-    if _state["client"] or _state["dead"]:
-        return _state["client"]
-    key = os.environ.get("GROQ_API_KEY")
-    if not key:
-        _state["dead"] = True
-        return None
-    try:
-        from openai import OpenAI
-        c = OpenAI(base_url="https://api.groq.com/openai/v1", api_key=key, timeout=90, max_retries=1)
-        offered = {m.id for m in c.models.list().data}
-        _state["model"] = next((m for m in MODELS if m in offered), "")
-        if not _state["model"]:
-            print("[vision] no vision model offered on this key; skipping visual review", file=sys.stderr)
+    while not _state["client"] and not _state["dead"]:
+        if _state["next"] >= len(PROVIDERS):
             _state["dead"] = True
-            return None
-        _state["client"] = c
-        print(f"[vision] using {_state['model']}", file=sys.stderr)
-    except Exception as e:
-        print(f"[vision] unavailable: {str(e)[:120]}", file=sys.stderr)
-        _state["dead"] = True
+            print("[vision] no picture-checking model available; using strict tag rules instead", file=sys.stderr)
+            break
+        p = PROVIDERS[_state["next"]]
+        _state["next"] += 1
+        if not os.environ.get(p["key"]):
+            continue
+        try:
+            from openai import OpenAI
+            c = OpenAI(base_url=p["base"], api_key=os.environ[p["key"]], timeout=90, max_retries=1)
+            offered = {m.id for m in c.models.list().data}
+            m = next((m for m in p["models"] if m in offered), "")
+            if m:
+                _state.update(client=c, model=m, name=p["name"])
+                print(f"[vision] using {p['name']} {m}", file=sys.stderr)
+        except Exception as e:
+            print(f"[vision] {p['name']} unavailable: {str(e)[:120]}", file=sys.stderr)
     return _state["client"]
 
 
@@ -71,19 +74,20 @@ def review(narration, topic, urls):
     _state["calls"] += 1
     try:
         r = c.chat.completions.create(
-            model=_state["model"], temperature=0, max_tokens=200,
+            model=_state["model"], temperature=0, max_tokens=900, **({"extra_body": {"reasoning_effort": "none"}} if "qwen" in _state["model"] else {}),
             messages=[{"role": "user", "content": [
                 {"type": "text", "text": f"{RULES}\n\nVideo topic: {topic}\nNarration: {narration}\n\nThe image is a grid of {len(urls)} numbered candidate "
                  'pictures. Reply with JSON only: {"ok": [numbers that are acceptable, best first], "why_not": "<one short phrase>"}'},
                 {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + _sheet(urls)}}]}])
         text = r.choices[0].message.content or ""
-        m = re.search(r"\{.*\}", text, re.S)
+        m = (list(re.finditer(r"\{[^{}]*\}", text, re.S)) or [None])[-1]
         ok = json.loads(m.group(0)).get("ok", []) if m else []
         return [int(x) for x in ok if str(x).isdigit() and 1 <= int(x) <= len(urls)]
     except Exception as e:
         print(f"[vision] review failed: {str(e)[:140]}", file=sys.stderr)
         if "429" in str(e) or "rate" in str(e).lower():
-            _state["dead"] = True  # out of budget: continue without visual review
+            _state["client"] = None  # out of budget here: try the next provider, then fall back to tag rules
+            return review(narration, topic, urls)
         return None
 
 

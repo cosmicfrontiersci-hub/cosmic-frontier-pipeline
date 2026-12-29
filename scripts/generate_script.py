@@ -22,7 +22,7 @@ RULES:
 - Lead with a concrete object (a coin, an ice cube, a sandwich), then the science. Explain every hard term with a vivid everyday analogy.
 - Only state well-established, verifiable science. Use ONLY facts and numbers listed for the chosen topic: no other distances, sizes, masses, dates or statistics. When in doubt, leave it out. Never invent studies, quotes, names or dates.
 - No politics, no medical or financial advice, no region-locked references, nothing graphic.
-TITLE (35-55 characters, no hashtags, at most one ALL-CAPS word), pick one formula: everyday object x cosmic extreme ("The Deadly Power of a Coin-Sized Black Hole"); "What If" + one concrete change ("What If Ice Sank Instead of Floating?"); impossible/shouldn't exist ("Why the Sun Shouldn't Be Shining at All"); exact big number + why; short object + feeling ("This Star Is Too Big to Exist"); fresh discovery reveal.
+TITLE (35-55 characters, no hashtags, at most one ALL-CAPS word), pick one formula: everyday object x cosmic extreme ("The Deadly Power of a Coin-Sized Black Hole"); "What If" + one concrete change that is NOT true today ("What If Ice Sank Instead of Floating?"), never "What If" in front of something that already happens; impossible/shouldn't exist ("Why the Sun Shouldn't Be Shining at All"); exact big number + why; short object + feeling ("This Star Is Too Big to Exist"); fresh discovery reveal. Make a plain, concrete claim or question a stranger understands in one second: name the real thing and what is strange about it. No vague poetry ("Hidden Secret", "Works Like Magic").
 Answer with one JSON object only."""
 
 ANGLES = [
@@ -39,7 +39,19 @@ AUDIENCE = ("AUDIENCE: curious people of every age, including school children, s
             "twelve-year-old but never talk down and never say anything a professor would call wrong. Make people stuck: plant an open question in the "
             "first ten seconds and pay it off only at the very end. Make it worth sharing: include one line a viewer would repeat to a friend or a classmate. "
             "HARD RULE: every number, size, count, date or percentage in the script must appear in the verified facts of the chosen topic. Analogies use plain words only (a grain of sand, a stadium) and never carry a new figure like 'a hundred million fit across a hair'. A fact-checker rejects any invented figure. "
-            "Ask for the viewer's own interest too: invite them to say in the comments which topic, planet, experiment or question they want next, and say we read every comment.")
+            "SHOW IT: every sentence describes something that can be seen happening (a thing moving, growing, colliding, glowing), because each one is illustrated with a moving science scene.")
+
+
+
+def title_worn(title, n=10):
+    """Titles must not look mass-produced: 'What If' and coin/penny titles at most 2 in any 10 videos."""
+    last = [t.lower() for t in recent_titles(n)]
+    if re.match(r"what if", title, re.I) and sum(t.startswith("what if") for t in last) >= 2:
+        return "too many recent titles start with What If: write this title as a direct claim or a Why / How question"
+    if re.search(r"coin|penny", title, re.I) and sum(bool(re.search(r"coin|penny", t)) for t in last) >= 2:
+        return "too many recent titles use a coin or a penny: use a different object"
+    return ""
+
 
 FORBIDDEN = ("welcome back", "hello guys", "in this video", "smash that")
 
@@ -166,7 +178,7 @@ def take_spare(fmt, playlist):
     used = used_topics(fmt)
     for f in sorted(SPARES.glob(f"{fmt}-*.json")):
         d = json.loads(f.read_text())
-        if d.get("topic") in used or (fmt == "short" and d.get("_playlist") != playlist):
+        if d.get("topic") in used or (fmt == "short" and d.get("_playlist") != playlist) or repeats_earlier(d, fmt):
             continue
         d["_file"] = str(f)
         return d
@@ -235,9 +247,7 @@ def add_next_teaser(data, kind, playlist, fmt, pool_playlist):
     data["description_p2"] = (data.get("description_p2", "").rstrip() + " Coming next: " + nxt["teaser"]).strip()
 
 
-ASK_SHORT = ["Got a science question? Ask it in the comments, and tell us what to explain next.",
-             "Curious about something else? Tell us in the comments and we will cover it.",
-             "Send this to a student or a teacher who loves science, and ask your question in the comments."]
+ASK_SHORT = ["Ask your science question in the comments.", "Tell us in the comments what to explain next.", "Ask us anything in the comments."]
 ASK_LONG = ["Do you have a question about any of this? Ask it in the comments, and tell us what you want explained next. We read every comment.",
             "Is there something here you still want explained? Ask your question in the comments, and share this video with a student or a teacher who would enjoy it.",
             "What would you like to understand next? Tell us your interest in the comments, whether it is planets, atoms or everyday science, and we will build a video for it."]
@@ -324,6 +334,8 @@ def check(data, kind):
     tw = {w for w in re.findall(r"[a-z]+", t.lower()) if w not in stop and len(w) > 2}
     if tw and not any(w[:5] in sc.lower() for w in tw):
         errs.append("the title must describe exactly what the script is about (share its key words)")
+    if title_worn(t):
+        errs.append(title_worn(t))
     if len(data.get("tags", [])) < 12:
         errs.append("give 15 tags")
     if any(f in sc.lower() for f in FORBIDDEN):
@@ -459,13 +471,14 @@ def shot_queries(chunks, title):
     """-> list of (queries, label) per chunk. label = short on-screen headline used by the concept card."""
     try:
         return _llm_shot_queries(chunks, title)
-    except Exception as e:  # LLM down: pick footage by keywords; shots without a keyword match become concept cards
+    except Exception as e:  # LLM down: pick footage by keywords; shots without a keyword match become animated scenes
         print(f"(footage queries by keyword fallback: {str(e)[:80]})", flush=True)
-        return [(q, "") for q in fallback_queries(chunks)]
+        return [(q, "", None, "footage") for q in fallback_queries(chunks)]
 
 
 def _llm_shot_queries(chunks, title):
     numbered = "\n".join(f"{i + 1}. {c}" for i, c in enumerate(chunks))
+    import scenes
     data, _ = chat_json("You choose pictures for a science video so that every picture matches the sentence being spoken. Answer with one JSON object only.", (
         f"Video: {title}\nFor each numbered narration chunk return:\n"
         "- q: 1 or 2 search queries of 1-3 words for free stock footage or photos (Pixabay, NASA). Each query names the specific thing the "
@@ -474,9 +487,13 @@ def _llm_shot_queries(chunks, title):
         "Use space imagery (galaxies, nebulae, stars, black holes, Sun, planets, Moon, Earth from space) ONLY when the narration is about space or astronomy. "
         "For everyday physics, chemistry, biology or quantum topics use the real everyday object or lab scene, never galaxies as decoration. "
         "NEVER people's faces, animals (unless named), cities, vehicles, religion, text, logos or screens. "
-        "If nothing concrete can be shown (abstract idea, analogy, thought experiment, a call to like/subscribe/comment, a question to the viewer), return q as an empty list.\n"
+        "If nothing concrete can be filmed, return q as an empty list.\n"
+        f"- scene: ALWAYS give one animated science scene that shows what this chunk explains, as \"type:mode\", only from this menu: {scenes.GUIDE}. "
+        "Pick the one that shows the actual mechanism or object in the sentence, and vary the scenes across the video.\n"
+        "- use: \"footage\" when the chunk names an ordinary object, place or planet that a camera or telescope can film; \"scene\" when it explains something invisible, "
+        "microscopic, a cause, a mechanism, a comparison or an idea.\n"
         "- label: a 2-4 word on-screen headline for this chunk in plain words, no quotes (for example: Prediction signal, 8 minutes old, No air no sound).\n"
-        f'Return {{"shots": [{{"q": ["q1","q2"], "label": "..."}}, ...]}} with exactly {len(chunks)} items.\n\n{numbered}'),
+        f'Return {{"shots": [{{"q": ["q1","q2"], "label": "...", "scene": "type:mode", "use": "scene"}}, ...]}} with exactly {len(chunks)} items.\n\n{numbered}'),
         max_tokens=4096, temperature=0.3)
     items = data.get("shots") or []
     out = []
@@ -484,7 +501,7 @@ def _llm_shot_queries(chunks, title):
         it = items[i] if i < len(items) and isinstance(items[i], dict) else {}
         q = [str(x).strip() for x in (it.get("q") or []) if str(x).strip()][:2]
         label = re.sub(r"[^A-Za-z0-9 ,'-]", "", str(it.get("label") or "")).strip()[:40]
-        out.append((q, label))
+        out.append((q, label, scenes.clean(it.get("scene")), "footage" if str(it.get("use")).lower() == "footage" and q else "scene"))
     return out
 
 
@@ -514,14 +531,15 @@ def write_episode(slug, kind, data, publish_at, playlist, fmt):
     chunks = chunk_script(script, 12 if fmt == "short" else 13)
     qs = shot_queries(chunks, data.get("title", slug))
     shots = []
-    for i, (c, (q, label)) in enumerate(zip(chunks, qs), 1):
+    for i, (c, (q, label, scene, use)) in enumerate(zip(chunks, qs), 1):
         at = " ".join(c.split()[:4])
         qq = [["pixabay_video", x] for x in q[:2]] + [["pixabay_photo", x] for x in q[:2]]
         for x in q[:2]:  # real NASA imagery: a specific, varied NASA query for every cosmic query
             if COSMIC.search(x.lower()):
                 v = next((vs for k, vs in NASA_VARIANTS.items() if k in x.lower()), None)
                 qq.append(["nasa_image", v[i % len(v)] if v and len(x.split()) <= 2 else x])
-        shots.append({"id": i, "at": at, "desc": c[:80], "text": c, "queries": qq, "label": label or (q[0] if q else "")})
+        shots.append({"id": i, "at": at, "desc": c[:80], "text": c, "queries": qq, "label": label or (q[0] if q else ""),
+                      "scene": scene, "use": use})
     (ep / "shots.json").write_text(json.dumps(shots, indent=1))
     tags_line = " ".join(dict.fromkeys(["#space", "#science", "#physics", "#universe"] +
                                        ["#" + re.sub(r"[^A-Za-z0-9]", "", h.lstrip("#")) for h in data.get("hashtags", [])][:3] +
@@ -545,8 +563,7 @@ def make_video(kind, publish_at, date):
         slot = sch["shorts"][int(kind[-1])]
         theme, playlist, fmt = slot["theme"], slot["playlist"], "short"
         spec = ("Write a YouTube Short narration of 115-130 words (about 45-55 seconds). "
-                "Put one short spoken line asking viewers to like, subscribe and tap the bell (for example: Like this, subscribe, and tap the bell so you never miss the next mystery, and watch the full video through the link in the description) "
-                "about two thirds of the way through. Make the second-to-last sentence a short spoken invitation such as: Got a science question? Ask it in the comments. "
+                "Ask for nothing until the end. The second-to-last sentence is the ONLY call to action, at most 14 words: Like, subscribe, tap the bell, and ask your science question in the comments. "
                 "The final sentence must flow grammatically straight back into the first sentence so the video loops seamlessly.")
         hint = '{"title", "script", "description_p1", "description_p2", "hashtags" (3 topic hashtags), "tags" (15 search tags), "thumb_words" (2-4 words)}'
     else:
@@ -554,7 +571,7 @@ def make_video(kind, publish_at, date):
         L = sch["long"]["days"].get(wd) or next(iter(sch["long"]["days"].values()))
         theme, playlist, fmt = "any theme: the highest-demand topic in the list", "*", "long"
         spec = ("Write a long-form YouTube explainer narration of 1,350-1,550 words (8-10 minutes). Every ~200 words add a "
-                "re-hook: a new twist, an unanswered question or a visual scale comparison. After the first re-hook add one short line asking viewers to like the video and subscribe, and end with a closing line asking them to like, subscribe and tap the bell icon so they never miss the next chapter of the story, then one more line inviting questions, such as: Ask your science question in the comments and we will answer it. "
+                "re-hook: a new twist, an unanswered question or a visual scale comparison. After the first re-hook add one short line asking viewers to like the video and subscribe, and end with a closing line asking them to like, subscribe and tap the bell icon so they never miss the next chapter of the story, then one more line inviting questions, such as: Ask your science question in the comments, tell us which topic you want next, and we will answer it. "
                 "Also give 4-6 chapters: each has a short title and 'at' = the exact first 4-6 words of the sentence where it starts, copied verbatim "
                 "from your script; the first chapter starts at the very first words.")
         hint = ('{"title", "script", "description_p1", "description_p2", "hashtags", "tags" (15), "thumb_words" (2-4 words), '

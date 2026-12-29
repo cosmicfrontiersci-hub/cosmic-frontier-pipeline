@@ -29,21 +29,29 @@ def main():
     ep = episode_dir(slug)
     bg = pathlib.Path(opt("--image")) if opt("--image") else ep / "thumb_bg.jpg"
     if not opt("--image"):
-        import json
-        media = {m["shot"]: ep / m["file"] for m in json.loads((ep / "media.json").read_text())}
-        src = media[int(opt("--shot", next(iter(media))))]
-        frame(src, float(opt("--at", 1.0)), bg)
+        import json, scenes
+        meta = json.loads((ep / "metadata.json").read_text())
+        script = (ep / "script.txt").read_text()[:900] if (ep / "script.txt").exists() else ""
+        sc = scenes.pick(meta["title"]) or scenes.pick(meta.get("topic") or "") or scenes.pick(" ".join(words)) or scenes.pick(script)
+        if "--shot" in args or not sc:  # a frame of the video itself
+            media = {m["shot"]: ep / m["file"] for m in json.loads((ep / "media.json").read_text())}
+            frame(media[int(opt("--shot", next(iter(media))))], float(opt("--at", 1.0)), bg)
+        else:  # the science itself, big and on the right; the words stay small on the left
+            from PIL import Image
+            import skia
+            f = scenes.frame(sc, 3.1, 5.0, 1280, 720, sum(map(ord, slug)) % 90, hero=True)
+            Image.fromarray(f.makeImageSnapshot().toarray(colorType=skia.kRGBA_8888_ColorType)).convert("RGB").save(bg, quality=94)
     bg64 = base64.b64encode(bg.read_bytes()).decode()
     font = (ROOT / "remotion" / "public" / "fonts" / "Montserrat.ttf").as_uri()
     logo = base64.b64encode((ROOT / "branding" / "out" / "cfs_watermark_300.png").read_bytes()).decode()
     lines = "".join(f'<div class="w{" hl" if i == hl else ""}">{html.escape(w.upper())}</div>' for i, w in enumerate(words))
-    size = {2: 205, 3: 168, 4: 138}[len(words)]
+    size = min({2: 132, 3: 118, 4: 100}[len(words)], int(560 / (0.74 * max(map(len, words)))))
     page = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:M;src:url("{font}");font-weight:100 900}}
 html,body{{margin:0}}
 .c{{width:1280px;height:720px;position:relative;overflow:hidden;background:{B['navy']}}}
 .bgi{{position:absolute;inset:0;background:url(data:image/jpeg;base64,{bg64}) center/cover;filter:saturate(1.45) contrast(1.12) brightness(1.2)}}
-.shade{{position:absolute;inset:0;background:linear-gradient(90deg,{B['navy']}D9 0%,{B['navy']}8C 34%,{B['navy']}00 62%,transparent 100%)}}
+.shade{{position:absolute;inset:0;background:linear-gradient(90deg,{B['navy']}99 0%,{B['navy']}55 30%,{B['navy']}00 50%,transparent 100%)}}
 .vig{{position:absolute;inset:0;box-shadow:inset 0 0 120px rgba(0,0,0,.45)}}
 .t{{position:absolute;left:64px;top:50%;transform:translateY(-50%);font-family:M;font-weight:900;font-size:{size}px;line-height:.98;letter-spacing:-1px}}
 .w{{color:#fff;-webkit-text-stroke:14px {B['navy']};paint-order:stroke fill;text-shadow:0 10px 30px rgba(0,0,0,.7)}}
