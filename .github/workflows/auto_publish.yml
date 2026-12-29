@@ -150,13 +150,14 @@ jobs:
       - name: System packages (FFmpeg, fonts)
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-montserrat fonts-dejavu-core > /dev/null
+          sudo apt-get install -y -qq ffmpeg fonts-montserrat fonts-dejavu-core libegl1 libgl1 libgles2 libfontconfig1 > /dev/null
           ffmpeg -version | head -1
           google-chrome --version
 
       - name: Python and Node packages
         run: |
           pip install -q -r requirements.txt
+          (cd scripts && python3 -c "import scenes; scenes.frame({'type':'atom','mode':'steady'},1,5,320,180,1); print('scene engine OK')")
           cd remotion && npm ci --no-audit --no-fund --loglevel=error
 
       - name: Write secrets to files
