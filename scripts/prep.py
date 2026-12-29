@@ -83,7 +83,7 @@ def chapter_times(ep, words):
         out.insert(0, {"start": 0.0, "title": "Intro"})
     (ep / "chapters.json").write_text(json.dumps(out, indent=1))
     cards = [{"from": c["start"], "dur": 2.8, "title": c["title"], "kicker": f"Part {n}"} for n, c in enumerate(out[1:], 2)]
-    return out, cards
+    return out, ([] if meta.get("section_cards") is False else cards)
 
 
 def make_clip(src, out, dur, fit, w, h):

@@ -1,0 +1,51 @@
+name: Special long video
+
+# Hand-written one-off videos (specials/<name>.txt + .json). Two manual steps:
+#   1) build:  name=<name>                                   -> the finished video is kept as an artifact for review, nothing is uploaded
+#   2) upload: name=<name>, upload_run=<run id of step 1>, publish_at=<UTC>   -> private + scheduled on YouTube
+on:
+  workflow_dispatch:
+    inputs:
+      name: {description: "File name in specials/", required: true, default: double-your-height}
+      upload_run: {description: "Run id of a finished build to upload (empty = build only)", required: false, default: ""}
+      publish_at: {description: "Publish time in UTC, e.g. 2026-12-31T15:00:00Z", required: false, default: ""}
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: special
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: inputs.upload_run == ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - name: Packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-montserrat fonts-dejavu-core libegl1 libgl1 libgles2 libfontconfig1 > /dev/null
+          pip install -q -r requirements.txt
+      - name: Build
+        env: {NAME: "${{ inputs.name }}"}
+        run: python3 scripts/special.py "$NAME" build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: special-${{ inputs.name }}
+          path: |
+            episodes/*/final.mp4
+            episodes/*/thumbnail.jpg
+            episodes/*/voice.mp3
+            episodes/*/words.json
+            episodes/*/chapters.json
+            episodes/*/metadata.json
+            episodes/*/shots.json
+            episodes/*/media.json
+            episodes/*/script.txt
+          retention-days: 14
