@@ -1,0 +1,241 @@
+[
+ {
+  "id": 1,
+  "at": "What if a tiny",
+  "desc": "What if a tiny laser beam could count the Moon\u2019s slow walk away?",
+  "text": "What if a tiny laser beam could count the Moon\u2019s slow walk away?",
+  "queries": [
+   [
+    "pixabay_video",
+    "laser beam"
+   ],
+   [
+    "pixabay_video",
+    "Moon distance"
+   ],
+   [
+    "pixabay_photo",
+    "laser beam"
+   ],
+   [
+    "pixabay_photo",
+    "Moon distance"
+   ],
+   [
+    "nasa_image",
+    "full moon"
+   ]
+  ],
+  "label": "Laser measures Moon",
+  "pick": "nasa_PIA08005",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "A small corner reflector",
+  "desc": "A small corner reflector on the Moon is the key.",
+  "text": "A small corner reflector on the Moon is the key.",
+  "queries": [
+   [
+    "pixabay_video",
+    "lunar retroreflector"
+   ],
+   [
+    "pixabay_video",
+    "Apollo reflector"
+   ],
+   [
+    "pixabay_photo",
+    "lunar retroreflector"
+   ],
+   [
+    "pixabay_photo",
+    "Apollo reflector"
+   ]
+  ],
+  "label": "Moon corner reflector",
+  "pick": "px30960",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "Scientists shine a laser",
+  "desc": "Scientists shine a laser from Earth and watch the light bounce back.",
+  "text": "Scientists shine a laser from Earth and watch the light bounce back.",
+  "queries": [
+   [
+    "pixabay_video",
+    "laser ranging station"
+   ],
+   [
+    "pixabay_video",
+    "laser bounce"
+   ],
+   [
+    "pixabay_photo",
+    "laser ranging station"
+   ],
+   [
+    "pixabay_photo",
+    "laser bounce"
+   ]
+  ],
+  "label": "Laser bounce from Earth",
+  "pick": "card3",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "The return time changes",
+  "desc": "The return time changes by about three point eight centimeters each year,",
+  "text": "The return time changes by about three point eight centimeters each year,",
+  "queries": [
+   [
+    "pixabay_video",
+    "ruler scale"
+   ],
+   [
+    "pixabay_video",
+    "measurement tape"
+   ],
+   [
+    "pixabay_photo",
+    "ruler scale"
+   ],
+   [
+    "pixabay_photo",
+    "measurement tape"
+   ]
+  ],
+  "label": "38 cm shift",
+  "pick": "pxi964629",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "a distance as small",
+  "desc": "a distance as small as a fingernail tip.",
+  "text": "a distance as small as a fingernail tip.",
+  "queries": [
+   [
+    "pixabay_video",
+    "fingernail tip closeup"
+   ],
+   [
+    "pixabay_photo",
+    "fingernail tip closeup"
+   ]
+  ],
+  "label": "Fingernail scale",
+  "pick": "pxi2112363",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "That tiny shift adds",
+  "desc": "That tiny shift adds up over billions of years, showing the Moon is drifting far",
+  "text": "That tiny shift adds up over billions of years, showing the Moon is drifting farther from us.",
+  "queries": [
+   [
+    "pixabay_video",
+    "geological time scale"
+   ],
+   [
+    "pixabay_video",
+    "billions years"
+   ],
+   [
+    "pixabay_photo",
+    "geological time scale"
+   ],
+   [
+    "pixabay_photo",
+    "billions years"
+   ]
+  ],
+  "label": "Billions year drift",
+  "pick": "px137084",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [],
+  "label": "Subscribe and bell",
+  "pick": "px137084",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [],
+  "label": "Watch full video",
+  "pick": "px137084",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. Which wonder should we explore next? We read every comme",
+  "text": "Ask it in the comments. Which wonder should we explore next? We read every comment.",
+  "queries": [],
+  "label": "Ask in comments",
+  "pick": "px137084",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "What if a tiny",
+  "desc": "What if a tiny laser beam could count the Moon\u2019s slow walk away?",
+  "text": "What if a tiny laser beam could count the Moon\u2019s slow walk away?",
+  "queries": [
+   [
+    "pixabay_video",
+    "laser beam"
+   ],
+   [
+    "pixabay_video",
+    "Moon distance"
+   ],
+   [
+    "pixabay_photo",
+    "laser beam"
+   ],
+   [
+    "pixabay_photo",
+    "Moon distance"
+   ],
+   [
+    "nasa_image",
+    "lunar crater"
+   ]
+  ],
+  "label": "Laser measures Moon again",
+  "pick": "nasa_as16-121-19407",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]

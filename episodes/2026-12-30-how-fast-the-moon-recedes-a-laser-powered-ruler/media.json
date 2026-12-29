@@ -1,0 +1,82 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_nasa_PIA08005.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA08005",
+  "credit": "JPL"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_px30960.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-30960/",
+  "credit": "ds-films"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_card3.jpg",
+  "kind": "image",
+  "source": "card",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_pxi964629.jpg",
+  "kind": "image",
+  "source": "pixabay",
+  "page": "https://pixabay.com/photos/blueprint-ruler-architecture-964629/",
+  "credit": "WOKANDAPIX"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_pxi2112363.jpg",
+  "kind": "image",
+  "source": "pixabay",
+  "page": "https://pixabay.com/photos/nail-polish-nail-gel-fingernails-2112363/",
+  "credit": "Bru-nO"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_px137084.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-137084/",
+  "credit": "AiVreaSaStii"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_px137084.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-137084/",
+  "credit": "AiVreaSaStii"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_px137084.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-137084/",
+  "credit": "AiVreaSaStii"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_px137084.mp4",
+  "kind": "video",
+  "source": "pixabay",
+  "page": "https://pixabay.com/videos/id-137084/",
+  "credit": "AiVreaSaStii"
+ },
+ {
+  "shot": 10,
+  "file": "media/shot10_nasa_as16-121-19407.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/as16-121-19407",
+  "credit": "JSC"
+ }
+]
