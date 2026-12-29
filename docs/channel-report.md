@@ -116,6 +116,159 @@ Channel totals in the window: {"views": 21506, "estimatedMinutesWatched": 6851, 
 | What If a Skater Pulls Her Arms In? Myth Buster | short 44s | private | 0 | 0 | - | - | - |
 | Photographing the Black Hole in Our Galaxy | short 26s | private | 0 | 0 | - | - | - |
 
+## Day by day
+
+| Day | Views | Engaged | Minutes | Avg % | Subs | Shorts feed | Other sources |
+|---|---|---|---|---|---|---|---|
+| 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-11-26 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-11-28 | 1052 | 453 | 249 | 64 | 2 | 1000 | 52 |
+| 2026-11-29 | 155 | 77 | 39 | 63 | 0 | 149 | 6 |
+| 2026-11-30 | 1167 | 783 | 588 | 84 | 3 | 1080 | 87 |
+| 2026-12-01 | 925 | 524 | 678 | 127 | 4 | 896 | 29 |
+| 2026-12-02 | 2319 | 1334 | 593 | 59 | 10 | 2251 | 68 |
+| 2026-12-03 | 1115 | 608 | 332 | 71 | 5 | 1070 | 45 |
+| 2026-12-04 | 334 | 173 | 97 | 66 | 1 | 280 | 54 |
+| 2026-12-05 | 1793 | 955 | 814 | 82 | 3 | 1694 | 99 |
+| 2026-12-06 | 692 | 392 | 276 | 86 | 1 | 608 | 84 |
+| 2026-12-07 | 532 | 318 | 144 | 56 | 2 | 509 | 23 |
+| 2026-12-08 | 332 | 188 | 147 | 75 | 1 | 303 | 29 |
+| 2026-12-09 | 567 | 308 | 136 | 53 | 2 | 506 | 61 |
+| 2026-12-10 | 573 | 311 | 229 | 72 | 3 | 540 | 33 |
+| 2026-12-11 | 1372 | 777 | 293 | 45 | 5 | 1316 | 56 |
+| 2026-12-12 | 958 | 452 | 235 | 49 | 0 | 885 | 73 |
+| 2026-12-13 | 1300 | 680 | 262 | 39 | 5 | 1233 | 67 |
+| 2026-12-14 | 821 | 460 | 283 | 63 | 3 | 751 | 70 |
+| 2026-12-15 | 572 | 305 | 139 | 50 | 0 | 542 | 30 |
+| 2026-12-16 | 303 | 162 | 83 | 56 | 0 | 280 | 23 |
+| 2026-12-17 | 341 | 166 | 79 | 56 | 1 | 311 | 30 |
+| 2026-12-18 | 1133 | 760 | 321 | 52 | 4 | 1067 | 66 |
+| 2026-12-19 | 160 | 85 | 31 | 41 | 1 | 138 | 22 |
+| 2026-12-20 | 608 | 296 | 190 | 56 | 1 | 547 | 61 |
+| 2026-12-21 | 660 | 337 | 192 | 66 | 0 | 634 | 26 |
+| 2026-12-22 | 147 | 97 | 45 | 38 | 2 | 90 | 57 |
+| 2026-12-23 | 95 | 56 | 26 | 50 | 0 | 67 | 28 |
+| 2026-12-24 | 994 | 458 | 206 | 52 | 4 | 956 | 38 |
+| 2026-12-25 | 350 | 174 | 85 | 61 | 0 | 330 | 20 |
+| 2026-12-26 | 83 | 53 | 35 | 84 | 0 | 76 | 7 |
+| 2026-12-27 | 53 | 22 | 9 | 20 | 1 | 43 | 10 |
+
+## By publish time (newest first)
+
+| Published (UTC) | Video | Sec | Views | Avg view % |
+|---|---|---|---|---|
+| 2026-12-29T14:00 | What If a 10-kilometer Rock Wiped Out Dinosaurs? | 46 | 295 | - |
+| 2026-12-28T23:30 | What If a Dry Carpet Turns Your Shoes into Lightning? | 42 | 6 | - |
+| 2026-12-28T19:00 | What If Muons Outrun Their Own Clock? | 41 | 10 | - |
+| 2026-12-28T14:00 | Spaghettification: How a Coin Falls Into a Black Hole | 44 | 18 | - |
+| 2026-12-27T23:30 | What If Your Mirror Shows the Back of the Universe | 43 | 32 | 41 |
+| 2026-12-27T19:00 | What If a Flashlight Hides Light’s Double Secret | 45 | 7 | 44 |
+| 2026-12-27T15:00 | What If a Coin-Sized Black Hole Hummed Through Space | 1633 | 1 | 0 |
+| 2026-12-27T14:00 | The Moon Is Drifting Away—Why It Keeps Getting Farther | 42 | 7 | 45 |
+| 2026-12-26T23:30 | What If Ice Cracks and Pops in Your Drink | 44 | 14 | 35 |
+| 2026-12-26T19:00 | What If a Penny Beats a Galaxy at Keeping Time | 46 | 8 | 63 |
+| 2026-12-26T14:00 | Comet Tails Point Away From the Sun | 45 | 15 | 65 |
+| 2026-12-25T23:30 | What If Superglue Works Like Magic | 45 | 32 | 42 |
+| 2026-12-25T19:00 | What If Empty Space Pulls Metal Plates Together | 48 | 80 | 55 |
+| 2026-12-25T14:00 | What If Andromeda Rushed Into Your Hand | 45 | 8 | 693 |
+| 2026-12-24T23:30 | What If a Simple Pot Turns Minutes Into Seconds | 45 | 11 | 25 |
+| 2026-12-24T19:00 | What If Trillions of Neutrinos Pass Through You | 47 | 132 | 59 |
+| 2026-12-24T14:00 | What If Everything You Are Is Ancient Starlight | 45 | 1069 | 58 |
+| 2026-12-23T23:30 | What If Your Brain Stops You From Tickling Yourself | 45 | 20 | 44 |
+| 2026-12-23T19:00 | The Tiny Scale Where Physics Breaks Down | 45 | 49 | 52 |
+| 2026-12-23T14:00 | Space is Silent, Even Though the Universe Hums with Stars | 44 | 51 | 81 |
+| 2026-12-22T23:30 | What If You Can't Ticklish Yourself RIGHT NOW | 39 | 37 | 47 |
+| 2026-12-22T19:00 | The Planck Length: Tiny Scale, Huge Mystery | 45 | 74 | 56 |
+| 2026-12-22T14:00 | Why Space Is Completely Silent | 47 | 22 | 51 |
+| 2026-12-21T23:30 | Why Onions Make You Cry? The Gas That Tells a Story | 45 | 39 | 47 |
+| 2026-12-21T19:00 | The Tiny Planck Length That Dwarfs a Grain of Sand | 46 | 95 | 55 |
+| 2026-12-21T15:00 | What If Two Coins Always Match No Matter Distance | 552 | 6 | 31 |
+| 2026-12-21T14:00 | Why the Universe Is Completely Silent | 45 | 378 | 82 |
+| 2026-12-20T23:30 | What If You Could Never TICKLE Yourself | 44 | 336 | 39 |
+| 2026-12-20T19:00 | The Tiny Planck Length That Dwarfs a Penny | 46 | 164 | 62 |
+| 2026-12-20T15:00 | What If a Coin-Sized Black Hole Hums in Silent Space? | 1560 | 11 | 3 |
+| 2026-12-20T14:00 | Space Is Silent: Why No Sound Travels | 42 | 143 | 222 |
+| 2026-12-19T23:30 | What If You Could Never Ticklish Yourself | 43 | 125 | 38 |
+| 2026-12-19T19:00 | What If Everything You Feel Is Just Invisible Repulsion | 48 | 75 | 54 |
+| 2026-12-19T15:00 | Black Holes Are Not Vacuum Cleaners | 541 | 2 | 16 |
+| 2026-12-19T14:00 | The Silent Vacuum of Space Revealed | 44 | 40 | 52 |
+| 2026-12-18T19:00 | Why Your Hand Never Actually Touches a Table | 47 | 1013 | 43 |
+| 2026-12-18T14:00 | Space Is Silent, But Radio Waves Talk | 43 | 41 | 190 |
+| 2026-12-17T23:30 | What If the Sky Were Violet Instead of Blue | 44 | 59 | 34 |
+| 2026-12-17T19:00 | You Never Really Touch Anything | 46 | 203 | 93 |
+| 2026-12-17T14:00 | What If Space Is Silent? Why No Sound | 44 | 80 | 55 |
+| 2026-12-16T23:30 | What If the Sky Stole the Sun’s Red Light | 44 | 155 | 89 |
+| 2026-12-16T19:00 | Why Your Finger Never Penetrates a Coin | 43 | 68 | 80 |
+| 2026-12-16T14:00 | Why Space Is Silent: No Air, No Sound | 45 | 96 | 42 |
+| 2026-12-15T23:30 | What If the Sky Were Green Instead of Blue | 43 | 81 | 67 |
+| 2026-12-15T19:00 | What If a Penny Never Actually Touches Your Hand | 46 | 149 | 45 |
+| 2026-12-15T15:00 | Space Is Silent, So Why Does a Black Hole Hum? | 476 | 5 | 37 |
+| 2026-12-15T14:00 | Why the Universe Is Completely Silent | 46 | 281 | 54 |
+| 2026-12-14T23:30 | What If the Sky Were Red Instead of Blue? | 43 | 250 | 130 |
+| 2026-12-14T23:30 | What If the Sky Were Red Instead of Blue? | 43 | 250 | 130 |
+| 2026-12-14T19:00 | The Invisible Force That Stops You From Touching | 44 | 229 | 60 |
+| 2026-12-14T14:00 | Why Space Is Absolutely Silent | 49 | 155 | 73 |
+| 2026-12-13T23:30 | What If Glass Is Not a Slow Liquid? | 41 | 478 | 45 |
+| 2026-12-13T19:00 | Why You Never Really Touch Anything | 46 | 482 | 37 |
+| 2026-12-13T15:00 | What If a Coin, Ice Cube, and Touch All Defy Reality | 1631 | 8 | 25 |
+| 2026-12-13T14:00 | Why GPS Needs Einstein: 38 Microseconds a Day | 45 | 72 | 99 |
+| 2026-12-12T23:30 | What If a Drop of Soap Erases Grease Instantly | 42 | 553 | 42 |
+| 2026-12-12T19:00 | Astronauts Age Slower: The Tiny Clock on the ISS | 47 | 172 | 38 |
+| 2026-12-12T15:00 | You Never Actually Touch Anything, Here Is Why | 475 | 17 | 40 |
+| 2026-12-12T14:00 | Moon footprints last for ages | 42 | 669 | 40 |
+| 2026-12-11T23:30 | What If a Penny Fell From a Skyscraper | 45 | 906 | 44 |
+| 2026-12-11T19:00 | How Quantum Tunneling Powers the Sun | 44 | 249 | 54 |
+| 2026-12-11T15:00 | Why a Cube of Ice Defies Gravity on Earth | 547 | 3 | 29 |
+| 2026-12-11T14:00 | Why a Venus Day Beats Its Year and What That Means | 45 | 195 | 52 |
+| 2026-12-10T23:30 | What If Microwaves Made Water Molecules Dance? | 45 | 134 | 63 |
+| 2026-12-10T15:00 | Entanglement Can’t Send Messages: The Quantum Reality | 549 | 7 | 28 |
+| 2026-12-10T14:00 | More Stars Than Sand: The Cosmic Scale Shock | 46 | 480 | 84 |
+| 2026-12-09T23:30 | Why a Metal Spoon Feels Colder Than Wood | 42 | 151 | 41 |
+| 2026-12-09T19:00 | The Uncertainty Principle Explained with a Grain of Sand | 44 | 136 | 41 |
+| 2026-12-09T15:00 | Everything You See Is the Past: Looking Back in Time | 494 | 7 | 41 |
+| 2026-12-09T14:00 | The Gold‑Coated Mirror Segments Powering JWST | 49 | 77 | 55 |
+| 2026-12-08T23:30 | What Makes the Sky So Brilliantly Blue Everyday | 43 | 16 | 28 |
+| 2026-12-08T19:00 | The Secret Life of a Coin‑Sized Qubit | 45 | 79 | 33 |
+| 2026-12-08T16:30 | A Sugar Cube of Neutron Star Weighs a Billion Tons | 483 | 25 | 27 |
+| 2026-12-07T19:00 | Coin-Sized Electron Clouds Reveal Quantum Truth | 48 | 498 | 80 |
+| 2026-12-07T14:00 | Saturn Would Float in a Giant Ocean | 44 | 501 | 54 |
+| 2026-12-06T23:30 | What If Water Boils and Freezes Together | 45 | 108 | 45 |
+| 2026-12-06T19:00 | The Double‑Slit Experiment: Light’s Hidden Wave | 46 | 178 | 51 |
+| 2026-12-06T14:00 | Jupiter's Great Red Spot: A Storm Bigger Than Earth | 47 | 298 | 135 |
+| 2026-12-05T23:30 | The Paper Fold That Doubles Every Time | 46 | 468 | 46 |
+| 2026-12-05T19:00 | Gold from Colliding Stars: The Cosmic Coin Tale | 53 | 212 | 131 |
+| 2026-12-05T14:00 | The Sun Holds Almost Everything | 43 | 1020 | 93 |
+| 2026-12-04T23:30 | What If a Water Droplet Trapped You at Ant Size | 45 | 88 | 41 |
+| 2026-12-04T22:00 | Photographing the Black Hole in Our Galaxy | 463 | 4 | 58 |
+| 2026-12-04T19:00 | The Stadium Inside an Atom: A Pea Holds All the Mass | 45 | 411 | 51 |
+| 2026-12-04T14:00 | Metronome Beats 716 Times a Second: The Pulsar | 45 | 84 | 93 |
+| 2026-12-03T23:30 | Lightning's Fiery Spark: Hotter Than the Sun | 44 | 25 | 71 |
+| 2026-12-03T19:00 | The Hidden Pull of a Coin‑Sized Vacuum | 46 | 539 | 82 |
+| 2026-12-03T14:00 | Olympus Mons: The Giant Shield Volcano on Mars | 45 | 128 | 63 |
+| 2026-12-02T23:30 | What If a Banana Sets Off a Geiger Counter | 43 | 445 | 49 |
+| 2026-12-02T19:00 | What If a Coin Is Tiny Compared to Hidden Universe | 46 | 280 | 67 |
+| 2026-12-02T14:00 | What If Light You See Is Eight Minutes Old | 39 | 1044 | 49 |
+| 2026-12-01T23:30 | Why You Can't Tickle Yourself: Brain Prediction | 41 | 170 | 40 |
+| 2026-12-01T19:00 | The Coin-Sized Observable Universe | 43 | 1238 | 89 |
+| 2026-12-01T14:00 | The Silent Coin: Why Space Hears Nothing | 45 | 173 | 51 |
+| 2026-11-30T23:30 | What If Cutting Onions Triggered Endless Tears | 44 | 124 | 47 |
+| 2026-11-30T19:00 | The Mind‑Blowing Size of a Proton‑Scale | 47 | 1211 | 119 |
+| 2026-11-30T15:00 | How Can the Universe Be 93 Billion Light-Years Wide? | 488 | 3 | 77 |
+| 2026-11-30T13:40 | How Can the Universe Be 93 Billion Light-Years Wide? | 463 | 8 | 9 |
+| 2026-11-29T23:30 | What If a Popcorn Kernel Is a Miniature Bomb | 42 | 115 | 50 |
+| 2026-11-29T19:00 | Why You Never Actually Touch Anything | 46 | 158 | 47 |
+| 2026-11-28T12:43 | What If Ice Sank Instead of Floating? | 49 | 290 | 54 |
+| 2026-11-28T12:42 | Your Sunlight Is Older Than the Pyramids | 48 | 366 | 65 |
+| 2026-11-28T12:42 | Why the Sun Shouldn't Be Shining at All | 47 | 480 | 67 |
+
+## Shorts vs long
+
+{"creatorContentType": "shorts", "views": 21401, "estimatedMinutesWatched": 6630, "averageViewDuration": 30}
+{"creatorContentType": "videoOnDemand", "views": 115, "estimatedMinutesWatched": 224, "averageViewDuration": 169}
+
 ## Traffic sources (views)
 
 - SHORTS: 20152
