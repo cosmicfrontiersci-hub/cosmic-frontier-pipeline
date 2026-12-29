@@ -1,0 +1,74 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_scene1-stream-through.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_scene2-wave-light.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_scene3-touch-repel.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_pxi2062433.jpg",
+  "kind": "image",
+  "source": "pixabay",
+  "page": "https://pixabay.com/photos/ice-iceberg-ice-floes-winter-cold-2062433/",
+  "credit": "8moments"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_scene5-impact-particles.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_scene6-charge-spark.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_scene7-stream-through.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_scene8-clocks-different.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_scene9-atom-steady.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ }
+]

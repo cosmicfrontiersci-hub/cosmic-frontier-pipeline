@@ -1,0 +1,194 @@
+[
+ {
+  "id": 1,
+  "at": "Trillions of neutrinos from",
+  "desc": "Trillions of neutrinos from the Sun pass through your body every second.",
+  "text": "Trillions of neutrinos from the Sun pass through your body every second.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Sun"
+   ],
+   [
+    "pixabay_photo",
+    "Sun"
+   ],
+   [
+    "nasa_image",
+    "sun corona"
+   ]
+  ],
+  "label": "Sun neutrinos",
+  "scene": {
+   "type": "stream",
+   "mode": "through"
+  },
+  "use": "scene",
+  "pick": "scene1-stream-through",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "They are so light",
+  "desc": "They are so light and shy that they hardly notice anything.",
+  "text": "They are so light and shy that they hardly notice anything.",
+  "queries": [],
+  "label": "Ghost particles",
+  "scene": {
+   "type": "stream",
+   "mode": "through"
+  },
+  "use": "scene",
+  "pick": "scene2-wave-light",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "Think of a crowded",
+  "desc": "Think of a crowded subway where you glide through without touching a single pers",
+  "text": "Think of a crowded subway where you glide through without touching a single person.",
+  "queries": [],
+  "label": "Glide past",
+  "scene": {
+   "type": "touch",
+   "mode": "repel"
+  },
+  "use": "scene",
+  "pick": "scene3-touch-repel",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Scientists bury huge detectors",
+  "desc": "Scientists bury huge detectors deep underground, filled with water or ice,",
+  "text": "Scientists bury huge detectors deep underground, filled with water or ice,",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice detector"
+   ],
+   [
+    "pixabay_video",
+    "water detector"
+   ],
+   [
+    "pixabay_photo",
+    "ice detector"
+   ],
+   [
+    "pixabay_photo",
+    "water detector"
+   ]
+  ],
+  "label": "Underground detectors",
+  "scene": {
+   "type": "impact",
+   "mode": "particles"
+  },
+  "use": "footage",
+  "pick": "pxi2062433",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "to catch the rare",
+  "desc": "to catch the rare collision that lets us feel the neutrino.",
+  "text": "to catch the rare collision that lets us feel the neutrino.",
+  "queries": [],
+  "label": "Rare collision",
+  "scene": {
+   "type": "impact",
+   "mode": "particles"
+  },
+  "use": "scene",
+  "pick": "scene5-impact-particles",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Those collisions light up",
+  "desc": "Those collisions light up a flash that tells us a neutrino was there.",
+  "text": "Those collisions light up a flash that tells us a neutrino was there.",
+  "queries": [
+   [
+    "pixabay_video",
+    "photomultiplier flash"
+   ],
+   [
+    "pixabay_photo",
+    "photomultiplier flash"
+   ]
+  ],
+  "label": "Flash signal",
+  "scene": {
+   "type": "charge",
+   "mode": "spark"
+  },
+  "use": "scene",
+  "pick": "scene6-charge-spark",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [],
+  "label": "Subscribe",
+  "scene": {
+   "type": "spin",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "pick": "scene7-stream-through",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [],
+  "label": "Watch full",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "pick": "scene8-clocks-different",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. What if we could feel the Sun\u2019s invisible rain?",
+  "text": "Ask it in the comments. What if we could feel the Sun\u2019s invisible rain?",
+  "queries": [],
+  "label": "Your question",
+  "scene": {
+   "type": "stream",
+   "mode": "through"
+  },
+  "use": "scene",
+  "pick": "scene9-atom-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ }
+]
