@@ -188,9 +188,27 @@ def download(slug):
 
     def fetch(item):
         s, c, path = item
-        if not path.exists():
-            path.write_bytes(http_bytes(c["url"], 300))
-        return s["id"], c, path
+        if path.exists():
+            return s["id"], c, path
+        import time
+        for wait in (8, 25, 60, 0):  # the photo site answers 429 now and then
+            try:
+                path.write_bytes(http_bytes(c["url"], 300))
+                return s["id"], c, path
+            except Exception as e:
+                print(f"  (shot {s['id']}: download failed: {str(e)[:80]})", flush=True)
+                time.sleep(wait)
+        import scenes  # one refused photo must never stop a video: draw the science scene for this shot instead
+        try:
+            short = json.loads((ep / "metadata.json").read_text()).get("format") == "short"
+        except Exception:
+            short = True
+        from prep import shot_times, probe_duration, TAIL
+        t = shot_times(json.loads((ep / "words.json").read_text()), shots, probe_duration(ep / "voice.mp3") + TAIL)[[x["id"] for x in shots].index(s["id"])]
+        sc = scenes.clean(s.get("scene")) or scenes.pick(s.get("text", "")) or {"type": "atom", "mode": "steady"}
+        path = path.with_name(f"shot{s['id']:02d}_fallback-{sc['type']}.mp4")
+        scenes.render(str(path), sc, t[1] + 1.0, *((1080, 1920) if short else (1280, 720)), s["id"] * 7)
+        return s["id"], {"kind": "video", "src": "scene", "page": "generated", "credit": "Cosmic Frontier Science"}, path
 
     todo = [(str(p), c["scene"], c["dur"], c["w"], c["h"], c["seed"]) for _, c, p in chosen if c["src"] == "scene" and not p.exists()]
     if todo:  # draw the animated scenes (one process per CPU core)
