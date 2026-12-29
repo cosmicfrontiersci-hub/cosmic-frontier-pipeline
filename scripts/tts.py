@@ -49,7 +49,7 @@ async def synth(text: str, out_mp3):
 def synth_checked(text, out_mp3):
     """One chunk, retried until the audio is as long as its word timings say (a cut-off stream is shorter)."""
     last = None
-    for attempt, wait in enumerate((3, 10, 30, 60, 90, 0)):
+    for attempt, wait in enumerate((3, 10, 30, 60, 90, 150, 240, 300, 300, 0)):
         try:
             words = asyncio.run(synth(text, out_mp3))
             if not words:
@@ -77,6 +77,9 @@ def main(slug):
     for i, part in enumerate(parts):
         mp3 = work / f"p{i:03d}.mp3"
         w, dur = synth_checked(part, mp3)
+        if len(parts) > 6:
+            print(f"voice {i + 1}/{len(parts)}", flush=True)
+            time.sleep(4)  # long scripts: the free service cuts callers off when chunks come back to back
         for x in w:
             words.append({"text": x["text"], "start": round(x["start"] + offset, 3), "end": round(x["end"] + offset, 3)})
         offset += dur

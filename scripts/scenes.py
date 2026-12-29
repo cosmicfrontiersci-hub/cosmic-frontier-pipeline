@@ -34,7 +34,7 @@ GUIDE = ("atom (electrons around a nucleus); gas (molecules flying: cold, hot, p
          "entangled (two linked particles); planet (earth, mars, jupiter, saturn, moon, ice, venus); bubbles (gas rising in liquid, boiling, fizz); touch (electron clouds "
          "repel, nothing really touches); tunnel (quantum tunnelling through a wall); crystal (solid lattice vibrating); galaxy (spiral, collide); comet (tail blown by "
          "sunlight); laser (beam bounced off the Moon, measuring distance); vacuum (empty space flickering, two plates pushed together); scatter (sunlight scattered by air: "
-         "blue, red); bond (molecules join or break: glue, soap, chemistry); decay (radioactive atom shoots out a particle)")
+         "blue, red). Use scale ONLY when the sentence compares sizes, spin ONLY when something rotates, vacuum ONLY for empty space; bond (molecules join or break: glue, soap, chemistry); decay (radioactive atom shoots out a particle)")
 
 KEYS = [  # (pattern, type, mode): first match wins
     (r"spaghett|stretch.*black hole|fall.*(into|in) a black hole|tidal", "blackhole", "infall"), (r"black hole|event horizon", "blackhole", "still"),
