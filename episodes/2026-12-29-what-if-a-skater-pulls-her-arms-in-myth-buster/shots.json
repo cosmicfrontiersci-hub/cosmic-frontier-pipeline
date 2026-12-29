@@ -1,0 +1,241 @@
+[
+ {
+  "id": 1,
+  "at": "What if a skater",
+  "desc": "What if a skater pulls her arms in and suddenly spins faster?",
+  "text": "What if a skater pulls her arms in and suddenly spins faster?",
+  "queries": [
+   [
+    "pixabay_video",
+    "skater spinning"
+   ],
+   [
+    "pixabay_video",
+    "figure skater spin"
+   ],
+   [
+    "pixabay_photo",
+    "skater spinning"
+   ],
+   [
+    "pixabay_photo",
+    "figure skater spin"
+   ]
+  ],
+  "label": "Skater pulls arms",
+  "pick": "pxi266512",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "A spinning skater is",
+  "desc": "A spinning skater is like a figure skater holding a toy wheel.",
+  "text": "A spinning skater is like a figure skater holding a toy wheel.",
+  "queries": [
+   [
+    "pixabay_video",
+    "toy wheel"
+   ],
+   [
+    "pixabay_video",
+    "spinning wheel toy"
+   ],
+   [
+    "pixabay_photo",
+    "toy wheel"
+   ],
+   [
+    "pixabay_photo",
+    "spinning wheel toy"
+   ]
+  ],
+  "label": "Toy wheel analogy",
+  "pick": "pxi2677579",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "When she pulls her",
+  "desc": "When she pulls her arms close, her body becomes more compact,",
+  "text": "When she pulls her arms close, her body becomes more compact,",
+  "queries": [
+   [
+    "pixabay_video",
+    "skater arms close"
+   ],
+   [
+    "pixabay_video",
+    "arms pulled in"
+   ],
+   [
+    "pixabay_photo",
+    "skater arms close"
+   ],
+   [
+    "pixabay_photo",
+    "arms pulled in"
+   ]
+  ],
+  "label": "Arms pulled in",
+  "pick": "card3",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "just like a tightrope",
+  "desc": "just like a tightrope walker pulling in her arms to balance.",
+  "text": "just like a tightrope walker pulling in her arms to balance.",
+  "queries": [
+   [
+    "pixabay_video",
+    "tightrope walker arms"
+   ],
+   [
+    "pixabay_video",
+    "tightrope balance"
+   ],
+   [
+    "pixabay_photo",
+    "tightrope walker arms"
+   ],
+   [
+    "pixabay_photo",
+    "tightrope balance"
+   ]
+  ],
+  "label": "Tightrope balance",
+  "pick": "pxi7623226",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "The rule that keeps",
+  "desc": "The rule that keeps this happening is angular momentum.",
+  "text": "The rule that keeps this happening is angular momentum.",
+  "queries": [
+   [
+    "pixabay_video",
+    "angular momentum diagram"
+   ],
+   [
+    "pixabay_video",
+    "angular momentum illustration"
+   ],
+   [
+    "pixabay_photo",
+    "angular momentum diagram"
+   ],
+   [
+    "pixabay_photo",
+    "angular momentum illustration"
+   ]
+  ],
+  "label": "Angular momentum rule",
+  "pick": "px55343",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "The skater\u2019s angular momentum",
+  "desc": "The skater\u2019s angular momentum stays the same, so when the radius shrinks the spe",
+  "text": "The skater\u2019s angular momentum stays the same, so when the radius shrinks the speed rises.",
+  "queries": [
+   [
+    "pixabay_video",
+    "spinning figure radius"
+   ],
+   [
+    "pixabay_video",
+    "radius shrink spin"
+   ],
+   [
+    "pixabay_photo",
+    "spinning figure radius"
+   ],
+   [
+    "pixabay_photo",
+    "radius shrink spin"
+   ]
+  ],
+  "label": "Radius shrink speed",
+  "pick": "card6",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "That\u2019s why a skater",
+  "desc": "That\u2019s why a skater can go from a slow glide to a quick spin in seconds.",
+  "text": "That\u2019s why a skater can go from a slow glide to a quick spin in seconds.",
+  "queries": [
+   [
+    "pixabay_video",
+    "quick spin skater"
+   ],
+   [
+    "pixabay_video",
+    "fast spin figure skating"
+   ],
+   [
+    "pixabay_photo",
+    "quick spin skater"
+   ],
+   [
+    "pixabay_photo",
+    "fast spin figure skating"
+   ]
+  ],
+  "label": "Fast spin transition",
+  "pick": "card7",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [],
+  "label": "Subscribe and bell",
+  "pick": "card8",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [],
+  "label": "Watch full video",
+  "pick": "card9",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. What if a skater pulls her arms in?",
+  "text": "Ask it in the comments. What if a skater pulls her arms in?",
+  "queries": [],
+  "label": "Ask question comments",
+  "pick": "card10",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
