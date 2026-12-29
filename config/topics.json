@@ -507,6 +507,24 @@
     "Our Sun is located ~27,000 light-years from the galactic center."
    ],
    "source": "auto-grown 2026-12-27, fact-checked"
+  },
+  {
+   "topic": "Mars' Highest Mountain",
+   "facts": [
+    "Olympus Mons rises about 22 km above Mars' surface.",
+    "Its base spans roughly 600 km, larger than the state of Arizona.",
+    "The volcano is about 200 million years old, still dormant."
+   ],
+   "source": "auto-grown 2026-12-29, fact-checked"
+  },
+  {
+   "topic": "First Photograph of a Supernova",
+   "facts": [
+    "SN 1987A was captured on February 23, 1987, in the Large Magellanic Cloud.",
+    "Its light peaked at magnitude 2.9, visible to the naked eye.",
+    "Neutrinos from the explosion were detected 3 hours before visible light."
+   ],
+   "source": "auto-grown 2026-12-29, fact-checked"
   }
  ],
  "quantum": [
@@ -988,6 +1006,24 @@
     "Its rapid decay prevents it from forming bound states like other quarks."
    ],
    "source": "auto-grown 2026-12-28, fact-checked"
+  },
+  {
+   "topic": "Discovery of Gravitational Waves from a Neutron Star Merger",
+   "facts": [
+    "On August 17 2017 LIGO/Virgo detected GW170817, the first binary neutron\u2011star merger observed via gravitational waves",
+    "The event was accompanied by a kilonova visible in optical telescopes 130 million light\u2011years away",
+    "The merger confirmed that such collisions produce heavy elements like gold and platinum"
+   ],
+   "source": "auto-grown 2026-12-29, fact-checked"
+  },
+  {
+   "topic": "Hawking Radiation Temperature of a Stellar Black Hole",
+   "facts": [
+    "A black hole of 10 solar masses emits Hawking radiation at roughly 6 \u00d7 10\u207b\u2079 K, far colder than the cosmic microwave background",
+    "The radiation power is about 10\u207b\u00b2\u2078 W, making direct detection currently impossible",
+    "Stephen Hawking derived this temperature in 1974, linking quantum mechanics with general relativity"
+   ],
+   "source": "auto-grown 2026-12-29, fact-checked"
   }
  ],
  "everyday": [
@@ -1395,6 +1431,15 @@
     "Connecting eight lemons in series yields enough voltage to power a small LED (\u22482 V)"
    ],
    "source": "auto-grown 2026-12-28, fact-checked"
+  },
+  {
+   "topic": "Why rain feels colder than a dry drizzle",
+   "facts": [
+    "Evaporation of water absorbs ~2.26 kJ\u00b7g\u207b\u00b9 (latent heat of vaporization)",
+    "A 1 mm wet surface can evaporate ~0.5 g of water per minute, removing ~1.1 kJ of heat",
+    "The resulting temperature drop can be 3\u20135 \u00b0C on skin, making rain feel colder than dry air at the same ambient temperature"
+   ],
+   "source": "auto-grown 2026-12-29, fact-checked"
   }
  ]
 }
