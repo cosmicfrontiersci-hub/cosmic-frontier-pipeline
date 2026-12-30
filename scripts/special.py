@@ -29,7 +29,14 @@ def still(d, t, dur):
         return scenes.frame(d["scene"], t, dur, W, H, 11 + d["id"] * 7)
     gap = abs(d["b"] - d["a"]); mv = min(dur * .8, 1.6 + .30 * gap ** .75)
     n = d["a"] + (d["b"] - d["a"]) * scenes.ease(t / mv) + .10 * scenes.ease(t / dur) * (1 if d["b"] >= 0 else -1) * (gap > 0)
-    zoom.draw(scenes.S(c, W, H, t + d["id"] * 3.1, dur, None, 17), n, egg=d.get("egg", False))
+    v = scenes.S(c, W, H, t + d["id"] * 3.1, dur, None, 17)
+    v.lineup = "all the other planets" in d["text"]
+    if gap < .5 and abs(n) > .5:  # we stay at this stop: the camera moves in on the object instead of standing still
+        q = scenes.ease(t / dur); q = q if d["id"] % 2 else 1 - q; k = 1.14 + .26 * q; fx, fy = W * (.40 + .10 * (d["id"] % 3) / 2), H * (.46 if d["b"] > 14 or d["b"] < 0 else .62)
+        c.save(); c.translate(fx, fy); c.scale(k, k); c.translate(-fx, -fy)
+        zoom.draw(v, n, hud=False, egg=d.get("egg", False)); c.restore(); zoom.draw_hud(v, n)
+    else:
+        zoom.draw(v, n, egg=d.get("egg", False))
     return s
 
 
@@ -82,7 +89,7 @@ def upload(name, publish_at):
 
 
 def thumb_bg(path):
-    s = skia.Surface(1280, 720); zoom.draw(scenes.S(s.getCanvas(), 1280, 720, 3, 5, None, 17), 89.35, hud=False, person_x=.52, tall=.80); s.makeImageSnapshot().save(str(path), skia.kPNG); return path
+    s = skia.Surface(1280, 720); zoom.draw(scenes.S(s.getCanvas(), 1280, 720, 3, 5, None, 17), 89.5, hud=False, person_x=.575, tall=.84); s.makeImageSnapshot().save(str(path), skia.kPNG); return path
 
 
 if __name__ == "__main__":

@@ -37,15 +37,18 @@ def size_label(m):
 
 
 def person(s, x, base, h, a=1.0):
-    p = skia.Path(); u = h / 8
-    p.addCircle(x, base - h + u * .55, u * .55)
-    p.addRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(x - u * .92, base - h + u * 1.25, x + u * .92, base - h + u * 4.1), u * .55, u * .55))
-    for sg in (-1, 1):
-        p.addRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(*sorted((x + sg * u * .98, x + sg * u * 1.42))[:1], base - h + u * 1.4, sorted((x + sg * u * .98, x + sg * u * 1.42))[1], base - h + u * 4.6), u * .22, u * .22))
-        p.addRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(min(x + sg * u * .06, x + sg * u * .88), base - h + u * 3.6, max(x + sg * u * .06, x + sg * u * .88), base), u * .32, u * .32))
-    q = p.makeOffset(0, 0) if hasattr(p, "makeOffset") else p
-    s.c.drawPath(q, skia.Paint(AntiAlias=True, Color=col(CYAN, .55 * a), BlendMode=skia.BlendMode.kPlus, MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, h * .035)))
-    pt = skia.Paint(AntiAlias=True); pt.setShader(skia.GradientShader.MakeLinear([skia.Point(x, base - h), skia.Point(x, base)], [col((225, 252, 255), a), col((20, 150, 235), a)])); s.c.drawPath(q, pt)
+    """A standing human figure (smooth outline), glowing."""
+    u = h / 100; sway = math.sin(s.t * 1.3) * .5
+    R = [(2.6, 85), (3.0, 82.5), (9.5, 80.8), (13.2, 78), (14.6, 70), (15.6, 60), (16.6, 50), (17.4, 43.5), (15.2, 41.5), (13.6, 45), (12.6, 54), (11.0, 63), (9.9, 70), (9.0, 62), (8.3, 57), (9.4, 50), (10.2, 45), (9.9, 36), (8.6, 26), (8.4, 19), (6.6, 8), (6.4, 3.2), (9.2, 1.0), (9.0, 0), (2.6, 0), (2.6, 6), (2.2, 18), (2.0, 27), (.7, 43)]
+    P = [(x + (q + (sway if 40 < y < 66 and q > 11 else 0)) * u, base - y * u) for q, y in R] + [(x - (q + (sway if 40 < y < 66 and q > 11 else 0)) * u, base - y * u) for q, y in reversed(R)]
+    p = skia.Path(); p.moveTo(*P[0]); [p.lineTo(*q) for q in P[1:]]; p.close()
+    hd = skia.Path(); hd.addOval(skia.Rect.MakeLTRB(x - 5.0 * u, base - 100 * u, x + 5.0 * u, base - 86.2 * u)); nk = skia.Rect.MakeLTRB(x - 2.7 * u, base - 89 * u, x + 2.7 * u, base - 80 * u)
+    cr = skia.CornerPathEffect.Make(3.4 * u)
+    g = skia.Paint(AntiAlias=True, Color=col(CYAN, .60 * a), BlendMode=skia.BlendMode.kPlus, MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, h * .032), PathEffect=cr)
+    s.c.drawPath(p, g); s.c.drawPath(hd, skia.Paint(AntiAlias=True, Color=col(CYAN, .60 * a), BlendMode=skia.BlendMode.kPlus, MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, h * .032)))
+    sh = skia.GradientShader.MakeLinear([skia.Point(x, base - h), skia.Point(x, base)], [col((230, 253, 255), a), col((86, 200, 250), a), col((18, 132, 228), a)], [0, .5, 1])
+    pt = skia.Paint(AntiAlias=True, PathEffect=cr); pt.setShader(sh); q = skia.Paint(AntiAlias=True); q.setShader(sh)
+    s.c.drawPath(p, pt); s.c.drawRect(nk, q); s.c.drawPath(hd, q)
 
 
 # ---- objects: (size in metres, name for the small label, draw(s, x, y, r)) with (x, y) the centre and r half the size in pixels
@@ -119,7 +122,13 @@ def o_orbits(rs, cs, star=(255, 200, 80)):
 
 
 def o_earthmoon(s, x, y, r):
-    s.line([(x - r, y), (x + r, y)], WHITE, 2, .35); sc.planet(s, x - r, y, max(4, r * .033), "earth"); sc.planet(s, x + r, y, max(3, r * .009), "moon"); s.glow(x + r, y, 26, WHITE, .5)
+    s.line([(x - r, y), (x + r, y)], WHITE, 2.5, .4)
+    if getattr(s, "lineup", False):  # every other planet at true relative size, side by side in the gap
+        X = x - r + r * .035
+        for kind, d in (("rock", 4879), ("venus", 12104), ("mars", 6779), ("jupiter", 139820), ("saturn", 116460), ("ice", 50724), ("ice", 49244)):
+            k = d / 384400 * r; X += k; sc.planet(s, X, y, max(k, 2.5), kind); X += k
+    for sg, k, kind in ((-1, .033, "earth"), (1, .009, "moon")):  # true size when lined up, a little larger otherwise so they can be seen
+        k = k if getattr(s, "lineup", False) else k * 3.2; s.glow(x + sg * r, y, max(26, r * k * 2.6), BLUE if sg < 0 else WHITE, .6); sc.planet(s, x + sg * r, y, max(4, r * k), kind)
 
 
 def o_pair(c1, c2, k):
@@ -156,7 +165,7 @@ def o_galaxy(s, x, y, r):
 
 
 def o_two(s, x, y, r):
-    sc._gal(s, x - r, y + r * .1, max(14, r * .09), 0, -.4, BLUE, (140, 190, 255), 1, 260); sc._gal(s, x + r, y - r * .1, max(18, r * .15), 1, .5, VIOLET, (255, 200, 220), 2, 300); s.line([(x - r * .92, y + r * .1), (x + r * .9, y - r * .1)], WHITE, 2, .25)
+    sc._gal(s, x - r, y + r * .1, max(30, r * .22), s.t * .1, -.4, BLUE, (140, 190, 255), 1, 260); sc._gal(s, x + r, y - r * .1, max(40, r * .34), 1 - s.t * .1, .5, VIOLET, (255, 200, 220), 2, 300); s.line([(x - r * .92, y + r * .1), (x + r * .9, y - r * .1)], WHITE, 2, .25)
 
 
 def _web(s, x, y, r, n, seed, c1, c2, rim=False):
@@ -346,12 +355,27 @@ def draw(s, n, hud=True, egg=False, person_x=.20, tall=.60):
         g = 1 - ease((n - 11) / 4); s.rect(0, base, W, H - base, (52, 104, 66), g * (1 - ease(-n / 3)), 0, (14, 34, 30))
     # travelling dust gives the feeling of moving through scale, also where there is nothing to see
     R = random.Random(5); vp = (px, mid)
-    for i in range(110):
-        a, z = R.random() * math.tau, ((R.random() * 3 - n * 1.15) % 3) / 3; q = (2 ** (z * 5.2) - 1) / 36 * W * .95
-        s.c.drawCircle(vp[0] + math.cos(a) * q, vp[1] + math.sin(a) * q * .62, 1 + 3.2 * z, skia.Paint(AntiAlias=True, Color=col(mix(CYAN, WHITE, R.random()), .55 * z * (1 - z) * 4 * (.5 if -3 < n < 13 else 1))))
+    for i in range(230):
+        a, z = R.random() * math.tau, ((R.random() * 3 - n * 1.15 + s.t * .10 * (1 if n < 0 else -1)) % 3) / 3; q = (2 ** (z * 5.2) - 1) / 36 * W * .95
+        s.c.drawCircle(vp[0] + math.cos(a) * q, vp[1] + math.sin(a) * q * .62, 1 + 4.6 * z, skia.Paint(AntiAlias=True, Color=col(mix(CYAN, WHITE, R.random()), .55 * z * (1 - z) * 4 * (.5 if -3 < n < 13 else 1))))
+    if -66.5 < n < -52:  # inside the quark: a bare point of energy, no size at all
+        X, Y = W * .60, mid; k = ease((-n - 52) / 2); s.glow(X, Y, H * (.34 + .03 * math.sin(s.t * 2.2)), VIOLET, .55 * k); s.glow(X, Y, H * .10, WHITE, 1 * k)
+        for i in range(7):
+            q = (i / 7 + s.t * .16) % 1; s.c.drawCircle(X, Y, H * .46 * q, skia.Paint(AntiAlias=True, Style=skia.Paint.kStroke_Style, StrokeWidth=4, Color=col(mix(CYAN, PINK, q), .7 * k * (1 - q))))
+        for i in range(26):
+            g = i * 2.4 + s.t * (.5 + i % 4 * .2); q = H * (.10 + .30 * ((i * 37) % 26) / 26); s.glow(X + math.cos(g) * q, Y + math.sin(g) * q * .7, 20, GOLD if i % 2 else CYAN, .8 * k)
+    if -46.5 < n < -35.5 or 45 < n < 52:  # the great emptiness: faint light far away at the centre, streaks rushing past
+        X, Y = W * .60, mid; s.glow(X, Y, H * .30, BLUE if n > 0 else CYAN, .30); s.glow(X, Y, 22, WHITE, .9)
+        for (a, b, c_, d) in sc.rnds(s, 70, 31):
+            g = a * math.tau; q = ((b + s.t * .22) % 1) ** 2 * W * .62; L = q * .16; s.line([(X + math.cos(g) * q, Y + math.sin(g) * q * .62), (X + math.cos(g) * (q + L), Y + math.sin(g) * (q + L) * .62)], mix(CYAN, WHITE, d), 1.5 + 3 * q / W, .15 + .75 * min(1, q / W * 2))
+    if n < -66:  # deeper: space itself starts to boil
+        dp = min(1, (-n - 64) / 48)
+        for i, (a, b, c_, d) in enumerate(sc.rnds(s, 46, 41)):
+            q = (s.t * (.16 + .2 * c_) + d) % 1; al = math.sin(math.pi * q) * (.35 + .65 * dp); X, Y = W * (.30 + .68 * a), H * (.06 + .72 * b); r0 = H * (.02 + .085 * c_) * (.4 + q)
+            s.glow(X, Y, r0 * 1.7, mix(VIOLET, CYAN, d), .30 * al); s.c.drawCircle(X, Y, r0, skia.Paint(AntiAlias=True, Style=skia.Paint.kStroke_Style, StrokeWidth=3, Color=col(mix(PINK, CYAN, d), .8 * al)))
     if n < -66:  # beyond every experiment: a restless grid
         for j in range(11):
-            s.line([(X, H * (j + .5) / 11 + math.sin(X * .011 + s.t * (1 + j % 3) + j * 2) * 16 + math.sin(X * .031 - s.t * 2.3 + j) * 9 * min(3, (-n - 60) / 20)) for X in range(0, W + 24, 24)], mix(VIOLET, BLUE, j / 10), 2.5, .22, .3)
+            s.line([(X, H * (j + .5) / 11 + math.sin(X * .011 + s.t * (1 + j % 3) + j * 2) * 16 + math.sin(X * .031 - s.t * 2.3 + j) * 9 * min(3, (-n - 60) / 20)) for X in range(0, W + 24, 24)], mix(VIOLET, CYAN, j / 10), 3, .38, .5)
     if 12.5 < n < 20.7:  # the curve of the Earth, the edge of space, jets and the space station
         a = ease((n - 13.2) / 1.6) * (1 - ease((n - 20.0) / .7)); Rp = v(6.371e6); km = v(1000.0); cx = W * .5
         for k, w, c in ((1 + 90 * km / Rp, 1, (40, 110, 230)), (1 + 35 * km / Rp, 1, (90, 170, 255)), (1, 1, (34, 92, 150))):
@@ -361,7 +385,7 @@ def draw(s, n, hud=True, egg=False, person_x=.20, tall=.60):
                 X = b1 * W; Y = base + Rp - math.sqrt(max(0, Rp * Rp - (X - cx) ** 2)) + b2 * (H - base) + 8; s.c.drawOval(skia.Rect.MakeLTRB(X - 130 * b3 - 30, Y - 8, X + 130 * b3 + 30, Y + 10), skia.Paint(AntiAlias=True, Color=col(WHITE, .35 * a), MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 7)))
         yk = base - 100 * km
         if 14.6 < n < 19:
-            s.line([(W * .36, yk), (W * .93, yk)], GOLD, 4, .8 * a, .5); text(s, "EDGE OF SPACE  100 KM", W * .55, yk - 18, 32, GOLD, a)
+            s.line([(W * .36, yk), (W * .93, yk)], GOLD, 4, .8 * a, .5); text(s, "EDGE OF SPACE  100 KM", W * .37, yk - 18, 32, GOLD, a)
         yi = base - 420 * km
         if 17.2 < n < 20.3:
             X = W * (.42 + .06 * (s.t % 9)); k = 26; s.glow(X, yi, 70, WHITE, .5 * a)
@@ -384,7 +408,7 @@ def draw(s, n, hud=True, egg=False, person_x=.20, tall=.60):
         if 9 < d < H * 7:
             vis.append((d, m, name, fn, ground))
     pair = next((q for q in vis if q[2] in ("Earth to Moon", "Proxima Centauri", "Andromeda", "Local Group", "Voyager 1", "Neptune's orbit", "Earth's orbit") and .45 < q[0] / ph < 2.2 and not (q[2] == "Earth to Moon" and n < 27.5) and not (q[2] == "Voyager 1" and n < 43.5) and not (q[2] == "Local Group" and n < 75)), None)
-    vis = [q for q in vis if not (pair and q[0] < pair[0]) and not (q[2] in ("house", "tree") and n < .7) and not (q[2] == "water molecule" and n < -33.4) and not (q[2] == "atom" and n > -33.5)
+    vis = [q for q in vis if not (pair and (q[0] < pair[0] or (q[0] > pair[0] and pair[2] in ("Earth to Moon", "Andromeda", "Voyager 1")))) and not (q[2] in ("coin", "grapefruit") and n > -.7) and not (q[2] in ("house", "tree") and n < .7) and not (q[2] == "water molecule" and n < -33.4) and not (q[2] == "atom" and n > -33.5)
            and not (q[2] in ("Moon", "Earth") and n < 20.4) and not (q[2] == "door" and n > .7) and not (q[2] == "human hair" and n > -12.8) and not (q[2] == "Voyager 1" and n < 43.5)
            and not (q[2] == "Local Group" and n < 75) and not (q[2] == "Earth to Moon" and n < 27.5)]
     vis.sort(key=lambda q: -q[0]); main = min(vis, key=lambda q: abs(math.log2(q[0] / (ph * .85)))) if vis else None
@@ -403,17 +427,25 @@ def draw(s, n, hud=True, egg=False, person_x=.20, tall=.60):
     if n > 14 or n < -3:
         s.glow(px, mid, ph * .75, CYAN, .13)
     person(s, px, base, ph)
+    s.main = main
     if hud:
-        t = f"DOUBLING {round(n)}" if n > .5 else (f"HALVING {round(-n)}" if n < -.5 else "YOU"); s.rect(W - 640, 44, 596, 142, (6, 10, 28), .62, 18)
-        text(s, t, W - 76, 104, 54, GOLD if n >= -.5 else PINK, 1, True); L = size_label(1.7 * 2 ** round(n))
-        if isinstance(L, tuple):
-            text(s, L[2], W - 76, 160, 38, WHITE, 1, True); text(s, L[1], W - 122, 142, 26, WHITE, 1, True); text(s, L[0], W - 122 - font(26).measureText(L[1]) - 4, 160, 38, WHITE, 1, True)
-        else:
-            text(s, L, W - 76, 160, 38, WHITE, 1, True)
-        x, y0, y1 = 58, H * .10, H * .86; Y = lambda q: y1 - (q + 117) / 206 * (y1 - y0)  # the whole ladder, with your place on it
-        s.line([(x, y0), (x, y1)], WHITE, 4, .35); s.line([(x, Y(0)), (x, Y(n))], GOLD if n >= 0 else PINK, 7, 1, .6)
-        for q in (89, 0, -117):
-            s.line([(x - 12, Y(q)), (x + 12, Y(q))], WHITE, 4, .8)
-        s.ball(x, Y(n), 13, CYAN, glow=1)
-        if main and .16 < main[0] / ph < 2.6 and not (abs(n) < .5):
-            nm = main[2].upper(); f = font(34); w = f.measureText(nm); X = min(W - w - 60, left + W * .02 + 6); s.rect(X - 18, base + 18, w + 36, 54, (6, 10, 28), .62, 12); text(s, nm, X, base + 57, 34, CYAN)
+        draw_hud(s, n)
+
+
+def draw_hud(s, n):
+    """Counter, size and the name of the thing beside you, all in one corner, away from the captions."""
+    W, H, main, ph = s.W, s.H, s.main, s.H * .60
+    nm = main[2].upper() if main and .16 < main[0] / ph < 2.6 and abs(n) >= .5 else ""
+    t = f"DOUBLING {round(n)}" if n > .5 else (f"HALVING {round(-n)}" if n < -.5 else "YOU"); s.rect(W - 640, 44, 596, 142 + (62 if nm else 0), (6, 10, 28), .62, 18)
+    if nm:
+        text(s, nm, W - 76, 218, 38, CYAN, 1, True)
+    text(s, t, W - 76, 104, 54, GOLD if n >= -.5 else PINK, 1, True); L = size_label(1.7 * 2 ** round(n))
+    if isinstance(L, tuple):
+        text(s, L[2], W - 76, 160, 38, WHITE, 1, True); text(s, L[1], W - 122, 142, 26, WHITE, 1, True); text(s, L[0], W - 122 - font(26).measureText(L[1]) - 4, 160, 38, WHITE, 1, True)
+    else:
+        text(s, L, W - 76, 160, 38, WHITE, 1, True)
+    x, y0, y1 = 58, H * .10, H * .86; Y = lambda q: y1 - (q + 117) / 206 * (y1 - y0)  # the whole ladder, with your place on it
+    s.line([(x, y0), (x, y1)], WHITE, 4, .35); s.line([(x, Y(0)), (x, Y(n))], GOLD if n >= 0 else PINK, 7, 1, .6)
+    for q in (89, 0, -117):
+        s.line([(x - 12, Y(q)), (x + 12, Y(q))], WHITE, 4, .8)
+    s.ball(x, Y(n), 13, CYAN, glow=1)
