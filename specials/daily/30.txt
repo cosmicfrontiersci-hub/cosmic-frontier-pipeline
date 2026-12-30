@@ -3,6 +3,7 @@ topic: The Big Bang was not an explosion in space
 playlist: space
 thumb: THE FIRST SECOND
 thumbscene: expansion:bang
+next: Teleportation is real, and it has already reached space. Could a person ever step into the machine?
 p1: The Big Bang was not an explosion, it did not happen at one place, and it is still going on. This is what we really know about the first second of everything.
 p2: From a strange noise in a radio antenna to the question of what came before, and why there is something instead of nothing.
 tags: big bang, first second of the universe, origin of the universe, cosmic microwave background, inflation, cosmology, what was before the big bang, antimatter, expansion of the universe, hubble, astronomy, space documentary, science explained, physics, space

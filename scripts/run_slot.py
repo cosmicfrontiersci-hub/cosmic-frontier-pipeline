@@ -73,6 +73,36 @@ def taken_on_youtube(publish_at):
     return None
 
 
+LONG_AHEAD = 2  # long videos are built two days early, so a failed build still leaves time for several more tries
+
+
+def utc_iso(t):
+    return t.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def is_filled(publish_at):
+    """Repo recipe first, then YouTube itself; a failing check never blocks a slot."""
+    who = already_filled(publish_at)
+    if who:
+        return who
+    try:
+        return taken_on_youtube(publish_at)
+    except Exception as e:
+        print(f"(YouTube slot check skipped: {e})", flush=True)
+        return None
+
+
+def first_open_long():
+    """The earliest long slot without a video, from the next one up to LONG_AHEAD days later (the last one if all are filled)."""
+    t = slot_time("long")
+    if t - datetime.now(KSA) < timedelta(minutes=60):  # too close to build in time
+        t += timedelta(days=1)
+    last = datetime.now(KSA).date() + timedelta(days=LONG_AHEAD)
+    while t.date() < last and is_filled(utc_iso(t)):
+        t += timedelta(days=1)
+    return t
+
+
 def render(slug, fmt):
     py("prep.py", slug, "short" if fmt == "short" else "long")
     if fmt == "short" or LONG_RENDERER == "remotion":
@@ -126,6 +156,8 @@ def recipe_paths(slug):
 def main(kind, dry=False, do_push=True, check_only=False):
     py("youtube.py", "whoami")
     when = slot_time(kind)
+    if kind == "long" and not os.environ.get("PUBLISH_AT"):
+        when = first_open_long()
     if os.environ.get("PUBLISH_AT"):  # manual run for an extra/late slot, e.g. 2026-12-04T21:00:00Z
         when = datetime.fromisoformat(os.environ["PUBLISH_AT"].replace("Z", "+00:00")).astimezone(KSA)
     publish_at = when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")

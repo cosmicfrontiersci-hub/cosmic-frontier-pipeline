@@ -247,6 +247,8 @@ def full_video_link(meta):
         except Exception:
             continue
         if d.get("format") == "long" and d.get("playlist") == meta.get("playlist") and st.get("video_id"):
+            if (st.get("publishAt") or "") > (meta.get("publishAt") or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")):
+                continue  # long videos are built days ahead: never link one that is not public yet when this Short goes live
             if best is None or m.parent.name > best[0]:
                 best = (m.parent.name, st["video_id"])
     if best:
