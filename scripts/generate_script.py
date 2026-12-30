@@ -323,7 +323,7 @@ def check(data, kind):
     sc = re.sub(r"[()\[\]*#\"]", "", data.get("script", ""))
     sc = re.sub(r"  +", " ", sc)
     data["script"] = sc  # stray quotes/brackets/asterisks are harmless for the voice: strip them instead of rejecting the script
-    lo, hi = (115, 130) if kind.startswith("short") else (1350, 1700)
+    lo, hi = (115, 130) if kind.startswith("short") else (1300, 1850)
     n = words(sc)
     if not lo <= n <= hi:
         errs.append(f"script has {n} words; it must have {lo}-{hi}")
@@ -371,7 +371,42 @@ def ask(system, prompt, kind, schema_hint, tries=3, max_tokens=4096):
     raise SystemExit(f"Could not get a valid {kind} script: {last}")
 
 
-def ask_long(system, prompt, options):
+class Repeat(Exception):
+    pass
+
+
+def repair(data, issues, kind, options):
+    """Fix only the sentences the fact-checker rejected (one small request) instead of rewriting the whole script. True when something changed and the script is still valid."""
+    topic = next((o for o in options if o["topic"] == data.get("topic")), {})
+    try:
+        fix, _ = chat_json("You correct science narration. Answer with one JSON object only.",
+                           "A fact-checker rejected statements in this narration. For every sentence that contains one of the problems, give the sentence exactly as written and a corrected "
+                           "sentence of about the same length in the same friendly spoken style. If a claim cannot be made true, replace it with a plain true sentence from the verified facts. "
+                           "Use no number that is not in the verified facts or in the fact-checker's correction. No quotation marks inside sentences. Change nothing else.\n"
+                           'Return {"edits": [{"old": "<exact sentence>", "new": "<corrected sentence>"}]}.\n\n'
+                           f"PROBLEMS: {json.dumps(issues)}\nVERIFIED FACTS: {json.dumps(topic.get('facts', []))}\n\nNARRATION:\n{data['script']}", max_tokens=2500, temperature=0.2)
+    except RuntimeError:
+        return False
+    old_script, old_ch = data["script"], json.loads(json.dumps(data.get("chapters", [])))
+    sc, n = " ".join(old_script.split()), 0
+    for e in fix.get("edits", []):
+        a, b = " ".join(str(e.get("old", "")).split()), " ".join(re.sub(r'[()\[\]*#"]', "", str(e.get("new", ""))).split())
+        if len(a.split()) < 3 or a not in sc:
+            continue
+        for c in data.get("chapters", []):  # keep chapter marks valid when their first sentence changes
+            if a.startswith(c.get("at", "\0")) and b:
+                c["at"] = " ".join(b.split()[:5])
+        sc = " ".join(sc.replace(a, b, 1).split())
+        n += 1
+    data["script"] = sc
+    if n and not check(data, kind):
+        print(f"[repair] corrected {n} sentence(s)", file=sys.stderr)
+        return True
+    data["script"], data["chapters"] = old_script, old_ch
+    return False
+
+
+def ask_long(system, prompt, options, forced=False):
     """Long-form in small steps: one small outline request, then 4 chapter requests of about 350 words each, answered as PLAIN TEXT
     (no JSON to break) with 5 s between calls. Every request stays far below the free per-minute token limits."""
     import time
@@ -384,6 +419,9 @@ def ask_long(system, prompt, options):
     secs = data.get("sections", [])
     if len(secs) != 4:
         raise SystemExit(f"outline had {len(secs)} chapters, need 4")
+    dup = "" if forced else repeats_earlier(data, "long")
+    if dup:  # find out before writing 1,500 words, not after
+        raise Repeat(dup)
     topic = next((o for o in options if o["topic"] == data.get("topic")), options[0])
     facts = json.dumps(topic.get("facts", []))
     plan = "\n".join(f"{i + 1}. {x['heading']}: {x['covers']}" for i, x in enumerate(secs))
@@ -395,15 +433,16 @@ def ask_long(system, prompt, options):
     for i, x in enumerate(secs):
         if i:
             time.sleep(5)
-        for attempt in range(3):
+        for attempt in range(2):
             t, _ = chat_json(system, (
                 f"Video: {data['title']}. Plan:\n{plan}\n\nVerified facts you may use: {facts}\n"
-                "You may add well-established textbook science explanations and everyday analogies, but every number, date, distance, mass or statistic must come from the verified facts.\n"
+                "You may add well-established textbook science explanations and everyday analogies, but every number, date, distance, mass or statistic must come from the verified facts. "
+                "Never exaggerate and never invent a comparison: no claim that something small outshines, outweighs, contains or outruns something huge unless a verified fact says so.\n"
                 f"{'The previous chapter ended with: ' + tail if tail else ''}\n"
                 f"Write ONLY chapter {i + 1} of 4 ({x['heading']}): {x['covers']}. {roles[i]}\n"
                 "Length: 340 to 380 words. Spoken narration only, plain punctuation, no headings, no lists, no quotation marks, no parentheses, no asterisks. "
                 "Reply with the narration text only."), max_tokens=2400, temperature=0.7, plain=True)
-            if 320 <= words(t) <= 400:
+            if 300 <= words(t) <= 450:
                 break
         texts.append(t.strip())
         tail = " ".join(t.split()[-30:])
@@ -604,11 +643,20 @@ def make_video(kind, publish_at, date):
             raise SystemExit("USE_SPARE requested")
         for attempt in range(4):
             if fmt == "long":
-                data, prov = ask_long(STYLE, prompt, options)
+                try:
+                    data, prov = ask_long(STYLE, prompt, options, bool(forced))
+                except Repeat as e:
+                    issues = [f"REPEAT: {e}"]
+                    prompt = base + f"\nYour last plan was rejected: {e}. Choose a DIFFERENT, unused topic from the list and a clearly different title."
+                    continue
             else:
                 data, prov = ask(STYLE, prompt, kind, hint, max_tokens=3000)
             dup = None if forced else repeats_earlier(data, fmt)
             issues = [f"REPEAT: {dup}. Choose a different topic from the list that has not been used"] if dup else fact_check(data["script"], kind, prov)
+            for _ in range(3):  # correct the wrong sentences, then check the whole script again
+                if not issues or dup or issues == ["no fact-checker available"] or not repair(data, issues, kind, options):
+                    break
+                issues = fact_check(data["script"], kind, prov)
             if not issues:
                 break
             prompt = base + "\nYour last script was rejected: " + "; ".join(issues) + \
