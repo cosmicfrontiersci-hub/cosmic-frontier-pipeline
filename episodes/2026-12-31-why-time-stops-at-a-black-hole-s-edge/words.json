@@ -1,0 +1,652 @@
+[
+ {
+  "text": "What",
+  "start": 0.1,
+  "end": 0.322
+ },
+ {
+  "text": "if",
+  "start": 0.336,
+  "end": 0.433
+ },
+ {
+  "text": "a",
+  "start": 0.447,
+  "end": 0.489
+ },
+ {
+  "text": "minute",
+  "start": 0.503,
+  "end": 0.933
+ },
+ {
+  "text": "near",
+  "start": 0.947,
+  "end": 1.128
+ },
+ {
+  "text": "a",
+  "start": 1.142,
+  "end": 1.211
+ },
+ {
+  "text": "black",
+  "start": 1.225,
+  "end": 1.642
+ },
+ {
+  "text": "hole",
+  "start": 1.656,
+  "end": 1.975
+ },
+ {
+  "text": "felt",
+  "start": 1.989,
+  "end": 2.294
+ },
+ {
+  "text": "like",
+  "start": 2.308,
+  "end": 2.447
+ },
+ {
+  "text": "a",
+  "start": 2.461,
+  "end": 2.489
+ },
+ {
+  "text": "year",
+  "start": 2.503,
+  "end": 2.794
+ },
+ {
+  "text": "on",
+  "start": 2.808,
+  "end": 2.961
+ },
+ {
+  "text": "Earth",
+  "start": 2.975,
+  "end": 3.378
+ },
+ {
+  "text": "Picture",
+  "start": 3.786,
+  "end": 4.231
+ },
+ {
+  "text": "a",
+  "start": 4.244,
+  "end": 4.314
+ },
+ {
+  "text": "kitchen",
+  "start": 4.328,
+  "end": 4.675
+ },
+ {
+  "text": "timer",
+  "start": 4.689,
+  "end": 5.092
+ },
+ {
+  "text": "sitting",
+  "start": 5.106,
+  "end": 5.439
+ },
+ {
+  "text": "on",
+  "start": 5.453,
+  "end": 5.536
+ },
+ {
+  "text": "a",
+  "start": 5.55,
+  "end": 5.606
+ },
+ {
+  "text": "kitchen",
+  "start": 5.619,
+  "end": 5.994
+ },
+ {
+  "text": "counter",
+  "start": 6.008,
+  "end": 6.369
+ },
+ {
+  "text": "ticking",
+  "start": 6.383,
+  "end": 6.703
+ },
+ {
+  "text": "steady",
+  "start": 6.717,
+  "end": 7.119
+ },
+ {
+  "text": "Now",
+  "start": 7.522,
+  "end": 7.842
+ },
+ {
+  "text": "imagine",
+  "start": 7.856,
+  "end": 8.328
+ },
+ {
+  "text": "the",
+  "start": 8.342,
+  "end": 8.411
+ },
+ {
+  "text": "same",
+  "start": 8.425,
+  "end": 8.786
+ },
+ {
+  "text": "timer",
+  "start": 8.8,
+  "end": 9.175
+ },
+ {
+  "text": "floating",
+  "start": 9.189,
+  "end": 9.633
+ },
+ {
+  "text": "on",
+  "start": 9.647,
+  "end": 9.744
+ },
+ {
+  "text": "a",
+  "start": 9.758,
+  "end": 9.814
+ },
+ {
+  "text": "satellite",
+  "start": 9.828,
+  "end": 10.481
+ },
+ {
+  "text": "high",
+  "start": 10.494,
+  "end": 10.8
+ },
+ {
+  "text": "above",
+  "start": 10.814,
+  "end": 11.022
+ },
+ {
+  "text": "the",
+  "start": 11.036,
+  "end": 11.119
+ },
+ {
+  "text": "planet",
+  "start": 11.133,
+  "end": 11.619
+ },
+ {
+  "text": "its",
+  "start": 12.022,
+  "end": 12.161
+ },
+ {
+  "text": "ticks",
+  "start": 12.175,
+  "end": 12.467
+ },
+ {
+  "text": "drift",
+  "start": 12.481,
+  "end": 12.772
+ },
+ {
+  "text": "faster",
+  "start": 12.786,
+  "end": 13.328
+ },
+ {
+  "text": "because",
+  "start": 13.342,
+  "end": 13.675
+ },
+ {
+  "text": "the",
+  "start": 13.689,
+  "end": 13.786
+ },
+ {
+  "text": "weaker",
+  "start": 13.8,
+  "end": 14.175
+ },
+ {
+  "text": "gravity",
+  "start": 14.189,
+  "end": 14.661
+ },
+ {
+  "text": "lets",
+  "start": 14.675,
+  "end": 14.953
+ },
+ {
+  "text": "time",
+  "start": 14.967,
+  "end": 15.314
+ },
+ {
+  "text": "run",
+  "start": 15.328,
+  "end": 15.467
+ },
+ {
+  "text": "a",
+  "start": 15.481,
+  "end": 15.508
+ },
+ {
+  "text": "bit",
+  "start": 15.522,
+  "end": 15.689
+ },
+ {
+  "text": "faster",
+  "start": 15.703,
+  "end": 16.342
+ },
+ {
+  "text": "Push",
+  "start": 16.744,
+  "end": 17.036
+ },
+ {
+  "text": "the",
+  "start": 17.05,
+  "end": 17.147
+ },
+ {
+  "text": "timer",
+  "start": 17.161,
+  "end": 17.536
+ },
+ {
+  "text": "even",
+  "start": 17.55,
+  "end": 17.786
+ },
+ {
+  "text": "closer",
+  "start": 17.8,
+  "end": 18.314
+ },
+ {
+  "text": "to",
+  "start": 18.328,
+  "end": 18.453
+ },
+ {
+  "text": "a",
+  "start": 18.467,
+  "end": 18.55
+ },
+ {
+  "text": "black",
+  "start": 18.564,
+  "end": 18.953
+ },
+ {
+  "text": "hole\u2019s",
+  "start": 18.967,
+  "end": 19.314
+ },
+ {
+  "text": "edge",
+  "start": 19.328,
+  "end": 19.619
+ },
+ {
+  "text": "and",
+  "start": 19.828,
+  "end": 19.911
+ },
+ {
+  "text": "its",
+  "start": 19.925,
+  "end": 20.064
+ },
+ {
+  "text": "hands",
+  "start": 20.078,
+  "end": 20.383
+ },
+ {
+  "text": "crawl",
+  "start": 20.397,
+  "end": 20.786
+ },
+ {
+  "text": "as",
+  "start": 20.8,
+  "end": 20.925
+ },
+ {
+  "text": "if",
+  "start": 20.939,
+  "end": 21.036
+ },
+ {
+  "text": "stuck",
+  "start": 21.05,
+  "end": 21.369
+ },
+ {
+  "text": "in",
+  "start": 21.383,
+  "end": 21.467
+ },
+ {
+  "text": "honey",
+  "start": 21.481,
+  "end": 21.842
+ },
+ {
+  "text": "Einstein\u2019s",
+  "start": 22.244,
+  "end": 22.869
+ },
+ {
+  "text": "theory",
+  "start": 22.883,
+  "end": 23.175
+ },
+ {
+  "text": "says",
+  "start": 23.189,
+  "end": 23.467
+ },
+ {
+  "text": "strong",
+  "start": 23.481,
+  "end": 23.856
+ },
+ {
+  "text": "gravity",
+  "start": 23.869,
+  "end": 24.314
+ },
+ {
+  "text": "bends",
+  "start": 24.328,
+  "end": 24.619
+ },
+ {
+  "text": "time",
+  "start": 24.633,
+  "end": 25.022
+ },
+ {
+  "text": "so",
+  "start": 25.481,
+  "end": 25.606
+ },
+ {
+  "text": "an",
+  "start": 25.619,
+  "end": 25.689
+ },
+ {
+  "text": "observer",
+  "start": 25.703,
+  "end": 26.119
+ },
+ {
+  "text": "far",
+  "start": 26.133,
+  "end": 26.397
+ },
+ {
+  "text": "away",
+  "start": 26.411,
+  "end": 26.772
+ },
+ {
+  "text": "sees",
+  "start": 26.842,
+  "end": 27.133
+ },
+ {
+  "text": "the",
+  "start": 27.147,
+  "end": 27.244
+ },
+ {
+  "text": "clock",
+  "start": 27.258,
+  "end": 27.619
+ },
+ {
+  "text": "almost",
+  "start": 27.633,
+  "end": 28.008
+ },
+ {
+  "text": "stopped",
+  "start": 28.022,
+  "end": 28.439
+ },
+ {
+  "text": "This",
+  "start": 28.842,
+  "end": 29.147
+ },
+ {
+  "text": "same",
+  "start": 29.161,
+  "end": 29.383
+ },
+ {
+  "text": "effect",
+  "start": 29.397,
+  "end": 29.772
+ },
+ {
+  "text": "forces",
+  "start": 29.786,
+  "end": 30.286
+ },
+ {
+  "text": "GPS",
+  "start": 30.3,
+  "end": 31.064
+ },
+ {
+  "text": "satellites",
+  "start": 31.078,
+  "end": 31.731
+ },
+ {
+  "text": "to",
+  "start": 31.744,
+  "end": 31.856
+ },
+ {
+  "text": "add",
+  "start": 31.869,
+  "end": 32.078
+ },
+ {
+  "text": "tiny",
+  "start": 32.092,
+  "end": 32.522
+ },
+ {
+  "text": "adjustments",
+  "start": 32.536,
+  "end": 33.161
+ },
+ {
+  "text": "so",
+  "start": 33.189,
+  "end": 33.328
+ },
+ {
+  "text": "their",
+  "start": 33.342,
+  "end": 33.508
+ },
+ {
+  "text": "navigation",
+  "start": 33.522,
+  "end": 34.217
+ },
+ {
+  "text": "stays",
+  "start": 34.231,
+  "end": 34.578
+ },
+ {
+  "text": "accurate",
+  "start": 34.592,
+  "end": 35.106
+ },
+ {
+  "text": "Like",
+  "start": 35.62,
+  "end": 36.037
+ },
+ {
+  "text": "subscribe",
+  "start": 36.217,
+  "end": 36.801
+ },
+ {
+  "text": "tap",
+  "start": 37.078,
+  "end": 37.342
+ },
+ {
+  "text": "the",
+  "start": 37.356,
+  "end": 37.453
+ },
+ {
+  "text": "bell",
+  "start": 37.467,
+  "end": 37.773
+ },
+ {
+  "text": "and",
+  "start": 38.078,
+  "end": 38.176
+ },
+ {
+  "text": "ask",
+  "start": 38.189,
+  "end": 38.453
+ },
+ {
+  "text": "your",
+  "start": 38.467,
+  "end": 38.564
+ },
+ {
+  "text": "science",
+  "start": 38.578,
+  "end": 39.051
+ },
+ {
+  "text": "question",
+  "start": 39.064,
+  "end": 39.495
+ },
+ {
+  "text": "in",
+  "start": 39.509,
+  "end": 39.578
+ },
+ {
+  "text": "the",
+  "start": 39.592,
+  "end": 39.676
+ },
+ {
+  "text": "comments",
+  "start": 39.689,
+  "end": 40.37
+ },
+ {
+  "text": "What",
+  "start": 40.778,
+  "end": 41.001
+ },
+ {
+  "text": "if",
+  "start": 41.014,
+  "end": 41.112
+ },
+ {
+  "text": "a",
+  "start": 41.126,
+  "end": 41.167
+ },
+ {
+  "text": "minute",
+  "start": 41.181,
+  "end": 41.612
+ },
+ {
+  "text": "near",
+  "start": 41.626,
+  "end": 41.806
+ },
+ {
+  "text": "a",
+  "start": 41.82,
+  "end": 41.889
+ },
+ {
+  "text": "black",
+  "start": 41.903,
+  "end": 42.32
+ },
+ {
+  "text": "hole",
+  "start": 42.334,
+  "end": 42.653
+ },
+ {
+  "text": "felt",
+  "start": 42.667,
+  "end": 42.973
+ },
+ {
+  "text": "like",
+  "start": 42.987,
+  "end": 43.126
+ },
+ {
+  "text": "a",
+  "start": 43.139,
+  "end": 43.167
+ },
+ {
+  "text": "year",
+  "start": 43.181,
+  "end": 43.473
+ },
+ {
+  "text": "on",
+  "start": 43.487,
+  "end": 43.639
+ },
+ {
+  "text": "Earth",
+  "start": 43.653,
+  "end": 44.056
+ }
+]

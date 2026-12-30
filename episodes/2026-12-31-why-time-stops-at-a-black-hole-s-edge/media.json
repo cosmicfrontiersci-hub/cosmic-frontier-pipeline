@@ -1,0 +1,82 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_scene1-blackhole-still.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_pxi3156248.jpg",
+  "kind": "image",
+  "source": "pixabay",
+  "page": "https://pixabay.com/photos/short-time-alarm-clock-alarm-clock-3156248/",
+  "credit": "manfredrichter"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_nasa_PIA18033.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA18033",
+  "credit": "JPL"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_scene4-spacetime-steady.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_scene5-blackhole-infall.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_scene6-water-liquid.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_scene7-spacetime-steady.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_scene8-orbit-steady.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_scene9-blackhole-still.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 10,
+  "file": "media/shot10_nasa_0301771.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/0301771",
+  "credit": "MSFC"
+ }
+]

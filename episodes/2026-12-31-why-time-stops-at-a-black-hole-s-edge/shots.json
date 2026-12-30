@@ -1,0 +1,265 @@
+[
+ {
+  "id": 1,
+  "at": "What if a minute",
+  "desc": "What if a minute near a black hole felt like a year on Earth?",
+  "text": "What if a minute near a black hole felt like a year on Earth?",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole"
+   ],
+   [
+    "pixabay_photo",
+    "black hole"
+   ],
+   [
+    "nasa_image",
+    "supermassive black hole"
+   ]
+  ],
+  "label": "Minute feels year",
+  "scene": {
+   "type": "blackhole",
+   "mode": "still"
+  },
+  "use": "scene",
+  "pick": "scene1-blackhole-still",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Picture a kitchen timer",
+  "desc": "Picture a kitchen timer sitting on a kitchen counter ticking steady.",
+  "text": "Picture a kitchen timer sitting on a kitchen counter ticking steady.",
+  "queries": [
+   [
+    "pixabay_video",
+    "kitchen timer"
+   ],
+   [
+    "pixabay_photo",
+    "kitchen timer"
+   ]
+  ],
+  "label": "Timer ticks steady",
+  "scene": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "use": "footage",
+  "pick": "pxi3156248",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "Now imagine the same",
+  "desc": "Now imagine the same timer floating on a satellite high above the planet; its ti",
+  "text": "Now imagine the same timer floating on a satellite high above the planet; its ticks drift",
+  "queries": [
+   [
+    "pixabay_video",
+    "satellite"
+   ],
+   [
+    "pixabay_photo",
+    "satellite"
+   ]
+  ],
+  "label": "Timer drifts in orbit",
+  "scene": {
+   "type": "orbit",
+   "mode": "drift_away"
+  },
+  "use": "scene",
+  "pick": "nasa_PIA18033",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "faster because the weaker",
+  "desc": "faster because the weaker gravity lets time run a bit faster.",
+  "text": "faster because the weaker gravity lets time run a bit faster.",
+  "queries": [
+   [
+    "pixabay_video",
+    "gravity"
+   ],
+   [
+    "pixabay_photo",
+    "gravity"
+   ]
+  ],
+  "label": "Weaker gravity speeds time",
+  "scene": {
+   "type": "spacetime",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "pick": "scene4-spacetime-steady",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Push the timer even",
+  "desc": "Push the timer even closer to a black hole\u2019s edge and its hands crawl as if",
+  "text": "Push the timer even closer to a black hole\u2019s edge and its hands crawl as if",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole"
+   ],
+   [
+    "pixabay_photo",
+    "black hole"
+   ],
+   [
+    "nasa_image",
+    "gravitational lensing"
+   ]
+  ],
+  "label": "Timer crawls near edge",
+  "scene": {
+   "type": "blackhole",
+   "mode": "infall"
+  },
+  "use": "scene",
+  "pick": "scene5-blackhole-infall",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "stuck in honey.",
+  "desc": "stuck in honey.",
+  "text": "stuck in honey.",
+  "queries": [
+   [
+    "pixabay_video",
+    "honey"
+   ],
+   [
+    "pixabay_photo",
+    "honey"
+   ]
+  ],
+  "label": "Stuck in honey",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "scene",
+  "pick": "scene6-water-liquid",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Einstein\u2019s theory says strong",
+  "desc": "Einstein\u2019s theory says strong gravity bends time, so an observer far away sees t",
+  "text": "Einstein\u2019s theory says strong gravity bends time, so an observer far away sees the clock almost stopped.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Einstein gravity"
+   ],
+   [
+    "pixabay_photo",
+    "Einstein gravity"
+   ]
+  ],
+  "label": "Strong gravity bends time",
+  "scene": {
+   "type": "spacetime",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "pick": "scene7-spacetime-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "This same effect forces",
+  "desc": "This same effect forces GPS satellites to add tiny adjustments so their navigati",
+  "text": "This same effect forces GPS satellites to add tiny adjustments so their navigation stays accurate.",
+  "queries": [
+   [
+    "pixabay_video",
+    "GPS satellite"
+   ],
+   [
+    "pixabay_photo",
+    "GPS satellite"
+   ]
+  ],
+  "label": "GPS time adjustments",
+  "scene": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "pick": "scene8-orbit-steady",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Like, subscribe, tap the",
+  "desc": "Like, subscribe, tap the bell, and ask your science question in the comments.",
+  "text": "Like, subscribe, tap the bell, and ask your science question in the comments.",
+  "queries": [],
+  "label": "Call to action",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "pick": "scene9-blackhole-still",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "What if a minute",
+  "desc": "What if a minute near a black hole felt like a year on Earth?",
+  "text": "What if a minute near a black hole felt like a year on Earth?",
+  "queries": [
+   [
+    "pixabay_video",
+    "black hole"
+   ],
+   [
+    "pixabay_photo",
+    "black hole"
+   ],
+   [
+    "nasa_image",
+    "black hole chandra"
+   ]
+  ],
+  "label": "Minute feels year again",
+  "scene": {
+   "type": "blackhole",
+   "mode": "still"
+  },
+  "use": "scene",
+  "pick": "nasa_0301771",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
