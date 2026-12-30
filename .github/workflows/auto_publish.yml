@@ -145,8 +145,8 @@ jobs:
 
       - name: System packages (FFmpeg, fonts)
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-montserrat fonts-dejavu-core libegl1 libgl1 libgles2 libfontconfig1 > /dev/null
+          for t in 1 2 3; do sudo timeout 240 apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=20 update -qq && break; echo "apt attempt $t failed"; sudo rm -f /var/lib/apt/lists/lock /var/lib/dpkg/lock*; sudo dpkg --configure -a; [ $t -lt 3 ] || exit 1; done
+          for t in 1 2 3; do sudo timeout 240 apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=20 install -y -qq ffmpeg fonts-montserrat fonts-dejavu-core libegl1 libgl1 libgles2 libfontconfig1 > /dev/null && break; echo "apt attempt $t failed"; sudo rm -f /var/lib/apt/lists/lock /var/lib/dpkg/lock*; sudo dpkg --configure -a; [ $t -lt 3 ] || exit 1; done
           ffmpeg -version | head -1
           google-chrome --version
 
