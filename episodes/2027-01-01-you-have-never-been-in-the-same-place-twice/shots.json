@@ -1,0 +1,4788 @@
+[
+ {
+  "id": 1,
+  "at": "Try something for me.",
+  "desc": "Try something for me. Sit completely still. Do not move a finger.",
+  "text": "Try something for me. Sit completely still. Do not move a finger.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "scene1-planet-earth",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Now ask yourself where",
+  "desc": "Now ask yourself where you are.",
+  "text": "Now ask yourself where you are.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "nasa_iss040e091208",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "You would say you",
+  "desc": "You would say you are in the same place you were one second ago.",
+  "text": "You would say you are in the same place you were one second ago.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "nasa_iss066e023323",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "You are not. In",
+  "desc": "You are not. In that single second, you moved hundreds of kilometers.",
+  "text": "You are not. In that single second, you moved hundreds of kilometers.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "scene4-solar-planets",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "And you will never",
+  "desc": "And you will never come back to that spot again, not once in your whole life.",
+  "text": "And you will never come back to that spot again, not once in your whole life.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "nasa_iss064e029005",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "That sounds like a",
+  "desc": "That sounds like a trick, but it is one of the best measured facts in science.",
+  "text": "That sounds like a trick, but it is one of the best measured facts in science.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "use": "scene",
+  "para": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "pick": "nasa_PIA10391",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Your chair is moving.",
+  "desc": "Your chair is moving. Your street is moving.",
+  "text": "Your chair is moving. Your street is moving.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "use": "scene",
+  "para": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "pick": "scene7-gas-hot",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "The Sun is moving,",
+  "desc": "The Sun is moving, and it is dragging you along.",
+  "text": "The Sun is moving, and it is dragging you along.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "pick": "nasa_PIA11237",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "By the end of",
+  "desc": "By the end of this video, you will have traveled almost as far as from here to",
+  "text": "By the end of this video, you will have traveled almost as far as from here to",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "use": "scene",
+  "para": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "pick": "nasa_7993119",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "the Moon, without getting",
+  "desc": "the Moon, without getting up. So let us find out how fast you are really going.",
+  "text": "the Moon, without getting up. So let us find out how fast you are really going.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "moon"
+  },
+  "use": "scene",
+  "para": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "pick": "scene10-planet-moon",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ },
+ {
+  "id": 11,
+  "at": "And then, the bigger",
+  "desc": "And then, the bigger mystery. Why do you feel nothing at all?",
+  "text": "And then, the bigger mystery. Why do you feel nothing at all?",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "pick": "nasa_PIA04921",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 11
+ },
+ {
+  "id": 12,
+  "at": "We start with the",
+  "desc": "We start with the motion that is closest to home. The Earth turns around once a ",
+  "text": "We start with the motion that is closest to home. The Earth turns around once a day.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "nasa_PIA18033",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 12
+ },
+ {
+  "id": 13,
+  "at": "That sounds slow. But",
+  "desc": "That sounds slow. But the Earth is big, so its surface has a long way to go.",
+  "text": "That sounds slow. But the Earth is big, so its surface has a long way to go.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene13-wave-sound",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 13
+ },
+ {
+  "id": 14,
+  "at": "If you stand on",
+  "desc": "If you stand on the equator, you are moving at about one thousand six hundred an",
+  "text": "If you stand on the equator, you are moving at about one thousand six hundred and seventy",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene14-turning-earth",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 14
+ },
+ {
+  "id": 15,
+  "at": "kilometers per hour. That",
+  "desc": "kilometers per hour. That is faster than the speed of sound. It depends on where",
+  "text": "kilometers per hour. That is faster than the speed of sound. It depends on where you live.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene15-planet-earth",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 15
+ },
+ {
+  "id": 16,
+  "at": "Think of a spinning",
+  "desc": "Think of a spinning record. A spot near the edge travels a long way with each tu",
+  "text": "Think of a spinning record. A spot near the edge travels a long way with each turn.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "spin",
+   "mode": "pull_in"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene16-solar-planets",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 16
+ },
+ {
+  "id": 17,
+  "at": "A spot near the",
+  "desc": "A spot near the middle hardly moves. The Earth works the same way.",
+  "text": "A spot near the middle hardly moves. The Earth works the same way.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "nasa_iss072e340644",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 17
+ },
+ {
+  "id": 18,
+  "at": "At the North Pole,",
+  "desc": "At the North Pole, you would only turn slowly on the spot,",
+  "text": "At the North Pole, you would only turn slowly on the spot,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "nasa_PIA17281",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 18
+ },
+ {
+  "id": 19,
+  "at": "once a day, like",
+  "desc": "once a day, like a dancer in slow motion.",
+  "text": "once a day, like a dancer in slow motion.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene19-turning-earth",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 19
+ },
+ {
+  "id": 20,
+  "at": "There was once a",
+  "desc": "There was once a passenger plane that could beat this.",
+  "text": "There was once a passenger plane that could beat this.",
+  "queries": [
+   [
+    "pixabay_video",
+    "airplane flying"
+   ],
+   [
+    "pixabay_photo",
+    "airplane flying"
+   ]
+  ],
+  "label": "airplane flying",
+  "scene": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "pxi1499171",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 20
+ },
+ {
+  "id": 21,
+  "at": "The Concorde flew at",
+  "desc": "The Concorde flew at about twice the speed of sound.",
+  "text": "The Concorde flew at about twice the speed of sound.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene21-wave-sound",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 21
+ },
+ {
+  "id": 22,
+  "at": "When it left London",
+  "desc": "When it left London in the early evening,",
+  "text": "When it left London in the early evening,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene22-planet-earth",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 22
+ },
+ {
+  "id": 23,
+  "at": "after sunset, passengers could",
+  "desc": "after sunset, passengers could watch the Sun rise again in the west.",
+  "text": "after sunset, passengers could watch the Sun rise again in the west.",
+  "queries": [
+   [
+    "pixabay_video",
+    "sunset"
+   ],
+   [
+    "pixabay_photo",
+    "sunset"
+   ]
+  ],
+  "label": "sunset",
+  "scene": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "nasa_PIA21632",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 23
+ },
+ {
+  "id": 24,
+  "at": "They had outrun the",
+  "desc": "They had outrun the turning of the world.",
+  "text": "They had outrun the turning of the world.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene24-turning-earth",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 24
+ },
+ {
+  "id": 25,
+  "at": "For a long time,",
+  "desc": "For a long time, people had a good argument against all of this.",
+  "text": "For a long time, people had a good argument against all of this.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene25-solar-planets",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 25
+ },
+ {
+  "id": 26,
+  "at": "If the Earth is",
+  "desc": "If the Earth is spinning, they said, why do birds not get left behind?",
+  "text": "If the Earth is spinning, they said, why do birds not get left behind?",
+  "queries": [
+   [
+    "pixabay_video",
+    "birds flying"
+   ],
+   [
+    "pixabay_photo",
+    "birds flying"
+   ]
+  ],
+  "label": "birds flying",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "footage",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "nasa_iss070e127437",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 26
+ },
+ {
+  "id": 27,
+  "at": "Why does a ball",
+  "desc": "Why does a ball thrown straight up land back in your hand? Keep that question in",
+  "text": "Why does a ball thrown straight up land back in your hand? Keep that question in mind.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene27-planet-earth",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 27
+ },
+ {
+  "id": 28,
+  "at": "The answer is coming,",
+  "desc": "The answer is coming, and it is beautiful.",
+  "text": "The answer is coming, and it is beautiful.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene28-turning-earth",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 28
+ },
+ {
+  "id": 29,
+  "at": "But first, the spin",
+  "desc": "But first, the spin is the slowest thing on our list.",
+  "text": "But first, the spin is the slowest thing on our list.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "spin",
+   "mode": "pull_in"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene29-solar-planets",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 29
+ },
+ {
+  "id": 30,
+  "at": "While the Earth spins,",
+  "desc": "While the Earth spins, it also travels around the Sun. And here the numbers jump",
+  "text": "While the Earth spins, it also travels around the Sun. And here the numbers jump.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "pick": "nasa_PIA22661",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 30
+ },
+ {
+  "id": 31,
+  "at": "We move about thirty",
+  "desc": "We move about thirty kilometers every second. Not every hour. Every second.",
+  "text": "We move about thirty kilometers every second. Not every hour. Every second.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "pick": "scene31-star-burn",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 31
+ },
+ {
+  "id": 32,
+  "at": "In the time it",
+  "desc": "In the time it takes you to blink, the whole planet has moved several kilometers",
+  "text": "In the time it takes you to blink, the whole planet has moved several kilometers.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "pick": "scene32-planet-earth",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 32
+ },
+ {
+  "id": 33,
+  "at": "Oceans, mountains, cities, and",
+  "desc": "Oceans, mountains, cities, and you.",
+  "text": "Oceans, mountains, cities, and you.",
+  "queries": [
+   [
+    "pixabay_video",
+    "mountain peak"
+   ],
+   [
+    "pixabay_video",
+    "city skyline"
+   ],
+   [
+    "pixabay_photo",
+    "mountain peak"
+   ],
+   [
+    "pixabay_photo",
+    "city skyline"
+   ]
+  ],
+  "label": "mountain peak",
+  "scene": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "use": "footage",
+  "para": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "pick": "nasa_iss063e058598",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 33
+ },
+ {
+  "id": 34,
+  "at": "At that speed, you",
+  "desc": "At that speed, you could fly from London to New York in about three minutes.",
+  "text": "At that speed, you could fly from London to New York in about three minutes.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "pick": "scene34-solar-planets",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 34
+ },
+ {
+  "id": 35,
+  "at": "In one year, the",
+  "desc": "In one year, the Earth covers around nine hundred and forty million kilometers.",
+  "text": "In one year, the Earth covers around nine hundred and forty million kilometers.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "pick": "nasa_iss066e172499",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 35
+ },
+ {
+  "id": 36,
+  "at": "So every birthday is",
+  "desc": "So every birthday is also the end of a very long trip.",
+  "text": "So every birthday is also the end of a very long trip.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "pick": "scene36-star-burn",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 36
+ },
+ {
+  "id": 37,
+  "at": "If you are thirty",
+  "desc": "If you are thirty years old, you have already traveled more than twenty eight bi",
+  "text": "If you are thirty years old, you have already traveled more than twenty eight billion kilometers around the Sun.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "pick": "nasa_PIA21582",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 37
+ },
+ {
+  "id": 38,
+  "at": "And the speed is",
+  "desc": "And the speed is not even constant.",
+  "text": "And the speed is not even constant.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "nasa_PIA22645",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 38
+ },
+ {
+  "id": 39,
+  "at": "In early January, the",
+  "desc": "In early January, the Earth is a little closer to the Sun, so it moves a little ",
+  "text": "In early January, the Earth is a little closer to the Sun, so it moves a little faster.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "scene39-solar-planets",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 39
+ },
+ {
+  "id": 40,
+  "at": "In July it is",
+  "desc": "In July it is farther away, and it slows down.",
+  "text": "In July it is farther away, and it slows down.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "nasa_PIA21583",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 40
+ },
+ {
+  "id": 41,
+  "at": "Most people find that",
+  "desc": "Most people find that strange, because January is winter in the north.",
+  "text": "Most people find that strange, because January is winter in the north.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "nasa_PIA21836",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 41
+ },
+ {
+  "id": 42,
+  "at": "But the seasons come",
+  "desc": "But the seasons come from the tilt of the Earth, not from its distance to the Su",
+  "text": "But the seasons come from the tilt of the Earth, not from its distance to the Sun.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "scene42-star-burn",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 42
+ },
+ {
+  "id": 43,
+  "at": "If you like finding",
+  "desc": "If you like finding out what is really going on around you,",
+  "text": "If you like finding out what is really going on around you,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "scene43-solar-helix",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 43
+ },
+ {
+  "id": 44,
+  "at": "like this video and",
+  "desc": "like this video and subscribe, so you never miss the next step of the story.",
+  "text": "like this video and subscribe, so you never miss the next step of the story.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "scene44-planet-earth",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 44
+ },
+ {
+  "id": 45,
+  "at": "Because so far, we",
+  "desc": "Because so far, we have only measured our speed around the Sun.",
+  "text": "Because so far, we have only measured our speed around the Sun.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "nasa_PIA19821",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 45
+ },
+ {
+  "id": 46,
+  "at": "And there is a",
+  "desc": "And there is a problem with that. The Sun is not standing still either.",
+  "text": "And there is a problem with that. The Sun is not standing still either.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "nasa_PIA21756",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 46
+ },
+ {
+  "id": 47,
+  "at": "Our Sun is one",
+  "desc": "Our Sun is one of at least one hundred billion stars in the Milky Way.",
+  "text": "Our Sun is one of at least one hundred billion stars in the Milky Way.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "use": "scene",
+  "para": {
+   "type": "sunpath",
+   "mode": "steady"
+  },
+  "pick": "scene47-galaxy-spiral",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 47
+ },
+ {
+  "id": 48,
+  "at": "All of them are",
+  "desc": "All of them are moving around the center of the galaxy.",
+  "text": "All of them are moving around the center of the galaxy.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "use": "scene",
+  "para": {
+   "type": "sunpath",
+   "mode": "steady"
+  },
+  "pick": "nasa_PIA03653",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 48
+ },
+ {
+  "id": 49,
+  "at": "The Sun does it",
+  "desc": "The Sun does it at around two hundred and thirty kilometers per second,",
+  "text": "The Sun does it at around two hundred and thirty kilometers per second,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "sunpath",
+   "mode": "steady"
+  },
+  "pick": "nasa_PIA21949",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 49
+ },
+ {
+  "id": 50,
+  "at": "and it carries every",
+  "desc": "and it carries every planet with it.",
+  "text": "and it carries every planet with it.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "sunpath",
+   "mode": "steady"
+  },
+  "pick": "scene50-planet-earth",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 50
+ },
+ {
+  "id": 51,
+  "at": "That is about seven",
+  "desc": "That is about seven times faster than the Earth moves around the Sun.",
+  "text": "That is about seven times faster than the Earth moves around the Sun.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "use": "scene",
+  "para": {
+   "type": "sunpath",
+   "mode": "steady"
+  },
+  "pick": "nasa_0601385",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 51
+ },
+ {
+  "id": 52,
+  "at": "At that speed you",
+  "desc": "At that speed you could circle the whole Earth in about three minutes.",
+  "text": "At that speed you could circle the whole Earth in about three minutes.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "pick": "nasa_iss066e099389",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 52
+ },
+ {
+  "id": 53,
+  "at": "And still, one trip",
+  "desc": "And still, one trip around the galaxy takes roughly two hundred and thirty milli",
+  "text": "And still, one trip around the galaxy takes roughly two hundred and thirty million years.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "use": "scene",
+  "para": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "pick": "scene53-galaxy-spiral",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 53
+ },
+ {
+  "id": 54,
+  "at": "The last time the",
+  "desc": "The last time the Sun was in this part of its path, the very first dinosaurs wer",
+  "text": "The last time the Sun was in this part of its path, the very first dinosaurs were just appearing.",
+  "queries": [
+   [
+    "pixabay_video",
+    "dinosaur skeleton"
+   ],
+   [
+    "pixabay_photo",
+    "dinosaur skeleton"
+   ]
+  ],
+  "label": "dinosaur skeleton",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "pick": "nasa_PIA22113",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 54
+ },
+ {
+  "id": 55,
+  "at": "Our whole human story",
+  "desc": "Our whole human story fits into a tiny piece of a single lap.",
+  "text": "Our whole human story fits into a tiny piece of a single lap.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "pick": "nasa_PIA12832",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 55
+ },
+ {
+  "id": 56,
+  "at": "This changes the picture",
+  "desc": "This changes the picture you learned in school.",
+  "text": "This changes the picture you learned in school.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "scene56-solar-helix",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 56
+ },
+ {
+  "id": 57,
+  "at": "You probably saw planets",
+  "desc": "You probably saw planets going around the Sun in neat circles, again and again.",
+  "text": "You probably saw planets going around the Sun in neat circles, again and again.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "nasa_PIA21873",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 57
+ },
+ {
+  "id": 58,
+  "at": "But the Sun is",
+  "desc": "But the Sun is moving forward the whole time.",
+  "text": "But the Sun is moving forward the whole time.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "nasa_PIA26681",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 58
+ },
+ {
+  "id": 59,
+  "at": "So the real path",
+  "desc": "So the real path of the Earth is more like a giant spring, winding through space",
+  "text": "So the real path of the Earth is more like a giant spring, winding through space.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "scene59-planet-earth",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 59
+ },
+ {
+  "id": 60,
+  "at": "The circle never closes.",
+  "desc": "The circle never closes. The Earth never comes back to where it was.",
+  "text": "The circle never closes. The Earth never comes back to where it was.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "nasa_0301771",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 60
+ },
+ {
+  "id": 61,
+  "at": "Think about what that",
+  "desc": "Think about what that means.",
+  "text": "Think about what that means.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "scene61-solar-helix",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 61
+ },
+ {
+  "id": 62,
+  "at": "The place where you",
+  "desc": "The place where you were born is not on any map of space.",
+  "text": "The place where you were born is not on any map of space.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "scene62-star-burn",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 62
+ },
+ {
+  "id": 63,
+  "at": "The planet was there,",
+  "desc": "The planet was there, and then it left.",
+  "text": "The planet was there, and then it left.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "nasa_iss073e1068530",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 63
+ },
+ {
+  "id": 64,
+  "at": "The spot where you",
+  "desc": "The spot where you had your first birthday is empty now, billions of kilometers ",
+  "text": "The spot where you had your first birthday is empty now, billions of kilometers behind us.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "scene64-planet-earth",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 64
+ },
+ {
+  "id": 65,
+  "at": "You cannot visit it.",
+  "desc": "You cannot visit it. Even if you could mark it, what would you measure it from?",
+  "text": "You cannot visit it. Even if you could mark it, what would you measure it from?",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "scene65-solar-helix",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 65
+ },
+ {
+  "id": 66,
+  "at": "And that question breaks",
+  "desc": "And that question breaks everything we have said so far. Here is the twist.",
+  "text": "And that question breaks everything we have said so far. Here is the twist.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "scene66-star-burn",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 66
+ },
+ {
+  "id": 67,
+  "at": "Speed only means something",
+  "desc": "Speed only means something when you compare it to something else.",
+  "text": "Speed only means something when you compare it to something else.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "pick": "scene67-train-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 67
+ },
+ {
+  "id": 68,
+  "at": "A person asleep on",
+  "desc": "A person asleep on a train is not moving, compared to the seat.",
+  "text": "A person asleep on a train is not moving, compared to the seat.",
+  "queries": [
+   [
+    "pixabay_video",
+    "train"
+   ],
+   [
+    "pixabay_photo",
+    "train"
+   ]
+  ],
+  "label": "train",
+  "scene": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "pick": "pxi60539",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 68
+ },
+ {
+  "id": 69,
+  "at": "Compared to the trees",
+  "desc": "Compared to the trees outside, that person is racing along. Which one is true?",
+  "text": "Compared to the trees outside, that person is racing along. Which one is true?",
+  "queries": [
+   [
+    "pixabay_video",
+    "tree forest"
+   ],
+   [
+    "pixabay_photo",
+    "tree forest"
+   ]
+  ],
+  "label": "tree forest",
+  "scene": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "pick": "pxi3097419",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 69
+ },
+ {
+  "id": 70,
+  "at": "Both are.",
+  "desc": "Both are.",
+  "text": "Both are.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "pick": "scene70-clocks-different",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 70
+ },
+ {
+  "id": 71,
+  "at": "So when we ask",
+  "desc": "So when we ask how fast the Earth is really moving, we have to ask, compared to ",
+  "text": "So when we ask how fast the Earth is really moving, we have to ask, compared to what?",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "pick": "nasa_iss040e091208",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 71
+ },
+ {
+  "id": 72,
+  "at": "This is also the",
+  "desc": "This is also the reason you feel nothing.",
+  "text": "This is also the reason you feel nothing.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "pick": "scene72-fall-steady",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 72
+ },
+ {
+  "id": 73,
+  "at": "About four hundred years",
+  "desc": "About four hundred years ago, Galileo described a person locked in a cabin below",
+  "text": "About four hundred years ago, Galileo described a person locked in a cabin below the deck of",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "pick": "scene73-spacetime-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 73
+ },
+ {
+  "id": 74,
+  "at": "a smooth sailing ship.",
+  "desc": "a smooth sailing ship.",
+  "text": "a smooth sailing ship.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ship sea"
+   ],
+   [
+    "pixabay_photo",
+    "ship sea"
+   ]
+  ],
+  "label": "ship sea",
+  "scene": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "pick": "pxi675847",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 74
+ },
+ {
+  "id": 75,
+  "at": "If the ship moves",
+  "desc": "If the ship moves steadily, nothing inside the cabin can tell you that it is mov",
+  "text": "If the ship moves steadily, nothing inside the cabin can tell you that it is moving.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ship sea"
+   ],
+   [
+    "pixabay_photo",
+    "ship sea"
+   ]
+  ],
+  "label": "ship sea",
+  "scene": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "pick": "pxi6631117",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 75
+ },
+ {
+  "id": 76,
+  "at": "Water drips straight down.",
+  "desc": "Water drips straight down. Butterflies fly around normally.",
+  "text": "Water drips straight down. Butterflies fly around normally.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "pick": "scene76-water-liquid",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 76
+ },
+ {
+  "id": 77,
+  "at": "A ball thrown to",
+  "desc": "A ball thrown to a friend feels the same as on land.",
+  "text": "A ball thrown to a friend feels the same as on land.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "pick": "scene77-fall-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 77
+ },
+ {
+  "id": 78,
+  "at": "That is why the",
+  "desc": "That is why the birds are not left behind.",
+  "text": "That is why the birds are not left behind.",
+  "queries": [
+   [
+    "pixabay_video",
+    "birds flying"
+   ],
+   [
+    "pixabay_photo",
+    "birds flying"
+   ]
+  ],
+  "label": "birds flying",
+  "scene": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "pick": "pxi5159711",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 78
+ },
+ {
+  "id": 79,
+  "at": "The air, the birds,",
+  "desc": "The air, the birds, the ball, and your hand are all moving together.",
+  "text": "The air, the birds, the ball, and your hand are all moving together.",
+  "queries": [
+   [
+    "pixabay_video",
+    "birds flying"
+   ],
+   [
+    "pixabay_photo",
+    "birds flying"
+   ]
+  ],
+  "label": "birds flying",
+  "scene": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "use": "footage",
+  "para": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "pick": "scene79-gas-hot",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 79
+ },
+ {
+  "id": 80,
+  "at": "Your body cannot feel",
+  "desc": "Your body cannot feel speed. It can only feel a change in speed.",
+  "text": "Your body cannot feel speed. It can only feel a change in speed.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "pick": "scene80-train-steady",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 80
+ },
+ {
+  "id": 81,
+  "at": "When a car brakes,",
+  "desc": "When a car brakes, you feel it.",
+  "text": "When a car brakes, you feel it.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "pick": "scene81-clocks-different",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 81
+ },
+ {
+  "id": 82,
+  "at": "When it cruises on",
+  "desc": "When it cruises on a smooth road, you can fall asleep.",
+  "text": "When it cruises on a smooth road, you can fall asleep.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "pick": "scene82-fall-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 82
+ },
+ {
+  "id": 83,
+  "at": "The Earth is the",
+  "desc": "The Earth is the smoothest ride there is.",
+  "text": "The Earth is the smoothest ride there is.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "pick": "nasa_PIA18033",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 83
+ },
+ {
+  "id": 84,
+  "at": "Albert Einstein took this",
+  "desc": "Albert Einstein took this idea and built a new physics on it.",
+  "text": "Albert Einstein took this idea and built a new physics on it.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "use": "scene",
+  "para": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "pick": "nasa_PIA20054",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 84
+ },
+ {
+  "id": 85,
+  "at": "He said there is",
+  "desc": "He said there is no special place in the universe that is truly at rest.",
+  "text": "He said there is no special place in the universe that is truly at rest.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "use": "scene",
+  "para": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "pick": "scene85-expansion-stretch",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 85
+ },
+ {
+  "id": 86,
+  "at": "No center. No fixed",
+  "desc": "No center. No fixed post in the ground.",
+  "text": "No center. No fixed post in the ground.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "use": "scene",
+  "para": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "pick": "nasa_potw1903a",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 86
+ },
+ {
+  "id": 87,
+  "at": "That is the reason",
+  "desc": "That is the reason why nobody can hand you one single true number for your speed",
+  "text": "That is the reason why nobody can hand you one single true number for your speed.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "use": "scene",
+  "para": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "pick": "nasa_PIA10237",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 87
+ },
+ {
+  "id": 88,
+  "at": "But nature did leave",
+  "desc": "But nature did leave us something almost as good.",
+  "text": "But nature did leave us something almost as good.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "use": "scene",
+  "para": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "pick": "scene88-galaxy-spiral",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 88
+ },
+ {
+  "id": 89,
+  "at": "In every direction we",
+  "desc": "In every direction we look, space is filled with a faint, cold glow.",
+  "text": "In every direction we look, space is filled with a faint, cold glow.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "expansion",
+   "mode": "bang"
+  },
+  "pick": "scene89-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 89
+ },
+ {
+  "id": 90,
+  "at": "It is the oldest",
+  "desc": "It is the oldest light we can see.",
+  "text": "It is the oldest light we can see.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "use": "scene",
+  "para": {
+   "type": "expansion",
+   "mode": "bang"
+  },
+  "pick": "scene90-wave-light",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 90
+ },
+ {
+  "id": 91,
+  "at": "It was set free",
+  "desc": "It was set free when the universe was about three hundred and eighty thousand ye",
+  "text": "It was set free when the universe was about three hundred and eighty thousand years old.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "use": "scene",
+  "para": {
+   "type": "expansion",
+   "mode": "bang"
+  },
+  "pick": "scene91-expansion-stretch",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 91
+ },
+ {
+  "id": 92,
+  "at": "And because it fills",
+  "desc": "And because it fills all of space, we can use it like the water around a boat.",
+  "text": "And because it fills all of space, we can use it like the water around a boat.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ship sea"
+   ],
+   [
+    "pixabay_photo",
+    "ship sea"
+   ]
+  ],
+  "label": "ship sea",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "expansion",
+   "mode": "bang"
+  },
+  "pick": "pxi3121435",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 92
+ },
+ {
+  "id": 93,
+  "at": "If we were at",
+  "desc": "If we were at rest compared to that glow, it would look the same on every side.",
+  "text": "If we were at rest compared to that glow, it would look the same on every side.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "pick": "scene93-train-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 93
+ },
+ {
+  "id": 94,
+  "at": "It does not. On",
+  "desc": "It does not. On one side of the sky it is a tiny bit warmer.",
+  "text": "It does not. On one side of the sky it is a tiny bit warmer.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scatter",
+   "mode": "blue"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "pick": "scene94-scatter-blue",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 94
+ },
+ {
+  "id": 95,
+  "at": "On the other side",
+  "desc": "On the other side it is a tiny bit colder.",
+  "text": "On the other side it is a tiny bit colder.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "pick": "scene95-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 95
+ },
+ {
+  "id": 96,
+  "at": "The difference is only",
+  "desc": "The difference is only about one part in a thousand.",
+  "text": "The difference is only about one part in a thousand.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "pick": "scene96-wave-light",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 96
+ },
+ {
+  "id": 97,
+  "at": "But it tells us",
+  "desc": "But it tells us exactly which way we are going, and how fast.",
+  "text": "But it tells us exactly which way we are going, and how fast.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "pick": "scene97-atom-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 97
+ },
+ {
+  "id": 98,
+  "at": "The answer is about",
+  "desc": "The answer is about three hundred and seventy kilometers per second.",
+  "text": "The answer is about three hundred and seventy kilometers per second.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "use": "scene",
+  "para": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "pick": "nasa_PIA25163",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 98
+ },
+ {
+  "id": 99,
+  "at": "That is the speed",
+  "desc": "That is the speed of our solar system through the oldest light in the universe.",
+  "text": "That is the speed of our solar system through the oldest light in the universe.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "use": "scene",
+  "para": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "pick": "nasa_PIA11237",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 99
+ },
+ {
+  "id": 100,
+  "at": "And our whole galaxy,",
+  "desc": "And our whole galaxy, together with its neighbors, is moving even faster, at aro",
+  "text": "And our whole galaxy, together with its neighbors, is moving even faster, at around six hundred kilometers per second.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "use": "scene",
+  "para": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "pick": "scene100-galaxy-spiral",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 100
+ },
+ {
+  "id": 101,
+  "at": "Everything you have ever",
+  "desc": "Everything you have ever known is rushing in one direction. What is pulling us?",
+  "text": "Everything you have ever known is rushing in one direction. What is pulling us?",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "use": "scene",
+  "para": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "pick": "nasa_PIA15416",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 101
+ },
+ {
+  "id": 102,
+  "at": "Mostly gravity. In that",
+  "desc": "Mostly gravity. In that direction there are huge collections of galaxies, much h",
+  "text": "Mostly gravity. In that direction there are huge collections of galaxies, much heavier than our own group.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "use": "scene",
+  "para": {
+   "type": "galaxy",
+   "mode": "collide"
+  },
+  "pick": "nasa_PIA08506",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 102
+ },
+ {
+  "id": 103,
+  "at": "One of these regions",
+  "desc": "One of these regions is called the Great Attractor.",
+  "text": "One of these regions is called the Great Attractor.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "galaxy",
+   "mode": "collide"
+  },
+  "use": "scene",
+  "para": {
+   "type": "galaxy",
+   "mode": "collide"
+  },
+  "pick": "scene103-expansion-stretch",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 103
+ },
+ {
+  "id": 104,
+  "at": "For years it was",
+  "desc": "For years it was hard to study, because the dust and stars of our own Milky Way",
+  "text": "For years it was hard to study, because the dust and stars of our own Milky Way",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "use": "scene",
+  "para": {
+   "type": "galaxy",
+   "mode": "collide"
+  },
+  "pick": "nasa_PIA07136",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 104
+ },
+ {
+  "id": 105,
+  "at": "stand in the way.",
+  "desc": "stand in the way. We are falling toward something that we can barely see.",
+  "text": "stand in the way. We are falling toward something that we can barely see.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "galaxy",
+   "mode": "collide"
+  },
+  "pick": "nasa_hubble-views-two-galaxies-merging_24071120235_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 105
+ },
+ {
+  "id": 106,
+  "at": "For most of history,",
+  "desc": "For most of history, people believed that the Earth stood still, and that everyt",
+  "text": "For most of history, people believed that the Earth stood still, and that everything else moved around us.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "pick": "scene106-planet-earth",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 106
+ },
+ {
+  "id": 107,
+  "at": "It was not a",
+  "desc": "It was not a stupid idea. It is exactly what your eyes tell you.",
+  "text": "It was not a stupid idea. It is exactly what your eyes tell you.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "pick": "scene107-solar-planets",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 107
+ },
+ {
+  "id": 108,
+  "at": "In fifteen forty three,",
+  "desc": "In fifteen forty three, Nicolaus Copernicus published a book that said the oppos",
+  "text": "In fifteen forty three, Nicolaus Copernicus published a book that said the opposite.",
+  "queries": [
+   [
+    "pixabay_video",
+    "book"
+   ],
+   [
+    "pixabay_photo",
+    "book"
+   ]
+  ],
+  "label": "book",
+  "scene": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "use": "footage",
+  "para": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "pick": "pxi1052011",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 108
+ },
+ {
+  "id": 109,
+  "at": "The Earth moves. But",
+  "desc": "The Earth moves. But for a long time nobody could really prove it.",
+  "text": "The Earth moves. But for a long time nobody could really prove it.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "pick": "nasa_iss066e023323",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 109
+ },
+ {
+  "id": 110,
+  "at": "So how do you",
+  "desc": "So how do you catch a planet in motion, when you are standing on it?",
+  "text": "So how do you catch a planet in motion, when you are standing on it?",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "pick": "scene110-planet-earth",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 110
+ },
+ {
+  "id": 111,
+  "at": "The first strong proof",
+  "desc": "The first strong proof came from the rain. Well, almost.",
+  "text": "The first strong proof came from the rain. Well, almost.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rain"
+   ],
+   [
+    "pixabay_photo",
+    "rain"
+   ]
+  ],
+  "label": "rain",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "pick": "scene111-water-liquid",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 111
+ },
+ {
+  "id": 112,
+  "at": "Imagine that you walk",
+  "desc": "Imagine that you walk quickly through rain that falls straight down.",
+  "text": "Imagine that you walk quickly through rain that falls straight down.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rain"
+   ],
+   [
+    "pixabay_photo",
+    "rain"
+   ]
+  ],
+  "label": "rain",
+  "scene": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "pick": "pxi455124",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 112
+ },
+ {
+  "id": 113,
+  "at": "You have to tilt",
+  "desc": "You have to tilt your umbrella forward, because the drops seem to come from the ",
+  "text": "You have to tilt your umbrella forward, because the drops seem to come from the front.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "pick": "scene113-fall-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 113
+ },
+ {
+  "id": 114,
+  "at": "In the seventeen twenties,",
+  "desc": "In the seventeen twenties, an English astronomer named James Bradley noticed tha",
+  "text": "In the seventeen twenties, an English astronomer named James Bradley noticed that starlight does the same thing.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "use": "scene",
+  "para": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "pick": "scene114-wave-light",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 114
+ },
+ {
+  "id": 115,
+  "at": "All year long, the",
+  "desc": "All year long, the stars seemed to shift a tiny bit,",
+  "text": "All year long, the stars seemed to shift a tiny bit,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "pick": "nasa_hubble-sees-a-youthful-cluster_20330747093_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 115
+ },
+ {
+  "id": 116,
+  "at": "always in the direction",
+  "desc": "always in the direction in which the Earth was moving.",
+  "text": "always in the direction in which the Earth was moving.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "pick": "nasa_iss064e029005",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 116
+ },
+ {
+  "id": 117,
+  "at": "We were running through",
+  "desc": "We were running through a rain of light.",
+  "text": "We were running through a rain of light.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rain"
+   ],
+   [
+    "pixabay_photo",
+    "rain"
+   ]
+  ],
+  "label": "rain",
+  "scene": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "use": "footage",
+  "para": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "pick": "scene117-water-liquid",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 117
+ },
+ {
+  "id": 118,
+  "at": "The spin was proven",
+  "desc": "The spin was proven in a way that anybody could watch.",
+  "text": "The spin was proven in a way that anybody could watch.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "spin",
+   "mode": "pull_in"
+  },
+  "use": "scene",
+  "para": {
+   "type": "pendulum",
+   "mode": "steady"
+  },
+  "pick": "scene118-pendulum-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 118
+ },
+ {
+  "id": 119,
+  "at": "In eighteen fifty one,",
+  "desc": "In eighteen fifty one, Leon Foucault hung a heavy ball on a long wire,",
+  "text": "In eighteen fifty one, Leon Foucault hung a heavy ball on a long wire,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "pendulum",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "pendulum",
+   "mode": "steady"
+  },
+  "pick": "scene119-turning-earth",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 119
+ },
+ {
+  "id": 120,
+  "at": "under the high dome",
+  "desc": "under the high dome of a building in Paris. It swung back and forth, slowly and ",
+  "text": "under the high dome of a building in Paris. It swung back and forth, slowly and quietly.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "pendulum",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "pendulum",
+   "mode": "steady"
+  },
+  "pick": "scene120-fall-steady",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 120
+ },
+ {
+  "id": 121,
+  "at": "But over the hours,",
+  "desc": "But over the hours, the line of the swing turned around the room.",
+  "text": "But over the hours, the line of the swing turned around the room.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "pendulum",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "pendulum",
+   "mode": "steady"
+  },
+  "pick": "scene121-pendulum-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 121
+ },
+ {
+  "id": 122,
+  "at": "Nobody was touching it.",
+  "desc": "Nobody was touching it. The ball kept its direction.",
+  "text": "Nobody was touching it. The ball kept its direction.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "touch",
+   "mode": "repel"
+  },
+  "use": "scene",
+  "para": {
+   "type": "pendulum",
+   "mode": "steady"
+  },
+  "pick": "scene122-touch-repel",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 122
+ },
+ {
+  "id": 123,
+  "at": "It was the floor",
+  "desc": "It was the floor that was turning, and the building, and the whole city with it.",
+  "text": "It was the floor that was turning, and the building, and the whole city with it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "city skyline"
+   ],
+   [
+    "pixabay_photo",
+    "city skyline"
+   ]
+  ],
+  "label": "city skyline",
+  "scene": {
+   "type": "pendulum",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "pendulum",
+   "mode": "steady"
+  },
+  "pick": "pxi647400",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 123
+ },
+ {
+  "id": 124,
+  "at": "People came to watch,",
+  "desc": "People came to watch, and some of them felt dizzy.",
+  "text": "People came to watch, and some of them felt dizzy.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "pendulum",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "pendulum",
+   "mode": "steady"
+  },
+  "pick": "scene124-turning-earth",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 124
+ },
+ {
+  "id": 125,
+  "at": "You can still see",
+  "desc": "You can still see pendulums like this in museums all over the world.",
+  "text": "You can still see pendulums like this in museums all over the world.",
+  "queries": [
+   [
+    "pixabay_video",
+    "pendulum"
+   ],
+   [
+    "pixabay_photo",
+    "pendulum"
+   ]
+  ],
+  "label": "pendulum",
+  "scene": {
+   "type": "pendulum",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "pendulum",
+   "mode": "steady"
+  },
+  "pick": "pxi1934311",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 125
+ },
+ {
+  "id": 126,
+  "at": "If you ever stand",
+  "desc": "If you ever stand in front of one, wait for ten minutes.",
+  "text": "If you ever stand in front of one, wait for ten minutes.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "pendulum",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "pendulum",
+   "mode": "steady"
+  },
+  "pick": "scene126-pendulum-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 126
+ },
+ {
+  "id": 127,
+  "at": "You will see the",
+  "desc": "You will see the Earth move. No telescope, no computer, no trust in anybody.",
+  "text": "You will see the Earth move. No telescope, no computer, no trust in anybody.",
+  "queries": [
+   [
+    "pixabay_video",
+    "telescope observatory"
+   ],
+   [
+    "pixabay_video",
+    "computer chip"
+   ],
+   [
+    "pixabay_photo",
+    "telescope observatory"
+   ],
+   [
+    "pixabay_photo",
+    "computer chip"
+   ],
+   [
+    "nasa_image",
+    "telescope observatory"
+   ]
+  ],
+  "label": "telescope observatory",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "footage",
+  "para": {
+   "type": "pendulum",
+   "mode": "steady"
+  },
+  "pick": "nasa_iss072e340644",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 127
+ },
+ {
+  "id": 128,
+  "at": "Just a weight on",
+  "desc": "Just a weight on a wire, and a planet that cannot hide its secret any longer.",
+  "text": "Just a weight on a wire, and a planet that cannot hide its secret any longer.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "pendulum",
+   "mode": "steady"
+  },
+  "pick": "scene128-planet-earth",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 128
+ },
+ {
+  "id": 129,
+  "at": "The motion of the",
+  "desc": "The motion of the Earth is not only a number. It has shaped the ground under you",
+  "text": "The motion of the Earth is not only a number. It has shaped the ground under you.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "nasa_iss070e127437",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 129
+ },
+ {
+  "id": 130,
+  "at": "Because the planet spins,",
+  "desc": "Because the planet spins, its middle is pushed outward a little.",
+  "text": "Because the planet spins, its middle is pushed outward a little.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "spin",
+   "mode": "pull_in"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "nasa_iss063e058598",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 130
+ },
+ {
+  "id": 131,
+  "at": "The Earth is about",
+  "desc": "The Earth is about forty three kilometers wider across the equator than from pol",
+  "text": "The Earth is about forty three kilometers wider across the equator than from pole to pole.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene131-turning-earth",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 131
+ },
+ {
+  "id": 132,
+  "at": "It is not a",
+  "desc": "It is not a perfect ball.",
+  "text": "It is not a perfect ball.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene132-planet-earth",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 132
+ },
+ {
+  "id": 133,
+  "at": "It looks more like",
+  "desc": "It looks more like a ball that somebody is gently sitting on. That has a funny r",
+  "text": "It looks more like a ball that somebody is gently sitting on. That has a funny result.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene133-solar-planets",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 133
+ },
+ {
+  "id": 134,
+  "at": "You weigh a little",
+  "desc": "You weigh a little less at the equator than at the North Pole.",
+  "text": "You weigh a little less at the equator than at the North Pole.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "nasa_PIA17282",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 134
+ },
+ {
+  "id": 135,
+  "at": "Only about half of",
+  "desc": "Only about half of one percent, so it is not a good diet.",
+  "text": "Only about half of one percent, so it is not a good diet.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene135-turning-earth",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 135
+ },
+ {
+  "id": 136,
+  "at": "And the mountain whose",
+  "desc": "And the mountain whose top is farthest from the center of the Earth is not Mount",
+  "text": "And the mountain whose top is farthest from the center of the Earth is not Mount Everest.",
+  "queries": [
+   [
+    "pixabay_video",
+    "mountain peak"
+   ],
+   [
+    "pixabay_photo",
+    "mountain peak"
+   ]
+  ],
+  "label": "mountain peak",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "footage",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "nasa_iss066e172499",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 136
+ },
+ {
+  "id": 137,
+  "at": "It is Chimborazo, in",
+  "desc": "It is Chimborazo, in Ecuador, close to the equator.",
+  "text": "It is Chimborazo, in Ecuador, close to the equator.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene137-planet-earth",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 137
+ },
+ {
+  "id": 138,
+  "at": "Its climbers stand closer",
+  "desc": "Its climbers stand closer to the stars than anybody else on the ground.",
+  "text": "Its climbers stand closer to the stars than anybody else on the ground.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "nasa_potw1844a",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 138
+ },
+ {
+  "id": 139,
+  "at": "Rocket engineers use the",
+  "desc": "Rocket engineers use the spin as well.",
+  "text": "Rocket engineers use the spin as well.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rocket launch"
+   ],
+   [
+    "pixabay_photo",
+    "rocket launch"
+   ]
+  ],
+  "label": "rocket launch",
+  "scene": {
+   "type": "spin",
+   "mode": "pull_in"
+  },
+  "use": "footage",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "nasa_PIA21632",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 139
+ },
+ {
+  "id": 140,
+  "at": "They like to launch",
+  "desc": "They like to launch toward the east, and as close to the equator as they can.",
+  "text": "They like to launch toward the east, and as close to the equator as they can.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rocket launch"
+   ],
+   [
+    "pixabay_photo",
+    "rocket launch"
+   ]
+  ],
+  "label": "rocket launch",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "footage",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "scene140-turning-earth",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 140
+ },
+ {
+  "id": 141,
+  "at": "There, the ground is",
+  "desc": "There, the ground is already moving at more than one thousand six hundred kilome",
+  "text": "There, the ground is already moving at more than one thousand six hundred kilometers per hour,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "nasa_PIA22661",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 141
+ },
+ {
+  "id": 142,
+  "at": "and the rocket gets",
+  "desc": "and the rocket gets that speed for free. It is like jumping off a moving train.",
+  "text": "and the rocket gets that speed for free. It is like jumping off a moving train.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rocket launch"
+   ],
+   [
+    "pixabay_video",
+    "train"
+   ],
+   [
+    "pixabay_photo",
+    "rocket launch"
+   ],
+   [
+    "pixabay_photo",
+    "train"
+   ]
+  ],
+  "label": "rocket launch",
+  "scene": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "nasa_PIA21582",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 142
+ },
+ {
+  "id": 143,
+  "at": "Europe even built its",
+  "desc": "Europe even built its spaceport in South America for this reason. The spin also ",
+  "text": "Europe even built its spaceport in South America for this reason. The spin also turns the weather.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "spin",
+   "mode": "pull_in"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "scene143-star-burn",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 143
+ },
+ {
+  "id": 144,
+  "at": "Air that travels a",
+  "desc": "Air that travels a long way over the turning Earth gets pushed off to the side.",
+  "text": "Air that travels a long way over the turning Earth gets pushed off to the side.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "nasa_iss066e099389",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 144
+ },
+ {
+  "id": 145,
+  "at": "That is why hurricanes",
+  "desc": "That is why hurricanes rotate, and why they turn one way in the north and the ot",
+  "text": "That is why hurricanes rotate, and why they turn one way in the north and the other",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "spin",
+   "mode": "pull_in"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "nasa_ast-01-042",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 145
+ },
+ {
+  "id": 146,
+  "at": "way in the south.",
+  "desc": "way in the south. You may have heard that the water in your bathtub does this to",
+  "text": "way in the south. You may have heard that the water in your bathtub does this too.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene146-water-liquid",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 146
+ },
+ {
+  "id": 147,
+  "at": "That one is a",
+  "desc": "That one is a myth.",
+  "text": "That one is a myth.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene147-turning-earth",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 147
+ },
+ {
+  "id": 148,
+  "at": "A bathtub is far",
+  "desc": "A bathtub is far too small for the Earth to care about it.",
+  "text": "A bathtub is far too small for the Earth to care about it.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "nasa_0301771",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 148
+ },
+ {
+  "id": 149,
+  "at": "You can even see",
+  "desc": "You can even see our motion around the Sun with your own eyes.",
+  "text": "You can even see our motion around the Sun with your own eyes.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "use": "scene",
+  "para": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "pick": "nasa_PIA22645",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 149
+ },
+ {
+  "id": 150,
+  "at": "If you have ever",
+  "desc": "If you have ever watched for shooting stars,",
+  "text": "If you have ever watched for shooting stars,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "pick": "scene150-star-burn",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 150
+ },
+ {
+  "id": 151,
+  "at": "you may know that",
+  "desc": "you may know that you see more of them after midnight than before.",
+  "text": "you may know that you see more of them after midnight than before.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "pick": "nasa_PIA13115",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 151
+ },
+ {
+  "id": 152,
+  "at": "The reason is simple.",
+  "desc": "The reason is simple.",
+  "text": "The reason is simple.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "pick": "nasa_PIA18823",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 152
+ },
+ {
+  "id": 153,
+  "at": "After midnight, your side",
+  "desc": "After midnight, your side of the Earth is facing forward, in the direction we ar",
+  "text": "After midnight, your side of the Earth is facing forward, in the direction we are flying.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "pick": "scene153-planet-earth",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 153
+ },
+ {
+  "id": 154,
+  "at": "It is like driving",
+  "desc": "It is like driving a car in the rain.",
+  "text": "It is like driving a car in the rain.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rain"
+   ],
+   [
+    "pixabay_photo",
+    "rain"
+   ]
+  ],
+  "label": "rain",
+  "scene": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "pick": "nasa_PIA17485",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 154
+ },
+ {
+  "id": 155,
+  "at": "The front window gets",
+  "desc": "The front window gets hit much more than the back.",
+  "text": "The front window gets hit much more than the back.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "pick": "nasa_PIA18596",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 155
+ },
+ {
+  "id": 156,
+  "at": "Our solar system also",
+  "desc": "Our solar system also moves through the stars close to us.",
+  "text": "Our solar system also moves through the stars close to us.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "use": "scene",
+  "para": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "pick": "scene156-solar-planets",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 156
+ },
+ {
+  "id": 157,
+  "at": "Compared to them, we",
+  "desc": "Compared to them, we drift at about twenty kilometers per second, roughly toward",
+  "text": "Compared to them, we drift at about twenty kilometers per second, roughly toward the bright star Vega.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "pick": "nasa_PIA10388",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 157
+ },
+ {
+  "id": 158,
+  "at": "Do not worry, we",
+  "desc": "Do not worry, we will not hit it. Vega is moving as well.",
+  "text": "Do not worry, we will not hit it. Vega is moving as well.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "use": "scene",
+  "para": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "pick": "nasa_PIA16681",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 158
+ },
+ {
+  "id": 159,
+  "at": "The stars around you",
+  "desc": "The stars around you tonight are like people in a crowd.",
+  "text": "The stars around you tonight are like people in a crowd.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "pick": "scene159-star-burn",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 159
+ },
+ {
+  "id": 160,
+  "at": "They look like neighbors,",
+  "desc": "They look like neighbors, but every one of them is on its own way.",
+  "text": "They look like neighbors, but every one of them is on its own way.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "use": "scene",
+  "para": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "pick": "nasa_PIA26276",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 160
+ },
+ {
+  "id": 161,
+  "at": "In one hundred thousand",
+  "desc": "In one hundred thousand years, the star pictures in the sky will look different.",
+  "text": "In one hundred thousand years, the star pictures in the sky will look different.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scatter",
+   "mode": "blue"
+  },
+  "use": "scene",
+  "para": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "pick": "nasa_PIA08097",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 161
+ },
+ {
+  "id": 162,
+  "at": "And there is one",
+  "desc": "And there is one more motion that almost nobody talks about.",
+  "text": "And there is one more motion that almost nobody talks about.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "sunpath",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "sunpath",
+   "mode": "steady"
+  },
+  "pick": "scene162-sunpath-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 162
+ },
+ {
+  "id": 163,
+  "at": "The Sun does not",
+  "desc": "The Sun does not travel around the galaxy on a flat path.",
+  "text": "The Sun does not travel around the galaxy on a flat path.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "use": "scene",
+  "para": {
+   "type": "sunpath",
+   "mode": "steady"
+  },
+  "pick": "nasa_PIA03239",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 163
+ },
+ {
+  "id": 164,
+  "at": "It bobs up and",
+  "desc": "It bobs up and down as it goes, like a wooden horse on a carousel.",
+  "text": "It bobs up and down as it goes, like a wooden horse on a carousel.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "sunpath",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "sunpath",
+   "mode": "steady"
+  },
+  "pick": "scene164-galaxy-spiral",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 164
+ },
+ {
+  "id": 165,
+  "at": "Each full bob takes",
+  "desc": "Each full bob takes something like sixty or seventy million years.",
+  "text": "Each full bob takes something like sixty or seventy million years.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "sunpath",
+   "mode": "steady"
+  },
+  "pick": "scene165-solar-helix",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 165
+ },
+ {
+  "id": 166,
+  "at": "So we spin, we",
+  "desc": "So we spin, we circle, we race, we drift, and we bob.",
+  "text": "So we spin, we circle, we race, we drift, and we bob.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "sunpath",
+   "mode": "steady"
+  },
+  "pick": "scene166-orbit-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 166
+ },
+ {
+  "id": 167,
+  "at": "All of it at",
+  "desc": "All of it at the same time. So here is a dangerous question.",
+  "text": "All of it at the same time. So here is a dangerous question.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "sunpath",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "sunpath",
+   "mode": "steady"
+  },
+  "pick": "scene167-sunpath-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 167
+ },
+ {
+  "id": 168,
+  "at": "What would happen if",
+  "desc": "What would happen if the Earth suddenly stopped turning?",
+  "text": "What would happen if the Earth suddenly stopped turning?",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "nasa_iss073e1068530",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 168
+ },
+ {
+  "id": 169,
+  "at": "You would find out",
+  "desc": "You would find out very quickly that you had been moving all along.",
+  "text": "You would find out very quickly that you had been moving all along.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene169-turning-earth",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 169
+ },
+ {
+  "id": 170,
+  "at": "The ground would stop.",
+  "desc": "The ground would stop.",
+  "text": "The ground would stop.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene170-planet-earth",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 170
+ },
+ {
+  "id": 171,
+  "at": "But you would not,",
+  "desc": "But you would not, and the air would not, and the oceans would not.",
+  "text": "But you would not, and the air would not, and the oceans would not.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene171-gas-hot",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 171
+ },
+ {
+  "id": 172,
+  "at": "Everything that is not",
+  "desc": "Everything that is not tied down would keep going, near the equator faster than ",
+  "text": "Everything that is not tied down would keep going, near the equator faster than a jet.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene172-solar-planets",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 172
+ },
+ {
+  "id": 173,
+  "at": "It would be the",
+  "desc": "It would be the strongest wind in history. Luckily, nothing can stop a planet li",
+  "text": "It would be the strongest wind in history. Luckily, nothing can stop a planet like that.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene173-turning-earth",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 173
+ },
+ {
+  "id": 174,
+  "at": "The Earth is slowing",
+  "desc": "The Earth is slowing down, but so gently that you need the best clocks in the wo",
+  "text": "The Earth is slowing down, but so gently that you need the best clocks in the world",
+  "queries": [
+   [
+    "pixabay_video",
+    "clock gears"
+   ],
+   [
+    "pixabay_photo",
+    "clock gears"
+   ]
+  ],
+  "label": "clock gears",
+  "scene": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "use": "footage",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "pxi4829796",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 174
+ },
+ {
+  "id": 175,
+  "at": "to notice it.",
+  "desc": "to notice it.",
+  "text": "to notice it.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "use": "scene",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "scene175-clocks-different",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 175
+ },
+ {
+  "id": 176,
+  "at": "The tides are braking",
+  "desc": "The tides are braking us by a tiny part of a second every hundred years.",
+  "text": "The tides are braking us by a tiny part of a second every hundred years.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "scene176-stream-through",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 176
+ },
+ {
+  "id": 177,
+  "at": "The smooth ride goes",
+  "desc": "The smooth ride goes on.",
+  "text": "The smooth ride goes on.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "use": "scene",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "scene177-spacetime-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 177
+ },
+ {
+  "id": 178,
+  "at": "And that is the",
+  "desc": "And that is the real reason why the biggest motion in your life is the one that",
+  "text": "And that is the real reason why the biggest motion in your life is the one that",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "use": "scene",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "scene178-laser-moon",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 178
+ },
+ {
+  "id": 179,
+  "at": "you never noticed. Let",
+  "desc": "you never noticed. Let us make it personal. Think of an ordinary day.",
+  "text": "you never noticed. Let us make it personal. Think of an ordinary day.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "use": "scene",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "scene179-clocks-different",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 179
+ },
+ {
+  "id": 180,
+  "at": "You get up, you",
+  "desc": "You get up, you drink something warm, you go to work or to school,",
+  "text": "You get up, you drink something warm, you go to work or to school,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "scene180-heat-flow",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 180
+ },
+ {
+  "id": 181,
+  "at": "and in the evening",
+  "desc": "and in the evening you lie down again. Maybe you walked five kilometers.",
+  "text": "and in the evening you lie down again. Maybe you walked five kilometers.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "use": "scene",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "scene181-stream-through",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 181
+ },
+ {
+  "id": 182,
+  "at": "You feel tired, and",
+  "desc": "You feel tired, and you say that it was a long day.",
+  "text": "You feel tired, and you say that it was a long day.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "use": "scene",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "scene182-spacetime-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 182
+ },
+ {
+  "id": 183,
+  "at": "But compared to the",
+  "desc": "But compared to the glow of the big bang,",
+  "text": "But compared to the glow of the big bang,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "expansion",
+   "mode": "bang"
+  },
+  "use": "scene",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "scene183-expansion-bang",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 183
+ },
+ {
+  "id": 184,
+  "at": "you traveled more than",
+  "desc": "you traveled more than thirty million kilometers between one breakfast and the n",
+  "text": "you traveled more than thirty million kilometers between one breakfast and the next.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "scene184-clocks-different",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 184
+ },
+ {
+  "id": 185,
+  "at": "That is about eighty",
+  "desc": "That is about eighty times the distance to the Moon.",
+  "text": "That is about eighty times the distance to the Moon.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "moon"
+  },
+  "use": "scene",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "nasa_as15-88-12002",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 185
+ },
+ {
+  "id": 186,
+  "at": "In one week, you",
+  "desc": "In one week, you have crossed more space than there is between the Earth and the",
+  "text": "In one week, you have crossed more space than there is between the Earth and the Sun.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "nasa_PIA21583",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 186
+ },
+ {
+  "id": 187,
+  "at": "And over a life",
+  "desc": "And over a life of eighty years, it adds up to more than nine hundred billion ki",
+  "text": "And over a life of eighty years, it adds up to more than nine hundred billion kilometers.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "scene187-solar-helix",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 187
+ },
+ {
+  "id": 188,
+  "at": "That is roughly one",
+  "desc": "That is roughly one tenth of a light year.",
+  "text": "That is roughly one tenth of a light year.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "scene188-wave-light",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 188
+ },
+ {
+  "id": 189,
+  "at": "Light, the fastest thing",
+  "desc": "Light, the fastest thing there is, would need more than a month to cover the sam",
+  "text": "Light, the fastest thing there is, would need more than a month to cover the same path.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "scene189-star-burn",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 189
+ },
+ {
+  "id": 190,
+  "at": "No explorer in history",
+  "desc": "No explorer in history has ever gone farther than you. You did it by getting old",
+  "text": "No explorer in history has ever gone farther than you. You did it by getting older.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "scene190-planet-earth",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 190
+ },
+ {
+  "id": 191,
+  "at": "And you did it",
+  "desc": "And you did it in good company. Everybody you love is on the same ship.",
+  "text": "And you did it in good company. Everybody you love is on the same ship.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ship sea"
+   ],
+   [
+    "pixabay_photo",
+    "ship sea"
+   ]
+  ],
+  "label": "ship sea",
+  "scene": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "use": "footage",
+  "para": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "pick": "pxi1578528",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 191
+ },
+ {
+  "id": 192,
+  "at": "It has no engine,",
+  "desc": "It has no engine, and it makes no noise, and it never stops for a break.",
+  "text": "It has no engine, and it makes no noise, and it never stops for a break.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "pick": "scene192-wave-sound",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 192
+ },
+ {
+  "id": 193,
+  "at": "It has its own",
+  "desc": "It has its own air, its own water, and its own light by day.",
+  "text": "It has its own air, its own water, and its own light by day.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "pick": "scene193-water-liquid",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 193
+ },
+ {
+  "id": 194,
+  "at": "In the nineteen sixties,",
+  "desc": "In the nineteen sixties, people began to call it Spaceship Earth.",
+  "text": "In the nineteen sixties, people began to call it Spaceship Earth.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "pick": "scene194-planet-earth",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 194
+ },
+ {
+  "id": 195,
+  "at": "It sounds like a",
+  "desc": "It sounds like a nice picture from a poem.",
+  "text": "It sounds like a nice picture from a poem.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "pick": "scene195-atom-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 195
+ },
+ {
+  "id": 196,
+  "at": "But as you have",
+  "desc": "But as you have seen, it is simply a good description. Let us put it all togethe",
+  "text": "But as you have seen, it is simply a good description. Let us put it all together.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "pick": "scene196-wave-sound",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 196
+ },
+ {
+  "id": 197,
+  "at": "You spin with the",
+  "desc": "You spin with the Earth, faster than sound. You circle the Sun at thirty kilomet",
+  "text": "You spin with the Earth, faster than sound. You circle the Sun at thirty kilometers per second.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "pick": "nasa_PIA21836",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 197
+ },
+ {
+  "id": 198,
+  "at": "The Sun circles the",
+  "desc": "The Sun circles the galaxy at about two hundred and thirty.",
+  "text": "The Sun circles the galaxy at about two hundred and thirty.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "pick": "nasa_PIA13932",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 198
+ },
+ {
+  "id": 199,
+  "at": "And the whole galaxy",
+  "desc": "And the whole galaxy falls through the glow of the big bang at around six hundre",
+  "text": "And the whole galaxy falls through the glow of the big bang at around six hundred.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "expansion",
+   "mode": "bang"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "pick": "scene199-expansion-bang",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 199
+ },
+ {
+  "id": 200,
+  "at": "All of it is",
+  "desc": "All of it is happening right now, while you sit there.",
+  "text": "All of it is happening right now, while you sit there.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "pick": "scene200-solar-planets",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 200
+ },
+ {
+  "id": 201,
+  "at": "And here is a",
+  "desc": "And here is a thought for anyone who has ever dreamed of a time machine.",
+  "text": "And here is a thought for anyone who has ever dreamed of a time machine.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "scene201-star-burn",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 201
+ },
+ {
+  "id": 202,
+  "at": "If you jumped back",
+  "desc": "If you jumped back just one hour, and stayed at the same point in space,",
+  "text": "If you jumped back just one hour, and stayed at the same point in space,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "scene202-planet-earth",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 202
+ },
+ {
+  "id": 203,
+  "at": "the Earth would not",
+  "desc": "the Earth would not be there. It would be more than a million kilometers away.",
+  "text": "the Earth would not be there. It would be more than a million kilometers away.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "scene203-solar-helix",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 203
+ },
+ {
+  "id": 204,
+  "at": "You would arrive alone",
+  "desc": "You would arrive alone in the dark.",
+  "text": "You would arrive alone in the dark.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "scene204-solar-planets",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 204
+ },
+ {
+  "id": 205,
+  "at": "A working time machine",
+  "desc": "A working time machine would also have to be a very good spaceship.",
+  "text": "A working time machine would also have to be a very good spaceship.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "use": "scene",
+  "para": {
+   "type": "solar",
+   "mode": "helix"
+  },
+  "pick": "scene205-star-burn",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 205
+ },
+ {
+  "id": 206,
+  "at": "So remember this the",
+  "desc": "So remember this the next time somebody tells you that you are not going anywher",
+  "text": "So remember this the next time somebody tells you that you are not going anywhere.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene206-turning-earth",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 206
+ },
+ {
+  "id": 207,
+  "at": "You are on the",
+  "desc": "You are on the longest journey there is.",
+  "text": "You are on the longest journey there is.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene207-planet-earth",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 207
+ },
+ {
+  "id": 208,
+  "at": "You have never been",
+  "desc": "You have never been in the same place twice, and you never will be.",
+  "text": "You have never been in the same place twice, and you never will be.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene208-solar-planets",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 208
+ },
+ {
+  "id": 209,
+  "at": "Every breath you take",
+  "desc": "Every breath you take happens somewhere new, somewhere no human being has ever b",
+  "text": "Every breath you take happens somewhere new, somewhere no human being has ever been before.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "pick": "scene209-turning-earth",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 209
+ },
+ {
+  "id": 210,
+  "at": "If this made you",
+  "desc": "If this made you look at your chair in a different way,",
+  "text": "If this made you look at your chair in a different way,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "nasa_PIA19821",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 210
+ },
+ {
+  "id": 211,
+  "at": "share it with a",
+  "desc": "share it with a friend, a student, or a teacher who would enjoy it.",
+  "text": "share it with a friend, a student, or a teacher who would enjoy it.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "nasa_PIA21756",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 211
+ },
+ {
+  "id": 212,
+  "at": "Like the video, subscribe,",
+  "desc": "Like the video, subscribe, and tap the bell, so the next chapter finds you, wher",
+  "text": "Like the video, subscribe, and tap the bell, so the next chapter finds you, wherever you are by then.",
+  "queries": [
+   [
+    "pixabay_video",
+    "bell"
+   ],
+   [
+    "pixabay_photo",
+    "bell"
+   ]
+  ],
+  "label": "bell",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "footage",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "scene212-star-burn",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 212
+ },
+ {
+  "id": 213,
+  "at": "And tell us in",
+  "desc": "And tell us in the comments. Which of these speeds surprised you the most?",
+  "text": "And tell us in the comments. Which of these speeds surprised you the most?",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "scene213-solar-planets",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 213
+ },
+ {
+  "id": 214,
+  "at": "Ask us any science",
+  "desc": "Ask us any science question you have. We read every comment.",
+  "text": "Ask us any science question you have. We read every comment.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "nasa_PIA21949",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 214
+ },
+ {
+  "id": 215,
+  "at": "And next time: what",
+  "desc": "And next time: what was it like to be alive on the worst day in the history of l",
+  "text": "And next time: what was it like to be alive on the worst day in the history of life on Earth?",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "scene215-planet-earth",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 215
+ }
+]
