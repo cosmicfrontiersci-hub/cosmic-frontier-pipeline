@@ -3,6 +3,7 @@ topic: GPS needs relativity
 playlist: quantum
 thumb: HEAD AGES FASTER
 thumbscene: spacetime:steady
+next: The most distant machine ever built is alone in the dark. What is it still telling us?
 p1: Time does not run at the same speed everywhere. It runs faster on a mountain than on a beach, and faster at your head than at your feet. This has been measured, and your phone depends on it.
 p2: From a staircase experiment to GPS satellites and the edge of a black hole, this is what time really does.
 tags: time dilation, relativity explained, gps relativity, einstein, why time slows down, atomic clock, gravity and time, black hole time, general relativity, special relativity, physics explained, science documentary, muons, space, science
