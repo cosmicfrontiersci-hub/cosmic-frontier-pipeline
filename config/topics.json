@@ -525,6 +525,33 @@
     "Neutrinos from the explosion were detected 3 hours before visible light."
    ],
    "source": "auto-grown 2026-12-29, fact-checked"
+  },
+  {
+   "topic": "Mars\u2019 Moons Origin Mystery",
+   "facts": [
+    "Phobos orbits Mars at just 6,000 km, closer than any other moon to its planet",
+    "Deimos is only 12 km across, making it one of the smallest known moons",
+    "Both moons are thought to be captured asteroids from the asteroid belt, a hypothesis supported by their composition similar to carbonaceous chondrite meteorites"
+   ],
+   "source": "auto-grown 2026-12-30, fact-checked"
+  },
+  {
+   "topic": "The Fastest Planetary Wind",
+   "facts": [
+    "Neptune\u2019s equatorial wind speeds reach 2,100 km/h, the fastest in the Solar System",
+    "These supersonic jets were first measured by Voyager 2 in 1989",
+    "The winds are driven by internal heat escaping faster than solar heating"
+   ],
+   "source": "auto-grown 2026-12-30, fact-checked"
+  },
+  {
+   "topic": "The First Planet Discovered by Microlensing",
+   "facts": [
+    "OGLE\u20112005\u2011BLG\u2011390Lb was detected in 2005 using gravitational microlensing",
+    "The method measured a planet 5.5 times Earth\u2019s mass orbiting a star 4,000 light\u2011years away",
+    "Microlensing can find planets in wide orbits that other techniques miss"
+   ],
+   "source": "auto-grown 2026-12-30, fact-checked"
   }
  ],
  "quantum": [
@@ -1024,6 +1051,33 @@
     "Stephen Hawking derived this temperature in 1974, linking quantum mechanics with general relativity"
    ],
    "source": "auto-grown 2026-12-29, fact-checked"
+  },
+  {
+   "topic": "Cosmic Microwave Background Temperature",
+   "facts": [
+    "CMB has a black\u2011body temperature of 2.725 K",
+    "Its photons were released ~380,000 years after the Big Bang",
+    "The dipole anisotropy shows Earth moves 369 km/s relative to the CMB"
+   ],
+   "source": "auto-grown 2026-12-30, fact-checked"
+  },
+  {
+   "topic": "Neutrino Oscillation Discovery",
+   "facts": [
+    "Super\u2011Kamiokande observed flavor change in 1998, proving neutrinos have mass",
+    "Mass\u2011squared differences are \u0394m\u00b2\u2081\u2082\u22487.5\u00d710\u207b\u2075 eV\u00b2 and |\u0394m\u00b2\u2083\u2082|\u22482.5\u00d710\u207b\u00b3 eV\u00b2",
+    "Three mixing angles (\u03b8\u2081\u2082,\u03b8\u2082\u2083,\u03b8\u2081\u2083) are all non\u2011zero"
+   ],
+   "source": "auto-grown 2026-12-30, fact-checked"
+  },
+  {
+   "topic": "Planck Length as Smallest Measurable Scale",
+   "facts": [
+    "Planck length \u2113\u209a = \u221a(\u0127G/c\u00b3) \u22481.616\u00d710\u207b\u00b3\u2075 m",
+    "It sets the scale where quantum gravity effects become significant",
+    "Current particle accelerators reach ~10\u207b\u00b9\u2079 m, 16 orders of magnitude larger"
+   ],
+   "source": "auto-grown 2026-12-30, fact-checked"
   }
  ],
  "everyday": [
@@ -1440,6 +1494,15 @@
     "The resulting temperature drop can be 3\u20135 \u00b0C on skin, making rain feel colder than dry air at the same ambient temperature"
    ],
    "source": "auto-grown 2026-12-29, fact-checked"
+  },
+  {
+   "topic": "How a Refrigerator Keeps Food Cold",
+   "facts": [
+    "A refrigerator uses a vapor-compression cycle with refrigerant that evaporates at ~-15 \u00b0C to absorb heat",
+    "The compressor raises the refrigerant pressure to ~15 bar, raising its temperature above 40 \u00b0C for heat rejection",
+    "Modern units achieve an Energy Efficiency Ratio (EER) of 12\u201314, meaning 12 BTU of cooling per watt of electricity"
+   ],
+   "source": "auto-grown 2026-12-30, fact-checked"
   }
  ]
 }
