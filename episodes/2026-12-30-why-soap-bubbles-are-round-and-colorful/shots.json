@@ -1,0 +1,208 @@
+[
+ {
+  "id": 1,
+  "at": "What if a tiny",
+  "desc": "What if a tiny soap bubble could show the universe\u2019s colors?",
+  "text": "What if a tiny soap bubble could show the universe\u2019s colors?",
+  "queries": [
+   [
+    "pixabay_video",
+    "soap bubble"
+   ],
+   [
+    "pixabay_photo",
+    "soap bubble"
+   ]
+  ],
+  "label": "Bubble as universe",
+  "scene": {
+   "type": "bubbles",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "pick": "scene1-bubbles-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Grab a bubble and",
+  "desc": "Grab a bubble and watch it become a perfect sphere.",
+  "text": "Grab a bubble and watch it become a perfect sphere.",
+  "queries": [
+   [
+    "pixabay_video",
+    "soap bubble"
+   ],
+   [
+    "pixabay_photo",
+    "soap bubble"
+   ]
+  ],
+  "label": "Perfect sphere",
+  "scene": {
+   "type": "bubbles",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "pick": "pxi824558",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "Surface tension pulls the",
+  "desc": "Surface tension pulls the skin tight, making the bubble\u2019s surface as small as po",
+  "text": "Surface tension pulls the skin tight, making the bubble\u2019s surface as small as possible.",
+  "queries": [
+   [
+    "pixabay_video",
+    "surface tension"
+   ],
+   [
+    "pixabay_photo",
+    "surface tension"
+   ]
+  ],
+  "label": "Surface tension tight",
+  "scene": {
+   "type": "touch",
+   "mode": "repel"
+  },
+  "use": "scene",
+  "pick": "scene3-touch-repel",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "A sphere has the",
+  "desc": "A sphere has the smallest area for a given volume, so the bubble keeps its shape",
+  "text": "A sphere has the smallest area for a given volume, so the bubble keeps its shape.",
+  "queries": [],
+  "label": "Sphere minimal area",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "pick": "scene4-scale-zoomout",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "The thin film is",
+  "desc": "The thin film is only a few microns thick.",
+  "text": "The thin film is only a few microns thick.",
+  "queries": [
+   [
+    "pixabay_video",
+    "thin film microscope"
+   ],
+   [
+    "pixabay_photo",
+    "thin film microscope"
+   ]
+  ],
+  "label": "Micron thin film",
+  "scene": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "pick": "scene5-atom-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Light bounces off the",
+  "desc": "Light bounces off the front and back of the film, and the waves interfere.",
+  "text": "Light bounces off the front and back of the film, and the waves interfere.",
+  "queries": [
+   [
+    "pixabay_video",
+    "light interference film"
+   ],
+   [
+    "pixabay_photo",
+    "light interference film"
+   ]
+  ],
+  "label": "Light interference",
+  "scene": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "use": "scene",
+  "pick": "scene6-wave-light",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "This interference gives the",
+  "desc": "This interference gives the bubble its rainbow colors.",
+  "text": "This interference gives the bubble its rainbow colors.",
+  "queries": [],
+  "label": "Rainbow colors",
+  "scene": {
+   "type": "prism",
+   "mode": "split"
+  },
+  "use": "scene",
+  "pick": "scene7-prism-split",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [],
+  "label": "Subscribe reminder",
+  "scene": null,
+  "use": "scene",
+  "pick": "scene8-bubbles-steady",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [],
+  "label": "Watch full video",
+  "scene": null,
+  "use": "scene",
+  "pick": "scene9-gas-pressure",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. What if a tiny soap bubble could show the universe\u2019s col",
+  "text": "Ask it in the comments. What if a tiny soap bubble could show the universe\u2019s colors?",
+  "queries": [],
+  "label": "Ask questions",
+  "scene": null,
+  "use": "scene",
+  "pick": "scene10-water-liquid",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]

@@ -1,0 +1,637 @@
+[
+ {
+  "text": "What",
+  "start": 0.1,
+  "end": 0.336
+ },
+ {
+  "text": "if",
+  "start": 0.35,
+  "end": 0.447
+ },
+ {
+  "text": "a",
+  "start": 0.461,
+  "end": 0.517
+ },
+ {
+  "text": "tiny",
+  "start": 0.531,
+  "end": 0.906
+ },
+ {
+  "text": "soap",
+  "start": 0.919,
+  "end": 1.239
+ },
+ {
+  "text": "bubble",
+  "start": 1.253,
+  "end": 1.531
+ },
+ {
+  "text": "could",
+  "start": 1.544,
+  "end": 1.683
+ },
+ {
+  "text": "show",
+  "start": 1.697,
+  "end": 1.933
+ },
+ {
+  "text": "the",
+  "start": 1.947,
+  "end": 2.031
+ },
+ {
+  "text": "universe\u2019s",
+  "start": 2.044,
+  "end": 2.739
+ },
+ {
+  "text": "colors",
+  "start": 2.753,
+  "end": 3.322
+ },
+ {
+  "text": "Grab",
+  "start": 3.731,
+  "end": 4.05
+ },
+ {
+  "text": "a",
+  "start": 4.064,
+  "end": 4.119
+ },
+ {
+  "text": "bubble",
+  "start": 4.133,
+  "end": 4.536
+ },
+ {
+  "text": "and",
+  "start": 4.564,
+  "end": 4.675
+ },
+ {
+  "text": "watch",
+  "start": 4.689,
+  "end": 4.939
+ },
+ {
+  "text": "it",
+  "start": 4.953,
+  "end": 5.022
+ },
+ {
+  "text": "become",
+  "start": 5.036,
+  "end": 5.314
+ },
+ {
+  "text": "a",
+  "start": 5.328,
+  "end": 5.397
+ },
+ {
+  "text": "perfect",
+  "start": 5.411,
+  "end": 5.911
+ },
+ {
+  "text": "sphere",
+  "start": 5.925,
+  "end": 6.411
+ },
+ {
+  "text": "Surface",
+  "start": 6.814,
+  "end": 7.356
+ },
+ {
+  "text": "tension",
+  "start": 7.369,
+  "end": 7.8
+ },
+ {
+  "text": "pulls",
+  "start": 7.814,
+  "end": 8.106
+ },
+ {
+  "text": "the",
+  "start": 8.119,
+  "end": 8.231
+ },
+ {
+  "text": "skin",
+  "start": 8.244,
+  "end": 8.592
+ },
+ {
+  "text": "tight",
+  "start": 8.606,
+  "end": 8.939
+ },
+ {
+  "text": "making",
+  "start": 9.342,
+  "end": 9.675
+ },
+ {
+  "text": "the",
+  "start": 9.689,
+  "end": 9.772
+ },
+ {
+  "text": "bubble\u2019s",
+  "start": 9.786,
+  "end": 10.217
+ },
+ {
+  "text": "surface",
+  "start": 10.231,
+  "end": 10.717
+ },
+ {
+  "text": "as",
+  "start": 10.731,
+  "end": 10.869
+ },
+ {
+  "text": "small",
+  "start": 10.883,
+  "end": 11.3
+ },
+ {
+  "text": "as",
+  "start": 11.314,
+  "end": 11.425
+ },
+ {
+  "text": "possible",
+  "start": 11.439,
+  "end": 12.092
+ },
+ {
+  "text": "A",
+  "start": 12.494,
+  "end": 12.675
+ },
+ {
+  "text": "sphere",
+  "start": 12.689,
+  "end": 13.092
+ },
+ {
+  "text": "has",
+  "start": 13.106,
+  "end": 13.286
+ },
+ {
+  "text": "the",
+  "start": 13.3,
+  "end": 13.397
+ },
+ {
+  "text": "smallest",
+  "start": 13.411,
+  "end": 14.036
+ },
+ {
+  "text": "area",
+  "start": 14.05,
+  "end": 14.467
+ },
+ {
+  "text": "for",
+  "start": 14.481,
+  "end": 14.689
+ },
+ {
+  "text": "a",
+  "start": 14.703,
+  "end": 14.758
+ },
+ {
+  "text": "given",
+  "start": 14.772,
+  "end": 15.064
+ },
+ {
+  "text": "volume",
+  "start": 15.078,
+  "end": 15.564
+ },
+ {
+  "text": "so",
+  "start": 15.953,
+  "end": 16.05
+ },
+ {
+  "text": "the",
+  "start": 16.064,
+  "end": 16.161
+ },
+ {
+  "text": "bubble",
+  "start": 16.175,
+  "end": 16.522
+ },
+ {
+  "text": "keeps",
+  "start": 16.536,
+  "end": 16.8
+ },
+ {
+  "text": "its",
+  "start": 16.814,
+  "end": 16.953
+ },
+ {
+  "text": "shape",
+  "start": 16.967,
+  "end": 17.425
+ },
+ {
+  "text": "The",
+  "start": 17.828,
+  "end": 18.05
+ },
+ {
+  "text": "thin",
+  "start": 18.064,
+  "end": 18.369
+ },
+ {
+  "text": "film",
+  "start": 18.383,
+  "end": 18.772
+ },
+ {
+  "text": "is",
+  "start": 18.883,
+  "end": 19.064
+ },
+ {
+  "text": "only",
+  "start": 19.092,
+  "end": 19.439
+ },
+ {
+  "text": "a",
+  "start": 19.453,
+  "end": 19.522
+ },
+ {
+  "text": "few",
+  "start": 19.536,
+  "end": 19.772
+ },
+ {
+  "text": "microns",
+  "start": 19.786,
+  "end": 20.314
+ },
+ {
+  "text": "thick",
+  "start": 20.328,
+  "end": 20.689
+ },
+ {
+  "text": "Light",
+  "start": 21.092,
+  "end": 21.397
+ },
+ {
+  "text": "bounces",
+  "start": 21.411,
+  "end": 21.842
+ },
+ {
+  "text": "off",
+  "start": 21.856,
+  "end": 21.981
+ },
+ {
+  "text": "the",
+  "start": 21.994,
+  "end": 22.078
+ },
+ {
+  "text": "front",
+  "start": 22.092,
+  "end": 22.508
+ },
+ {
+  "text": "and",
+  "start": 22.717,
+  "end": 22.828
+ },
+ {
+  "text": "back",
+  "start": 22.842,
+  "end": 23.175
+ },
+ {
+  "text": "of",
+  "start": 23.189,
+  "end": 23.258
+ },
+ {
+  "text": "the",
+  "start": 23.272,
+  "end": 23.356
+ },
+ {
+  "text": "film",
+  "start": 23.369,
+  "end": 23.8
+ },
+ {
+  "text": "and",
+  "start": 24.175,
+  "end": 24.231
+ },
+ {
+  "text": "the",
+  "start": 24.244,
+  "end": 24.342
+ },
+ {
+  "text": "waves",
+  "start": 24.356,
+  "end": 24.647
+ },
+ {
+  "text": "interfere",
+  "start": 24.661,
+  "end": 25.244
+ },
+ {
+  "text": "This",
+  "start": 25.647,
+  "end": 25.939
+ },
+ {
+  "text": "interference",
+  "start": 25.953,
+  "end": 26.619
+ },
+ {
+  "text": "gives",
+  "start": 26.633,
+  "end": 26.842
+ },
+ {
+  "text": "the",
+  "start": 26.856,
+  "end": 26.967
+ },
+ {
+  "text": "bubble",
+  "start": 26.994,
+  "end": 27.383
+ },
+ {
+  "text": "its",
+  "start": 27.397,
+  "end": 27.564
+ },
+ {
+  "text": "rainbow",
+  "start": 27.578,
+  "end": 28.008
+ },
+ {
+  "text": "colors",
+  "start": 28.022,
+  "end": 28.578
+ },
+ {
+  "text": "Like",
+  "start": 28.981,
+  "end": 29.258
+ },
+ {
+  "text": "this",
+  "start": 29.272,
+  "end": 29.703
+ },
+ {
+  "text": "subscribe",
+  "start": 29.953,
+  "end": 30.536
+ },
+ {
+  "text": "and",
+  "start": 30.897,
+  "end": 30.994
+ },
+ {
+  "text": "tap",
+  "start": 31.008,
+  "end": 31.328
+ },
+ {
+  "text": "the",
+  "start": 31.342,
+  "end": 31.439
+ },
+ {
+  "text": "bell",
+  "start": 31.453,
+  "end": 31.744
+ },
+ {
+  "text": "so",
+  "start": 31.8,
+  "end": 31.939
+ },
+ {
+  "text": "you",
+  "start": 31.953,
+  "end": 32.078
+ },
+ {
+  "text": "never",
+  "start": 32.092,
+  "end": 32.369
+ },
+ {
+  "text": "miss",
+  "start": 32.383,
+  "end": 32.592
+ },
+ {
+  "text": "the",
+  "start": 32.606,
+  "end": 32.703
+ },
+ {
+  "text": "next",
+  "start": 32.717,
+  "end": 33.064
+ },
+ {
+  "text": "mystery",
+  "start": 33.078,
+  "end": 33.633
+ },
+ {
+  "text": "and",
+  "start": 33.925,
+  "end": 34.092
+ },
+ {
+  "text": "watch",
+  "start": 34.106,
+  "end": 34.356
+ },
+ {
+  "text": "the",
+  "start": 34.369,
+  "end": 34.481
+ },
+ {
+  "text": "full",
+  "start": 34.494,
+  "end": 34.842
+ },
+ {
+  "text": "video",
+  "start": 34.856,
+  "end": 35.3
+ },
+ {
+  "text": "through",
+  "start": 35.314,
+  "end": 35.481
+ },
+ {
+  "text": "the",
+  "start": 35.494,
+  "end": 35.619
+ },
+ {
+  "text": "link",
+  "start": 35.633,
+  "end": 35.939
+ },
+ {
+  "text": "in",
+  "start": 35.953,
+  "end": 36.022
+ },
+ {
+  "text": "the",
+  "start": 36.036,
+  "end": 36.119
+ },
+ {
+  "text": "description",
+  "start": 36.133,
+  "end": 36.744
+ },
+ {
+  "text": "Got",
+  "start": 37.252,
+  "end": 37.46
+ },
+ {
+  "text": "a",
+  "start": 37.474,
+  "end": 37.516
+ },
+ {
+  "text": "science",
+  "start": 37.53,
+  "end": 37.933
+ },
+ {
+  "text": "question",
+  "start": 37.946,
+  "end": 38.405
+ },
+ {
+  "text": "Ask",
+  "start": 38.813,
+  "end": 39.202
+ },
+ {
+  "text": "it",
+  "start": 39.216,
+  "end": 39.299
+ },
+ {
+  "text": "in",
+  "start": 39.313,
+  "end": 39.383
+ },
+ {
+  "text": "the",
+  "start": 39.396,
+  "end": 39.48
+ },
+ {
+  "text": "comments",
+  "start": 39.494,
+  "end": 40.174
+ },
+ {
+  "text": "What",
+  "start": 40.577,
+  "end": 40.813
+ },
+ {
+  "text": "if",
+  "start": 40.827,
+  "end": 40.924
+ },
+ {
+  "text": "a",
+  "start": 40.938,
+  "end": 40.994
+ },
+ {
+  "text": "tiny",
+  "start": 41.008,
+  "end": 41.383
+ },
+ {
+  "text": "soap",
+  "start": 41.396,
+  "end": 41.716
+ },
+ {
+  "text": "bubble",
+  "start": 41.73,
+  "end": 42.008
+ },
+ {
+  "text": "could",
+  "start": 42.021,
+  "end": 42.16
+ },
+ {
+  "text": "show",
+  "start": 42.174,
+  "end": 42.41
+ },
+ {
+  "text": "the",
+  "start": 42.424,
+  "end": 42.508
+ },
+ {
+  "text": "universe\u2019s",
+  "start": 42.521,
+  "end": 43.216
+ },
+ {
+  "text": "colors",
+  "start": 43.23,
+  "end": 43.799
+ }
+]
