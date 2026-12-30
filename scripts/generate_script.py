@@ -579,12 +579,36 @@ COSMIC = re.compile(r"galax|nebula|black hole|sun\b|moon|mars|jupiter|saturn|ven
                     r"hubble|webb|telescope|earth from space|solar|star|space|cosmic|universe|cluster|pulsar|quasar|eclipse|radio|atom|particle")
 
 
+# Real things a camera can film: named in a sentence of a hand-written script -> a photo of exactly that (query on the right).
+PHOTOS = [(rf"\\b({k})\\b", q) for k, q in {
+    "dinosaurs?|tyrannosaurus|triceratops": "dinosaur skeleton", "fossils?|bones": "fossil", "ferns?": "fern", "crocodiles?": "crocodile", "turtles?": "turtle", "frogs?": "frog", "sharks?": "shark", "snakes": "snake",
+    "feathers?": "feather", "birds?|geese": "birds flying", "eagles?": "eagle", "albatross|swift": "seagull flying", "ants?": "ant macro", "spiders?": "spider", "beetles?": "beetle", "bees?": "bee", "fly|flies": "fly insect", "elephants?": "elephant",
+    "pond": "pond", "waterfall": "waterfall", "ocean|sea": "ocean waves", "beach|shore": "beach", "river|rivers": "river", "rain": "rain", "snow|snowflakes?": "snowflake", "iceberg|icebergs": "iceberg", "volcanoes|volcano": "volcano eruption",
+    "lightning": "lightning", "thunder|storms?|thunderstorm": "thunderstorm", "rainbow": "rainbow", "mountains?|everest": "mountain peak", "desert": "desert", "forests?|jungles?": "forest", "trees?": "tree", "caves?": "cave", "mine|mines": "mine tunnel",
+    "bananas?": "banana", "bread": "bread", "rice": "rice grains", "coffee": "coffee cup", "tea": "tea cup", "potatoes": "potatoes", "nuts": "nuts", "cake": "cake", "eggs?": "egg", "salt": "salt crystals", "sugar": "sugar cubes",
+    "airplanes?|passenger plane|big plane|planes": "airplane flying", "wings?": "airplane wing", "helicopters?": "helicopter", "rockets?|launch": "rocket launch", "satellites?": "satellite", "space station": "space station", "astronauts?": "astronaut",
+    "telescopes?": "telescope observatory", "antennas?|radio telescope": "radio telescope", "microscopes?": "microscope", "laboratory|laboratories": "laboratory", "lasers?": "laser", "magnets?|compass": "compass", "clocks?|watch": "clock", "pendulums?": "pendulum",
+    "paper": "paper", "chess|chessboard": "chess board", "coins?|cents?": "coins", "money|dollars?": "money", "books?|notebook": "book", "candles?": "candle", "smoke": "smoke", "fire|flames?": "fire flame", "mirrors?": "mirror", "glass": "glass", "gold|ring": "gold", "diamonds?": "diamond",
+    "guitar|strings": "guitar strings", "bells?": "bell", "drums?": "drum", "violin": "violin", "bridge": "bridge", "train|trains": "train", "ship|ships|boat": "ship sea", "submarine": "submarine", "bicycles?": "bicycle", "spoon": "spoon", "kitchen": "kitchen", "oven": "oven",
+    "computers?|chips?": "computer chip", "phone": "smartphone", "cables?": "cable", "battery|batteries": "battery", "power plant": "power plant", "x rays?|x ray": "x-ray", "blood": "blood cells", "brain": "brain", "bacteria|bacterium": "bacteria", "cells?": "cells microscope", "dna|genes": "dna",
+    "balloons?": "balloon", "bubbles?": "soap bubble", "pebbles?|stones?": "pebbles", "sand": "sand", "clay": "clay", "granite": "granite", "crystals?": "crystal", "sponge": "sponge", "leaf|leaves": "leaf", "seeds?": "seeds", "flowers?": "flower", "grass": "grass", "plants?": "green plant",
+    "fish": "fish", "mice|mouse": "mouse animal", "library": "library", "church|castles?": "castle", "city|cities": "city skyline", "earthquakes?": "seismograph", "tsunami|waves": "ocean waves", "ice": "ice", "frost|freez\\w+": "frost", "steam": "steam", "sunset|sunrise": "sunset"}.items()]
+
+
+def named_photos(text):
+    """Up to two photo queries for the things this sentence names, in the order they are spoken."""
+    hits = sorted((m.start(), q) for rx, q in PHOTOS for m in [re.search(rx, text, re.I)] if m)
+    return list(dict.fromkeys(q for _, q in hits))[:2]
+
+
 def write_episode(slug, kind, data, publish_at, playlist, fmt):
     ep = episode_dir(slug)
     script = data["script"].strip()
     (ep / "script.txt").write_text(script + "\n")
     chunks = chunk_script(script, 12 if fmt == "short" else 13)
-    qs = shot_queries(chunks, data.get("title", slug))
+    # hand-written scripts: no AI guessing. Every picture comes from the words of the sentence or the paragraph's own scene, and is reviewed on a storyboard.
+    qs = [(named_photos(c), "", None, "footage") for c in chunks] if data.get("_scenes") else shot_queries(chunks, data.get("title", slug))
+    paras = []
     if data.get("_scenes"):  # hand-picked scene per paragraph: used when the AI gave none or suggested one that is off the subject
         norm = lambda x: re.sub(r"[^a-z0-9 ]", "", x.lower())
         import scenes
@@ -593,7 +617,8 @@ def write_episode(slug, kind, data, publish_at, playlist, fmt):
         for c, (q, label, scene, use) in zip(chunks, qs):
             hit = next((sc for t, sc in para if norm(c)[:40] in t), last)
             last = hit
-            fixed.append((q, label, scene or scenes.pick(c) or hit, "scene" if not label else use))
+            fixed.append((q, label, scene or scenes.pick(c) or hit, "footage" if q else "scene"))
+            paras.append(hit)
         qs = fixed
     shots = []
     for i, (c, (q, label, scene, use)) in enumerate(zip(chunks, qs), 1):
@@ -604,7 +629,7 @@ def write_episode(slug, kind, data, publish_at, playlist, fmt):
                 v = next((vs for k, vs in NASA_VARIANTS.items() if k in x.lower()), None)
                 qq.append(["nasa_image", v[i % len(v)] if v and len(x.split()) <= 2 else x])
         shots.append({"id": i, "at": at, "desc": c[:80], "text": c, "queries": qq, "label": label or (q[0] if q else ""),
-                      "scene": scene, "use": use})
+                      "scene": scene, "use": use, **({"para": paras[i - 1]} if paras and paras[i - 1] else {})})
     (ep / "shots.json").write_text(json.dumps(shots, indent=1))
     tags_line = " ".join(dict.fromkeys(["#space", "#science", "#physics", "#universe"] +
                                        ["#" + re.sub(r"[^A-Za-z0-9]", "", h.lstrip("#")) for h in data.get("hashtags", [])][:3] +
@@ -614,7 +639,7 @@ def write_episode(slug, kind, data, publish_at, playlist, fmt):
             "privacy": "private", "publishAt": publish_at, "playlist": playlist, "slot": kind,
             "thumb_words": data.get("thumb_words", ""), "generated_by": "llm-chain"}
     if data.get("_hand"):
-        meta.update(section_cards=False, voice_rate=data.get("_rate"), thumb_scene=data.get("_thumb_scene"), generated_by="hand-written")
+        meta.update(section_cards=False, voice_rate=data.get("_rate"), board=data.get("_board"), thumb_scene=data.get("_thumb_scene"), generated_by="hand-written")
     if data.get("chapters"):
         meta["chapters"] = [{"at": c["at"], "title": c["title"]} for c in data["chapters"]]
     (ep / "metadata.json").write_text(json.dumps(meta, indent=1))

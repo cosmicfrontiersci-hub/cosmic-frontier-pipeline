@@ -25,3 +25,4 @@ episodes/*/thumb.html
 # raw benchmark data (summary lives in docs/benchmark-research.md)
 research/
 tts_cache/
+boards/

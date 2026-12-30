@@ -370,17 +370,25 @@ def scene_for(s, title, theme, dur, fmt, seen):
     import scenes
     text = s.get("text") or s.get("desc", "")
     cta = bool(CTA.search(text))
-    opts = [] if cta else [scenes.clean(s.get("scene")), scenes.pick(text), scenes.pick((s.get("label") or "") + " " + " ".join(q for _, q in s["queries"]))]
-    main = scenes.pick(title)  # the video's own subject
-    opts = [o for o in opts if o]
-    opts += [main] if main else []
-    for o in list(opts[:1]) + [main]:
+    para = scenes.clean(s.get("para"))  # hand-written scripts: the scene chosen for this paragraph leads
+    said = scenes.pick(text)
+    if cta:
+        opts = [para]
+    elif para:  # other scenes only if they show the paragraph's subject or something the sentence itself names
+        near = {para["type"]} | {o["type"] for o in scenes.related(para)}
+        ai = scenes.clean(s.get("scene"))
+        opts = [said if said and said["type"] not in ("scale", "spin", "vacuum") else None, para, ai if ai and ai["type"] in near else None]
+    else:
+        opts = [scenes.clean(s.get("scene")), said, scenes.pick((s.get("label") or "") + " " + " ".join(q for _, q in s["queries"]))]
+    main = None if para else scenes.pick(title)  # the video's own subject
+    opts = [o for o in opts if o] + ([main] if main else [])
+    for o in [para] if para else list(opts[:1]) + [main]:
         opts += scenes.related(o)
     if not opts:
         key = next((k for k in THEME_SCENES if k in (theme or "").lower()), "everyday")
         opts = [scenes.clean(x) for x in THEME_SCENES[key]]
     opts = [o for i, o in enumerate(opts) if o and o not in opts[:i]]
-    gap = 2 if fmt == "short" else 5
+    gap = 2 if fmt == "short" else 3 if para else 5
     names = [o["type"] + ":" + o["mode"] for o in opts]
     types = [x.split(":")[0] for x in seen[-gap:]]
     i = next((i for i, n in enumerate(names) if n.split(":")[0] not in types), None)
@@ -406,6 +414,50 @@ def relevant(c, s):
     return bool(want & have)
 
 
+# ---------- hand-reviewed NASA pictures (config/nasa_library.json), chosen by what the sentence names ----------
+LIB_WORDS = [  # (group, pattern): first match wins, specific before general
+    ("titan", r"\btitan\b|kraken|methane (sea|lake|rain)|huygens"), ("europa", r"\beuropa\b"), ("enceladus", r"enceladus"), ("saturn", r"\bsaturn"), ("jupiter", r"\bjupiter|great red spot"),
+    ("venus", r"\bvenus\b"), ("mars", r"\bmars\b|martian"), ("comet", r"\bcomet"), ("crater", r"\bcrater"), ("volcano", r"\bvolcano|\blava\b|eruption"), ("aurora", r"\baurora|northern lights"),
+    ("ice", r"antarctic|glacier|ice sheet|himalaya|north pole|south pole"), ("hurricane", r"hurricane|\bclouds\b|\bocean currents"), ("blackhole", r"giant black hole|supermassive|heart of (the|our|a) galaxy"),
+    ("remnant", r"supernova|exploding star|stars? (that )?(had |have |has )?explode|crab nebula|dead star|death of a star"), ("redgiant", r"red giant|dying star|stars? (die|dies)\b|white dwarf"),
+    ("nebula", r"nebula|orion|cloud of (gas|dust)|clouds? collapsed|new (stars|suns)|stars? (is|are|was|were) born"), ("collide", r"andromeda.*(milky|collid|crash|merge)|galaxies.*(collid|crash|merge)"),
+    ("milkyway", r"milky way|our galaxy|the galaxy\b"), ("deepfield", r"billions? of galaxies|distant galax|clusters? of galaxies|dark matter|visible universe|whole universe|entire universe|early universe"),
+    ("spiral", r"galax|andromeda"), ("cluster", r"\bstars\b"), ("moon", r"\bmoon\b|lunar"), ("sun", r"\bsun\b|solar|sunlight"), ("earthnight", r"cities|night side|horizon|sunrise|sunset|atmosphere"),
+    ("earth", r"\bearth\b|our planet|the planet\b")]
+LIB_SCENE = {"planet:venus": "venus", "planet:mars": "mars", "planet:jupiter": "jupiter", "planet:saturn": "saturn", "planet:moon": "moon", "planet:earth": "earthnight", "star:burn": "sun", "star:explode": "remnant",
+             "galaxy:spiral": "spiral", "galaxy:collide": "collide", "expansion:stretch": "deepfield", "comet:steady": "comet", "blackhole:still": "blackhole", "scatter:blue": "earthnight"}
+_lib = None
+
+
+def lib_pick(text, scene, title, here, count, shot_no, past):
+    """A real NASA picture for this sentence: by the words in it, else by the subject of its paragraph."""
+    global _lib
+    if _lib is None:
+        try:
+            _lib = json.loads((EPISODES.parent / "config" / "nasa_library.json").read_text())
+        except Exception:
+            _lib = {}
+    g = next((g for g, rx in LIB_WORDS if re.search(rx, text, re.I)), None) or LIB_SCENE.get(f"{(scene or {}).get('type')}:{(scene or {}).get('mode')}")
+    for name in [g, {"earth": "earthnight", "blackhole": "spiral", "enceladus": "saturn", "aurora": "earthnight"}.get(g)]:
+        pool = [c for c in _lib.get(name, []) if shot_no - here.get(c["id"], -99) > 60 and count.get(c["id"], 0) < 2]
+        if pool:
+            c = min(pool, key=lambda c: (count.get(c["id"], 0), past.get(c["id"], 0), sum(map(ord, c["id"] + title)) % 97))
+            return dict(c, src="nasa", kind="image", tags=[], pop=0)
+    return None
+
+
+def refresh(c):
+    """Pixabay picture links expire after a day: look the reviewed picture up again by its id."""
+    if c.get("src") != "pixabay":
+        return c
+    try:
+        h = http_json("https://pixabay.com/api/?" + urllib.parse.urlencode({"key": pixabay_key(), "id": c["id"][3:]}))["hits"][0]
+        return dict(c, url=h.get("largeImageURL") or h["webformatURL"], thumb=h.get("webformatURL"))
+    except Exception as e:
+        print(f"  (reviewed picture {c['id']} is gone: {str(e)[:60]})", flush=True)
+        return None
+
+
 def auto(slug, fmt="short"):
     """Pick footage for every shot. A picture is used only when it clearly matches the sentence (relevant words + the vision editor);
     otherwise the shot becomes an animated science scene (scenes.py), never a text card. Space footage is used only for sentences about space. Needs words.json (run tts.py first)."""
@@ -421,12 +473,19 @@ def auto(slug, fmt="short"):
     words = json.loads((ep / "words.json").read_text())
     total = round(probe_duration(ep / "voice.mp3") + TAIL, 2)
     times = shot_times(words, shots, total)
-    used = set()
+    used, past = set(), {}
     for mj in sorted(EPISODES.glob("*/media.json"), reverse=True)[:6]:  # don't reuse the last few videos' clips
         try:
-            used |= {m["file"].split("_", 1)[1].rsplit(".", 1)[0] for m in json.loads(mj.read_text())}
+            ids = {m["file"].split("_", 1)[1].rsplit(".", 1)[0] for m in json.loads(mj.read_text())}
+            used |= ids
+            past.update({i: past.get(i, 0) + 1 for i in ids})
         except Exception:
             pass
+    hand = bool(meta.get("board"))
+    board = {}
+    bf = EPISODES.parent / "config" / "storyboards" / f"{meta.get('board')}.json"
+    if hand and bf.exists():
+        board = json.loads(bf.read_text())  # sentence -> reviewed picture (null = animated scene)
     cache, cands_out, motions, here, count, nscenes, seen = {}, {}, ["in", "out", "in", "pan"], {}, {}, 0, []
 
     def search(src, q):
@@ -448,7 +507,11 @@ def auto(slug, fmt="short"):
         text = s.get("text") or s.get("desc", "")
         spacey = bool(ASTRO.search(text + " " + " ".join(q for _, q in s["queries"])))
         best, pool = None, []
-        if not CTA.search(text) and s.get("use", "footage") == "footage" and s["queries"]:
+        if shot_no and not CTA.search(text) and seen[-2:] != ["footage", "footage"]:  # real pictures and animated scenes take turns
+            best = lib_pick(text, s.get("para") or s.get("scene"), title, here, count, shot_no, past)
+        if text in board and shot_no:
+            best = board[text] and refresh(board[text])
+        elif best is None and not (hand and seen[-2:] == ["footage", "footage"]) and not CTA.search(text) and s.get("use", "footage") == "footage" and s["queries"]:
             def free(c):
                 return c["id"] not in used and shot_no - here.get(c["id"], -99) > 40 and count.get(c["id"], 0) < 2
             for src, q in s["queries"]:
@@ -456,8 +519,10 @@ def auto(slug, fmt="short"):
             pool = [(sc, c) for sc, c in pool if free(c)]
             if not spacey:  # no space pictures for a sentence that is not about space
                 pool = [(sc, c) for sc, c in pool if c["src"] != "nasa" and not ({w for t in c.get("tags", []) for w in t.split()} & ASTRO_TAGS)]
+            if hand:
+                pool = [(sc, c) for sc, c in pool if c["src"] == "pixabay" and c["kind"] == "image"]
             pool = [(sc, c) for sc, c in pool if relevant(c, s)]  # the picture must literally name what the sentence is about
-            if pool and not vision_ready():  # no picture editor: a stock photo must carry ALL words of one of this shot's queries in its tags
+            if pool:  # even with the picture editor: a stock photo must carry ALL words of one of this shot's queries in its tags
                 def covers(c):
                     have = _stems(" ".join(c.get("tags", [])))
                     return any(_stems(q) and _stems(q) <= have for _, q in s["queries"])
@@ -473,7 +538,7 @@ def auto(slug, fmt="short"):
                     break
             pool = good
             if pool:
-                vp = vision_pick(pool, s, title)
+                vp = None if hand else vision_pick(pool, s, title)
                 best = pool[0][1] if vp is None else (vp or None)
                 if vp is False:
                     print(f"  (picture editor rejected all candidates for shot {s['id']}: animated scene)", flush=True)

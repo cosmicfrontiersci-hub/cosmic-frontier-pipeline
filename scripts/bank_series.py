@@ -32,7 +32,7 @@ if __name__ == "__main__":
         if not a <= i <= b:
             continue
         d = {"title": h["title"], "script": " ".join(t for _, t in ps), "description_p1": h["p1"], "description_p2": h["p2"], "hashtags": [], "tags": [x.strip() for x in h["tags"].split(",")],
-             "thumb_words": h["thumb"], "topic": h["topic"], "chapters": [{"title": a, "at": b} for a, b in ch], "_hand": True, "_thumb_scene": h["thumbscene"], "_rate": "-13%", "_kind": "long", "_playlist": h["playlist"], "_scenes": ps}
+             "thumb_words": h["thumb"], "topic": h["topic"], "chapters": [{"title": a, "at": b} for a, b in ch], "_hand": True, "_thumb_scene": h["thumbscene"], "_rate": "-15%", "_kind": "long", "_playlist": h["playlist"], "_scenes": ps, "_board": i}
         if h.get("next") and i + 1 in S:
             d["_next"] = {"topic": S[i + 1][0]["topic"], "teaser": h["next"]}
         e = g.check(json.loads(json.dumps(d)), "long"); n = len(d["script"].split())

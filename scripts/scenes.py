@@ -24,6 +24,7 @@ MENU = {
     "planet": ["earth", "mars", "jupiter", "saturn", "moon", "ice", "venus"], "bubbles": ["steady"], "touch": ["repel"], "tunnel": ["steady"],
     "crystal": ["steady"], "galaxy": ["spiral", "collide"], "comet": ["steady"], "laser": ["moon"], "vacuum": ["steady"], "scatter": ["blue", "red"],
     "bond": ["join", "break"], "decay": ["steady"],
+    "solar": ["planets", "helix"], "turning": ["earth"], "sunpath": ["steady"], "pendulum": ["steady"], "train": ["steady"],
 }
 GUIDE = ("atom (electrons around a nucleus); gas (molecules flying: cold, hot, pressure); wave (light, sound, gravity); orbit (a moon or planet circling: steady, "
          "drift_away, fall_in); blackhole (still, infall = an object stretched as it falls in); spacetime (mass bending a grid); scale (zoom_out or zoom_in between tiny and "
@@ -34,7 +35,8 @@ GUIDE = ("atom (electrons around a nucleus); gas (molecules flying: cold, hot, p
          "entangled (two linked particles); planet (earth, mars, jupiter, saturn, moon, ice, venus); bubbles (gas rising in liquid, boiling, fizz); touch (electron clouds "
          "repel, nothing really touches); tunnel (quantum tunnelling through a wall); crystal (solid lattice vibrating); galaxy (spiral, collide); comet (tail blown by "
          "sunlight); laser (beam bounced off the Moon, measuring distance); vacuum (empty space flickering, two plates pushed together); scatter (sunlight scattered by air: "
-         "blue, red). Use scale ONLY when the sentence compares sizes, spin ONLY when something rotates, vacuum ONLY for empty space; bond (molecules join or break: glue, soap, chemistry); decay (radioactive atom shoots out a particle)")
+         "blue, red). Use scale ONLY when the sentence compares sizes, spin ONLY when something rotates, vacuum ONLY for empty space; bond (molecules join or break: glue, soap, chemistry); decay (radioactive atom shoots out a particle); solar (planets = planets circling the Sun, helix = the Sun flies on and the planets wind around its path); "
+         "turning (the Earth spinning with a person marked on it); sunpath (the Sun circling the Milky Way); pendulum (a swinging pendulum whose plane turns); train (relative motion: a passenger in a moving train)")
 
 KEYS = [  # (pattern, type, mode): first match wins
     (r"spaghett|stretch.*black hole|fall.*(into|in) a black hole|tidal", "blackhole", "infall"), (r"black hole|event horizon", "blackhole", "still"),
@@ -46,7 +48,8 @@ KEYS = [  # (pattern, type, mode): first match wins
     (r"andromeda|galax.*(collid|merge)", "galaxy", "collide"), (r"galax|milky way", "galaxy", "spiral"), (r"comet", "comet", "steady"),
     (r"planck|smallest (distance|length)|physics breaks", "atom", "steady"), (r"asteroid|impact|crater|dinosaur|meteor", "impact", "asteroid"), (r"collid|smash", "impact", "particles"),
     (r"saturn", "planet", "saturn"), (r"jupiter", "planet", "jupiter"), (r"\bmars\b", "planet", "mars"), (r"venus", "planet", "venus"),
-    (r"moon.*(away|drift|reced|farther)", "orbit", "drift_away"), (r"orbit|circl", "orbit", "steady"), (r"\bmoon\b|lunar", "planet", "moon"),
+    (r"moon.*(away|drift|reced|farther)", "orbit", "drift_away"), (r"pendulum", "pendulum", "steady"), (r"around the galaxy|center of the (galaxy|milky way)", "sunpath", "steady"), (r"around the sun|solar system|\bplanets\b", "solar", "planets"),
+    (r"\btrain\b|compared to|passenger", "train", "steady"), (r"earth (turns|spins|is spinning|rotates)|equator|turning (of the )?(earth|world)", "turning", "earth"), (r"orbit|circl", "orbit", "steady"), (r"\bmoon\b|lunar", "planet", "moon"),
     (r"sky|sunset|scatter", "scatter", "blue"), (r"prism|rainbow|colou?rs? of light|spectrum|mirror", "prism", "split"),
     (r"\bsun\b|\bstars?\b|solar", "star", "burn"),
     (r"skater|spin|angular momentum|rotat", "spin", "pull_in"), (r"static|spark|lightning|shock", "charge", "spark"), (r"magnet", "magnet", "steady"),
@@ -62,16 +65,17 @@ KEYS = [  # (pattern, type, mode): first match wins
 
 
 # scenes that honestly illustrate the same subject: used for variety instead of unrelated filler
-RELATED = {"spin": ["spin:steady", "orbit:steady", "star:pulsar"], "clocks": ["stream:through", "spacetime:steady", "laser:moon"], "stream": ["clocks:different", "atom:steady", "star:burn"],
+RELATED = {"solar": ["solar:helix", "solar:planets", "star:burn", "planet:earth"], "turning": ["planet:earth", "solar:planets"], "sunpath": ["galaxy:spiral", "solar:helix"], "pendulum": ["turning:earth", "fall:steady"],
+           "train": ["clocks:different", "solar:helix"], "spin": ["turning:earth", "spin:pull_in", "solar:planets"], "clocks": ["stream:through", "spacetime:steady", "laser:moon"], "stream": ["clocks:different", "atom:steady", "star:burn"],
            "blackhole": ["blackhole:still", "blackhole:infall", "spacetime:steady", "galaxy:spiral"], "spacetime": ["orbit:steady", "clocks:different", "blackhole:still"],
-           "charge": ["charge:spark", "charge:attract", "charge:repel", "atom:steady"], "touch": ["atom:steady", "charge:repel", "crystal:steady"], "star": ["star:burn", "decay:steady", "planet:earth"],
+           "charge": ["charge:spark", "charge:attract", "charge:repel", "atom:steady"], "touch": ["atom:steady", "charge:repel", "crystal:steady"], "star": ["star:burn", "solar:planets", "gas:hot"],
            "water": ["bond:join", "bubbles:steady", "atom:steady"], "gas": ["gas:hot", "heat:flow", "water:steam"], "heat": ["gas:hot", "crystal:steady", "gas:cold"],
-           "wave": ["wave:light", "atom:steady"], "prism": ["wave:light", "scatter:blue"], "scatter": ["wave:light", "prism:split", "planet:earth"], "orbit": ["orbit:drift_away", "spacetime:steady", "planet:moon", "planet:earth"],
-           "planet": ["orbit:steady", "scale:zoom_out"], "impact": ["orbit:fall_in", "planet:earth", "comet:steady"], "vacuum": ["wave:light", "atom:steady", "doubleslit:steady"], "atom": ["touch:repel", "wave:light", "crystal:steady"],
+           "wave": ["wave:light", "atom:steady"], "prism": ["wave:light", "scatter:blue"], "scatter": ["wave:light", "prism:split", "planet:earth"], "orbit": ["solar:planets", "spacetime:steady", "planet:earth", "turning:earth"],
+           "planet": ["solar:planets", "orbit:steady"], "impact": ["orbit:fall_in", "planet:earth", "comet:steady"], "vacuum": ["wave:light", "atom:steady", "doubleslit:steady"], "atom": ["touch:repel", "wave:light", "crystal:steady"],
            "doubleslit": ["wave:light", "atom:steady"], "tunnel": ["atom:steady", "star:burn", "doubleslit:steady"], "entangled": ["wave:light", "doubleslit:steady", "atom:steady"], "bond": ["bond:join", "bond:break", "crystal:steady", "atom:steady"],
-           "bubbles": ["gas:pressure", "water:liquid", "gas:hot"], "crystal": ["atom:steady", "bond:join", "gas:cold"], "neurons": ["charge:attract", "touch:repel"], "expansion": ["galaxy:spiral", "expansion:bang", "scale:zoom_out"],
+           "bubbles": ["gas:pressure", "water:liquid", "gas:hot"], "crystal": ["atom:steady", "bond:join", "gas:cold"], "neurons": ["charge:attract", "touch:repel"], "expansion": ["galaxy:spiral", "expansion:stretch", "wave:light"],
            "galaxy": ["galaxy:collide", "expansion:stretch", "star:burn"], "comet": ["star:burn", "orbit:steady"], "laser": ["orbit:drift_away", "planet:moon", "wave:light"], "magnet": ["charge:attract", "atom:steady"],
-           "decay": ["atom:steady", "stream:through"], "scale": ["scale:zoom_in", "expansion:stretch", "galaxy:spiral"], "fall": ["spacetime:steady", "gas:cold", "planet:earth"]}
+           "decay": ["atom:steady", "stream:through"], "scale": ["scale:zoom_in", "solar:planets", "galaxy:spiral"], "fall": ["spacetime:steady", "gas:cold", "planet:earth"]}
 
 
 def related(sc):
@@ -879,6 +883,94 @@ def decay(s, m):
         g = a * TAU; q = s.u * .165 * b ** .5; s.ball(s.x + math.cos(g) * q + math.sin(s.t * 40 + i * 3) * j, s.y + math.sin(g) * q + math.cos(s.t * 37 + i * 5) * j, r, RED if i % 2 else (120, 150, 255), glow=0)
 
 
+def _dot(s, x, y, r, c=GOLD):
+    s.glow(x, y, r * 4, c, .8); s.ball(x, y, r, c, glow=0)
+    q = (s.t * .8) % 1; s.c.drawCircle(x, y, r * (1.4 + 3 * q), skia.Paint(AntiAlias=True, Style=skia.Paint.kStroke_Style, StrokeWidth=4, Color=col(c, 1 - q)))
+
+
+def solar(s, m):
+    backdrop(s)
+    PL = [("rock", .13, 4.1, .012), ("venus", .19, 2.9, .019), ("earth", .265, 2.1, .021), ("mars", .34, 1.55, .016), ("jupiter", .47, .8, .046)]
+    if m == "planets":
+        tilt = .36 + .10 * math.sin(s.seed); z = 1 + .22 * s.p; todo = []
+        for i, (k, R, w, r) in enumerate(PL):
+            R *= s.u * z; g = s.t * w * .55 + i * 1.9 + s.seed
+            s.line([(s.x + math.cos(a / 90 * TAU) * R * 1.25, s.y + math.sin(a / 90 * TAU) * R * tilt) for a in range(91)], CYAN, 2.4, .35, .3)
+            todo.append((math.sin(g), k, s.x + math.cos(g) * R * 1.25, s.y + math.sin(g) * R * tilt, s.u * r * z * (1.25 + .3 * math.sin(g))))
+        def sun():
+            s.glow(s.x, s.y, s.u * .26 * z, (255, 170, 60), .9); s.ball(s.x, s.y, s.u * .062 * z, (255, 205, 90), glow=.8)
+        done = False
+        for d, k, x, y, r in sorted(todo):
+            if d >= 0 and not done:
+                sun(); done = True
+            planet(s, x, y, r, k)
+        if not done:
+            sun()
+        return
+    ux, uy = math.cos(-.42), math.sin(-.42); L = s.u * 1.15; k = -.30 + .75 * s.p; hx, hy = s.x + ux * L * k, s.y + uy * L * k
+    s.line([(hx - ux * L * 1.3, hy - uy * L * 1.3), (hx, hy)], (255, 190, 80), 7, .55, .6)
+    front = []
+    for i, (kind, R, w, r) in enumerate(PL):
+        R *= s.u * .8; pts = []
+        for q in range(120):
+            b = q / 119 * L * 1.25; g = s.t * w * .8 + i * 1.7 - b / s.u * w * 1.35; a = math.cos(g) * R; e = math.sin(g) * R * .28
+            pts.append((hx - ux * b - uy * a + ux * e, hy - uy * b + ux * a + uy * e))
+        c = [(190, 170, 150), (240, 200, 120), CYAN, (240, 120, 80), (230, 190, 140)][i]
+        for q in range(0, 116, 4):
+            s.line(pts[q:q + 5], c, 3.2, .85 * (1 - q / 120), .3)
+        front.append((kind, pts[0], s.u * r * 1.15))
+    s.glow(hx, hy, s.u * .2, (255, 170, 60), .9); s.ball(hx, hy, s.u * .055, (255, 205, 90), glow=.8)
+    for kind, q, r in front:
+        planet(s, *q, r, kind)
+
+
+def turning(s, m):
+    backdrop(s); R = s.u * (.31 + .04 * s.p); lat = [.0, .35, -.25][s.seed % 3]; g = s.t * .9 + s.seed; planet(s, s.x, s.y, R, "earth")
+    ry = s.y - math.sin(lat) * R; rx = math.cos(lat) * R
+    s.line([(s.x + math.cos(a / 60 * TAU) * rx, ry + math.sin(a / 60 * TAU) * rx * .22) for a in range(31)], GOLD, 4, .85, .4)
+    if math.sin(g) > -.05:
+        _dot(s, s.x + math.cos(g) * rx, ry + math.sin(g) * rx * .22, s.u * .014)
+    for sg in (-1, 1):
+        s.line([(s.x + sg * R * .30, s.y - sg * R * .98), (s.x + sg * R * .40, s.y - sg * R * 1.26)], WHITE, 5, .75)
+
+
+def sunpath(s, m):
+    backdrop(s, stars=.7); R = s.u * (.50 + .05 * s.p); _gal(s, s.x, s.y, R, s.t * .16, -.20, BLUE, (140, 190, 255), 1, 1600)
+    ca, sa = math.cos(-.20), math.sin(-.20); g = s.t * .42 + s.seed
+    pt = lambda a: (s.x + math.cos(a) * R * .62 * ca - math.sin(a) * R * .31 * sa, s.y + math.cos(a) * R * .62 * sa + math.sin(a) * R * .31 * ca)
+    s.line([pt(a / 90 * TAU) for a in range(91)], GOLD, 2.5, .30)
+    for q in range(24):
+        s.glow(*pt(g - q * .035), s.u * (.024 - q * .0008), GOLD, .6 * (1 - q / 24))
+    _dot(s, *pt(g), s.u * .013)
+
+
+def pendulum(s, m):
+    lab(s); px, py = s.x, s.y - s.u * .44; fy = s.y + s.u * .30; pl = s.t * .22 + s.seed; A = .30 * s.u; w = math.sin(s.t * 1.9)
+    for i in range(12):
+        a = i / 12 * TAU; s.line([(s.x + math.cos(a) * A * 1.16, fy + math.sin(a) * A * .36), (s.x + math.cos(a) * A * 1.26, fy + math.sin(a) * A * .39)], CYAN, 5, .8, .3)
+    s.line([(s.x + math.cos(a / 60 * TAU) * A * 1.1, fy + math.sin(a / 60 * TAU) * A * .34) for a in range(61)], CYAN, 3, .5, .3)
+    for q in range(9):
+        b = pl - q * .16; s.line([(s.x - math.cos(b) * A, fy - math.sin(b) * A * .31), (s.x + math.cos(b) * A, fy + math.sin(b) * A * .31)], GOLD, 3, .75 * (1 - q / 9), .3)
+    X, Y = s.x + math.cos(pl) * A * w, fy + math.sin(pl) * A * .31 * w - s.u * (.065 - .03 * w * w)
+    s.line([(px, py), (X, Y)], (200, 215, 240), 3.5, .9); s.glow(X, Y + s.u * .05, s.u * .06, GOLD, .5); s.ball(X, Y, s.u * .045, (235, 190, 90), glow=.4)
+
+
+def train(s, m):
+    lab(s, (.05, .25, .55)); y = s.y + s.u * .16; w, h = s.u * .92, s.u * .24
+    for (a, b, c_, d) in rnds(s, 46):
+        z = .3 + .7 * d; X = (a * s.W * 1.3 - s.t * s.u * .9 * z) % (s.W * 1.3) - s.W * .15; Y = s.y - s.u * .30 + b * s.u * .22
+        s.line([(X, Y), (X + s.u * .10 * z, Y)], (150, 190, 255), 3, .25 * z)
+    for i in range(24):
+        X = (i * s.u * .16 - s.t * s.u * 1.3) % (s.u * 3.84) - s.u * 1.6 + s.x; s.rect(X, y + s.u * .085, s.u * .09, s.u * .018, (90, 120, 170), .9, 4)
+    s.line([(0, y + s.u * .075), (s.W, y + s.u * .075)], (170, 200, 240), 5, .8, .3); x0 = s.x - w / 2; bob = math.sin(s.t * 9) * s.u * .002
+    s.rect(x0, y - h + bob, w, h, (120, 180, 255), 1, s.u * .05, (28, 60, 150)); s.rect(x0, y - h * .28 + bob, w, h * .07, GOLD, .95)
+    for i in range(5):
+        s.rect(x0 + w * (.05 + i * .188), y - h * .83 + bob, w * .15, h * .42, (190, 235, 255), .95, 10, (90, 160, 220))
+    X = x0 + w * .50; s.ball(X, y - h * .68 + bob, s.u * .022, GOLD, glow=.5); s.rect(X - s.u * .022, y - h * .57 + bob, s.u * .044, h * .16, GOLD, 1, 8)
+    for f in (.16, .30, .70, .84):
+        s.ball(x0 + w * f, y + s.u * .035, s.u * .036, (150, 170, 205), glow=0); g = s.t * 14; s.line([(x0 + w * f - math.cos(g) * s.u * .028, y + s.u * .035 - math.sin(g) * s.u * .028), (x0 + w * f + math.cos(g) * s.u * .028, y + s.u * .035 + math.sin(g) * s.u * .028)], NAVY, 5)
+
+
 FN = {n: globals()[n + "_" if n == "planet" else n] for n in MENU}
 
 
@@ -887,6 +979,8 @@ def frame(sc, t, dur, W, H, seed, hero=False):
     k = S(c, W, H, t, dur, random, seed)
     if hero:  # thumbnail: bigger subject, right of centre
         k.x, k.y, k.u = W * 0.69, H * 0.5, H * 1.22
+    elif not k.v and sc["type"] not in ("impact", "laser", "train", "scale", "pendulum"):  # the same subject never looks the same twice: closer, wider, left, right
+        v = random.Random(seed * 31 + 5); k.u *= v.choice([.84, 1.0, 1.12, 1.3]); k.x += W * v.choice([-.13, -.06, 0, .06, .13])
     FN[sc["type"]](k, sc["mode"])
     return sf
 

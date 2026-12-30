@@ -1,0 +1,29 @@
+name: Storyboards (picture review)
+
+# Shows every picture of the hand-written long scripts on sheets. Nothing is voiced, built or uploaded.
+on:
+  workflow_dispatch:
+    inputs:
+      scripts: {description: "Script numbers, e.g. 2 3 4", required: true}
+
+permissions:
+  contents: read
+
+jobs:
+  board:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: |
+          for t in 1 2 3; do sudo timeout 240 apt-get update -qq && sudo timeout 240 apt-get install -y -qq ffmpeg fonts-dejavu-core libegl1 libgl1 libgles2 libfontconfig1 > /dev/null && break; sleep 5; done
+          pip install -q -r requirements.txt
+      - env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          N: ${{ inputs.scripts }}
+        run: cd scripts && python3 storyboard.py $N
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: {name: boards, path: boards, retention-days: 14}
