@@ -32,7 +32,7 @@ def main():
         import json, scenes
         meta = json.loads((ep / "metadata.json").read_text())
         script = (ep / "script.txt").read_text()[:900] if (ep / "script.txt").exists() else ""
-        sc = scenes.pick(meta["title"]) or scenes.pick(meta.get("topic") or "") or scenes.pick(" ".join(words)) or scenes.pick(script)
+        sc = scenes.clean(meta.get("thumb_scene")) or scenes.pick(meta["title"]) or scenes.pick(meta.get("topic") or "") or scenes.pick(" ".join(words)) or scenes.pick(script)
         if "--shot" in args or not sc:  # a frame of the video itself
             media = {m["shot"]: ep / m["file"] for m in json.loads((ep / "media.json").read_text())}
             frame(media[int(opt("--shot", next(iter(media))))], float(opt("--at", 1.0)), bg)

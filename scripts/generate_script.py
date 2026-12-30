@@ -171,13 +171,15 @@ def used_topics(fmt):
     return used
 
 
-def take_spare(fmt, playlist):
+def take_spare(fmt, playlist, hand=False):
     """Emergency: a script generated and fact-checked earlier, for the same format (and theme for Shorts)."""
     if not SPARES.exists():
         return None
     used = used_topics(fmt)
     for f in sorted(SPARES.glob(f"{fmt}-*.json")):
         d = json.loads(f.read_text())
+        if hand and not d.get("_hand"):
+            continue
         if d.get("topic") in used or (fmt == "short" and d.get("_playlist") != playlist) or repeats_earlier(d, fmt):
             continue
         d["_file"] = str(f)
@@ -233,7 +235,17 @@ def add_next_teaser(data, kind, playlist, fmt, pool_playlist):
     """Story-style ending: tell viewers what the next video is about, and keep that promise (next_up.json)."""
     plans = load_plans()
     cur = plans.get(kind)
-    if cur and cur["topic"] != data.get("topic"):  # a spare or a different topic was used: the promise still stands
+    if data.get("_hand"):  # hand-written series: each script already knows what comes next
+        plans.pop(kind, None)
+        nxt = data.get("_next")
+        if nxt:
+            plans[kind] = nxt
+        PLANS.write_text(json.dumps(plans, indent=1))
+        if nxt:
+            data["script"] = data["script"].rstrip() + " And next time: " + nxt["teaser"][0].lower() + nxt["teaser"][1:]
+            data["description_p2"] = (data.get("description_p2", "").rstrip() + " Coming next: " + nxt["teaser"]).strip()
+        return
+    if cur and cur["topic"] != data.get("topic") and cur["topic"] not in used_topics(fmt):  # a spare or a different topic was used: the promise still stands
         nxt = cur
     else:
         opts = [o for o in topic_options(pool_playlist, 10, kind) if o["topic"] != data.get("topic")]
@@ -323,7 +335,7 @@ def check(data, kind):
     sc = re.sub(r"[()\[\]*#\"]", "", data.get("script", ""))
     sc = re.sub(r"  +", " ", sc)
     data["script"] = sc  # stray quotes/brackets/asterisks are harmless for the voice: strip them instead of rejecting the script
-    lo, hi = (115, 130) if kind.startswith("short") else (1300, 1850)
+    lo, hi = (115, 130) if kind.startswith("short") else ((2600, 3300) if data.get("_hand") else (1300, 1850))
     n = words(sc)
     if not lo <= n <= hi:
         errs.append(f"script has {n} words; it must have {lo}-{hi}")
@@ -349,7 +361,7 @@ def check(data, kind):
         norm = lambda s: re.sub(r"[^a-z0-9' ]", "", s.lower())
         body = " ".join(norm(sc).split())
         chs = data.get("chapters", [])
-        if not 4 <= len(chs) <= 7:
+        if not 4 <= len(chs) <= (18 if data.get("_hand") else 7):
             errs.append("give 4-6 chapters")
         for c in chs:
             if " ".join(norm(c.get("at", "")).split()) not in body:
@@ -508,11 +520,15 @@ def fallback_queries(chunks):
 
 def shot_queries(chunks, title):
     """-> list of (queries, label) per chunk. label = short on-screen headline used by the concept card."""
-    try:
-        return _llm_shot_queries(chunks, title)
-    except Exception as e:  # LLM down: pick footage by keywords; shots without a keyword match become animated scenes
-        print(f"(footage queries by keyword fallback: {str(e)[:80]})", flush=True)
-        return [(q, "", None, "footage") for q in fallback_queries(chunks)]
+    out = []
+    for i in range(0, len(chunks), 45):  # long scripts have 100-220 shots: far too many for one answer
+        part = chunks[i:i + 45]
+        try:
+            out += _llm_shot_queries(part, title)
+        except Exception as e:  # LLM down: pick footage by keywords; shots without a keyword match become animated scenes
+            print(f"(footage queries by keyword fallback: {str(e)[:80]})", file=sys.stderr, flush=True)
+            out += [(q, "", None, "footage") for q in fallback_queries(part)]
+    return out
 
 
 def _llm_shot_queries(chunks, title):
@@ -569,6 +585,16 @@ def write_episode(slug, kind, data, publish_at, playlist, fmt):
     (ep / "script.txt").write_text(script + "\n")
     chunks = chunk_script(script, 12 if fmt == "short" else 13)
     qs = shot_queries(chunks, data.get("title", slug))
+    if data.get("_scenes"):  # hand-picked scene per paragraph: used when the AI gave none or suggested one that is off the subject
+        norm = lambda x: re.sub(r"[^a-z0-9 ]", "", x.lower())
+        import scenes
+        para = [(norm(t), scenes.clean(sc)) for sc, t in data["_scenes"]]
+        fixed, last = [], None
+        for c, (q, label, scene, use) in zip(chunks, qs):
+            hit = next((sc for t, sc in para if norm(c)[:40] in t), last)
+            last = hit
+            fixed.append((q, label, scene or scenes.pick(c) or hit, "scene" if not label else use))
+        qs = fixed
     shots = []
     for i, (c, (q, label, scene, use)) in enumerate(zip(chunks, qs), 1):
         at = " ".join(c.split()[:4])
@@ -587,6 +613,8 @@ def write_episode(slug, kind, data, publish_at, playlist, fmt):
     meta = {"format": fmt, "title": data["title"].strip()[:60], "description": desc, "tags": data.get("tags", [])[:15],
             "privacy": "private", "publishAt": publish_at, "playlist": playlist, "slot": kind,
             "thumb_words": data.get("thumb_words", ""), "generated_by": "llm-chain"}
+    if data.get("_hand"):
+        meta.update(section_cards=False, voice_rate=data.get("_rate"), thumb_scene=data.get("_thumb_scene"), generated_by="hand-written")
     if data.get("chapters"):
         meta["chapters"] = [{"at": c["at"], "title": c["title"]} for c in data["chapters"]]
     (ep / "metadata.json").write_text(json.dumps(meta, indent=1))
@@ -641,6 +669,9 @@ def make_video(kind, publish_at, date):
     try:
         if os.environ.get("USE_SPARE") == "true":  # manual run: skip live writing and take the banked, hand-checked script
             raise SystemExit("USE_SPARE requested")
+        hand = None if SPARE_MODE or fmt == "short" else take_spare(fmt, playlist, hand=True)
+        if hand:  # hand-written, hand-checked scripts always go first: no free AI needed
+            raise SystemExit("hand-written script available")
         for attempt in range(4):
             if fmt == "long":
                 try:

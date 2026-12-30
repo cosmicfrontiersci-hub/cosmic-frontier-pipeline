@@ -43,7 +43,8 @@ def rebuild(slug):
 
 def newest_longs(n=3):
     longs = sorted(d.name for d in EPISODES.iterdir() if (d / "metadata.json").exists()
-                   and json.loads((d / "metadata.json").read_text()).get("format") == "long")
+                   and json.loads((d / "metadata.json").read_text()).get("format") == "long"
+                   and json.loads((d / "metadata.json").read_text()).get("generated_by") == "llm-chain")  # not the 15-28 minute hand-written ones
     if len(longs) < n:
         raise SystemExit(f"Need {n} long-form episodes, found {len(longs)} - skip this week's compilation.")
     return longs[-n:]

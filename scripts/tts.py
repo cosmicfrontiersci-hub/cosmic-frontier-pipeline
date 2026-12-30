@@ -71,6 +71,12 @@ def synth_checked(text, out_mp3, waits=(3, 10, 30, 60, 90, 150, 240, 300, 300, 0
 def main(slug):
     ep = episode_dir(slug)
     text = (ep / "script.txt").read_text().strip()
+    try:  # one video may be read a little slower or faster than the channel default
+        rate = json.loads((ep / "metadata.json").read_text()).get("voice_rate")
+        if rate:
+            CFG["voice"] = dict(CFG["voice"], rate=rate)
+    except FileNotFoundError:
+        pass
     parts = chunks(text)
     work = ep / "tts_parts"
     work.mkdir(exist_ok=True)
@@ -79,7 +85,7 @@ def main(slug):
         mp3 = work / f"p{i:03d}.mp3"
         # Very long scripts (specials): one request about every 45 s, because the free service stops answering after a burst of ~16,
         # and every finished chunk is kept in tts_cache/ so a later run continues instead of starting again.
-        special = len(parts) > 25
+        special = len(parts) > 14
         keep = ROOT / "tts_cache" / hashlib.sha256((json.dumps(CFG["voice"], sort_keys=True) + part).encode()).hexdigest()[:20]
         if special and keep.with_suffix(".json").exists():
             shutil.copy(keep.with_suffix(".mp3"), mp3)
@@ -93,7 +99,7 @@ def main(slug):
                 keep.with_suffix(".json").write_text(json.dumps([w, dur]))
             if len(parts) > 6:
                 print(f"voice {i + 1}/{len(parts)}", flush=True)
-                time.sleep(45 if special else 4)
+                time.sleep((45 if len(parts) > 32 else 30) if special else 4)
         for x in w:
             words.append({"text": x["text"], "start": round(x["start"] + offset, 3), "end": round(x["end"] + offset, 3)})
         wav = mp3.with_suffix(".wav")  # exact length, so timings never drift over many chunks (MP3 joins lose a few ms each)

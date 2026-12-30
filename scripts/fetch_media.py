@@ -3,7 +3,7 @@
   python3 scripts/fetch_media.py candidates <slug>   -> candidates.json + contact_sheet.jpg (3 per query, labelled)
   python3 scripts/fetch_media.py download <slug>     -> downloads each shot's pick (shots.json "pick": "<cand id>", default first)
 """
-import io, json, pathlib, re, sys, textwrap, urllib.parse, urllib.request
+import os, io, json, pathlib, re, sys, textwrap, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from common import EPISODES, episode_dir, pixabay_key
 from PIL import Image, ImageDraw, ImageFont
@@ -214,7 +214,7 @@ def download(slug):
     if todo:  # draw the animated scenes (one process per CPU core)
         import multiprocessing as mp
         from concurrent.futures import ProcessPoolExecutor
-        with ProcessPoolExecutor(2, mp_context=mp.get_context("spawn")) as ex:
+        with ProcessPoolExecutor(os.cpu_count() or 2, mp_context=mp.get_context("spawn")) as ex:
             list(ex.map(_render_scene, todo))
 
     with ThreadPoolExecutor(3) as pool:
