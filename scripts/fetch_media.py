@@ -94,7 +94,8 @@ def nasa_image(q):
 PHOTO_BAD = {"ai", "generated", "midjourney", "diffusion", "illustration", "cartoon", "anime", "fantasy", "religion", "religious", "god", "portrait",
              "selfie", "face", "woman", "man", "girl", "boy", "people", "person", "model", "logo", "text", "watermark", "poster", "wallpaper", "icon",
              "cursor", "meme", "emoji", "greenscreen", "banner", "sign", "typography", "quote", "advertising", "brand", "gun", "weapon", "blood",
-             "cigarette", "alcohol", "beer", "wine", "nude", "sexy", "baby", "child", "children", "kid", "kids"}
+             "cigarette", "alcohol", "beer", "wine", "nude", "heart", "love", "christmas", "gift", "gifts", "santa", "valentine", "romantic", "wedding", "rose", "roses", "decoration", "business", "finance", "savings",
+             "time management", "advent", "holiday", "new year", "easter", "still life", "candlelight", "prayer", "church", "cyberpunk", "3d", "render", "digital art", "photoshop", "montage", "composing", "surreal", "skull", "sexy", "baby", "child", "children", "kid", "kids"}
 
 
 def _stems(text):
@@ -110,7 +111,7 @@ def pixabay_photo(q):
     for h in http_json(url).get("hits", []):
         tags = {t.strip().lower() for t in h.get("tags", "").split(",")}
         tag_words = {w for t in tags for w in t.split()}
-        if tag_words & PHOTO_BAD or not (qs & _stems(" ".join(tags))):
+        if (tag_words | tags) & PHOTO_BAD or not (qs & _stems(" ".join(tags))):
             continue  # must literally show what the query names
         out.append({"src": "pixabay", "kind": "image", "id": f"pxi{h['id']}", "page": h["pageURL"], "url": h.get("largeImageURL") or h["webformatURL"],
                     "w": 1280, "h": 853, "thumb": h.get("webformatURL"), "credit": h.get("user", ""), "tags": sorted(tags),
@@ -513,7 +514,7 @@ def auto(slug, fmt="short"):
             best = board[text] and refresh(board[text])
         elif best is None and not (hand and seen[-2:] == ["footage", "footage"]) and not CTA.search(text) and s.get("use", "footage") == "footage" and s["queries"]:
             def free(c):
-                return c["id"] not in used and shot_no - here.get(c["id"], -99) > 40 and count.get(c["id"], 0) < 2
+                return c["id"] not in used and shot_no - here.get(c["id"], -99) > 40 and count.get(c["id"], 0) < (1 if hand else 2)
             for src, q in s["queries"]:
                 if hand and src != "pixabay_photo":
                     continue

@@ -4,6 +4,7 @@ playlist: everyday
 thumb: HOTTER THAN SUN
 thumbscene: charge:spark
 next: What would you see and feel if you fell into a black hole, minute by minute?
+words: lightning=bolt,strike,strikes,struck,flash,channel; thundercloud=cloud,storm; hail=hail,ice; tree lightning=tree; sand glass=fulgurite
 p1: A lightning bolt is only as thick as your thumb, but the air inside it becomes about five times hotter than the surface of the Sun. And scientists still argue about how it starts.
 p2: What lightning really is, why thunder follows, the strange kinds you have never seen, and what to do when it comes close.
 tags: lightning, how lightning works, thunder, lightning hotter than sun, thunderstorm, static electricity, ball lightning, sprites, lightning safety, weather, physics explained, science documentary, storm, everyday science, science

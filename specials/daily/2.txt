@@ -4,6 +4,7 @@ playlist: space
 thumb: THE WORST DAY
 thumbscene: impact:asteroid
 next: Why is the coldest known place in the universe not in deep space, but in a laboratory?
+words: dinosaur=giant animals,plant eaters,hunters,giant body,tyrannosaurus,stegosaurus,strongest animals; squirrel=furry animals,mammals,burrows; pigeon=pigeon,birds; forest fire=fires,caught fire,burned; rock layers=layers,clay,line; ash cloud=dust,soot,darkness; glass beads=beads; drilling rig=drilled,oil; rocky cliff=solid rock,rocks; water drop splash=stone in a pond,water opens; snow forest=cold; big wave=wave; bat animal=bats; mud=mud; bones fossil=victims,bones
 p1: Sixty six million years ago, an asteroid about ten kilometers wide hit the Earth, and the age of the dinosaurs ended. This is what happened, minute by minute, and how scientists proved it.
 p2: From the first flash to the long winter, and to the space mission that shows we may be able to stop the next one.
 tags: dinosaur extinction, asteroid impact, chicxulub crater, what killed the dinosaurs, dart mission, planetary defense, asteroid, dinosaurs, extinction event, earth history, space, science documentary, geology, nasa, science explained

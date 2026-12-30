@@ -4,6 +4,7 @@ playlist: everyday
 thumb: WHY PLANES FLY
 thumbscene: stream:through
 next: The Big Bang was not an explosion. So what really happened in the first second?
+words: airplane flying=plane,planes,flying,fly,flight; airplane wing=wing,wings; cockpit=pilot,captain; jet engine=engine,engines; airport runway=landing,takes off; bird flying=bird,birds; clouds from airplane=air pocket,turbulence,clouds
 p1: A loaded airplane can weigh four hundred tons, and it hangs on nothing but air. The explanation that most of us learned in school is wrong.
 p2: What wings really do, why the wing does not have to be curved, whether turbulence can bring you down, and what happens when all of the engines stop.
 tags: how airplanes fly, lift explained, bernoulli, newton, wings, turbulence, fear of flying, aviation science, everyday physics, aerodynamics, stall, physics explained, science documentary, engineering, science

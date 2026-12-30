@@ -4,6 +4,7 @@ playlist: quantum
 thumb: COLDER THAN SPACE
 thumbscene: atom:steady
 next: If the universe is full of stars, why is the night sky not blazing with light?
+words: snow mountain=coldest air; ice crystals=cold,freezes; laboratory=scientists,team; hot metal=hot; billiard balls=bowling ball,tennis balls
 p1: Deep space is cold, but the coldest known temperatures in the universe were made by people, in laboratories. This is the story of absolute zero, the one temperature nobody can ever reach.
 p2: On the way down, metals lose their resistance, liquids climb walls, and thousands of atoms begin to act like one.
 tags: absolute zero, coldest place in the universe, temperature, bose einstein condensate, superfluid helium, superconductors, laser cooling, boomerang nebula, quantum physics, physics explained, zero kelvin, cold atom lab, science documentary, science, space

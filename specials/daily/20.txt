@@ -4,6 +4,7 @@ playlist: everyday
 thumb: PAPER TO MOON
 thumbscene: scale:zoom_out
 next: Venus should have been our twin. What went so terribly wrong there?
+words: paper stack=fold,folds,folded,folding,sheet; rice grains=grain,grains; pond lily=plant,pond; skyscraper=building,tallest; bacteria=doubles,bacterium
 p1: Fold a sheet of paper in half 42 times, and the stack would reach the Moon. It sounds impossible, and it is one of the most important ideas you will ever learn.
 p2: From rice on a chessboard to viruses, money, and computer chips, this is the hidden power of doubling, and why our brains cannot feel it.
 tags: exponential growth, folding paper, paper to the moon, doubling, chessboard rice, compound interest, moore's law, math explained, everyday science, what if, science documentary, bacteria growth, physics explained, scale, science

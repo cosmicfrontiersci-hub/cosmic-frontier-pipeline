@@ -4,6 +4,7 @@ playlist: everyday
 thumb: YOUR BODY IN SPACE
 thumbscene: planet:earth
 next: Your breakfast is radioactive, and so are you. Should you be worried?
+words: astronaut=astronauts,in space,up there,space station; skeleton=bones,bone; running treadmill=run,train; eye macro=eye,eyes; sunrise earth=sunrises
 p1: In space you grow taller, your bones melt away, your face swells up, and your blood starts to flow in strange ways. Some of it never goes back to normal.
 p2: What astronauts have learned from living without weight, what happens without a spacesuit, and whether a human being could survive the trip to Mars.
 tags: astronaut, human body in space, microgravity, space station, taller in space, bone loss, scott kelly twin study, mars mission, space medicine, spacesuit, gravity, space documentary, science explained, health, space

@@ -4,6 +4,7 @@ playlist: everyday
 thumb: YOU ARE RADIOACTIVE
 thumbscene: decay:steady
 next: A star in Orion is about to explode. What will you see when it does?
+words: banana=bananas,banana; granite=granite,rocks; uranium=uranium; airplane flying=plane; smoke detector=smoke detectors; pocket watch=watches; mri scanner=tumor,screen
 p1: Bananas are radioactive. So are nuts, bricks, and the person next to you in bed. About 8,000 atoms are breaking apart in your body every second. Should you be worried?
 p2: What radiation really is, what it does to you, why some fears are right and many are wrong, and how invisible decay became one of our best tools.
 tags: radioactive banana, radiation explained, radioactivity, banana equivalent dose, marie curie, potassium 40, half life, everyday science, radiation dose, nuclear, physics explained, science documentary, health, chemistry, science

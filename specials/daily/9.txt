@@ -4,6 +4,7 @@ playlist: everyday
 thumb: SHRUNK TO ANT
 thumbscene: water:liquid
 next: One simple experiment broke our picture of reality. What happens when a single particle meets two open doors?
+words: ant macro=ant sized,ant; water drop=drop of water,surface; insect macro=insect,insects; grass macro=blades,grass; bird=sparrow,bird
 p1: Movies make it look like fun to be tiny. Real physics is much stranger. At the size of an ant, water becomes a trap, falling becomes harmless, and staying warm becomes almost impossible.
 p2: We shrink you step by step and find out what you could still do, what would hurt you, and why giant insects cannot exist.
 tags: what if you were ant sized, shrinking physics, surface tension, ant strength, square cube law, tiny world, insects, what if science, physics explained, biology, science documentary, everyday science, scale, science facts, water
