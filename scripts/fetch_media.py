@@ -515,6 +515,8 @@ def auto(slug, fmt="short"):
             def free(c):
                 return c["id"] not in used and shot_no - here.get(c["id"], -99) > 40 and count.get(c["id"], 0) < 2
             for src, q in s["queries"]:
+                if hand and src != "pixabay_photo":
+                    continue
                 pool += [(score(c, q, dur), c) for c in search(src, q)]
             pool = [(sc, c) for sc, c in pool if free(c)]
             if not spacey:  # no space pictures for a sentence that is not about space

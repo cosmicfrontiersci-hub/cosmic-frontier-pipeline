@@ -580,7 +580,7 @@ COSMIC = re.compile(r"galax|nebula|black hole|sun\b|moon|mars|jupiter|saturn|ven
 
 
 # Real things a camera can film: named in a sentence of a hand-written script -> a photo of exactly that (query on the right).
-PHOTOS = [(rf"\\b({k})\\b", q) for k, q in {
+PHOTOS = [(rf"\b({k})\b", q) for k, q in {
     "dinosaurs?|tyrannosaurus|triceratops": "dinosaur skeleton", "fossils?|bones": "fossil", "ferns?": "fern", "crocodiles?": "crocodile", "turtles?": "turtle", "frogs?": "frog", "sharks?": "shark", "snakes": "snake",
     "feathers?": "feather", "birds?|geese": "birds flying", "eagles?": "eagle", "albatross|swift": "seagull flying", "ants?": "ant macro", "spiders?": "spider", "beetles?": "beetle", "bees?": "bee", "fly|flies": "fly insect", "elephants?": "elephant",
     "pond": "pond", "waterfall": "waterfall", "ocean|sea": "ocean waves", "beach|shore": "beach", "river|rivers": "river", "rain": "rain", "snow|snowflakes?": "snowflake", "iceberg|icebergs": "iceberg", "volcanoes|volcano": "volcano eruption",
@@ -592,7 +592,7 @@ PHOTOS = [(rf"\\b({k})\\b", q) for k, q in {
     "guitar|strings": "guitar strings", "bells?": "bell", "drums?": "drum", "violin": "violin", "bridge": "bridge", "train|trains": "train", "ship|ships|boat": "ship sea", "submarine": "submarine", "bicycles?": "bicycle", "spoon": "spoon", "kitchen": "kitchen", "oven": "oven",
     "computers?|chips?": "computer chip", "phone": "smartphone", "cables?": "cable", "battery|batteries": "battery", "power plant": "power plant", "x rays?|x ray": "x-ray", "blood": "blood cells", "brain": "brain", "bacteria|bacterium": "bacteria", "cells?": "cells microscope", "dna|genes": "dna",
     "balloons?": "balloon", "bubbles?": "soap bubble", "pebbles?|stones?": "pebbles", "sand": "sand", "clay": "clay", "granite": "granite", "crystals?": "crystal", "sponge": "sponge", "leaf|leaves": "leaf", "seeds?": "seeds", "flowers?": "flower", "grass": "grass", "plants?": "green plant",
-    "fish": "fish", "mice|mouse": "mouse animal", "library": "library", "church|castles?": "castle", "city|cities": "city skyline", "earthquakes?": "seismograph", "tsunami|waves": "ocean waves", "ice": "ice", "frost|freez\\w+": "frost", "steam": "steam", "sunset|sunrise": "sunset"}.items()]
+    "fish": "fish", "mice|mouse": "mouse animal", "library": "library", "church|castles?": "castle", "city|cities": "city skyline", "earthquakes?": "seismograph", "tsunami|waves": "ocean waves", "ice": "ice", "frost|freez\w+": "frost", "steam": "steam", "sunset|sunrise": "sunset"}.items()]
 
 
 def named_photos(text):
