@@ -1,0 +1,652 @@
+[
+ {
+  "text": "What",
+  "start": 0.1,
+  "end": 0.336
+ },
+ {
+  "text": "if",
+  "start": 0.35,
+  "end": 0.433
+ },
+ {
+  "text": "the",
+  "start": 0.447,
+  "end": 0.531
+ },
+ {
+  "text": "tiniest",
+  "start": 0.544,
+  "end": 1.1
+ },
+ {
+  "text": "scale",
+  "start": 1.114,
+  "end": 1.461
+ },
+ {
+  "text": "we",
+  "start": 1.475,
+  "end": 1.6
+ },
+ {
+  "text": "can",
+  "start": 1.614,
+  "end": 1.739
+ },
+ {
+  "text": "imagine",
+  "start": 1.753,
+  "end": 2.308
+ },
+ {
+  "text": "is",
+  "start": 2.322,
+  "end": 2.475
+ },
+ {
+  "text": "about",
+  "start": 2.489,
+  "end": 2.808
+ },
+ {
+  "text": "ten",
+  "start": 2.822,
+  "end": 3.142
+ },
+ {
+  "text": "to",
+  "start": 3.156,
+  "end": 3.267
+ },
+ {
+  "text": "the",
+  "start": 3.281,
+  "end": 3.392
+ },
+ {
+  "text": "minus",
+  "start": 3.406,
+  "end": 3.836
+ },
+ {
+  "text": "twenty\u2011five",
+  "start": 3.85,
+  "end": 4.517
+ },
+ {
+  "text": "times",
+  "start": 4.531,
+  "end": 4.906
+ },
+ {
+  "text": "smaller",
+  "start": 4.919,
+  "end": 5.419
+ },
+ {
+  "text": "than",
+  "start": 5.433,
+  "end": 5.544
+ },
+ {
+  "text": "an",
+  "start": 5.558,
+  "end": 5.642
+ },
+ {
+  "text": "atom",
+  "start": 5.656,
+  "end": 6.017
+ },
+ {
+  "text": "Picture",
+  "start": 6.425,
+  "end": 6.869
+ },
+ {
+  "text": "a",
+  "start": 6.883,
+  "end": 6.939
+ },
+ {
+  "text": "photon",
+  "start": 6.953,
+  "end": 7.592
+ },
+ {
+  "text": "hitting",
+  "start": 7.606,
+  "end": 7.911
+ },
+ {
+  "text": "a",
+  "start": 7.925,
+  "end": 7.981
+ },
+ {
+  "text": "detector",
+  "start": 7.994,
+  "end": 8.522
+ },
+ {
+  "text": "The",
+  "start": 8.925,
+  "end": 9.119
+ },
+ {
+  "text": "beams",
+  "start": 9.133,
+  "end": 9.467
+ },
+ {
+  "text": "today",
+  "start": 9.481,
+  "end": 9.869
+ },
+ {
+  "text": "squeeze",
+  "start": 9.883,
+  "end": 10.231
+ },
+ {
+  "text": "particles",
+  "start": 10.244,
+  "end": 10.856
+ },
+ {
+  "text": "to",
+  "start": 10.869,
+  "end": 11.008
+ },
+ {
+  "text": "about",
+  "start": 11.022,
+  "end": 11.342
+ },
+ {
+  "text": "one",
+  "start": 11.356,
+  "end": 11.606
+ },
+ {
+  "text": "ten\u2011nineteenth",
+  "start": 11.619,
+  "end": 12.411
+ },
+ {
+  "text": "meter",
+  "start": 12.425,
+  "end": 12.828
+ },
+ {
+  "text": "which",
+  "start": 13.106,
+  "end": 13.272
+ },
+ {
+  "text": "is",
+  "start": 13.286,
+  "end": 13.397
+ },
+ {
+  "text": "sixteen",
+  "start": 13.411,
+  "end": 14.008
+ },
+ {
+  "text": "orders",
+  "start": 14.022,
+  "end": 14.383
+ },
+ {
+  "text": "larger",
+  "start": 14.397,
+  "end": 14.828
+ },
+ {
+  "text": "than",
+  "start": 14.842,
+  "end": 14.953
+ },
+ {
+  "text": "the",
+  "start": 14.967,
+  "end": 15.05
+ },
+ {
+  "text": "Planck",
+  "start": 15.064,
+  "end": 15.439
+ },
+ {
+  "text": "length",
+  "start": 15.453,
+  "end": 15.856
+ },
+ {
+  "text": "the",
+  "start": 16.078,
+  "end": 16.189
+ },
+ {
+  "text": "distance",
+  "start": 16.203,
+  "end": 16.661
+ },
+ {
+  "text": "of",
+  "start": 16.675,
+  "end": 16.786
+ },
+ {
+  "text": "one",
+  "start": 16.8,
+  "end": 17.036
+ },
+ {
+  "text": "point",
+  "start": 17.05,
+  "end": 17.397
+ },
+ {
+  "text": "six",
+  "start": 17.411,
+  "end": 17.731
+ },
+ {
+  "text": "one",
+  "start": 17.744,
+  "end": 17.939
+ },
+ {
+  "text": "six",
+  "start": 17.953,
+  "end": 18.286
+ },
+ {
+  "text": "times",
+  "start": 18.3,
+  "end": 18.731
+ },
+ {
+  "text": "ten",
+  "start": 18.744,
+  "end": 19.05
+ },
+ {
+  "text": "to",
+  "start": 19.064,
+  "end": 19.175
+ },
+ {
+  "text": "the",
+  "start": 19.189,
+  "end": 19.286
+ },
+ {
+  "text": "minus",
+  "start": 19.3,
+  "end": 19.8
+ },
+ {
+  "text": "thirty\u2011five",
+  "start": 19.814,
+  "end": 20.467
+ },
+ {
+  "text": "meters",
+  "start": 20.481,
+  "end": 20.911
+ },
+ {
+  "text": "where",
+  "start": 20.925,
+  "end": 21.106
+ },
+ {
+  "text": "space",
+  "start": 21.119,
+  "end": 21.592
+ },
+ {
+  "text": "may",
+  "start": 21.606,
+  "end": 21.814
+ },
+ {
+  "text": "become",
+  "start": 21.828,
+  "end": 22.175
+ },
+ {
+  "text": "grainy",
+  "start": 22.189,
+  "end": 22.731
+ },
+ {
+  "text": "Imagine",
+  "start": 23.133,
+  "end": 23.689
+ },
+ {
+  "text": "measuring",
+  "start": 23.703,
+  "end": 24.175
+ },
+ {
+  "text": "that",
+  "start": 24.189,
+  "end": 24.342
+ },
+ {
+  "text": "tiny",
+  "start": 24.356,
+  "end": 24.786
+ },
+ {
+  "text": "scale",
+  "start": 24.8,
+  "end": 25.231
+ },
+ {
+  "text": "with",
+  "start": 25.244,
+  "end": 25.383
+ },
+ {
+  "text": "a",
+  "start": 25.397,
+  "end": 25.439
+ },
+ {
+  "text": "ruler",
+  "start": 25.453,
+  "end": 25.842
+ },
+ {
+  "text": "the",
+  "start": 25.856,
+  "end": 25.925
+ },
+ {
+  "text": "size",
+  "start": 25.939,
+  "end": 26.411
+ },
+ {
+  "text": "of",
+  "start": 26.425,
+  "end": 26.508
+ },
+ {
+  "text": "a",
+  "start": 26.522,
+  "end": 26.578
+ },
+ {
+  "text": "stadium",
+  "start": 26.592,
+  "end": 27.147
+ },
+ {
+  "text": "That",
+  "start": 27.55,
+  "end": 27.814
+ },
+ {
+  "text": "limit",
+  "start": 27.828,
+  "end": 28.092
+ },
+ {
+  "text": "tells",
+  "start": 28.106,
+  "end": 28.397
+ },
+ {
+  "text": "us",
+  "start": 28.411,
+  "end": 28.55
+ },
+ {
+  "text": "our",
+  "start": 28.564,
+  "end": 28.703
+ },
+ {
+  "text": "tools",
+  "start": 28.717,
+  "end": 29.106
+ },
+ {
+  "text": "are",
+  "start": 29.119,
+  "end": 29.258
+ },
+ {
+  "text": "like",
+  "start": 29.272,
+  "end": 29.425
+ },
+ {
+  "text": "trying",
+  "start": 29.439,
+  "end": 29.731
+ },
+ {
+  "text": "to",
+  "start": 29.744,
+  "end": 29.814
+ },
+ {
+  "text": "see",
+  "start": 29.828,
+  "end": 30.064
+ },
+ {
+  "text": "a",
+  "start": 30.078,
+  "end": 30.175
+ },
+ {
+  "text": "grain",
+  "start": 30.189,
+  "end": 30.578
+ },
+ {
+  "text": "of",
+  "start": 30.592,
+  "end": 30.689
+ },
+ {
+  "text": "sand",
+  "start": 30.703,
+  "end": 31.078
+ },
+ {
+  "text": "from",
+  "start": 31.092,
+  "end": 31.244
+ },
+ {
+  "text": "the",
+  "start": 31.258,
+  "end": 31.328
+ },
+ {
+  "text": "Moon",
+  "start": 31.342,
+  "end": 31.689
+ },
+ {
+  "text": "Like",
+  "start": 32.212,
+  "end": 32.629
+ },
+ {
+  "text": "subscribe",
+  "start": 32.809,
+  "end": 33.393
+ },
+ {
+  "text": "tap",
+  "start": 33.67,
+  "end": 33.934
+ },
+ {
+  "text": "the",
+  "start": 33.948,
+  "end": 34.045
+ },
+ {
+  "text": "bell",
+  "start": 34.059,
+  "end": 34.365
+ },
+ {
+  "text": "and",
+  "start": 34.67,
+  "end": 34.768
+ },
+ {
+  "text": "ask",
+  "start": 34.781,
+  "end": 35.045
+ },
+ {
+  "text": "your",
+  "start": 35.059,
+  "end": 35.156
+ },
+ {
+  "text": "science",
+  "start": 35.17,
+  "end": 35.643
+ },
+ {
+  "text": "question",
+  "start": 35.656,
+  "end": 36.087
+ },
+ {
+  "text": "in",
+  "start": 36.101,
+  "end": 36.17
+ },
+ {
+  "text": "the",
+  "start": 36.184,
+  "end": 36.268
+ },
+ {
+  "text": "comments",
+  "start": 36.281,
+  "end": 36.962
+ },
+ {
+  "text": "And",
+  "start": 37.37,
+  "end": 37.579
+ },
+ {
+  "text": "that",
+  "start": 37.593,
+  "end": 37.745
+ },
+ {
+  "text": "mind\u2011bending",
+  "start": 37.759,
+  "end": 38.315
+ },
+ {
+  "text": "gap",
+  "start": 38.329,
+  "end": 38.662
+ },
+ {
+  "text": "shows",
+  "start": 38.676,
+  "end": 38.995
+ },
+ {
+  "text": "why",
+  "start": 39.009,
+  "end": 39.134
+ },
+ {
+  "text": "the",
+  "start": 39.148,
+  "end": 39.245
+ },
+ {
+  "text": "tiniest",
+  "start": 39.259,
+  "end": 39.815
+ },
+ {
+  "text": "scale",
+  "start": 39.829,
+  "end": 40.273
+ },
+ {
+  "text": "is",
+  "start": 40.287,
+  "end": 40.454
+ },
+ {
+  "text": "roughly",
+  "start": 40.468,
+  "end": 40.829
+ },
+ {
+  "text": "ten",
+  "start": 40.843,
+  "end": 41.19
+ },
+ {
+  "text": "to",
+  "start": 41.204,
+  "end": 41.315
+ },
+ {
+  "text": "the",
+  "start": 41.329,
+  "end": 41.44
+ },
+ {
+  "text": "minus",
+  "start": 41.454,
+  "end": 41.898
+ },
+ {
+  "text": "twenty\u2011five",
+  "start": 41.912,
+  "end": 42.579
+ },
+ {
+  "text": "times",
+  "start": 42.593,
+  "end": 42.981
+ },
+ {
+  "text": "smaller",
+  "start": 42.995,
+  "end": 43.565
+ },
+ {
+  "text": "than",
+  "start": 43.579,
+  "end": 43.704
+ },
+ {
+  "text": "an",
+  "start": 43.718,
+  "end": 43.815
+ },
+ {
+  "text": "atom",
+  "start": 43.829,
+  "end": 44.176
+ }
+]
