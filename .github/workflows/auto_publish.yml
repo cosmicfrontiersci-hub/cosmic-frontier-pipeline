@@ -42,6 +42,10 @@ on:
         description: "Optional: YouTube video id to take off its publish schedule (made private)"
         required: false
         default: ""
+      thumb_slug:
+        description: "Optional (kind=fix): episode folder whose thumbnail is drawn again and set on YouTube"
+        required: false
+        default: ""
       use_spare:
         description: "Skip live script writing and use a banked spare script"
         type: boolean
@@ -177,6 +181,15 @@ jobs:
       - name: Unschedule a broken video
         if: inputs.unschedule_id != ''
         run: python3 scripts/youtube.py unschedule "${{ inputs.unschedule_id }}"
+
+      - name: Redraw a thumbnail
+        if: inputs.thumb_slug != ''
+        env:
+          SLUG: ${{ inputs.thumb_slug }}
+        run: |
+          python3 scripts/youtube.py whoami
+          python3 scripts/thumbnail.py "$SLUG" "$(python3 -c 'import json,os;print(json.load(open("episodes/"+os.environ["SLUG"]+"/metadata.json"))["thumb_words"])')"
+          python3 scripts/youtube.py thumb "$SLUG" "$(python3 -c 'import json,os;print(json.load(open("episodes/"+os.environ["SLUG"]+"/status.json"))["video_id"])')"
 
       - name: Channel report
         if: needs.check.outputs.kind == 'report'

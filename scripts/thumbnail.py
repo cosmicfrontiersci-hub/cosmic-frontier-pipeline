@@ -39,8 +39,20 @@ def main():
         else:  # the science itself, big and on the right; the words stay small on the left
             from PIL import Image
             import skia
+            real = {"planet:earth": "earth", "planet:venus": "venus", "planet:moon": "moon", "planet:saturn": "saturn"}.get(f"{sc['type']}:{sc['mode']}")
+            if sc == {"type": "planet", "mode": "ice"} and "europa" in (str(meta.get("topic")) + script).lower():
+                real = "europa"
+            globe = ROOT / "branding" / "globes" / f"{real}.png"
+            if real and globe.exists():  # a real NASA photo of that world instead of a drawing
+                scenes.FN["sky"] = lambda k, m: scenes.backdrop(k); sc = {"type": "sky", "mode": "steady"}
             f = scenes.frame(sc, 3.1, 5.0, 1280, 720, sum(map(ord, slug)) % 90, hero=True)
-            Image.fromarray(f.makeImageSnapshot().toarray(colorType=skia.kRGBA_8888_ColorType)).convert("RGB").save(bg, quality=94)
+            im = Image.fromarray(f.makeImageSnapshot().toarray(colorType=skia.kRGBA_8888_ColorType)).convert("RGB")
+            if real and globe.exists():
+                from PIL import ImageFilter
+                g = Image.open(globe); g = g.resize((int(g.width * .86), int(g.height * .86)), Image.LANCZOS); x, y = (925 if real != "saturn" else 860) - g.width // 2, 360 - g.height // 2
+                halo = Image.new("L", im.size, 0); halo.paste(g.getchannel("A"), (x, y)); halo = halo.filter(ImageFilter.GaussianBlur(46)).point(lambda v: int(v * .62))
+                im.paste((60, 130, 235) if real != "venus" else (240, 130, 40), (0, 0), halo); im.paste(g, (x, y), g)
+            im.save(bg, quality=94)
     bg64 = base64.b64encode(bg.read_bytes()).decode()
     font = (ROOT / "remotion" / "public" / "fonts" / "Montserrat.ttf").as_uri()
     logo = base64.b64encode((ROOT / "branding" / "out" / "cfs_watermark_300.png").read_bytes()).decode()
