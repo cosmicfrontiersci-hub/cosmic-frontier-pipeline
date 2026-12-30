@@ -79,7 +79,7 @@
  ],
  "_hand": true,
  "_thumb_scene": "planet:moon",
- "_rate": "-13%",
+ "_rate": "-15%",
  "_kind": "long",
  "_playlist": "space",
  "_scenes": [
@@ -236,6 +236,8 @@
    "So look at it tonight, and say hello. On average, it will never again be as close as it is now. Share this with somebody who loves the Moon, or with a student who is learning about tides. Like the video, subscribe, and tap the bell for the next chapter. And tell us in the comments. If you had a day with one extra hour, what would you do with it? Ask us any science question you have. We read every comment."
   ]
  ],
+ "_board": 5,
+ "_words": [],
  "_next": {
   "topic": "The Sun will become a red giant",
   "teaser": "One day the Sun will run out of fuel. What will happen to the Earth then?"

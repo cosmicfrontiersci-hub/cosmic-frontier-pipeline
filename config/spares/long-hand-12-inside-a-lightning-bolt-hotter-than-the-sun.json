@@ -75,7 +75,7 @@
  ],
  "_hand": true,
  "_thumb_scene": "charge:spark",
- "_rate": "-13%",
+ "_rate": "-15%",
  "_kind": "long",
  "_playlist": "everyday",
  "_scenes": [
@@ -226,6 +226,29 @@
   [
    "star:burn",
    "Share this with somebody who is afraid of storms, or with a student or a teacher who loves them. Like the video, subscribe, and tap the bell for the next chapter. And tell us in the comments. What is the closest that lightning has ever come to you? Ask us any science question you have. We read every comment."
+  ]
+ ],
+ "_board": 12,
+ "_words": [
+  [
+   "bolt|strike|strikes|struck|flash|channel",
+   "lightning"
+  ],
+  [
+   "cloud|storm",
+   "thundercloud"
+  ],
+  [
+   "hail|ice",
+   "hail"
+  ],
+  [
+   "tree",
+   "tree lightning"
+  ],
+  [
+   "fulgurite",
+   "sand glass"
   ]
  ],
  "_next": {

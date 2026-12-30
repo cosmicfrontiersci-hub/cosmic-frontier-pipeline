@@ -75,7 +75,7 @@
  ],
  "_hand": true,
  "_thumb_scene": "planet:ice",
- "_rate": "-13%",
+ "_rate": "-15%",
  "_kind": "long",
  "_playlist": "space",
  "_scenes": [
@@ -208,6 +208,8 @@
    "Share this with somebody who loves to travel, or with a student or a teacher who wants to see more than eight planets. Like the video, subscribe, and tap the bell for the next chapter. And tell us in the comments. Which of these worlds would you visit for one day? Ask us any science question you have. We read every comment."
   ]
  ],
+ "_board": 28,
+ "_words": [],
  "_next": {
   "topic": "How airplanes stay in the air",
   "teaser": "A plane weighs four hundred tons. So what is really holding it up?"

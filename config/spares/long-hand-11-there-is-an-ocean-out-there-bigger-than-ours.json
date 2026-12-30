@@ -75,7 +75,7 @@
  ],
  "_hand": true,
  "_thumb_scene": "planet:ice",
- "_rate": "-13%",
+ "_rate": "-15%",
  "_kind": "long",
  "_playlist": "space",
  "_scenes": [
@@ -228,6 +228,8 @@
    "If you know a student or a teacher who dreams about life in space, share this with them. Like the video, subscribe, and tap the bell for the next chapter. And tell us in the comments. Do you think that there is something alive under that ice? Ask us any science question you have. We read every comment."
   ]
  ],
+ "_board": 11,
+ "_words": [],
  "_next": {
   "topic": "Lightning is hotter than the Sun's surface",
   "teaser": "What is really inside a lightning bolt, and why is it hotter than the surface of the Sun?"

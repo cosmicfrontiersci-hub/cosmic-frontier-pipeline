@@ -75,7 +75,7 @@
  ],
  "_hand": true,
  "_thumb_scene": "atom:steady",
- "_rate": "-13%",
+ "_rate": "-15%",
  "_kind": "long",
  "_playlist": "quantum",
  "_scenes": [
@@ -238,6 +238,29 @@
   [
    "star:burn",
    "If you know somebody who is always cold, or a student who loves physics, send this to them. Like the video, subscribe, and tap the bell for the next chapter. And tell us in the comments. What do you think is stranger, a liquid that climbs walls, or thousands of atoms that become one? Ask us any science question you have. We read every comment."
+  ]
+ ],
+ "_board": 3,
+ "_words": [
+  [
+   "coldest air",
+   "snow mountain"
+  ],
+  [
+   "cold|freezes",
+   "ice crystals"
+  ],
+  [
+   "scientists|team",
+   "laboratory"
+  ],
+  [
+   "hot",
+   "hot metal"
+  ],
+  [
+   "bowling ball|tennis balls",
+   "billiard balls"
   ]
  ],
  "_next": {

@@ -71,7 +71,7 @@
  ],
  "_hand": true,
  "_thumb_scene": "scale:zoom_out",
- "_rate": "-13%",
+ "_rate": "-15%",
  "_kind": "long",
  "_playlist": "everyday",
  "_scenes": [
@@ -210,6 +210,29 @@
   [
    "star:burn",
    "Give this to a child with a sheet of paper, or to a student, or a teacher. Like the video, subscribe, and tap the bell for the next chapter. And tell us in the comments. How many times could you fold a sheet of paper before it won? Ask us any science question you have. We read every comment."
+  ]
+ ],
+ "_board": 20,
+ "_words": [
+  [
+   "fold|folds|folded|folding|sheet",
+   "paper stack"
+  ],
+  [
+   "grain|grains",
+   "rice grains"
+  ],
+  [
+   "plant|pond",
+   "pond lily"
+  ],
+  [
+   "building|tallest",
+   "skyscraper"
+  ],
+  [
+   "doubles|bacterium",
+   "bacteria"
   ]
  ],
  "_next": {

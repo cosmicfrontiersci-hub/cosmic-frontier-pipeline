@@ -75,7 +75,7 @@
  ],
  "_hand": true,
  "_thumb_scene": "impact:asteroid",
- "_rate": "-13%",
+ "_rate": "-15%",
  "_kind": "long",
  "_playlist": "space",
  "_scenes": [
@@ -242,6 +242,69 @@
   [
    "star:burn",
    "If you know a young dinosaur fan, or a teacher, share this with them. Like the video, subscribe, and tap the bell for the next chapter. And tell us in the comments. If you could travel back and watch one hour of that day from a safe place, would you do it? Ask us any science question you have. We read every comment."
+  ]
+ ],
+ "_board": 2,
+ "_words": [
+  [
+   "giant animals|plant eaters|hunters|giant body|tyrannosaurus|stegosaurus|strongest animals",
+   "dinosaur"
+  ],
+  [
+   "furry animals|mammals|burrows",
+   "squirrel"
+  ],
+  [
+   "pigeon|birds",
+   "pigeon"
+  ],
+  [
+   "fires|caught fire|burned",
+   "forest fire"
+  ],
+  [
+   "layers|clay|line",
+   "rock layers"
+  ],
+  [
+   "dust|soot|darkness",
+   "ash cloud"
+  ],
+  [
+   "beads",
+   "glass beads"
+  ],
+  [
+   "drilled|oil",
+   "drilling rig"
+  ],
+  [
+   "solid rock|rocks",
+   "rocky cliff"
+  ],
+  [
+   "stone in a pond|water opens",
+   "water drop splash"
+  ],
+  [
+   "cold",
+   "snow forest"
+  ],
+  [
+   "wave",
+   "big wave"
+  ],
+  [
+   "bats",
+   "bat animal"
+  ],
+  [
+   "mud",
+   "mud"
+  ],
+  [
+   "victims|bones",
+   "bones fossil"
   ]
  ],
  "_next": {

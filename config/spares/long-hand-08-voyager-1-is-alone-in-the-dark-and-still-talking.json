@@ -75,7 +75,7 @@
  ],
  "_hand": true,
  "_thumb_scene": "galaxy:spiral",
- "_rate": "-13%",
+ "_rate": "-15%",
  "_kind": "long",
  "_playlist": "space",
  "_scenes": [
@@ -232,6 +232,8 @@
    "If this made you feel something for a machine, you are not alone. Share it with a friend, a student, or a teacher who loves space. Like the video, subscribe, and tap the bell for the next chapter. And tell us in the comments. If you could add one sound to the golden record, what would it be? Ask us any science question you have. We read every comment."
   ]
  ],
+ "_board": 8,
+ "_words": [],
  "_next": {
   "topic": "What if you shrank to ant size",
   "teaser": "What would really happen if you shrank to the size of an ant?"

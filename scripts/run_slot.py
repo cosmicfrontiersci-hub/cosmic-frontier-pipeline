@@ -92,6 +92,16 @@ def is_filled(publish_at):
         return None
 
 
+def long_done_today():
+    """One long upload a day: the other uploads of the daily limit of 4 belong to the Shorts."""
+    today = datetime.now(KSA).date().isoformat()
+    for st in EPISODES.glob("*/status.json"):
+        s, m = json.loads(st.read_text()), st.parent / "metadata.json"
+        if str(s.get("uploaded_at", "")).startswith(today) and m.exists() and json.loads(m.read_text()).get("format") == "long":
+            return st.parent.name
+    return None
+
+
 def first_open_long():
     """The earliest long slot without a video, from the next one up to LONG_AHEAD days later (the last one if all are filled)."""
     t = slot_time("long")
@@ -168,6 +178,8 @@ def main(kind, dry=False, do_push=True, check_only=False):
             filled = taken_on_youtube(publish_at)
         except Exception as e:  # never block a slot because the check itself failed
             print(f"(YouTube slot check skipped: {e})", flush=True)
+    if not filled and not dry and kind == "long" and not os.environ.get("PUBLISH_AT") and when - datetime.now(KSA) > timedelta(hours=26):
+        filled = long_done_today()  # a slot more than a day away waits for tomorrow's build
     if check_only:  # cheap pre-check used by the workflow: exit 10 = slot already filled, anything else = build it
         print(f"CHECK: slot filled by {filled}" if filled else "CHECK: slot is empty")
         sys.exit(10 if filled else 0)

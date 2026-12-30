@@ -75,7 +75,7 @@
  ],
  "_hand": true,
  "_thumb_scene": "water:liquid",
- "_rate": "-13%",
+ "_rate": "-15%",
  "_kind": "long",
  "_playlist": "everyday",
  "_scenes": [
@@ -222,6 +222,29 @@
   [
    "star:burn",
    "If you liked being tiny for a while, share this with a child, a student, or a teacher who asks good questions. Like the video, subscribe, and tap the bell for the next chapter. And tell us in the comments. Would you rather be as small as an ant for a day, or as tall as a tree? Ask us any science question you have. We read every comment."
+  ]
+ ],
+ "_board": 9,
+ "_words": [
+  [
+   "ant sized|ant",
+   "ant macro"
+  ],
+  [
+   "drop of water|surface",
+   "water drop"
+  ],
+  [
+   "insect|insects",
+   "insect macro"
+  ],
+  [
+   "blades|grass",
+   "grass macro"
+  ],
+  [
+   "sparrow|bird",
+   "bird"
   ]
  ],
  "_next": {

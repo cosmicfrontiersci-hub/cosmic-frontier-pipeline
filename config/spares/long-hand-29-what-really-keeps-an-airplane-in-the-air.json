@@ -71,7 +71,7 @@
  ],
  "_hand": true,
  "_thumb_scene": "stream:through",
- "_rate": "-13%",
+ "_rate": "-15%",
  "_kind": "long",
  "_playlist": "everyday",
  "_scenes": [
@@ -202,6 +202,37 @@
   [
    "star:burn",
    "Next time you fly, take the seat at the window, and look at the wing. It is working. Share this with somebody who is afraid of flying, or with a student or a teacher who likes to know how things really work. Like the video, subscribe, and tap the bell for the next chapter. And tell us in the comments. Window or aisle? Ask us any science question you have. We read every comment."
+  ]
+ ],
+ "_board": 29,
+ "_words": [
+  [
+   "plane|planes|flying|fly|flight",
+   "airplane flying"
+  ],
+  [
+   "wing|wings",
+   "airplane wing"
+  ],
+  [
+   "pilot|captain",
+   "cockpit"
+  ],
+  [
+   "engine|engines",
+   "jet engine"
+  ],
+  [
+   "landing|takes off",
+   "airport runway"
+  ],
+  [
+   "bird|birds",
+   "bird flying"
+  ],
+  [
+   "air pocket|turbulence|clouds",
+   "clouds from airplane"
   ]
  ],
  "_next": {

@@ -71,7 +71,7 @@
  ],
  "_hand": true,
  "_thumb_scene": "decay:steady",
- "_rate": "-13%",
+ "_rate": "-15%",
  "_kind": "long",
  "_playlist": "everyday",
  "_scenes": [
@@ -202,6 +202,37 @@
   [
    "star:burn",
    "So enjoy your breakfast. And share this with somebody who is afraid of the wrong things, or with a student or a teacher who likes a good story. Like the video, subscribe, and tap the bell for the next chapter. And tell us in the comments. Did you know that you were radioactive? Ask us any science question you have. We read every comment."
+  ]
+ ],
+ "_board": 25,
+ "_words": [
+  [
+   "bananas|banana",
+   "banana"
+  ],
+  [
+   "granite|rocks",
+   "granite"
+  ],
+  [
+   "uranium",
+   "uranium"
+  ],
+  [
+   "plane",
+   "airplane flying"
+  ],
+  [
+   "smoke detectors",
+   "smoke detector"
+  ],
+  [
+   "watches",
+   "pocket watch"
+  ],
+  [
+   "tumor|screen",
+   "mri scanner"
   ]
  ],
  "_next": {

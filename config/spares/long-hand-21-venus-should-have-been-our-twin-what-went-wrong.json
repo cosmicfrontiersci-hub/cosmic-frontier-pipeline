@@ -71,7 +71,7 @@
  ],
  "_hand": true,
  "_thumb_scene": "planet:venus",
- "_rate": "-13%",
+ "_rate": "-15%",
  "_kind": "long",
  "_playlist": "space",
  "_scenes": [
@@ -212,6 +212,8 @@
    "Show Venus to somebody tonight, and then send them this. It is good for students and teachers as well. Like the video, subscribe, and tap the bell for the next chapter. And tell us in the comments. Would you live in a floating city in the clouds of Venus? Ask us any science question you have. We read every comment."
   ]
  ],
+ "_board": 21,
+ "_words": [],
  "_next": {
   "topic": "The speed of light limit",
   "teaser": "Nothing can go faster than light. But who made that rule, and what would happen if you broke it?"
