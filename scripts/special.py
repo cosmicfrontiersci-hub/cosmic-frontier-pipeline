@@ -45,7 +45,7 @@ def clip(args):
     return d["id"]
 
 
-def build(name, publish_at):
+def build(name, publish_at, voice_only=False):
     import prep
     shots = load(name); meta = json.loads((ROOT / "specials" / f"{name}.json").read_text()); slug = meta.pop("slug"); ep = EPISODES / slug; ep.mkdir(exist_ok=True)
     (ep / "script.txt").write_text(" ".join(s["text"] for s in shots) + "\n")
@@ -55,6 +55,8 @@ def build(name, publish_at):
     py = lambda *a: subprocess.run([sys.executable, *a], cwd=ROOT / "scripts", check=True)
     if not (ep / "voice.mp3").exists():
         py("tts.py", slug)
+    if voice_only:
+        return
     times = prep.shot_times(json.loads((ep / "words.json").read_text()), rows, prep.probe_duration(ep / "voice.mp3") + prep.TAIL)
     print(f"voice {times[-1][0] + times[-1][1]:.0f}s, {len(shots)} shots, longest {max(t[1] for t in times):.1f}s", flush=True)
     (ep / "media").mkdir(exist_ok=True); jobs = [(s, t[1] + prep.XFADE + .35, str(ep / "media" / f"shot{s['id']:03d}.mp4")) for s, t in zip(shots, times)]
@@ -84,7 +86,9 @@ def thumb_bg(path):
 
 
 if __name__ == "__main__":
-    if sys.argv[2] == "build":
+    if sys.argv[2] == "voice":
+        build(sys.argv[1], "", True)
+    elif sys.argv[2] == "build":
         build(sys.argv[1], sys.argv[sys.argv.index("--publish-at") + 1] if "--publish-at" in sys.argv else "")
     elif sys.argv[2] == "upload":
         upload(sys.argv[1], sys.argv[sys.argv.index("--publish-at") + 1])

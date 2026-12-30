@@ -6,8 +6,9 @@ Reads episodes/<slug>/script.txt, writes voice.mp3 and words.json ([{text, start
 The script is voiced in chunks of a few sentences (about 600 characters). Every chunk's audio length is checked against its
 word timings and retried when the free service returned a cut-off stream; the chunks are then joined with measured offsets.
 """
+import hashlib, shutil
 import asyncio, json, re, subprocess, sys, time
-from common import CFG, episode_dir
+from common import ROOT, CFG, episode_dir
 import edge_tts
 
 CHUNK_CHARS = 600
@@ -46,10 +47,10 @@ async def synth(text: str, out_mp3):
     return words
 
 
-def synth_checked(text, out_mp3):
+def synth_checked(text, out_mp3, waits=(3, 10, 30, 60, 90, 150, 240, 300, 300, 0)):
     """One chunk, retried until the audio is as long as its word timings say (a cut-off stream is shorter)."""
     last = None
-    for attempt, wait in enumerate((3, 10, 30, 60, 90, 150, 240, 300, 300, 0)):
+    for attempt, wait in enumerate(waits):
         try:
             words = asyncio.run(synth(text, out_mp3))
             if not words:
@@ -76,14 +77,30 @@ def main(slug):
     words, offset, files = [], 0.0, []
     for i, part in enumerate(parts):
         mp3 = work / f"p{i:03d}.mp3"
-        w, dur = synth_checked(part, mp3)
-        if len(parts) > 6:
-            print(f"voice {i + 1}/{len(parts)}", flush=True)
-            time.sleep(4)  # long scripts: the free service cuts callers off when chunks come back to back
+        # Very long scripts (specials): one request about every 45 s, because the free service stops answering after a burst of ~16,
+        # and every finished chunk is kept in tts_cache/ so a later run continues instead of starting again.
+        special = len(parts) > 25
+        keep = ROOT / "tts_cache" / hashlib.sha256((json.dumps(CFG["voice"], sort_keys=True) + part).encode()).hexdigest()[:20]
+        if special and keep.with_suffix(".json").exists():
+            shutil.copy(keep.with_suffix(".mp3"), mp3)
+            w, dur = json.loads(keep.with_suffix(".json").read_text())
+            print(f"voice {i + 1}/{len(parts)} (kept)", flush=True)
+        else:
+            w, dur = synth_checked(part, mp3, (60, 300, 600, 900, 1200, 0)) if special else synth_checked(part, mp3)
+            if special:
+                keep.parent.mkdir(exist_ok=True)
+                shutil.copy(mp3, keep.with_suffix(".mp3"))
+                keep.with_suffix(".json").write_text(json.dumps([w, dur]))
+            if len(parts) > 6:
+                print(f"voice {i + 1}/{len(parts)}", flush=True)
+                time.sleep(45 if special else 4)
         for x in w:
             words.append({"text": x["text"], "start": round(x["start"] + offset, 3), "end": round(x["end"] + offset, 3)})
+        wav = mp3.with_suffix(".wav")  # exact length, so timings never drift over many chunks (MP3 joins lose a few ms each)
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(mp3), "-af", "apad", "-t", f"{dur:.6f}", "-ar", "48000", "-ac", "1", str(wav)], check=True)
+        mp3.unlink()
         offset += dur
-        files.append(mp3)
+        files.append(wav)
     lst = work / "list.txt"
     lst.write_text("".join(f"file '{p.name}'\n" for p in files))
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c:a", "libmp3lame", "-b:a", "128k", str(ep / "voice.mp3")], check=True)

@@ -32,6 +32,19 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-montserrat fonts-dejavu-core libegl1 libgl1 libgles2 libfontconfig1 > /dev/null
           pip install -q -r requirements.txt
+      - uses: actions/cache/restore@v4
+        with:
+          path: tts_cache
+          key: tts-${{ inputs.name }}-${{ github.run_id }}
+          restore-keys: tts-${{ inputs.name }}-
+      - name: Voice
+        env: {NAME: "${{ inputs.name }}"}
+        run: python3 scripts/special.py "$NAME" voice
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: tts_cache
+          key: tts-${{ inputs.name }}-${{ github.run_id }}
       - name: Build
         env: {NAME: "${{ inputs.name }}"}
         run: python3 scripts/special.py "$NAME" build
