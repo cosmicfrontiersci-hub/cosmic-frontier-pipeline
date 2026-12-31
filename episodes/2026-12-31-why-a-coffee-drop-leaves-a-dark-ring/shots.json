@@ -1,0 +1,190 @@
+[
+ {
+  "id": 1,
+  "at": "What if a single",
+  "desc": "What if a single coffee drop could paint a perfect ring?",
+  "text": "What if a single coffee drop could paint a perfect ring?",
+  "queries": [
+   [
+    "pixabay_video",
+    "coffee drop"
+   ],
+   [
+    "pixabay_photo",
+    "coffee drop"
+   ]
+  ],
+  "label": "Coffee drop question",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "footage",
+  "pick": "scene1-water-liquid",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "You place a tiny",
+  "desc": "You place a tiny droplet on a flat surface and watch it sit still.",
+  "text": "You place a tiny droplet on a flat surface and watch it sit still.",
+  "queries": [
+   [
+    "pixabay_video",
+    "coffee droplet"
+   ],
+   [
+    "pixabay_video",
+    "flat surface"
+   ],
+   [
+    "pixabay_photo",
+    "coffee droplet"
+   ],
+   [
+    "pixabay_photo",
+    "flat surface"
+   ]
+  ],
+  "label": "Droplet on surface",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "footage",
+  "pick": "scene2-fall-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "As the liquid evaporates,",
+  "desc": "As the liquid evaporates, the edges dry first, pulling the liquid toward the rim",
+  "text": "As the liquid evaporates, the edges dry first, pulling the liquid toward the rim like a gentle tide.",
+  "queries": [],
+  "label": "Edge evaporation tide",
+  "scene": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "use": "scene",
+  "pick": "scene3-wave-light",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "This invisible flow carries",
+  "desc": "This invisible flow carries the tiny coffee particles outward, stacking them alo",
+  "text": "This invisible flow carries the tiny coffee particles outward, stacking them along the edge.",
+  "queries": [],
+  "label": "Invisible particle flow",
+  "scene": {
+   "type": "stream",
+   "mode": "through"
+  },
+  "use": "scene",
+  "pick": "scene4-stream-through",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "The particles collect into",
+  "desc": "The particles collect into a dark line that looks like a tiny crater.",
+  "text": "The particles collect into a dark line that looks like a tiny crater.",
+  "queries": [],
+  "label": "Particles form dark line",
+  "scene": {
+   "type": "impact",
+   "mode": "merge"
+  },
+  "use": "scene",
+  "pick": "nasa_iss074e0208832",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "The ring appears without",
+  "desc": "The ring appears without any hand pushing the particles, showing how evaporation",
+  "text": "The ring appears without any hand pushing the particles, showing how evaporation can move matter on its own.",
+  "queries": [],
+  "label": "Ring forms without hand",
+  "scene": {
+   "type": "stream",
+   "mode": "through"
+  },
+  "use": "scene",
+  "pick": "scene6-water-steam",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "That same process creates",
+  "desc": "That same process creates the familiar coffee stains on a desk and the patterns ",
+  "text": "That same process creates the familiar coffee stains on a desk and the patterns artists use for texture.",
+  "queries": [],
+  "label": "Coffee stains and art texture",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "pick": "scene7-scale-zoomout",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Like, subscribe, tap the",
+  "desc": "Like, subscribe, tap the bell, and ask your science question in the comments.",
+  "text": "Like, subscribe, tap the bell, and ask your science question in the comments.",
+  "queries": [],
+  "label": "Subscribe and comment",
+  "scene": {
+   "type": "spin",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "pick": "scene8-fall-steady",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "What if a single",
+  "desc": "What if a single coffee drop could paint a perfect ring?",
+  "text": "What if a single coffee drop could paint a perfect ring?",
+  "queries": [
+   [
+    "pixabay_video",
+    "coffee drop"
+   ],
+   [
+    "pixabay_photo",
+    "coffee drop"
+   ]
+  ],
+  "label": "Ring question repeat",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "footage",
+  "pick": "pxi6399433",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ }
+]

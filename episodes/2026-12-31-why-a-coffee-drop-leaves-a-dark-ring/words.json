@@ -1,0 +1,647 @@
+[
+ {
+  "text": "What",
+  "start": 0.1,
+  "end": 0.336
+ },
+ {
+  "text": "if",
+  "start": 0.35,
+  "end": 0.461
+ },
+ {
+  "text": "a",
+  "start": 0.475,
+  "end": 0.531
+ },
+ {
+  "text": "single",
+  "start": 0.544,
+  "end": 0.933
+ },
+ {
+  "text": "coffee",
+  "start": 0.947,
+  "end": 1.336
+ },
+ {
+  "text": "drop",
+  "start": 1.35,
+  "end": 1.711
+ },
+ {
+  "text": "could",
+  "start": 1.725,
+  "end": 1.892
+ },
+ {
+  "text": "paint",
+  "start": 1.906,
+  "end": 2.128
+ },
+ {
+  "text": "a",
+  "start": 2.142,
+  "end": 2.169
+ },
+ {
+  "text": "perfect",
+  "start": 2.183,
+  "end": 2.656
+ },
+ {
+  "text": "ring",
+  "start": 2.669,
+  "end": 2.933
+ },
+ {
+  "text": "You place",
+  "start": 3.342,
+  "end": 3.828
+ },
+ {
+  "text": "a",
+  "start": 3.842,
+  "end": 3.897
+ },
+ {
+  "text": "tiny",
+  "start": 3.911,
+  "end": 4.3
+ },
+ {
+  "text": "droplet",
+  "start": 4.314,
+  "end": 4.786
+ },
+ {
+  "text": "on",
+  "start": 4.8,
+  "end": 4.925
+ },
+ {
+  "text": "a",
+  "start": 4.939,
+  "end": 4.994
+ },
+ {
+  "text": "flat",
+  "start": 5.008,
+  "end": 5.383
+ },
+ {
+  "text": "surface",
+  "start": 5.397,
+  "end": 5.911
+ },
+ {
+  "text": "and",
+  "start": 5.939,
+  "end": 6.161
+ },
+ {
+  "text": "watch",
+  "start": 6.175,
+  "end": 6.425
+ },
+ {
+  "text": "it",
+  "start": 6.439,
+  "end": 6.522
+ },
+ {
+  "text": "sit",
+  "start": 6.536,
+  "end": 6.786
+ },
+ {
+  "text": "still",
+  "start": 6.8,
+  "end": 7.175
+ },
+ {
+  "text": "As",
+  "start": 7.578,
+  "end": 7.828
+ },
+ {
+  "text": "the",
+  "start": 7.842,
+  "end": 7.953
+ },
+ {
+  "text": "liquid",
+  "start": 7.967,
+  "end": 8.244
+ },
+ {
+  "text": "evaporates",
+  "start": 8.258,
+  "end": 9.092
+ },
+ {
+  "text": "the",
+  "start": 9.217,
+  "end": 9.3
+ },
+ {
+  "text": "edges",
+  "start": 9.314,
+  "end": 9.661
+ },
+ {
+  "text": "dry",
+  "start": 9.675,
+  "end": 9.953
+ },
+ {
+  "text": "first",
+  "start": 9.967,
+  "end": 10.592
+ },
+ {
+  "text": "pulling",
+  "start": 10.786,
+  "end": 11.106
+ },
+ {
+  "text": "the",
+  "start": 11.119,
+  "end": 11.217
+ },
+ {
+  "text": "liquid",
+  "start": 11.231,
+  "end": 11.592
+ },
+ {
+  "text": "toward",
+  "start": 11.606,
+  "end": 11.967
+ },
+ {
+  "text": "the",
+  "start": 11.981,
+  "end": 12.092
+ },
+ {
+  "text": "rim",
+  "start": 12.106,
+  "end": 12.397
+ },
+ {
+  "text": "like",
+  "start": 12.494,
+  "end": 12.661
+ },
+ {
+  "text": "a",
+  "start": 12.675,
+  "end": 12.717
+ },
+ {
+  "text": "gentle",
+  "start": 12.731,
+  "end": 13.092
+ },
+ {
+  "text": "tide",
+  "start": 13.106,
+  "end": 13.55
+ },
+ {
+  "text": "This",
+  "start": 13.953,
+  "end": 14.217
+ },
+ {
+  "text": "invisible",
+  "start": 14.231,
+  "end": 14.814
+ },
+ {
+  "text": "flow",
+  "start": 14.828,
+  "end": 15.133
+ },
+ {
+  "text": "carries",
+  "start": 15.147,
+  "end": 15.592
+ },
+ {
+  "text": "the",
+  "start": 15.606,
+  "end": 15.717
+ },
+ {
+  "text": "tiny",
+  "start": 15.731,
+  "end": 16.106
+ },
+ {
+  "text": "coffee",
+  "start": 16.119,
+  "end": 16.578
+ },
+ {
+  "text": "particles",
+  "start": 16.592,
+  "end": 17.189
+ },
+ {
+  "text": "outward",
+  "start": 17.203,
+  "end": 17.647
+ },
+ {
+  "text": "stacking",
+  "start": 17.981,
+  "end": 18.439
+ },
+ {
+  "text": "them",
+  "start": 18.453,
+  "end": 18.578
+ },
+ {
+  "text": "along",
+  "start": 18.592,
+  "end": 18.897
+ },
+ {
+  "text": "the",
+  "start": 18.911,
+  "end": 18.994
+ },
+ {
+  "text": "edge",
+  "start": 19.008,
+  "end": 19.467
+ },
+ {
+  "text": "The",
+  "start": 19.869,
+  "end": 20.064
+ },
+ {
+  "text": "particles",
+  "start": 20.078,
+  "end": 20.619
+ },
+ {
+  "text": "collect",
+  "start": 20.633,
+  "end": 21.022
+ },
+ {
+  "text": "into",
+  "start": 21.036,
+  "end": 21.286
+ },
+ {
+  "text": "a",
+  "start": 21.3,
+  "end": 21.397
+ },
+ {
+  "text": "dark",
+  "start": 21.411,
+  "end": 21.717
+ },
+ {
+  "text": "line",
+  "start": 21.731,
+  "end": 22.106
+ },
+ {
+  "text": "that",
+  "start": 22.106,
+  "end": 22.272
+ },
+ {
+  "text": "looks",
+  "start": 22.286,
+  "end": 22.494
+ },
+ {
+  "text": "like",
+  "start": 22.508,
+  "end": 22.661
+ },
+ {
+  "text": "a",
+  "start": 22.675,
+  "end": 22.731
+ },
+ {
+  "text": "tiny",
+  "start": 22.744,
+  "end": 23.133
+ },
+ {
+  "text": "crater",
+  "start": 23.147,
+  "end": 23.633
+ },
+ {
+  "text": "The",
+  "start": 24.036,
+  "end": 24.231
+ },
+ {
+  "text": "ring",
+  "start": 24.244,
+  "end": 24.439
+ },
+ {
+  "text": "appears",
+  "start": 24.453,
+  "end": 24.869
+ },
+ {
+  "text": "without",
+  "start": 24.883,
+  "end": 25.342
+ },
+ {
+  "text": "any",
+  "start": 25.397,
+  "end": 25.606
+ },
+ {
+  "text": "hand",
+  "start": 25.619,
+  "end": 25.953
+ },
+ {
+  "text": "pushing",
+  "start": 25.967,
+  "end": 26.3
+ },
+ {
+  "text": "the",
+  "start": 26.314,
+  "end": 26.411
+ },
+ {
+  "text": "particles",
+  "start": 26.425,
+  "end": 27.175
+ },
+ {
+  "text": "showing",
+  "start": 27.453,
+  "end": 27.758
+ },
+ {
+  "text": "how",
+  "start": 27.772,
+  "end": 27.981
+ },
+ {
+  "text": "evaporation",
+  "start": 27.994,
+  "end": 28.814
+ },
+ {
+  "text": "can",
+  "start": 28.828,
+  "end": 29.036
+ },
+ {
+  "text": "move",
+  "start": 29.05,
+  "end": 29.356
+ },
+ {
+  "text": "matter",
+  "start": 29.369,
+  "end": 29.786
+ },
+ {
+  "text": "on",
+  "start": 29.8,
+  "end": 29.897
+ },
+ {
+  "text": "its",
+  "start": 29.911,
+  "end": 30.064
+ },
+ {
+  "text": "own",
+  "start": 30.078,
+  "end": 30.356
+ },
+ {
+  "text": "That",
+  "start": 30.868,
+  "end": 31.132
+ },
+ {
+  "text": "same",
+  "start": 31.146,
+  "end": 31.382
+ },
+ {
+  "text": "process",
+  "start": 31.396,
+  "end": 31.979
+ },
+ {
+  "text": "creates",
+  "start": 31.993,
+  "end": 32.41
+ },
+ {
+  "text": "the",
+  "start": 32.424,
+  "end": 32.521
+ },
+ {
+  "text": "familiar",
+  "start": 32.535,
+  "end": 33.049
+ },
+ {
+  "text": "coffee",
+  "start": 33.062,
+  "end": 33.493
+ },
+ {
+  "text": "stains",
+  "start": 33.507,
+  "end": 33.91
+ },
+ {
+  "text": "on",
+  "start": 33.924,
+  "end": 34.035
+ },
+ {
+  "text": "a",
+  "start": 34.049,
+  "end": 34.146
+ },
+ {
+  "text": "desk",
+  "start": 34.16,
+  "end": 34.66
+ },
+ {
+  "text": "and",
+  "start": 34.743,
+  "end": 34.854
+ },
+ {
+  "text": "the",
+  "start": 34.868,
+  "end": 34.951
+ },
+ {
+  "text": "patterns",
+  "start": 34.965,
+  "end": 35.465
+ },
+ {
+  "text": "artists",
+  "start": 35.479,
+  "end": 35.924
+ },
+ {
+  "text": "use",
+  "start": 35.937,
+  "end": 36.146
+ },
+ {
+  "text": "for",
+  "start": 36.16,
+  "end": 36.326
+ },
+ {
+  "text": "texture",
+  "start": 36.34,
+  "end": 36.91
+ },
+ {
+  "text": "Like",
+  "start": 37.318,
+  "end": 37.735
+ },
+ {
+  "text": "subscribe",
+  "start": 37.915,
+  "end": 38.499
+ },
+ {
+  "text": "tap",
+  "start": 38.776,
+  "end": 39.04
+ },
+ {
+  "text": "the",
+  "start": 39.054,
+  "end": 39.151
+ },
+ {
+  "text": "bell",
+  "start": 39.165,
+  "end": 39.471
+ },
+ {
+  "text": "and",
+  "start": 39.776,
+  "end": 39.874
+ },
+ {
+  "text": "ask",
+  "start": 39.887,
+  "end": 40.151
+ },
+ {
+  "text": "your",
+  "start": 40.165,
+  "end": 40.262
+ },
+ {
+  "text": "science",
+  "start": 40.276,
+  "end": 40.749
+ },
+ {
+  "text": "question",
+  "start": 40.762,
+  "end": 41.193
+ },
+ {
+  "text": "in",
+  "start": 41.207,
+  "end": 41.276
+ },
+ {
+  "text": "the",
+  "start": 41.29,
+  "end": 41.374
+ },
+ {
+  "text": "comments",
+  "start": 41.387,
+  "end": 42.068
+ },
+ {
+  "text": "What",
+  "start": 42.471,
+  "end": 42.707
+ },
+ {
+  "text": "if",
+  "start": 42.721,
+  "end": 42.832
+ },
+ {
+  "text": "a",
+  "start": 42.846,
+  "end": 42.901
+ },
+ {
+  "text": "single",
+  "start": 42.915,
+  "end": 43.304
+ },
+ {
+  "text": "coffee",
+  "start": 43.318,
+  "end": 43.707
+ },
+ {
+  "text": "drop",
+  "start": 43.721,
+  "end": 44.082
+ },
+ {
+  "text": "could",
+  "start": 44.096,
+  "end": 44.262
+ },
+ {
+  "text": "paint",
+  "start": 44.276,
+  "end": 44.499
+ },
+ {
+  "text": "a",
+  "start": 44.512,
+  "end": 44.54
+ },
+ {
+  "text": "perfect",
+  "start": 44.554,
+  "end": 45.026
+ },
+ {
+  "text": "ring",
+  "start": 45.04,
+  "end": 45.304
+ }
+]
