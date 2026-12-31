@@ -1,0 +1,82 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_scene1-water-ice.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_nasa_iss063e058598.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/iss063e058598",
+  "credit": "JSC"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_scene3-scale-zoomout.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_scene4-orbit-steady.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_nasa_0601385.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/0601385",
+  "credit": "MSFC"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_nasa_PIA22113.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA22113",
+  "credit": "JPL"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_scene7-heat-flow.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_scene8-water-ice.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_scene9-gas-hot.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 10,
+  "file": "media/shot10_scene10-prism-split.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ }
+]

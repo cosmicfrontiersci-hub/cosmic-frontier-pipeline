@@ -1,0 +1,259 @@
+[
+ {
+  "id": 1,
+  "at": "What if Pluto\u2019s heart",
+  "desc": "What if Pluto\u2019s heart is not a warm glow but a frozen mirror?",
+  "text": "What if Pluto\u2019s heart is not a warm glow but a frozen mirror?",
+  "queries": [
+   [
+    "pixabay_video",
+    "Pluto ice"
+   ],
+   [
+    "pixabay_video",
+    "Tombaugh Regio"
+   ],
+   [
+    "pixabay_photo",
+    "Pluto ice"
+   ],
+   [
+    "pixabay_photo",
+    "Tombaugh Regio"
+   ]
+  ],
+  "label": "Frozen mirror",
+  "scene": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "use": "scene",
+  "pick": "scene1-water-ice",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "A tiny spacecraft called",
+  "desc": "A tiny spacecraft called New Horizons swooped past Pluto in July 2015 and stream",
+  "text": "A tiny spacecraft called New Horizons swooped past Pluto in July 2015 and streamed back a",
+  "queries": [
+   [
+    "pixabay_video",
+    "New Horizons spacecraft"
+   ],
+   [
+    "pixabay_photo",
+    "New Horizons spacecraft"
+   ],
+   [
+    "nasa_image",
+    "New Horizons spacecraft"
+   ]
+  ],
+  "label": "New Horizons flyby",
+  "scene": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "pick": "nasa_iss063e058598",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "dazzling view of the",
+  "desc": "dazzling view of the dwarf planet.",
+  "text": "dazzling view of the dwarf planet.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Pluto surface view"
+   ],
+   [
+    "pixabay_photo",
+    "Pluto surface view"
+   ]
+  ],
+  "label": "Dazzling view",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "footage",
+  "pick": "scene3-scale-zoomout",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "The camera focused on",
+  "desc": "The camera focused on a bright, heart\u2011shaped region that scientists named Tombau",
+  "text": "The camera focused on a bright, heart\u2011shaped region that scientists named Tombaugh Regio.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Tombaugh Regio"
+   ],
+   [
+    "pixabay_photo",
+    "Tombaugh Regio"
+   ]
+  ],
+  "label": "Heart-shaped region",
+  "scene": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "pick": "scene4-orbit-steady",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "That area is covered",
+  "desc": "That area is covered in nitrogen ice that reflects sunlight like fresh snow.",
+  "text": "That area is covered in nitrogen ice that reflects sunlight like fresh snow.",
+  "queries": [
+   [
+    "pixabay_video",
+    "nitrogen ice Pluto"
+   ],
+   [
+    "pixabay_photo",
+    "nitrogen ice Pluto"
+   ]
+  ],
+  "label": "Nitrogen ice reflect",
+  "scene": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "use": "scene",
+  "pick": "nasa_0601385",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "When the weak Sun",
+  "desc": "When the weak Sun rays hit the ice, the spot shines brighter than the darker ter",
+  "text": "When the weak Sun rays hit the ice, the spot shines brighter than the darker terrain around it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Sun rays Pluto"
+   ],
+   [
+    "pixabay_photo",
+    "Sun rays Pluto"
+   ],
+   [
+    "nasa_image",
+    "Sun rays Pluto"
+   ]
+  ],
+  "label": "Sun rays hit ice",
+  "scene": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "use": "scene",
+  "pick": "nasa_PIA22113",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Some people think the",
+  "desc": "Some people think the brightness means the heart is warm,",
+  "text": "Some people think the brightness means the heart is warm,",
+  "queries": [],
+  "label": "Brightness misinterpreted",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "pick": "scene7-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "but the ice stays",
+  "desc": "but the ice stays as cold as the rest of Pluto.",
+  "text": "but the ice stays as cold as the rest of Pluto.",
+  "queries": [],
+  "label": "Ice stays cold",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "pick": "scene8-water-ice",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Like, subscribe, tap the",
+  "desc": "Like, subscribe, tap the bell, and ask your science question in the comments.",
+  "text": "Like, subscribe, tap the bell, and ask your science question in the comments.",
+  "queries": [],
+  "label": "Subscribe call",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_in"
+  },
+  "use": "scene",
+  "pick": "scene9-gas-hot",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "It\u2019s just a frozen",
+  "desc": "It\u2019s just a frozen mirror, not a warm glow.",
+  "text": "It\u2019s just a frozen mirror, not a warm glow.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Pluto ice"
+   ],
+   [
+    "pixabay_video",
+    "Tombaugh Regio"
+   ],
+   [
+    "pixabay_photo",
+    "Pluto ice"
+   ],
+   [
+    "pixabay_photo",
+    "Tombaugh Regio"
+   ]
+  ],
+  "label": "Frozen mirror not warm",
+  "scene": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "use": "scene",
+  "pick": "scene10-prism-split",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
