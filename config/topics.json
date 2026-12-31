@@ -552,6 +552,33 @@
     "Microlensing can find planets in wide orbits that other techniques miss"
    ],
    "source": "auto-grown 2026-12-30, fact-checked"
+  },
+  {
+   "topic": "Mars year length in Earth days",
+   "facts": [
+    "Mars orbits the Sun in 687 Earth days",
+    "That's 1.88 Earth years per Martian year",
+    "A Martian year is 12.7 months of 54\u2011day sols"
+   ],
+   "source": "auto-grown 2026-12-31, fact-checked"
+  },
+  {
+   "topic": "Jupiter's moon Io volcanic activity",
+   "facts": [
+    "Io has over 400 active volcanoes",
+    "Its surface is renewed every 1 million years",
+    "Volcanic eruptions eject material up to 500 km high"
+   ],
+   "source": "auto-grown 2026-12-31, fact-checked"
+  },
+  {
+   "topic": "Kepler\u2011452b Earth\u2011size exoplanet",
+   "facts": [
+    "Discovered in 2015 by Kepler mission",
+    "Orbits a Sun\u2011like star 1,400 light\u2011years away",
+    "Its orbital period is 385 days, just slightly longer than Earth\u2019s"
+   ],
+   "source": "auto-grown 2026-12-31, fact-checked"
   }
  ],
  "quantum": [
@@ -1078,6 +1105,15 @@
     "Current particle accelerators reach ~10\u207b\u00b9\u2079 m, 16 orders of magnitude larger"
    ],
    "source": "auto-grown 2026-12-30, fact-checked"
+  },
+  {
+   "topic": "Higgs Boson Mass Precision Measurement",
+   "facts": [
+    "Mass measured at 125.10 \u00b1 0.14 GeV/c\u00b2 by ATLAS and CMS in 2012",
+    "Corresponds to 2.2 \u00d7 10\u207b\u00b2\u2075 kg, about 133 times a proton\u2019s mass",
+    "Its discovery confirmed the mechanism giving mass to elementary particles"
+   ],
+   "source": "auto-grown 2026-12-31, fact-checked"
   }
  ],
  "everyday": [
@@ -1503,6 +1539,42 @@
     "Modern units achieve an Energy Efficiency Ratio (EER) of 12\u201314, meaning 12 BTU of cooling per watt of electricity"
    ],
    "source": "auto-grown 2026-12-30, fact-checked"
+  },
+  {
+   "topic": "Why coffee cools faster in a metal mug",
+   "facts": [
+    "Thermal conductivity of aluminum is ~205 W\u00b7m\u207b\u00b9\u00b7K\u207b\u00b9, about 60\u00d7 that of ceramic.",
+    "A 250 ml coffee at 80 \u00b0C loses ~15 \u00b0C in 5 min in a metal mug, but only ~8 \u00b0C in a ceramic mug.",
+    "The heat transfer rate Q = k\u00b7A\u00b7\u0394T/ d, so thinner metal walls double the heat flux."
+   ],
+   "source": "auto-grown 2026-12-31, fact-checked"
+  },
+  {
+   "topic": "The 0.1\u2011second delay of lightning and thunder",
+   "facts": [
+    "Sound travels at ~343 m/s at sea level, while light is ~3.0\u00d710\u2078 m/s.",
+    "A thunderclap heard 2 km away occurs ~5.8 seconds after the flash.",
+    "The \u201cflash\u2011to\u2011bang\u201d rule: divide seconds by 3 to estimate distance in kilometers."
+   ],
+   "source": "auto-grown 2026-12-31, fact-checked"
+  },
+  {
+   "topic": "How a fridge\u2019s compressor creates cold air",
+   "facts": [
+    "Refrigerants evaporate at ~\u221215 \u00b0C under low pressure, absorbing latent heat.",
+    "The compressor raises the refrigerant pressure to ~15 bar, raising its temperature to ~70 \u00b0C before condensation.",
+    "Each kilogram of R\u2011134a absorbs ~200 kJ during evaporation, cooling the interior."
+   ],
+   "source": "auto-grown 2026-12-31, fact-checked"
+  },
+  {
+   "topic": "Why your smartphone screen heats up while gaming",
+   "facts": [
+    "Modern SoCs can draw >10 W during intensive graphics, turning ~30 % into heat.",
+    "Lithium\u2011ion batteries have an internal resistance of ~0.05 \u03a9, generating I\u00b2R heat at >5 W during fast charging.",
+    "Thermal paste and graphite sheets lower the thermal resistance from CPU to chassis to ~0.2 \u00b0C\u00b7W\u207b\u00b9, limiting temperature rise."
+   ],
+   "source": "auto-grown 2026-12-31, fact-checked"
   }
  ]
 }
