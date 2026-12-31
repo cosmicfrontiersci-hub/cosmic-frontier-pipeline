@@ -1,0 +1,262 @@
+[
+ {
+  "id": 1,
+  "at": "What if a star",
+  "desc": "What if a star could outlive the universe that created it?",
+  "text": "What if a star could outlive the universe that created it?",
+  "queries": [],
+  "label": "Star outliving universe",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "pick": "scene1-scale-zoomout",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "A speck of dust",
+  "desc": "A speck of dust on a telescope points to HD fourteen thousand two hundred eighty",
+  "text": "A speck of dust on a telescope points to HD fourteen thousand two hundred eighty three,",
+  "queries": [
+   [
+    "pixabay_video",
+    "telescope dust"
+   ],
+   [
+    "pixabay_video",
+    "HD 14283"
+   ],
+   [
+    "pixabay_photo",
+    "telescope dust"
+   ],
+   [
+    "pixabay_photo",
+    "HD 14283"
+   ],
+   [
+    "nasa_image",
+    "telescope dust"
+   ]
+  ],
+  "label": "Dust on telescope",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_in"
+  },
+  "use": "footage",
+  "pick": "nasa_PIA10181",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "the Methuselah star. Scientists",
+  "desc": "the Methuselah star. Scientists count uranium and thorium atoms inside it.",
+  "text": "the Methuselah star. Scientists count uranium and thorium atoms inside it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "Methuselah star"
+   ],
+   [
+    "pixabay_video",
+    "uranium thorium"
+   ],
+   [
+    "pixabay_photo",
+    "Methuselah star"
+   ],
+   [
+    "pixabay_photo",
+    "uranium thorium"
+   ],
+   [
+    "nasa_image",
+    "white dwarf"
+   ]
+  ],
+  "label": "Counting uranium thorium",
+  "scene": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "pick": "scene3-atom-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Uranium decays every four",
+  "desc": "Uranium decays every four point four seven billion years, like a candle.",
+  "text": "Uranium decays every four point four seven billion years, like a candle.",
+  "queries": [
+   [
+    "pixabay_video",
+    "uranium decay"
+   ],
+   [
+    "pixabay_video",
+    "candle flame"
+   ],
+   [
+    "pixabay_photo",
+    "uranium decay"
+   ],
+   [
+    "pixabay_photo",
+    "candle flame"
+   ]
+  ],
+  "label": "Uranium decay candle",
+  "scene": {
+   "type": "decay",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "pick": "scene4-decay-steady",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "The ratio shows the",
+  "desc": "The ratio shows the star is fourteen point five billion years old.",
+  "text": "The ratio shows the star is fourteen point five billion years old.",
+  "queries": [],
+  "label": "Star age 145 Gyr",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "pick": "scene5-scale-zoomout",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "That is older than",
+  "desc": "That is older than the thirteen point eight billion year age of the universe fro",
+  "text": "That is older than the thirteen point eight billion year age of the universe from Planck,",
+  "queries": [
+   [
+    "pixabay_video",
+    "Planck satellite"
+   ],
+   [
+    "pixabay_photo",
+    "Planck satellite"
+   ]
+  ],
+  "label": "Universe age Planck",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "footage",
+  "pick": "scene6-expansion-stretch",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "yet the numbers overlap",
+  "desc": "yet the numbers overlap within uncertainties.",
+  "text": "yet the numbers overlap within uncertainties.",
+  "queries": [],
+  "label": "Overlap uncertainties",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_in"
+  },
+  "use": "scene",
+  "pick": "scene7-solar-planets",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Question is whether our",
+  "desc": "Question is whether our clocks are off or the star truly formed before the unive",
+  "text": "Question is whether our clocks are off or the star truly formed before the universe was fully born.",
+  "queries": [
+   [
+    "pixabay_video",
+    "clock"
+   ],
+   [
+    "pixabay_photo",
+    "clock"
+   ]
+  ],
+  "label": "Clock discrepancy",
+  "scene": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "use": "scene",
+  "pick": "scene8-clocks-different",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Like, subscribe, tap the",
+  "desc": "Like, subscribe, tap the bell, and ask your science question in the comments.",
+  "text": "Like, subscribe, tap the bell, and ask your science question in the comments.",
+  "queries": [],
+  "label": "Subscribe",
+  "scene": {
+   "type": "turning",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "pick": "scene9-expansion-stretch",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "That same wonder asks",
+  "desc": "That same wonder asks what if a star could outlive the universe that created it?",
+  "text": "That same wonder asks what if a star could outlive the universe that created it?",
+  "queries": [
+   [
+    "pixabay_video",
+    "old star"
+   ],
+   [
+    "pixabay_photo",
+    "old star"
+   ],
+   [
+    "nasa_image",
+    "white dwarf"
+   ]
+  ],
+  "label": "Star outlive universe",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "pick": "scene10-scale-zoomout",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]

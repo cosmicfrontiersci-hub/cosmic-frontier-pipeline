@@ -1,0 +1,213 @@
+{
+ "1": [
+  {
+   "src": "scene",
+   "kind": "video",
+   "id": "scene1-scale-zoomout",
+   "page": "generated",
+   "url": "",
+   "thumb": "",
+   "w": 1080,
+   "h": 1920,
+   "scene": {
+    "type": "scale",
+    "mode": "zoom_out"
+   },
+   "dur": 4.4,
+   "seed": 42,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "2": [
+  {
+   "src": "nasa",
+   "kind": "image",
+   "id": "nasa_PIA10181",
+   "tags": [
+    "baby",
+    "blanket",
+    "dust",
+    "in",
+    "of",
+    "stars",
+    "their",
+    "young"
+   ],
+   "page": "https://images.nasa.gov/details/PIA10181",
+   "url": "https://images-assets.nasa.gov/image/PIA10181/PIA10181~large.jpg",
+   "thumb": "https://images-assets.nasa.gov/image/PIA10181/PIA10181~small.jpg",
+   "title": "Young Stars in Their Baby Blanket of Dust",
+   "credit": "JPL"
+  }
+ ],
+ "3": [
+  {
+   "src": "scene",
+   "kind": "video",
+   "id": "scene3-atom-steady",
+   "page": "generated",
+   "url": "",
+   "thumb": "",
+   "w": 1080,
+   "h": 1920,
+   "scene": {
+    "type": "atom",
+    "mode": "steady"
+   },
+   "dur": 6.07,
+   "seed": 56,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "4": [
+  {
+   "src": "scene",
+   "kind": "video",
+   "id": "scene4-decay-steady",
+   "page": "generated",
+   "url": "",
+   "thumb": "",
+   "w": 1080,
+   "h": 1920,
+   "scene": {
+    "type": "decay",
+    "mode": "steady"
+   },
+   "dur": 5.93,
+   "seed": 63,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "5": [
+  {
+   "src": "scene",
+   "kind": "video",
+   "id": "scene5-scale-zoomout",
+   "page": "generated",
+   "url": "",
+   "thumb": "",
+   "w": 1080,
+   "h": 1920,
+   "scene": {
+    "type": "scale",
+    "mode": "zoom_out"
+   },
+   "dur": 5.79,
+   "seed": 70,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "6": [
+  {
+   "src": "scene",
+   "kind": "video",
+   "id": "scene6-expansion-stretch",
+   "page": "generated",
+   "url": "",
+   "thumb": "",
+   "w": 1080,
+   "h": 1920,
+   "scene": {
+    "type": "expansion",
+    "mode": "stretch"
+   },
+   "dur": 6.08,
+   "seed": 77,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "7": [
+  {
+   "src": "scene",
+   "kind": "video",
+   "id": "scene7-solar-planets",
+   "page": "generated",
+   "url": "",
+   "thumb": "",
+   "w": 1080,
+   "h": 1920,
+   "scene": {
+    "type": "solar",
+    "mode": "planets"
+   },
+   "dur": 3.99,
+   "seed": 84,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "8": [
+  {
+   "src": "scene",
+   "kind": "video",
+   "id": "scene8-clocks-different",
+   "page": "generated",
+   "url": "",
+   "thumb": "",
+   "w": 1080,
+   "h": 1920,
+   "scene": {
+    "type": "clocks",
+    "mode": "different"
+   },
+   "dur": 7.04,
+   "seed": 91,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "9": [
+  {
+   "src": "scene",
+   "kind": "video",
+   "id": "scene9-expansion-stretch",
+   "page": "generated",
+   "url": "",
+   "thumb": "",
+   "w": 1080,
+   "h": 1920,
+   "scene": {
+    "type": "expansion",
+    "mode": "stretch"
+   },
+   "dur": 6.16,
+   "seed": 98,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ],
+ "10": [
+  {
+   "src": "scene",
+   "kind": "video",
+   "id": "scene10-scale-zoomout",
+   "page": "generated",
+   "url": "",
+   "thumb": "",
+   "w": 1080,
+   "h": 1920,
+   "scene": {
+    "type": "scale",
+    "mode": "zoom_out"
+   },
+   "dur": 5.62,
+   "seed": 105,
+   "credit": "Cosmic Frontier Science",
+   "tags": [],
+   "pop": 0
+  }
+ ]
+}

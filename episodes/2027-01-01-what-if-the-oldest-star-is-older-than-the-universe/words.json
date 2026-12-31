@@ -1,0 +1,652 @@
+[
+ {
+  "text": "What",
+  "start": 0.1,
+  "end": 0.322
+ },
+ {
+  "text": "if",
+  "start": 0.336,
+  "end": 0.433
+ },
+ {
+  "text": "a",
+  "start": 0.447,
+  "end": 0.503
+ },
+ {
+  "text": "star",
+  "start": 0.517,
+  "end": 0.919
+ },
+ {
+  "text": "could",
+  "start": 0.933,
+  "end": 1.114
+ },
+ {
+  "text": "outlive",
+  "start": 1.128,
+  "end": 1.517
+ },
+ {
+  "text": "the",
+  "start": 1.531,
+  "end": 1.6
+ },
+ {
+  "text": "universe",
+  "start": 1.614,
+  "end": 2.197
+ },
+ {
+  "text": "that",
+  "start": 2.211,
+  "end": 2.336
+ },
+ {
+  "text": "created",
+  "start": 2.35,
+  "end": 2.836
+ },
+ {
+  "text": "it",
+  "start": 2.85,
+  "end": 2.989
+ },
+ {
+  "text": "A",
+  "start": 3.397,
+  "end": 3.578
+ },
+ {
+  "text": "speck",
+  "start": 3.592,
+  "end": 3.911
+ },
+ {
+  "text": "of",
+  "start": 3.925,
+  "end": 4.022
+ },
+ {
+  "text": "dust",
+  "start": 4.036,
+  "end": 4.342
+ },
+ {
+  "text": "on",
+  "start": 4.356,
+  "end": 4.453
+ },
+ {
+  "text": "a",
+  "start": 4.467,
+  "end": 4.536
+ },
+ {
+  "text": "telescope",
+  "start": 4.55,
+  "end": 5.175
+ },
+ {
+  "text": "points",
+  "start": 5.189,
+  "end": 5.564
+ },
+ {
+  "text": "to",
+  "start": 5.578,
+  "end": 5.689
+ },
+ {
+  "text": "HD",
+  "start": 5.758,
+  "end": 6.217
+ },
+ {
+  "text": "fourteen",
+  "start": 6.258,
+  "end": 6.828
+ },
+ {
+  "text": "thousand",
+  "start": 6.842,
+  "end": 7.328
+ },
+ {
+  "text": "two",
+  "start": 7.342,
+  "end": 7.55
+ },
+ {
+  "text": "hundred",
+  "start": 7.564,
+  "end": 7.953
+ },
+ {
+  "text": "eighty",
+  "start": 7.981,
+  "end": 8.203
+ },
+ {
+  "text": "three",
+  "start": 8.217,
+  "end": 8.633
+ },
+ {
+  "text": "the",
+  "start": 8.883,
+  "end": 8.967
+ },
+ {
+  "text": "Methuselah",
+  "start": 8.981,
+  "end": 9.453
+ },
+ {
+  "text": "star",
+  "start": 9.467,
+  "end": 9.883
+ },
+ {
+  "text": "Scientists",
+  "start": 10.286,
+  "end": 10.953
+ },
+ {
+  "text": "count",
+  "start": 10.967,
+  "end": 11.231
+ },
+ {
+  "text": "uranium",
+  "start": 11.244,
+  "end": 11.842
+ },
+ {
+  "text": "and",
+  "start": 11.869,
+  "end": 11.953
+ },
+ {
+  "text": "thorium",
+  "start": 11.967,
+  "end": 12.522
+ },
+ {
+  "text": "atoms",
+  "start": 12.536,
+  "end": 12.925
+ },
+ {
+  "text": "inside",
+  "start": 12.939,
+  "end": 13.383
+ },
+ {
+  "text": "it",
+  "start": 13.397,
+  "end": 13.55
+ },
+ {
+  "text": "Uranium",
+  "start": 13.953,
+  "end": 14.592
+ },
+ {
+  "text": "decays",
+  "start": 14.606,
+  "end": 15.008
+ },
+ {
+  "text": "every",
+  "start": 15.036,
+  "end": 15.3
+ },
+ {
+  "text": "four",
+  "start": 15.314,
+  "end": 15.689
+ },
+ {
+  "text": "point",
+  "start": 15.703,
+  "end": 16.036
+ },
+ {
+  "text": "four",
+  "start": 16.05,
+  "end": 16.342
+ },
+ {
+  "text": "seven",
+  "start": 16.356,
+  "end": 16.703
+ },
+ {
+  "text": "billion",
+  "start": 16.717,
+  "end": 17.133
+ },
+ {
+  "text": "years",
+  "start": 17.147,
+  "end": 17.578
+ },
+ {
+  "text": "like",
+  "start": 17.786,
+  "end": 17.897
+ },
+ {
+  "text": "a",
+  "start": 17.911,
+  "end": 17.967
+ },
+ {
+  "text": "candle",
+  "start": 17.981,
+  "end": 18.481
+ },
+ {
+  "text": "The",
+  "start": 18.883,
+  "end": 19.078
+ },
+ {
+  "text": "ratio",
+  "start": 19.092,
+  "end": 19.619
+ },
+ {
+  "text": "shows",
+  "start": 19.633,
+  "end": 19.994
+ },
+ {
+  "text": "the",
+  "start": 20.008,
+  "end": 20.119
+ },
+ {
+  "text": "star",
+  "start": 20.133,
+  "end": 20.564
+ },
+ {
+  "text": "is",
+  "start": 20.578,
+  "end": 20.758
+ },
+ {
+  "text": "fourteen",
+  "start": 20.772,
+  "end": 21.467
+ },
+ {
+  "text": "point",
+  "start": 21.481,
+  "end": 21.8
+ },
+ {
+  "text": "five",
+  "start": 21.814,
+  "end": 22.244
+ },
+ {
+  "text": "billion",
+  "start": 22.258,
+  "end": 22.661
+ },
+ {
+  "text": "years",
+  "start": 22.675,
+  "end": 22.953
+ },
+ {
+  "text": "old",
+  "start": 22.967,
+  "end": 23.272
+ },
+ {
+  "text": "That",
+  "start": 23.675,
+  "end": 23.897
+ },
+ {
+  "text": "is",
+  "start": 23.911,
+  "end": 24.022
+ },
+ {
+  "text": "older",
+  "start": 24.036,
+  "end": 24.369
+ },
+ {
+  "text": "than",
+  "start": 24.383,
+  "end": 24.494
+ },
+ {
+  "text": "the",
+  "start": 24.508,
+  "end": 24.619
+ },
+ {
+  "text": "thirteen",
+  "start": 24.633,
+  "end": 25.342
+ },
+ {
+  "text": "point",
+  "start": 25.356,
+  "end": 25.744
+ },
+ {
+  "text": "eight",
+  "start": 25.772,
+  "end": 25.925
+ },
+ {
+  "text": "billion",
+  "start": 25.953,
+  "end": 26.369
+ },
+ {
+  "text": "year",
+  "start": 26.383,
+  "end": 26.619
+ },
+ {
+  "text": "age",
+  "start": 26.647,
+  "end": 26.925
+ },
+ {
+  "text": "of",
+  "start": 26.939,
+  "end": 27.036
+ },
+ {
+  "text": "the",
+  "start": 27.05,
+  "end": 27.106
+ },
+ {
+  "text": "universe",
+  "start": 27.119,
+  "end": 27.661
+ },
+ {
+  "text": "from",
+  "start": 27.675,
+  "end": 27.869
+ },
+ {
+  "text": "Planck",
+  "start": 27.883,
+  "end": 28.356
+ },
+ {
+  "text": "yet",
+  "start": 28.758,
+  "end": 28.869
+ },
+ {
+  "text": "the",
+  "start": 28.883,
+  "end": 28.967
+ },
+ {
+  "text": "numbers",
+  "start": 28.981,
+  "end": 29.425
+ },
+ {
+  "text": "overlap",
+  "start": 29.481,
+  "end": 30.147
+ },
+ {
+  "text": "within",
+  "start": 30.161,
+  "end": 30.467
+ },
+ {
+  "text": "uncertainties",
+  "start": 30.481,
+  "end": 31.342
+ },
+ {
+  "text": "Question",
+  "start": 31.744,
+  "end": 32.258
+ },
+ {
+  "text": "is",
+  "start": 32.272,
+  "end": 32.411
+ },
+ {
+  "text": "whether",
+  "start": 32.425,
+  "end": 32.717
+ },
+ {
+  "text": "our",
+  "start": 32.731,
+  "end": 32.856
+ },
+ {
+  "text": "clocks",
+  "start": 32.869,
+  "end": 33.356
+ },
+ {
+  "text": "are",
+  "start": 33.369,
+  "end": 33.494
+ },
+ {
+  "text": "off",
+  "start": 33.508,
+  "end": 33.897
+ },
+ {
+  "text": "or",
+  "start": 33.981,
+  "end": 34.05
+ },
+ {
+  "text": "the",
+  "start": 34.064,
+  "end": 34.133
+ },
+ {
+  "text": "star",
+  "start": 34.147,
+  "end": 34.494
+ },
+ {
+  "text": "truly",
+  "start": 34.508,
+  "end": 34.897
+ },
+ {
+  "text": "formed",
+  "start": 34.911,
+  "end": 35.356
+ },
+ {
+  "text": "before",
+  "start": 35.383,
+  "end": 35.717
+ },
+ {
+  "text": "the",
+  "start": 35.731,
+  "end": 35.814
+ },
+ {
+  "text": "universe",
+  "start": 35.828,
+  "end": 36.397
+ },
+ {
+  "text": "was",
+  "start": 36.411,
+  "end": 36.564
+ },
+ {
+  "text": "fully",
+  "start": 36.578,
+  "end": 36.897
+ },
+ {
+  "text": "born",
+  "start": 36.911,
+  "end": 37.272
+ },
+ {
+  "text": "Like",
+  "start": 37.78,
+  "end": 38.197
+ },
+ {
+  "text": "subscribe",
+  "start": 38.377,
+  "end": 38.961
+ },
+ {
+  "text": "tap",
+  "start": 39.238,
+  "end": 39.502
+ },
+ {
+  "text": "the",
+  "start": 39.516,
+  "end": 39.613
+ },
+ {
+  "text": "bell",
+  "start": 39.627,
+  "end": 39.933
+ },
+ {
+  "text": "and",
+  "start": 40.238,
+  "end": 40.336
+ },
+ {
+  "text": "ask",
+  "start": 40.349,
+  "end": 40.613
+ },
+ {
+  "text": "your",
+  "start": 40.627,
+  "end": 40.724
+ },
+ {
+  "text": "science",
+  "start": 40.738,
+  "end": 41.211
+ },
+ {
+  "text": "question",
+  "start": 41.224,
+  "end": 41.655
+ },
+ {
+  "text": "in",
+  "start": 41.669,
+  "end": 41.738
+ },
+ {
+  "text": "the",
+  "start": 41.752,
+  "end": 41.836
+ },
+ {
+  "text": "comments",
+  "start": 41.849,
+  "end": 42.53
+ },
+ {
+  "text": "That",
+  "start": 42.938,
+  "end": 43.202
+ },
+ {
+  "text": "same",
+  "start": 43.216,
+  "end": 43.494
+ },
+ {
+  "text": "wonder",
+  "start": 43.508,
+  "end": 43.772
+ },
+ {
+  "text": "asks",
+  "start": 43.786,
+  "end": 44.119
+ },
+ {
+  "text": "what",
+  "start": 44.133,
+  "end": 44.258
+ },
+ {
+  "text": "if",
+  "start": 44.272,
+  "end": 44.383
+ },
+ {
+  "text": "a",
+  "start": 44.397,
+  "end": 44.452
+ },
+ {
+  "text": "star",
+  "start": 44.466,
+  "end": 44.855
+ },
+ {
+  "text": "could",
+  "start": 44.869,
+  "end": 45.008
+ },
+ {
+  "text": "outlive",
+  "start": 45.022,
+  "end": 45.397
+ },
+ {
+  "text": "the",
+  "start": 45.411,
+  "end": 45.48
+ },
+ {
+  "text": "universe",
+  "start": 45.494,
+  "end": 46.063
+ },
+ {
+  "text": "that",
+  "start": 46.077,
+  "end": 46.202
+ },
+ {
+  "text": "created",
+  "start": 46.216,
+  "end": 46.633
+ },
+ {
+  "text": "it",
+  "start": 46.647,
+  "end": 46.786
+ }
+]
