@@ -1,0 +1,285 @@
+[
+ {
+  "id": 1,
+  "at": "What if a planet",
+  "desc": "What if a planet much closer than Earth could still be temperate?",
+  "text": "What if a planet much closer than Earth could still be temperate?",
+  "queries": [
+   [
+    "pixabay_video",
+    "exoplanet temperate"
+   ],
+   [
+    "pixabay_photo",
+    "exoplanet temperate"
+   ],
+   [
+    "nasa_image",
+    "jupiter hubble"
+   ]
+  ],
+  "label": "Close temperate planet",
+  "scene": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "pick": "scene1-orbit-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Imagine your hand reaching",
+  "desc": "Imagine your hand reaching out and feeling the glow of Kepler\u2011186f as it drifts ",
+  "text": "Imagine your hand reaching out and feeling the glow of Kepler\u2011186f as it drifts across the black sky.",
+  "queries": [
+   [
+    "pixabay_video",
+    "hand reaching glow"
+   ],
+   [
+    "pixabay_photo",
+    "hand reaching glow"
+   ]
+  ],
+  "label": "Feel distant glow",
+  "scene": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "use": "scene",
+  "pick": "scene2-wave-light",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "This world is just",
+  "desc": "This world is just a bigger than our planet,",
+  "text": "This world is just a bigger than our planet,",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet size comparison"
+   ],
+   [
+    "pixabay_photo",
+    "planet size comparison"
+   ],
+   [
+    "nasa_image",
+    "planet size comparison"
+   ]
+  ],
+  "label": "Bigger than Earth",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "pick": "nasa_PIA18033",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "about one point one",
+  "desc": "about one point one times Earth\u2019s size, and it circles a red dwarf every one hun",
+  "text": "about one point one times Earth\u2019s size, and it circles a red dwarf every one hundred",
+  "queries": [
+   [
+    "pixabay_video",
+    "red dwarf star"
+   ],
+   [
+    "pixabay_photo",
+    "red dwarf star"
+   ],
+   [
+    "nasa_image",
+    "red dwarf star"
+   ]
+  ],
+  "label": "11 Earth radii, 100day orbit",
+  "scene": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "pick": "nasa_iss073e1068530",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "thirty days. Its surface",
+  "desc": "thirty days. Its surface receives about one\u2011third the solar flux Earth gets,",
+  "text": "thirty days. Its surface receives about one\u2011third the solar flux Earth gets,",
+  "queries": [
+   [
+    "pixabay_video",
+    "solar flux comparison"
+   ],
+   [
+    "pixabay_photo",
+    "solar flux comparison"
+   ],
+   [
+    "nasa_image",
+    "solar flux comparison"
+   ]
+  ],
+  "label": "One third solar flux",
+  "scene": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "use": "scene",
+  "pick": "scene5-solar-planets",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "yet climate models suggest",
+  "desc": "yet climate models suggest liquid water could linger under a thick atmosphere.",
+  "text": "yet climate models suggest liquid water could linger under a thick atmosphere.",
+  "queries": [
+   [
+    "pixabay_video",
+    "thick atmosphere planet"
+   ],
+   [
+    "pixabay_photo",
+    "thick atmosphere planet"
+   ],
+   [
+    "nasa_image",
+    "thick atmosphere planet"
+   ]
+  ],
+  "label": "Potential liquid water",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "scene",
+  "pick": "nasa_iss040e091208",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Watch the planet rise",
+  "desc": "Watch the planet rise above a stadium-sized horizon, its blue hue flickering wit",
+  "text": "Watch the planet rise above a stadium-sized horizon, its blue hue flickering with clouds.",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet horizon rise"
+   ],
+   [
+    "pixabay_photo",
+    "planet horizon rise"
+   ],
+   [
+    "nasa_image",
+    "planet horizon rise"
+   ]
+  ],
+  "label": "Planet rises over horizon",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "pick": "nasa_iss074e0046371",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "Your eye follows its",
+  "desc": "Your eye follows its dance around the star.",
+  "text": "Your eye follows its dance around the star.",
+  "queries": [
+   [
+    "pixabay_video",
+    "planet orbit star"
+   ],
+   [
+    "pixabay_photo",
+    "planet orbit star"
+   ],
+   [
+    "nasa_image",
+    "planet orbit star"
+   ]
+  ],
+  "label": "Dance around its star",
+  "scene": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "pick": "scene8-orbit-steady",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Like, subscribe, tap the",
+  "desc": "Like, subscribe, tap the bell, and ask your science question in the comments.",
+  "text": "Like, subscribe, tap the bell, and ask your science question in the comments.",
+  "queries": [],
+  "label": "Subscribe  comment",
+  "scene": {
+   "type": "impact",
+   "mode": "merge"
+  },
+  "use": "scene",
+  "pick": "scene9-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "What if a planet",
+  "desc": "What if a planet much closer than Earth could still be temperate?",
+  "text": "What if a planet much closer than Earth could still be temperate?",
+  "queries": [
+   [
+    "pixabay_video",
+    "exoplanet temperate close"
+   ],
+   [
+    "pixabay_photo",
+    "exoplanet temperate close"
+   ],
+   [
+    "nasa_image",
+    "exoplanet temperate close"
+   ]
+  ],
+  "label": "Temperate close planet",
+  "scene": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "pick": "nasa_iss066e023323",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]

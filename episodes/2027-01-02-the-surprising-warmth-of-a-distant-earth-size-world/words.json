@@ -1,0 +1,632 @@
+[
+ {
+  "text": "What",
+  "start": 0.1,
+  "end": 0.336
+ },
+ {
+  "text": "if",
+  "start": 0.35,
+  "end": 0.447
+ },
+ {
+  "text": "a",
+  "start": 0.461,
+  "end": 0.517
+ },
+ {
+  "text": "planet",
+  "start": 0.531,
+  "end": 0.947
+ },
+ {
+  "text": "much",
+  "start": 0.961,
+  "end": 1.197
+ },
+ {
+  "text": "closer",
+  "start": 1.211,
+  "end": 1.711
+ },
+ {
+  "text": "than",
+  "start": 1.725,
+  "end": 1.906
+ },
+ {
+  "text": "Earth",
+  "start": 1.919,
+  "end": 2.253
+ },
+ {
+  "text": "could",
+  "start": 2.267,
+  "end": 2.433
+ },
+ {
+  "text": "still",
+  "start": 2.447,
+  "end": 2.725
+ },
+ {
+  "text": "be",
+  "start": 2.739,
+  "end": 2.864
+ },
+ {
+  "text": "temperate",
+  "start": 2.878,
+  "end": 3.364
+ },
+ {
+  "text": "Imagine",
+  "start": 3.772,
+  "end": 4.314
+ },
+ {
+  "text": "your",
+  "start": 4.328,
+  "end": 4.439
+ },
+ {
+  "text": "hand",
+  "start": 4.453,
+  "end": 4.786
+ },
+ {
+  "text": "reaching",
+  "start": 4.8,
+  "end": 5.203
+ },
+ {
+  "text": "out",
+  "start": 5.217,
+  "end": 5.453
+ },
+ {
+  "text": "and",
+  "start": 5.481,
+  "end": 5.578
+ },
+ {
+  "text": "feeling",
+  "start": 5.592,
+  "end": 6.022
+ },
+ {
+  "text": "the",
+  "start": 6.036,
+  "end": 6.119
+ },
+ {
+  "text": "glow",
+  "start": 6.133,
+  "end": 6.481
+ },
+ {
+  "text": "of",
+  "start": 6.494,
+  "end": 6.606
+ },
+ {
+  "text": "Kepler\u2011186f",
+  "start": 6.619,
+  "end": 7.981
+ },
+ {
+  "text": "as",
+  "start": 8.064,
+  "end": 8.175
+ },
+ {
+  "text": "it",
+  "start": 8.189,
+  "end": 8.272
+ },
+ {
+  "text": "drifts",
+  "start": 8.286,
+  "end": 8.661
+ },
+ {
+  "text": "across",
+  "start": 8.675,
+  "end": 9.036
+ },
+ {
+  "text": "the",
+  "start": 9.05,
+  "end": 9.161
+ },
+ {
+  "text": "black",
+  "start": 9.175,
+  "end": 9.481
+ },
+ {
+  "text": "sky",
+  "start": 9.494,
+  "end": 9.939
+ },
+ {
+  "text": "This",
+  "start": 10.342,
+  "end": 10.633
+ },
+ {
+  "text": "world",
+  "start": 10.647,
+  "end": 11.064
+ },
+ {
+  "text": "is",
+  "start": 11.092,
+  "end": 11.203
+ },
+ {
+  "text": "just",
+  "start": 11.217,
+  "end": 11.481
+ },
+ {
+  "text": "a",
+  "start": 11.494,
+  "end": 11.55
+ },
+ {
+  "text": "bigger",
+  "start": 11.578,
+  "end": 11.911
+ },
+ {
+  "text": "than",
+  "start": 11.925,
+  "end": 12.064
+ },
+ {
+  "text": "our",
+  "start": 12.078,
+  "end": 12.203
+ },
+ {
+  "text": "planet",
+  "start": 12.217,
+  "end": 12.703
+ },
+ {
+  "text": "about",
+  "start": 13.022,
+  "end": 13.314
+ },
+ {
+  "text": "one",
+  "start": 13.328,
+  "end": 13.55
+ },
+ {
+  "text": "point",
+  "start": 13.564,
+  "end": 13.939
+ },
+ {
+  "text": "one",
+  "start": 13.953,
+  "end": 14.175
+ },
+ {
+  "text": "times",
+  "start": 14.189,
+  "end": 14.606
+ },
+ {
+  "text": "Earth\u2019s",
+  "start": 14.619,
+  "end": 14.925
+ },
+ {
+  "text": "size",
+  "start": 14.939,
+  "end": 15.439
+ },
+ {
+  "text": "and",
+  "start": 15.689,
+  "end": 15.8
+ },
+ {
+  "text": "it",
+  "start": 15.814,
+  "end": 15.897
+ },
+ {
+  "text": "circles",
+  "start": 15.911,
+  "end": 16.411
+ },
+ {
+  "text": "a",
+  "start": 16.425,
+  "end": 16.481
+ },
+ {
+  "text": "red",
+  "start": 16.494,
+  "end": 16.786
+ },
+ {
+  "text": "dwarf",
+  "start": 16.8,
+  "end": 17.203
+ },
+ {
+  "text": "every",
+  "start": 17.342,
+  "end": 17.606
+ },
+ {
+  "text": "one",
+  "start": 17.619,
+  "end": 17.828
+ },
+ {
+  "text": "hundred",
+  "start": 17.842,
+  "end": 18.258
+ },
+ {
+  "text": "thirty",
+  "start": 18.272,
+  "end": 18.578
+ },
+ {
+  "text": "days",
+  "start": 18.592,
+  "end": 19.064
+ },
+ {
+  "text": "Its",
+  "start": 19.467,
+  "end": 19.703
+ },
+ {
+  "text": "surface",
+  "start": 19.717,
+  "end": 20.147
+ },
+ {
+  "text": "receives",
+  "start": 20.161,
+  "end": 20.592
+ },
+ {
+  "text": "about",
+  "start": 20.606,
+  "end": 20.897
+ },
+ {
+  "text": "one\u2011third",
+  "start": 20.911,
+  "end": 21.3
+ },
+ {
+  "text": "the",
+  "start": 21.314,
+  "end": 21.383
+ },
+ {
+  "text": "solar",
+  "start": 21.397,
+  "end": 21.8
+ },
+ {
+  "text": "flux",
+  "start": 21.814,
+  "end": 22.189
+ },
+ {
+  "text": "Earth",
+  "start": 22.203,
+  "end": 22.453
+ },
+ {
+  "text": "gets",
+  "start": 22.467,
+  "end": 22.897
+ },
+ {
+  "text": "yet",
+  "start": 23.189,
+  "end": 23.342
+ },
+ {
+  "text": "climate",
+  "start": 23.356,
+  "end": 23.8
+ },
+ {
+  "text": "models",
+  "start": 23.814,
+  "end": 24.258
+ },
+ {
+  "text": "suggest",
+  "start": 24.272,
+  "end": 24.786
+ },
+ {
+  "text": "liquid",
+  "start": 24.8,
+  "end": 25.064
+ },
+ {
+  "text": "water",
+  "start": 25.078,
+  "end": 25.494
+ },
+ {
+  "text": "could",
+  "start": 25.606,
+  "end": 25.8
+ },
+ {
+  "text": "linger",
+  "start": 25.814,
+  "end": 26.189
+ },
+ {
+  "text": "under",
+  "start": 26.203,
+  "end": 26.425
+ },
+ {
+  "text": "a",
+  "start": 26.439,
+  "end": 26.494
+ },
+ {
+  "text": "thick",
+  "start": 26.508,
+  "end": 26.842
+ },
+ {
+  "text": "atmosphere",
+  "start": 26.856,
+  "end": 27.536
+ },
+ {
+  "text": "Watch",
+  "start": 27.939,
+  "end": 28.258
+ },
+ {
+  "text": "the",
+  "start": 28.272,
+  "end": 28.383
+ },
+ {
+  "text": "planet",
+  "start": 28.397,
+  "end": 28.842
+ },
+ {
+  "text": "rise",
+  "start": 28.856,
+  "end": 29.175
+ },
+ {
+  "text": "above",
+  "start": 29.189,
+  "end": 29.397
+ },
+ {
+  "text": "a",
+  "start": 29.411,
+  "end": 29.481
+ },
+ {
+  "text": "stadium-sized",
+  "start": 29.494,
+  "end": 30.397
+ },
+ {
+  "text": "horizon",
+  "start": 30.411,
+  "end": 31.022
+ },
+ {
+  "text": "its",
+  "start": 31.342,
+  "end": 31.467
+ },
+ {
+  "text": "blue",
+  "start": 31.481,
+  "end": 31.758
+ },
+ {
+  "text": "hue",
+  "start": 31.772,
+  "end": 32.036
+ },
+ {
+  "text": "flickering",
+  "start": 32.05,
+  "end": 32.55
+ },
+ {
+  "text": "with",
+  "start": 32.564,
+  "end": 32.717
+ },
+ {
+  "text": "clouds",
+  "start": 32.731,
+  "end": 33.425
+ },
+ {
+  "text": "Your",
+  "start": 33.828,
+  "end": 34.05
+ },
+ {
+  "text": "eye",
+  "start": 34.064,
+  "end": 34.147
+ },
+ {
+  "text": "follows",
+  "start": 34.161,
+  "end": 34.606
+ },
+ {
+  "text": "its",
+  "start": 34.619,
+  "end": 34.758
+ },
+ {
+  "text": "dance",
+  "start": 34.772,
+  "end": 35.092
+ },
+ {
+  "text": "around",
+  "start": 35.106,
+  "end": 35.383
+ },
+ {
+  "text": "the",
+  "start": 35.397,
+  "end": 35.453
+ },
+ {
+  "text": "star",
+  "start": 35.467,
+  "end": 35.925
+ },
+ {
+  "text": "Like",
+  "start": 36.436,
+  "end": 36.853
+ },
+ {
+  "text": "subscribe",
+  "start": 37.033,
+  "end": 37.617
+ },
+ {
+  "text": "tap",
+  "start": 37.894,
+  "end": 38.158
+ },
+ {
+  "text": "the",
+  "start": 38.172,
+  "end": 38.269
+ },
+ {
+  "text": "bell",
+  "start": 38.283,
+  "end": 38.589
+ },
+ {
+  "text": "and",
+  "start": 38.894,
+  "end": 38.992
+ },
+ {
+  "text": "ask",
+  "start": 39.005,
+  "end": 39.269
+ },
+ {
+  "text": "your",
+  "start": 39.283,
+  "end": 39.38
+ },
+ {
+  "text": "science",
+  "start": 39.394,
+  "end": 39.867
+ },
+ {
+  "text": "question",
+  "start": 39.88,
+  "end": 40.311
+ },
+ {
+  "text": "in",
+  "start": 40.325,
+  "end": 40.394
+ },
+ {
+  "text": "the",
+  "start": 40.408,
+  "end": 40.492
+ },
+ {
+  "text": "comments",
+  "start": 40.505,
+  "end": 41.186
+ },
+ {
+  "text": "What",
+  "start": 41.594,
+  "end": 41.83
+ },
+ {
+  "text": "if",
+  "start": 41.844,
+  "end": 41.942
+ },
+ {
+  "text": "a",
+  "start": 41.955,
+  "end": 42.011
+ },
+ {
+  "text": "planet",
+  "start": 42.025,
+  "end": 42.442
+ },
+ {
+  "text": "much",
+  "start": 42.455,
+  "end": 42.692
+ },
+ {
+  "text": "closer",
+  "start": 42.705,
+  "end": 43.205
+ },
+ {
+  "text": "than",
+  "start": 43.219,
+  "end": 43.4
+ },
+ {
+  "text": "Earth",
+  "start": 43.414,
+  "end": 43.747
+ },
+ {
+  "text": "could",
+  "start": 43.761,
+  "end": 43.928
+ },
+ {
+  "text": "still",
+  "start": 43.942,
+  "end": 44.219
+ },
+ {
+  "text": "be",
+  "start": 44.233,
+  "end": 44.358
+ },
+ {
+  "text": "temperate",
+  "start": 44.372,
+  "end": 44.858
+ }
+]

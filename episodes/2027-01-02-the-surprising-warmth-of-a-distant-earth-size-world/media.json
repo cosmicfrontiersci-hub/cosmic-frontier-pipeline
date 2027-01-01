@@ -1,0 +1,82 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_scene1-orbit-steady.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_scene2-wave-light.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_nasa_PIA18033.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA18033",
+  "credit": "JPL"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_nasa_iss073e1068530.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/iss073e1068530",
+  "credit": "JSC"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_scene5-solar-planets.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_nasa_iss040e091208.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/iss040e091208",
+  "credit": "JSC"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_nasa_iss074e0046371.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/iss074e0046371",
+  "credit": "JSC"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_scene8-orbit-steady.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_scene9-heat-flow.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 10,
+  "file": "media/shot10_nasa_iss066e023323.jpg",
+  "kind": "image",
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/iss066e023323",
+  "credit": "JSC"
+ }
+]
