@@ -1,0 +1,190 @@
+[
+ {
+  "id": 1,
+  "at": "What if the universe",
+  "desc": "What if the universe is running faster and faster, even though nothing can push ",
+  "text": "What if the universe is running faster and faster, even though nothing can push it?",
+  "queries": [
+   [
+    "pixabay_video",
+    "universe expansion"
+   ],
+   [
+    "pixabay_photo",
+    "universe expansion"
+   ],
+   [
+    "nasa_image",
+    "hubble ultra deep field"
+   ]
+  ],
+  "label": "Universe accelerating",
+  "scene": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "use": "scene",
+  "pick": "scene1-expansion-stretch",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Imagine a rubber band",
+  "desc": "Imagine a rubber band that keeps stretching on its own.",
+  "text": "Imagine a rubber band that keeps stretching on its own.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rubber band"
+   ],
+   [
+    "pixabay_photo",
+    "rubber band"
+   ]
+  ],
+  "label": "Selfstretching band",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_in"
+  },
+  "use": "footage",
+  "pick": "pxi228045",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "Scientists measured distant exploding",
+  "desc": "Scientists measured distant exploding stars in 1998 and found the expansion is s",
+  "text": "Scientists measured distant exploding stars in 1998 and found the expansion is speeding up.",
+  "queries": [
+   [
+    "pixabay_video",
+    "supernova"
+   ],
+   [
+    "pixabay_photo",
+    "supernova"
+   ],
+   [
+    "nasa_image",
+    "supernova 1987a"
+   ]
+  ],
+  "label": "Supernova evidence",
+  "scene": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "use": "scene",
+  "pick": "nasa_PIA01903",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "The invisible force that",
+  "desc": "The invisible force that does this is called dark energy.",
+  "text": "The invisible force that does this is called dark energy.",
+  "queries": [],
+  "label": "Dark energy",
+  "scene": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "use": "scene",
+  "pick": "scene4-expansion-stretch",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "We know it exists,",
+  "desc": "We know it exists, but we do not know what it is or how it works.",
+  "text": "We know it exists, but we do not know what it is or how it works.",
+  "queries": [],
+  "label": "Mystery unknown",
+  "scene": {
+   "type": "vacuum",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "pick": "scene5-vacuum-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "It pushes space itself,",
+  "desc": "It pushes space itself, not objects inside it.",
+  "text": "It pushes space itself, not objects inside it.",
+  "queries": [],
+  "label": "Pushes space",
+  "scene": {
+   "type": "spacetime",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "pick": "scene6-spacetime-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [],
+  "label": "Subscribe now",
+  "scene": {
+   "type": "spin",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "pick": "scene7-expansion-stretch",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [],
+  "label": "Watch full video",
+  "scene": {
+   "type": "spin",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "pick": "scene8-galaxy-spiral",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments. What if dark energy is the universe\u2019s secret speed boost",
+  "text": "Ask it in the comments. What if dark energy is the universe\u2019s secret speed booster?",
+  "queries": [],
+  "label": "Ask questions",
+  "scene": {
+   "type": "spin",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "pick": "scene9-wave-light",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ }
+]
