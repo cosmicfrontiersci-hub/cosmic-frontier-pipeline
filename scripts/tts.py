@@ -92,7 +92,7 @@ def main(slug):
             w, dur = json.loads(keep.with_suffix(".json").read_text())
             print(f"voice {i + 1}/{len(parts)} (kept)", flush=True)
         else:
-            w, dur = synth_checked(part, mp3, (20, 60, 180, 300, 600, 900, 0)) if special else synth_checked(part, mp3)
+            w, dur = synth_checked(part, mp3, (15, 20, 30, 45, 60, 90, 120, 180, 300, 300, 600, 0)) if special else synth_checked(part, mp3)
             if special:
                 keep.parent.mkdir(exist_ok=True)
                 shutil.copy(mp3, keep.with_suffix(".mp3"))
