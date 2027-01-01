@@ -20,6 +20,11 @@ on:
     - cron: "12 18 * * *"
     - cron: "42 22 * * *"
     - cron: "37 10 * * *"
+    # more chances for the long video: GitHub sometimes never starts a scheduled job (1 Jan 2027)
+    - cron: "23 5 * * *"
+    - cron: "52 8 * * *"
+    - cron: "33 14 * * *"
+    - cron: "53 18 * * *"
     # daily top-up of the spare-script bank (06:07 KSA)
     - cron: "7 3 * * *"
   workflow_dispatch:
@@ -82,6 +87,7 @@ jobs:
             "12 18 * * *") K=short1 ;;
             "42 22 * * *") K=short2 ;;
             "37 10 * * *") K=long ;;
+            "23 5 * * *"|"52 8 * * *"|"33 14 * * *"|"53 18 * * *") K=long ;;
             "7 3 * * *") K=spares ;;
             *) K="${{ inputs.kind }}" ;;
           esac
