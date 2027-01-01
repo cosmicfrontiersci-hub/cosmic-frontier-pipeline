@@ -1,0 +1,5569 @@
+[
+ {
+  "id": 1,
+  "at": "It starts as a",
+  "desc": "It starts as a normal day. The air is warm.",
+  "text": "It starts as a normal day. The air is warm.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "scene1-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Giant animals are feeding,",
+  "desc": "Giant animals are feeding, and small ones are hiding from them.",
+  "text": "Giant animals are feeding, and small ones are hiding from them.",
+  "queries": [
+   [
+    "pixabay_video",
+    "dinosaur"
+   ],
+   [
+    "pixabay_photo",
+    "dinosaur"
+   ]
+  ],
+  "label": "dinosaur",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "footage",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "nasa_iss063e058598",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "In the sky there",
+  "desc": "In the sky there is a new light. It does not twinkle like a star.",
+  "text": "In the sky there is a new light. It does not twinkle like a star.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scatter",
+   "mode": "blue"
+  },
+  "use": "scene",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "nasa_iss066e172499",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "It does not move",
+  "desc": "It does not move like a planet. It only gets brighter.",
+  "text": "It does not move like a planet. It only gets brighter.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "scene4-planet-earth",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "Nobody on Earth knows",
+  "desc": "Nobody on Earth knows what it means.",
+  "text": "Nobody on Earth knows what it means.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "nasa_PIA18033",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "And by the end",
+  "desc": "And by the end of this day, their world will be gone.",
+  "text": "And by the end of this day, their world will be gone.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "nasa_iss066e099389",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "This happened about sixty",
+  "desc": "This happened about sixty six million years ago.",
+  "text": "This happened about sixty six million years ago.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "scene7-impact-asteroid",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "A rock from space,",
+  "desc": "A rock from space, around ten kilometers wide, hit the Earth.",
+  "text": "A rock from space, around ten kilometers wide, hit the Earth.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "nasa_0301771",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "It was the end",
+  "desc": "It was the end for about three out of every four kinds of plants and animals.",
+  "text": "It was the end for about three out of every four kinds of plants and animals.",
+  "queries": [
+   [
+    "pixabay_video",
+    "green plant"
+   ],
+   [
+    "pixabay_photo",
+    "green plant"
+   ]
+  ],
+  "label": "green plant",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "scene9-orbit-fallin",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "Today we will go",
+  "desc": "Today we will go through that day step by step.",
+  "text": "Today we will go through that day step by step.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "scene10-planet-earth",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ },
+ {
+  "id": 11,
+  "at": "And there are two",
+  "desc": "And there are two questions I want you to keep in mind.",
+  "text": "And there are two questions I want you to keep in mind.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "scene11-impact-asteroid",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 11
+ },
+ {
+  "id": 12,
+  "at": "How can we possibly",
+  "desc": "How can we possibly know all this? And could it happen again?",
+  "text": "How can we possibly know all this? And could it happen again?",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "scene12-comet-steady",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 12
+ },
+ {
+  "id": 13,
+  "at": "Let us begin with",
+  "desc": "Let us begin with the size. Ten kilometers.",
+  "text": "Let us begin with the size. Ten kilometers.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "pick": "nasa_PIA05004",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 13
+ },
+ {
+  "id": 14,
+  "at": "If you put that",
+  "desc": "If you put that rock gently on the ground, its top would be higher than Mount Ev",
+  "text": "If you put that rock gently on the ground, its top would be higher than Mount Everest.",
+  "queries": [
+   [
+    "pixabay_video",
+    "mountain peak"
+   ],
+   [
+    "pixabay_photo",
+    "mountain peak"
+   ]
+  ],
+  "label": "mountain peak",
+  "scene": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "pick": "nasa_PIA13115",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 14
+ },
+ {
+  "id": 15,
+  "at": "But nothing about this",
+  "desc": "But nothing about this was gentle. It came in at roughly twenty kilometers per s",
+  "text": "But nothing about this was gentle. It came in at roughly twenty kilometers per second.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "pick": "scene15-star-burn",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 15
+ },
+ {
+  "id": 16,
+  "at": "That is more than",
+  "desc": "That is more than twenty times faster than a rifle bullet.",
+  "text": "That is more than twenty times faster than a rifle bullet.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "pick": "nasa_PIA18823",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 16
+ },
+ {
+  "id": 17,
+  "at": "At that speed it",
+  "desc": "At that speed it crossed the whole thickness of our air in a few seconds.",
+  "text": "At that speed it crossed the whole thickness of our air in a few seconds.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "use": "scene",
+  "para": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "pick": "nasa_PIA17485",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 17
+ },
+ {
+  "id": 18,
+  "at": "The air in front",
+  "desc": "The air in front of it had no time to move away.",
+  "text": "The air in front of it had no time to move away.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "use": "scene",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "scene18-gas-hot",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 18
+ },
+ {
+  "id": 19,
+  "at": "It was squeezed and",
+  "desc": "It was squeezed and heated until it glowed.",
+  "text": "It was squeezed and heated until it glowed.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "scene19-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 19
+ },
+ {
+  "id": 20,
+  "at": "If you had been",
+  "desc": "If you had been standing within sight of it, you would not have heard a thing.",
+  "text": "If you had been standing within sight of it, you would not have heard a thing.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "use": "scene",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "scene20-wave-sound",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 20
+ },
+ {
+  "id": 21,
+  "at": "The light would have",
+  "desc": "The light would have reached you long before any sound.",
+  "text": "The light would have reached you long before any sound.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "use": "scene",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "scene21-impact-asteroid",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 21
+ },
+ {
+  "id": 22,
+  "at": "There would have been",
+  "desc": "There would have been a flash, brighter than the Sun, in total silence.",
+  "text": "There would have been a flash, brighter than the Sun, in total silence.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "nasa_0601385",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 22
+ },
+ {
+  "id": 23,
+  "at": "Then it hit a",
+  "desc": "Then it hit a shallow sea, near the place we now call the Yucatan, in Mexico.",
+  "text": "Then it hit a shallow sea, near the place we now call the Yucatan, in Mexico.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ocean waves"
+   ],
+   [
+    "pixabay_photo",
+    "ocean waves"
+   ]
+  ],
+  "label": "ocean waves",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "scene23-orbit-fallin",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 23
+ },
+ {
+  "id": 24,
+  "at": "The energy was more",
+  "desc": "The energy was more than a billion times greater than the bomb that destroyed Hi",
+  "text": "The energy was more than a billion times greater than the bomb that destroyed Hiroshima.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "scene24-planet-earth",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 24
+ },
+ {
+  "id": 25,
+  "at": "For a few moments,",
+  "desc": "For a few moments, solid rock behaved like water. The ground splashed.",
+  "text": "For a few moments, solid rock behaved like water. The ground splashed.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rocky cliff"
+   ],
+   [
+    "pixabay_photo",
+    "rocky cliff"
+   ]
+  ],
+  "label": "rocky cliff",
+  "scene": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "scene25-crystal-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 25
+ },
+ {
+  "id": 26,
+  "at": "It opened a hole",
+  "desc": "It opened a hole many kilometers deep, and then the middle bounced back up,",
+  "text": "It opened a hole many kilometers deep, and then the middle bounced back up,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "scene26-impact-asteroid",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 26
+ },
+ {
+  "id": 27,
+  "at": "higher than a mountain,",
+  "desc": "higher than a mountain, and fell down again. You have seen this before, on a sma",
+  "text": "higher than a mountain, and fell down again. You have seen this before, on a small scale.",
+  "queries": [
+   [
+    "pixabay_video",
+    "mountain peak"
+   ],
+   [
+    "pixabay_photo",
+    "mountain peak"
+   ]
+  ],
+  "label": "mountain peak",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "footage",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "pxi2297204",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 27
+ },
+ {
+  "id": 28,
+  "at": "Drop a stone in",
+  "desc": "Drop a stone in a pond.",
+  "text": "Drop a stone in a pond.",
+  "queries": [
+   [
+    "pixabay_video",
+    "pebbles"
+   ],
+   [
+    "pixabay_video",
+    "water drop splash"
+   ],
+   [
+    "pixabay_photo",
+    "pebbles"
+   ],
+   [
+    "pixabay_photo",
+    "water drop splash"
+   ]
+  ],
+  "label": "pebbles",
+  "scene": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "touch",
+   "mode": "repel"
+  },
+  "pick": "pxi164963",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 28
+ },
+ {
+  "id": 29,
+  "at": "The water opens, and",
+  "desc": "The water opens, and then a little column jumps up in the center.",
+  "text": "The water opens, and then a little column jumps up in the center.",
+  "queries": [
+   [
+    "pixabay_video",
+    "water drop splash"
+   ],
+   [
+    "pixabay_photo",
+    "water drop splash"
+   ]
+  ],
+  "label": "water drop splash",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "touch",
+   "mode": "repel"
+  },
+  "pick": "scene29-water-liquid",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 29
+ },
+ {
+  "id": 30,
+  "at": "The same thing happened",
+  "desc": "The same thing happened here with solid rock, in just a few minutes.",
+  "text": "The same thing happened here with solid rock, in just a few minutes.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rocky cliff"
+   ],
+   [
+    "pixabay_photo",
+    "rocky cliff"
+   ]
+  ],
+  "label": "rocky cliff",
+  "scene": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "touch",
+   "mode": "repel"
+  },
+  "pick": "pxi192979",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 30
+ },
+ {
+  "id": 31,
+  "at": "When it was over,",
+  "desc": "When it was over, there was a crater about one hundred and eighty kilometers wid",
+  "text": "When it was over, there was a crater about one hundred and eighty kilometers wide.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "touch",
+   "mode": "repel"
+  },
+  "pick": "nasa_iss074e0208832",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 31
+ },
+ {
+  "id": 32,
+  "at": "And that was only",
+  "desc": "And that was only the beginning. The hole did not end the dinosaurs.",
+  "text": "And that was only the beginning. The hole did not end the dinosaurs.",
+  "queries": [
+   [
+    "pixabay_video",
+    "dinosaur skeleton"
+   ],
+   [
+    "pixabay_photo",
+    "dinosaur skeleton"
+   ]
+  ],
+  "label": "dinosaur skeleton",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "touch",
+   "mode": "repel"
+  },
+  "pick": "scene32-impact-asteroid",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 32
+ },
+ {
+  "id": 33,
+  "at": "What came out of",
+  "desc": "What came out of it did. First came the shaking.",
+  "text": "What came out of it did. First came the shaking.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "touch",
+   "mode": "repel"
+  },
+  "use": "scene",
+  "para": {
+   "type": "touch",
+   "mode": "repel"
+  },
+  "pick": "scene33-touch-repel",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 33
+ },
+ {
+  "id": 34,
+  "at": "The impact sent waves",
+  "desc": "The impact sent waves through the whole planet, stronger than any earthquake in ",
+  "text": "The impact sent waves through the whole planet, stronger than any earthquake in human history.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ocean waves"
+   ],
+   [
+    "pixabay_video",
+    "seismograph"
+   ],
+   [
+    "pixabay_photo",
+    "ocean waves"
+   ],
+   [
+    "pixabay_photo",
+    "seismograph"
+   ]
+  ],
+  "label": "ocean waves",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "wave",
+   "mode": "gravity"
+  },
+  "pick": "scene34-wave-gravity",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 34
+ },
+ {
+  "id": 35,
+  "at": "Then came the water.",
+  "desc": "Then came the water.",
+  "text": "Then came the water.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "gravity"
+  },
+  "pick": "scene35-water-liquid",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 35
+ },
+ {
+  "id": 36,
+  "at": "Computer models show a",
+  "desc": "Computer models show a wave that started out more than a kilometer high near the",
+  "text": "Computer models show a wave that started out more than a kilometer high near the crater.",
+  "queries": [
+   [
+    "pixabay_video",
+    "computer chip"
+   ],
+   [
+    "pixabay_video",
+    "big wave"
+   ],
+   [
+    "pixabay_photo",
+    "computer chip"
+   ],
+   [
+    "pixabay_photo",
+    "big wave"
+   ]
+  ],
+  "label": "computer chip",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "wave",
+   "mode": "gravity"
+  },
+  "pick": "nasa_PIA03490",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 36
+ },
+ {
+  "id": 37,
+  "at": "It spread through the",
+  "desc": "It spread through the oceans and stirred up the sea floor on the other side of t",
+  "text": "It spread through the oceans and stirred up the sea floor on the other side of the world.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ocean waves"
+   ],
+   [
+    "pixabay_photo",
+    "ocean waves"
+   ]
+  ],
+  "label": "ocean waves",
+  "scene": {
+   "type": "wave",
+   "mode": "gravity"
+  },
+  "use": "footage",
+  "para": {
+   "type": "wave",
+   "mode": "gravity"
+  },
+  "pick": "scene37-atom-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 37
+ },
+ {
+  "id": 38,
+  "at": "At the same time,",
+  "desc": "At the same time, a huge cloud of melted rock had been thrown up,",
+  "text": "At the same time, a huge cloud of melted rock had been thrown up,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "pick": "scene38-gas-hot",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 38
+ },
+ {
+  "id": 39,
+  "at": "some of it out",
+  "desc": "some of it out of the atmosphere and into space.",
+  "text": "some of it out of the atmosphere and into space.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "pick": "nasa_iss073e1068530",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 39
+ },
+ {
+  "id": 40,
+  "at": "As it cooled, it",
+  "desc": "As it cooled, it turned into tiny glass beads, and they began to fall back to Ea",
+  "text": "As it cooled, it turned into tiny glass beads, and they began to fall back to Earth,",
+  "queries": [
+   [
+    "pixabay_video",
+    "glass beads"
+   ],
+   [
+    "pixabay_photo",
+    "glass beads"
+   ]
+  ],
+  "label": "glass beads",
+  "scene": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "pick": "nasa_iss040e091208",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 40
+ },
+ {
+  "id": 41,
+  "at": "all around the globe.",
+  "desc": "all around the globe. Billions and billions of them.",
+  "text": "all around the globe. Billions and billions of them.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "pick": "scene41-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 41
+ },
+ {
+  "id": 42,
+  "at": "Each one heated the",
+  "desc": "Each one heated the air a little as it came down.",
+  "text": "Each one heated the air a little as it came down.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "pick": "scene42-gas-hot",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 42
+ },
+ {
+  "id": 43,
+  "at": "Together, they may have",
+  "desc": "Together, they may have made the sky glow hot for hours.",
+  "text": "Together, they may have made the sky glow hot for hours.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scatter",
+   "mode": "blue"
+  },
+  "use": "scene",
+  "para": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "pick": "scene43-scatter-blue",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 43
+ },
+ {
+  "id": 44,
+  "at": "In some places, dry",
+  "desc": "In some places, dry plants may have caught fire.",
+  "text": "In some places, dry plants may have caught fire.",
+  "queries": [
+   [
+    "pixabay_video",
+    "green plant"
+   ],
+   [
+    "pixabay_video",
+    "forest fire"
+   ],
+   [
+    "pixabay_photo",
+    "green plant"
+   ],
+   [
+    "pixabay_photo",
+    "forest fire"
+   ]
+  ],
+  "label": "green plant",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "pick": "pxi433688",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 44
+ },
+ {
+  "id": 45,
+  "at": "Scientists still argue about",
+  "desc": "Scientists still argue about how hot it got, and how far the fires spread.",
+  "text": "Scientists still argue about how hot it got, and how far the fires spread.",
+  "queries": [
+   [
+    "pixabay_video",
+    "campfire"
+   ],
+   [
+    "pixabay_video",
+    "forest fire"
+   ],
+   [
+    "pixabay_photo",
+    "campfire"
+   ],
+   [
+    "pixabay_photo",
+    "forest fire"
+   ]
+  ],
+  "label": "campfire",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "pick": "pxi432870",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 45
+ },
+ {
+  "id": 46,
+  "at": "But for an animal",
+  "desc": "But for an animal in the open, there was very little chance.",
+  "text": "But for an animal in the open, there was very little chance.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "pick": "scene46-heat-flow",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 46
+ },
+ {
+  "id": 47,
+  "at": "The safest places were",
+  "desc": "The safest places were under water, or under the ground. Remember that.",
+  "text": "The safest places were under water, or under the ground. Remember that.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "pick": "scene47-water-liquid",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 47
+ },
+ {
+  "id": 48,
+  "at": "It will decide who",
+  "desc": "It will decide who inherits the Earth. If you want to know how the story ends,",
+  "text": "It will decide who inherits the Earth. If you want to know how the story ends,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "pick": "nasa_iss066e023323",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 48
+ },
+ {
+  "id": 49,
+  "at": "and who was hiding",
+  "desc": "and who was hiding down there, like this video and subscribe,",
+  "text": "and who was hiding down there, like this video and subscribe,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "scene49-planet-earth",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 49
+ },
+ {
+  "id": 50,
+  "at": "so you never miss",
+  "desc": "so you never miss the next chapter. Because now the fires go out.",
+  "text": "so you never miss the next chapter. Because now the fires go out.",
+  "queries": [
+   [
+    "pixabay_video",
+    "campfire"
+   ],
+   [
+    "pixabay_video",
+    "forest fire"
+   ],
+   [
+    "pixabay_photo",
+    "campfire"
+   ],
+   [
+    "pixabay_photo",
+    "forest fire"
+   ]
+  ],
+  "label": "campfire",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "footage",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "nasa_iss064e029005",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 50
+ },
+ {
+  "id": 51,
+  "at": "And the real killer",
+  "desc": "And the real killer arrives. It makes no sound at all.",
+  "text": "And the real killer arrives. It makes no sound at all.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "use": "scene",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "nasa_iss072e340644",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 51
+ },
+ {
+  "id": 52,
+  "at": "The asteroid had picked",
+  "desc": "The asteroid had picked the worst possible spot. The rocks there were full of su",
+  "text": "The asteroid had picked the worst possible spot. The rocks there were full of sulfur.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rocky cliff"
+   ],
+   [
+    "pixabay_photo",
+    "rocky cliff"
+   ]
+  ],
+  "label": "rocky cliff",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "pick": "scene52-impact-asteroid",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 52
+ },
+ {
+  "id": 53,
+  "at": "The heat turned them",
+  "desc": "The heat turned them into gas, and high in the air that gas made a bright haze",
+  "text": "The heat turned them into gas, and high in the air that gas made a bright haze",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "pick": "scene53-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 53
+ },
+ {
+  "id": 54,
+  "at": "that reflected sunlight. Together",
+  "desc": "that reflected sunlight. Together with dust and soot, it closed over the planet ",
+  "text": "that reflected sunlight. Together with dust and soot, it closed over the planet like a curtain.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ash cloud"
+   ],
+   [
+    "pixabay_photo",
+    "ash cloud"
+   ]
+  ],
+  "label": "ash cloud",
+  "scene": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "use": "footage",
+  "para": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "pick": "nasa_PIA22113",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 54
+ },
+ {
+  "id": 55,
+  "at": "Day turned into something",
+  "desc": "Day turned into something like night. And it stayed that way for months, maybe l",
+  "text": "Day turned into something like night. And it stayed that way for months, maybe longer.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "pick": "scene55-gas-cold",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 55
+ },
+ {
+  "id": 56,
+  "at": "Without sunlight, the plants",
+  "desc": "Without sunlight, the plants stopped growing. The land became cold very quickly.",
+  "text": "Without sunlight, the plants stopped growing. The land became cold very quickly.",
+  "queries": [
+   [
+    "pixabay_video",
+    "green plant"
+   ],
+   [
+    "pixabay_video",
+    "snow forest"
+   ],
+   [
+    "pixabay_photo",
+    "green plant"
+   ],
+   [
+    "pixabay_photo",
+    "snow forest"
+   ]
+  ],
+  "label": "green plant",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "pick": "nasa_PIA11237",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 56
+ },
+ {
+  "id": 57,
+  "at": "In many regions, the",
+  "desc": "In many regions, the temperature dropped by more than ten degrees Celsius.",
+  "text": "In many regions, the temperature dropped by more than ten degrees Celsius.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "pick": "scene57-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 57
+ },
+ {
+  "id": 58,
+  "at": "The tiny green plants",
+  "desc": "The tiny green plants that float in the ocean,",
+  "text": "The tiny green plants that float in the ocean,",
+  "queries": [
+   [
+    "pixabay_video",
+    "green plant"
+   ],
+   [
+    "pixabay_video",
+    "ocean waves"
+   ],
+   [
+    "pixabay_photo",
+    "green plant"
+   ],
+   [
+    "pixabay_photo",
+    "ocean waves"
+   ]
+  ],
+  "label": "green plant",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "footage",
+  "para": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "pick": "scene58-water-ice",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 58
+ },
+ {
+  "id": 59,
+  "at": "the ones that feed",
+  "desc": "the ones that feed almost everything in the sea, began to die as well.",
+  "text": "the ones that feed almost everything in the sea, began to die as well.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ocean waves"
+   ],
+   [
+    "pixabay_photo",
+    "ocean waves"
+   ]
+  ],
+  "label": "ocean waves",
+  "scene": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "use": "footage",
+  "para": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "pick": "scene59-bond-join",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 59
+ },
+ {
+  "id": 60,
+  "at": "Now follow the chain.",
+  "desc": "Now follow the chain. No plants means no food for the plant eaters.",
+  "text": "Now follow the chain. No plants means no food for the plant eaters.",
+  "queries": [
+   [
+    "pixabay_video",
+    "green plant"
+   ],
+   [
+    "pixabay_video",
+    "dinosaur"
+   ],
+   [
+    "pixabay_photo",
+    "green plant"
+   ],
+   [
+    "pixabay_photo",
+    "dinosaur"
+   ]
+  ],
+  "label": "green plant",
+  "scene": {
+   "type": "stream",
+   "mode": "through"
+  },
+  "use": "footage",
+  "para": {
+   "type": "stream",
+   "mode": "through"
+  },
+  "pick": "pxi7714366",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 60
+ },
+ {
+  "id": 61,
+  "at": "When the plant eaters",
+  "desc": "When the plant eaters are gone, the hunters have nothing to hunt.",
+  "text": "When the plant eaters are gone, the hunters have nothing to hunt.",
+  "queries": [
+   [
+    "pixabay_video",
+    "dinosaur"
+   ],
+   [
+    "pixabay_video",
+    "green plant"
+   ],
+   [
+    "pixabay_photo",
+    "dinosaur"
+   ],
+   [
+    "pixabay_photo",
+    "green plant"
+   ]
+  ],
+  "label": "dinosaur",
+  "scene": {
+   "type": "stream",
+   "mode": "through"
+  },
+  "use": "footage",
+  "para": {
+   "type": "stream",
+   "mode": "through"
+  },
+  "pick": "pxi8577681",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 61
+ },
+ {
+  "id": 62,
+  "at": "The bigger you are,",
+  "desc": "The bigger you are, the more food you need.",
+  "text": "The bigger you are, the more food you need.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "stream",
+   "mode": "through"
+  },
+  "pick": "scene62-stream-through",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 62
+ },
+ {
+  "id": 63,
+  "at": "A giant body was",
+  "desc": "A giant body was a wonderful thing for more than one hundred million years.",
+  "text": "A giant body was a wonderful thing for more than one hundred million years.",
+  "queries": [
+   [
+    "pixabay_video",
+    "dinosaur"
+   ],
+   [
+    "pixabay_photo",
+    "dinosaur"
+   ]
+  ],
+  "label": "dinosaur",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "footage",
+  "para": {
+   "type": "stream",
+   "mode": "through"
+  },
+  "pick": "pxi5082786",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 63
+ },
+ {
+  "id": 64,
+  "at": "In a few months,",
+  "desc": "In a few months, it became a death sentence.",
+  "text": "In a few months, it became a death sentence.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "stream",
+   "mode": "through"
+  },
+  "use": "scene",
+  "para": {
+   "type": "stream",
+   "mode": "through"
+  },
+  "pick": "scene64-clocks-different",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 64
+ },
+ {
+  "id": 65,
+  "at": "The strongest animals on",
+  "desc": "The strongest animals on Earth did not lose a fight. They starved.",
+  "text": "The strongest animals on Earth did not lose a fight. They starved.",
+  "queries": [
+   [
+    "pixabay_video",
+    "dinosaur"
+   ],
+   [
+    "pixabay_photo",
+    "dinosaur"
+   ]
+  ],
+  "label": "dinosaur",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "footage",
+  "para": {
+   "type": "stream",
+   "mode": "through"
+  },
+  "pick": "nasa_iss070e127437",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 65
+ },
+ {
+  "id": 66,
+  "at": "Some scientists think that",
+  "desc": "Some scientists think that a small change in timing could have changed everythin",
+  "text": "Some scientists think that a small change in timing could have changed everything.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "pick": "scene66-scale-zoomout",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 66
+ },
+ {
+  "id": 67,
+  "at": "If the asteroid had",
+  "desc": "If the asteroid had come a little earlier or later,",
+  "text": "If the asteroid had come a little earlier or later,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "pick": "scene67-impact-asteroid",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 67
+ },
+ {
+  "id": 68,
+  "at": "the Earth would have",
+  "desc": "the Earth would have turned, and it could have hit deep ocean.",
+  "text": "the Earth would have turned, and it could have hit deep ocean.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ocean waves"
+   ],
+   [
+    "pixabay_photo",
+    "ocean waves"
+   ]
+  ],
+  "label": "ocean waves",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "footage",
+  "para": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "pick": "nasa_PIA18033",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 68
+ },
+ {
+  "id": 69,
+  "at": "There would have been",
+  "desc": "There would have been less sulfur in the air. Maybe less darkness. We cannot be ",
+  "text": "There would have been less sulfur in the air. Maybe less darkness. We cannot be sure.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ash cloud"
+   ],
+   [
+    "pixabay_photo",
+    "ash cloud"
+   ]
+  ],
+  "label": "ash cloud",
+  "scene": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "use": "footage",
+  "para": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "pick": "pxi10444397",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 69
+ },
+ {
+  "id": 70,
+  "at": "But it may be",
+  "desc": "But it may be that the whole future of life was decided by a few minutes.",
+  "text": "But it may be that the whole future of life was decided by a few minutes.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "pick": "scene70-scale-zoomout",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 70
+ },
+ {
+  "id": 71,
+  "at": "So how can anyone",
+  "desc": "So how can anyone know this? The first clue was a thin line of clay.",
+  "text": "So how can anyone know this? The first clue was a thin line of clay.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rock layers"
+   ],
+   [
+    "pixabay_video",
+    "clay"
+   ],
+   [
+    "pixabay_photo",
+    "rock layers"
+   ],
+   [
+    "pixabay_photo",
+    "clay"
+   ]
+  ],
+  "label": "rock layers",
+  "scene": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "pxi279862",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 71
+ },
+ {
+  "id": 72,
+  "at": "In the nineteen seventies,",
+  "desc": "In the nineteen seventies, a geologist named Walter Alvarez was studying rocks i",
+  "text": "In the nineteen seventies, a geologist named Walter Alvarez was studying rocks in Italy.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rocky cliff"
+   ],
+   [
+    "pixabay_photo",
+    "rocky cliff"
+   ]
+  ],
+  "label": "rocky cliff",
+  "scene": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "pxi4580418",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 72
+ },
+ {
+  "id": 73,
+  "at": "Below the line, there",
+  "desc": "Below the line, there were many tiny sea fossils from the age of dinosaurs.",
+  "text": "Below the line, there were many tiny sea fossils from the age of dinosaurs.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rock layers"
+   ],
+   [
+    "pixabay_video",
+    "ocean waves"
+   ],
+   [
+    "pixabay_photo",
+    "rock layers"
+   ],
+   [
+    "pixabay_photo",
+    "ocean waves"
+   ]
+  ],
+  "label": "rock layers",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "scene73-impact-asteroid",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 73
+ },
+ {
+  "id": 74,
+  "at": "Above it, almost all",
+  "desc": "Above it, almost all of them were gone.",
+  "text": "Above it, almost all of them were gone.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "scene74-crystal-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 74
+ },
+ {
+  "id": 75,
+  "at": "The line itself was",
+  "desc": "The line itself was about as thick as your finger.",
+  "text": "The line itself was about as thick as your finger.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rock layers"
+   ],
+   [
+    "pixabay_photo",
+    "rock layers"
+   ]
+  ],
+  "label": "rock layers",
+  "scene": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "pxi1868413",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 75
+ },
+ {
+  "id": 76,
+  "at": "His father, Luis Alvarez,",
+  "desc": "His father, Luis Alvarez, was a famous physicist. Together with two chemists, th",
+  "text": "His father, Luis Alvarez, was a famous physicist. Together with two chemists, they tested the clay.",
+  "queries": [
+   [
+    "pixabay_video",
+    "clay"
+   ],
+   [
+    "pixabay_video",
+    "rock layers"
+   ],
+   [
+    "pixabay_photo",
+    "clay"
+   ],
+   [
+    "pixabay_photo",
+    "rock layers"
+   ]
+  ],
+  "label": "clay",
+  "scene": {
+   "type": "decay",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "decay",
+   "mode": "steady"
+  },
+  "pick": "pxi3355931",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 76
+ },
+ {
+  "id": 77,
+  "at": "It was full of",
+  "desc": "It was full of a metal called iridium.",
+  "text": "It was full of a metal called iridium.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "decay",
+   "mode": "steady"
+  },
+  "pick": "scene77-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 77
+ },
+ {
+  "id": 78,
+  "at": "That metal is very",
+  "desc": "That metal is very rare in the crust of the Earth. But it is common in asteroids",
+  "text": "That metal is very rare in the crust of the Earth. But it is common in asteroids.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "decay",
+   "mode": "steady"
+  },
+  "pick": "nasa_iss063e058598",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 78
+ },
+ {
+  "id": 79,
+  "at": "And the same strange",
+  "desc": "And the same strange layer turned up in Denmark, in New Zealand, and in many oth",
+  "text": "And the same strange layer turned up in Denmark, in New Zealand, and in many other places.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "decay",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "decay",
+   "mode": "steady"
+  },
+  "pick": "scene79-decay-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 79
+ },
+ {
+  "id": 80,
+  "at": "Something from space had",
+  "desc": "Something from space had dusted the entire planet. In nineteen eighty they publi",
+  "text": "Something from space had dusted the entire planet. In nineteen eighty they published their idea.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "decay",
+   "mode": "steady"
+  },
+  "pick": "scene80-planet-earth",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 80
+ },
+ {
+  "id": 81,
+  "at": "Many experts did not",
+  "desc": "Many experts did not believe it. Where is the crater, they asked? It was a fair ",
+  "text": "Many experts did not believe it. Where is the crater, they asked? It was a fair question.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "nasa_chappy-oblique_26137996935_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 81
+ },
+ {
+  "id": 82,
+  "at": "The answer was hiding",
+  "desc": "The answer was hiding under Mexico, half on land and half under the sea, buried ",
+  "text": "The answer was hiding under Mexico, half on land and half under the sea, buried by newer rock.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ocean waves"
+   ],
+   [
+    "pixabay_photo",
+    "ocean waves"
+   ]
+  ],
+  "label": "ocean waves",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "footage",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "nasa_iss066e172499",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 82
+ },
+ {
+  "id": 83,
+  "at": "Workers looking for oil",
+  "desc": "Workers looking for oil had already noticed a giant ring there.",
+  "text": "Workers looking for oil had already noticed a giant ring there.",
+  "queries": [
+   [
+    "pixabay_video",
+    "drilling rig"
+   ],
+   [
+    "pixabay_photo",
+    "drilling rig"
+   ]
+  ],
+  "label": "drilling rig",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "footage",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "scene83-solar-planets",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 83
+ },
+ {
+  "id": 84,
+  "at": "By the early nineteen",
+  "desc": "By the early nineteen nineties, the pieces fit together. The hole had been found",
+  "text": "By the early nineteen nineties, the pieces fit together. The hole had been found.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "nasa_iss066e099389",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 84
+ },
+ {
+  "id": 85,
+  "at": "In two thousand sixteen,",
+  "desc": "In two thousand sixteen, a team drilled deep into the crater and pulled up long ",
+  "text": "In two thousand sixteen, a team drilled deep into the crater and pulled up long cores of rock.",
+  "queries": [
+   [
+    "pixabay_video",
+    "drilling rig"
+   ],
+   [
+    "pixabay_photo",
+    "drilling rig"
+   ]
+  ],
+  "label": "drilling rig",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "nasa_iss042e007131",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 85
+ },
+ {
+  "id": 86,
+  "at": "You can read them",
+  "desc": "You can read them like a diary of that day.",
+  "text": "You can read them like a diary of that day.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "scene86-crystal-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 86
+ },
+ {
+  "id": 87,
+  "at": "Broken rock and melted",
+  "desc": "Broken rock and melted rock at the bottom,",
+  "text": "Broken rock and melted rock at the bottom,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "scene87-atom-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 87
+ },
+ {
+  "id": 88,
+  "at": "then layers dropped by",
+  "desc": "then layers dropped by rushing water, then pieces of charcoal from burned plants",
+  "text": "then layers dropped by rushing water, then pieces of charcoal from burned plants.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rock layers"
+   ],
+   [
+    "pixabay_video",
+    "forest fire"
+   ],
+   [
+    "pixabay_photo",
+    "rock layers"
+   ],
+   [
+    "pixabay_photo",
+    "forest fire"
+   ]
+  ],
+  "label": "rock layers",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "pxi5090110",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 88
+ },
+ {
+  "id": 89,
+  "at": "And one thing was",
+  "desc": "And one thing was missing. There was almost no sulfur.",
+  "text": "And one thing was missing. There was almost no sulfur.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "scene89-bond-join",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 89
+ },
+ {
+  "id": 90,
+  "at": "It had all gone",
+  "desc": "It had all gone up into the sky.",
+  "text": "It had all gone up into the sky.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scatter",
+   "mode": "blue"
+  },
+  "use": "scene",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "scene90-scatter-blue",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 90
+ },
+ {
+  "id": 91,
+  "at": "Under the ground, in",
+  "desc": "Under the ground, in burrows, small furry animals were waiting. They ate seeds, ",
+  "text": "Under the ground, in burrows, small furry animals were waiting. They ate seeds, insects, and dead things.",
+  "queries": [
+   [
+    "pixabay_video",
+    "squirrel"
+   ],
+   [
+    "pixabay_video",
+    "seeds"
+   ],
+   [
+    "pixabay_photo",
+    "squirrel"
+   ],
+   [
+    "pixabay_photo",
+    "seeds"
+   ]
+  ],
+  "label": "squirrel",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "footage",
+  "para": {
+   "type": "neurons",
+   "mode": "steady"
+  },
+  "pick": "pxi6867105",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 91
+ },
+ {
+  "id": 92,
+  "at": "They did not need",
+  "desc": "They did not need much. They could stay hidden for a long time.",
+  "text": "They did not need much. They could stay hidden for a long time.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "neurons",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "neurons",
+   "mode": "steady"
+  },
+  "pick": "scene92-neurons-steady",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 92
+ },
+ {
+  "id": 93,
+  "at": "When the sky finally",
+  "desc": "When the sky finally cleared, they came out into a quiet world, with most of the",
+  "text": "When the sky finally cleared, they came out into a quiet world, with most of the giants gone.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scatter",
+   "mode": "blue"
+  },
+  "use": "scene",
+  "para": {
+   "type": "neurons",
+   "mode": "steady"
+  },
+  "pick": "scene93-charge-attract",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 93
+ },
+ {
+  "id": 94,
+  "at": "Those animals were mammals.",
+  "desc": "Those animals were mammals. Some of them were our own distant ancestors.",
+  "text": "Those animals were mammals. Some of them were our own distant ancestors.",
+  "queries": [
+   [
+    "pixabay_video",
+    "squirrel"
+   ],
+   [
+    "pixabay_photo",
+    "squirrel"
+   ]
+  ],
+  "label": "squirrel",
+  "scene": {
+   "type": "neurons",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "neurons",
+   "mode": "steady"
+  },
+  "pick": "pxi7678830",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 94
+ },
+ {
+  "id": 95,
+  "at": "The first plants to",
+  "desc": "The first plants to return were ferns, spreading over the burned land. Then came",
+  "text": "The first plants to return were ferns, spreading over the burned land. Then came forests.",
+  "queries": [
+   [
+    "pixabay_video",
+    "green plant"
+   ],
+   [
+    "pixabay_video",
+    "fern"
+   ],
+   [
+    "pixabay_photo",
+    "green plant"
+   ],
+   [
+    "pixabay_photo",
+    "fern"
+   ]
+  ],
+  "label": "green plant",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "footage",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "nasa_0301771",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 95
+ },
+ {
+  "id": 96,
+  "at": "The mammals grew, and",
+  "desc": "The mammals grew, and changed, and spread. They became bats, whales, horses, and",
+  "text": "The mammals grew, and changed, and spread. They became bats, whales, horses, and monkeys.",
+  "queries": [
+   [
+    "pixabay_video",
+    "squirrel"
+   ],
+   [
+    "pixabay_video",
+    "bat animal"
+   ],
+   [
+    "pixabay_photo",
+    "squirrel"
+   ],
+   [
+    "pixabay_photo",
+    "bat animal"
+   ]
+  ],
+  "label": "squirrel",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "footage",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "scene96-planet-earth",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 96
+ },
+ {
+  "id": 97,
+  "at": "And after a very",
+  "desc": "And after a very long time, one of them learned to read rocks, and found out wha",
+  "text": "And after a very long time, one of them learned to read rocks, and found out what had happened.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rocky cliff"
+   ],
+   [
+    "pixabay_photo",
+    "rocky cliff"
+   ]
+  ],
+  "label": "rocky cliff",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "footage",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "pxi8110071",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 97
+ },
+ {
+  "id": 98,
+  "at": "Without that terrible day,",
+  "desc": "Without that terrible day, you would almost certainly not be here.",
+  "text": "Without that terrible day, you would almost certainly not be here.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "scene98-solar-planets",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 98
+ },
+ {
+  "id": 99,
+  "at": "But the dinosaurs are",
+  "desc": "But the dinosaurs are not completely gone.",
+  "text": "But the dinosaurs are not completely gone.",
+  "queries": [
+   [
+    "pixabay_video",
+    "dinosaur skeleton"
+   ],
+   [
+    "pixabay_photo",
+    "dinosaur skeleton"
+   ]
+  ],
+  "label": "dinosaur skeleton",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "pick": "pxi1757353",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 99
+ },
+ {
+  "id": 100,
+  "at": "One group of them",
+  "desc": "One group of them was small, had feathers, and made it through.",
+  "text": "One group of them was small, had feathers, and made it through.",
+  "queries": [
+   [
+    "pixabay_video",
+    "feather"
+   ],
+   [
+    "pixabay_photo",
+    "feather"
+   ]
+  ],
+  "label": "feather",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "footage",
+  "para": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "pick": "pxi1457994",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 100
+ },
+ {
+  "id": 101,
+  "at": "You have probably heard",
+  "desc": "You have probably heard one today. We call them birds.",
+  "text": "You have probably heard one today. We call them birds.",
+  "queries": [
+   [
+    "pixabay_video",
+    "birds flying"
+   ],
+   [
+    "pixabay_video",
+    "pigeon"
+   ],
+   [
+    "pixabay_photo",
+    "birds flying"
+   ],
+   [
+    "pixabay_photo",
+    "pigeon"
+   ]
+  ],
+  "label": "birds flying",
+  "scene": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "use": "footage",
+  "para": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "pick": "scene101-wave-sound",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 101
+ },
+ {
+  "id": 102,
+  "at": "So if there is",
+  "desc": "So if there is a pigeon outside your window, look at it carefully.",
+  "text": "So if there is a pigeon outside your window, look at it carefully.",
+  "queries": [
+   [
+    "pixabay_video",
+    "pigeon"
+   ],
+   [
+    "pixabay_photo",
+    "pigeon"
+   ]
+  ],
+  "label": "pigeon",
+  "scene": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "use": "footage",
+  "para": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "pick": "scene102-atom-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 102
+ },
+ {
+  "id": 103,
+  "at": "It is not only",
+  "desc": "It is not only related to dinosaurs. Scientists say that it is one.",
+  "text": "It is not only related to dinosaurs. Scientists say that it is one.",
+  "queries": [
+   [
+    "pixabay_video",
+    "dinosaur skeleton"
+   ],
+   [
+    "pixabay_photo",
+    "dinosaur skeleton"
+   ]
+  ],
+  "label": "dinosaur skeleton",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "pick": "pxi1700918",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 103
+ },
+ {
+  "id": 104,
+  "at": "For a long time,",
+  "desc": "For a long time, scientists had the crater, and they had the thin line of clay.",
+  "text": "For a long time, scientists had the crater, and they had the thin line of clay.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rock layers"
+   ],
+   [
+    "pixabay_video",
+    "clay"
+   ],
+   [
+    "pixabay_photo",
+    "rock layers"
+   ],
+   [
+    "pixabay_photo",
+    "clay"
+   ]
+  ],
+  "label": "rock layers",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "pick": "scene104-impact-asteroid",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 104
+ },
+ {
+  "id": 105,
+  "at": "But they did not",
+  "desc": "But they did not have the victims.",
+  "text": "But they did not have the victims.",
+  "queries": [
+   [
+    "pixabay_video",
+    "bones fossil"
+   ],
+   [
+    "pixabay_photo",
+    "bones fossil"
+   ]
+  ],
+  "label": "bones fossil",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "pick": "pxi4585964",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 105
+ },
+ {
+  "id": 106,
+  "at": "Then researchers began to",
+  "desc": "Then researchers began to describe a strange place in the north of the United St",
+  "text": "Then researchers began to describe a strange place in the north of the United States, in North Dakota.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "pick": "scene106-water-liquid",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 106
+ },
+ {
+  "id": 107,
+  "at": "It lies more than",
+  "desc": "It lies more than three thousand kilometers away from the crater. Long ago, ther",
+  "text": "It lies more than three thousand kilometers away from the crater. Long ago, there was a river.",
+  "queries": [
+   [
+    "pixabay_video",
+    "river"
+   ],
+   [
+    "pixabay_photo",
+    "river"
+   ]
+  ],
+  "label": "river",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "pick": "nasa_iss040e019257",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 107
+ },
+ {
+  "id": 108,
+  "at": "And in its old",
+  "desc": "And in its old mud, there are fish, packed on top of each other, all buried at o",
+  "text": "And in its old mud, there are fish, packed on top of each other, all buried at once.",
+  "queries": [
+   [
+    "pixabay_video",
+    "mud"
+   ],
+   [
+    "pixabay_video",
+    "fish"
+   ],
+   [
+    "pixabay_photo",
+    "mud"
+   ],
+   [
+    "pixabay_photo",
+    "fish"
+   ]
+  ],
+  "label": "mud",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "pick": "pxi1943755",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 108
+ },
+ {
+  "id": 109,
+  "at": "In the gills of",
+  "desc": "In the gills of some of those fish, they found tiny glass beads.",
+  "text": "In the gills of some of those fish, they found tiny glass beads.",
+  "queries": [
+   [
+    "pixabay_video",
+    "fish"
+   ],
+   [
+    "pixabay_video",
+    "glass beads"
+   ],
+   [
+    "pixabay_photo",
+    "fish"
+   ],
+   [
+    "pixabay_photo",
+    "glass beads"
+   ]
+  ],
+  "label": "fish",
+  "scene": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "scene109-crystal-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 109
+ },
+ {
+  "id": 110,
+  "at": "The same kind of",
+  "desc": "The same kind of beads that rained down after the impact.",
+  "text": "The same kind of beads that rained down after the impact.",
+  "queries": [
+   [
+    "pixabay_video",
+    "glass beads"
+   ],
+   [
+    "pixabay_photo",
+    "glass beads"
+   ]
+  ],
+  "label": "glass beads",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "scene110-impact-asteroid",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 110
+ },
+ {
+  "id": 111,
+  "at": "The fish had breathed",
+  "desc": "The fish had breathed them in with the water, while they were still alive.",
+  "text": "The fish had breathed them in with the water, while they were still alive.",
+  "queries": [
+   [
+    "pixabay_video",
+    "fish"
+   ],
+   [
+    "pixabay_photo",
+    "fish"
+   ]
+  ],
+  "label": "fish",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "pxi380037",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 111
+ },
+ {
+  "id": 112,
+  "at": "If the scientists are",
+  "desc": "If the scientists are right, these animals died within hours of the hit.",
+  "text": "If the scientists are right, these animals died within hours of the hit.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "scene112-atom-steady",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 112
+ },
+ {
+  "id": 113,
+  "at": "A wave of water",
+  "desc": "A wave of water had thrown them onto the bank, and mud covered them.",
+  "text": "A wave of water had thrown them onto the bank, and mud covered them.",
+  "queries": [
+   [
+    "pixabay_video",
+    "big wave"
+   ],
+   [
+    "pixabay_video",
+    "mud"
+   ],
+   [
+    "pixabay_photo",
+    "big wave"
+   ],
+   [
+    "pixabay_photo",
+    "mud"
+   ]
+  ],
+  "label": "big wave",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "pxi7760650",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 113
+ },
+ {
+  "id": 114,
+  "at": "It is like a",
+  "desc": "It is like a photograph of the very first day. And the bones told them even more",
+  "text": "It is like a photograph of the very first day. And the bones told them even more.",
+  "queries": [
+   [
+    "pixabay_video",
+    "bones fossil"
+   ],
+   [
+    "pixabay_video",
+    "fossil"
+   ],
+   [
+    "pixabay_photo",
+    "bones fossil"
+   ],
+   [
+    "pixabay_photo",
+    "fossil"
+   ]
+  ],
+  "label": "bones fossil",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "pxi220139",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 114
+ },
+ {
+  "id": 115,
+  "at": "The bones of fish",
+  "desc": "The bones of fish grow in layers, fast in the warm months and slowly in the cold",
+  "text": "The bones of fish grow in layers, fast in the warm months and slowly in the cold ones.",
+  "queries": [
+   [
+    "pixabay_video",
+    "bones fossil"
+   ],
+   [
+    "pixabay_video",
+    "fossil"
+   ],
+   [
+    "pixabay_photo",
+    "bones fossil"
+   ],
+   [
+    "pixabay_photo",
+    "fossil"
+   ]
+  ],
+  "label": "bones fossil",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "scale",
+   "mode": "zoom_in"
+  },
+  "pick": "scene115-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 115
+ },
+ {
+  "id": 116,
+  "at": "The last layers showed",
+  "desc": "The last layers showed that these fish died when growth was just starting to spe",
+  "text": "The last layers showed that these fish died when growth was just starting to speed up.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rock layers"
+   ],
+   [
+    "pixabay_video",
+    "fish"
+   ],
+   [
+    "pixabay_photo",
+    "rock layers"
+   ],
+   [
+    "pixabay_photo",
+    "fish"
+   ]
+  ],
+  "label": "rock layers",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_in"
+  },
+  "use": "footage",
+  "para": {
+   "type": "scale",
+   "mode": "zoom_in"
+  },
+  "pick": "pxi3322230",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 116
+ },
+ {
+  "id": 117,
+  "at": "It was spring in",
+  "desc": "It was spring in the north. Eggs were in the nests. Young animals had just been ",
+  "text": "It was spring in the north. Eggs were in the nests. Young animals had just been born.",
+  "queries": [
+   [
+    "pixabay_video",
+    "egg"
+   ],
+   [
+    "pixabay_photo",
+    "egg"
+   ]
+  ],
+  "label": "egg",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_in"
+  },
+  "use": "footage",
+  "para": {
+   "type": "scale",
+   "mode": "zoom_in"
+  },
+  "pick": "scene117-scale-zoomin",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 117
+ },
+ {
+  "id": 118,
+  "at": "For many of them,",
+  "desc": "For many of them, it was the worst possible time of the year.",
+  "text": "For many of them, it was the worst possible time of the year.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_in"
+  },
+  "use": "scene",
+  "para": {
+   "type": "scale",
+   "mode": "zoom_in"
+  },
+  "pick": "scene118-solar-planets",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 118
+ },
+ {
+  "id": 119,
+  "at": "There is another suspect",
+  "desc": "There is another suspect in this story.",
+  "text": "There is another suspect in this story.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "pick": "scene119-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 119
+ },
+ {
+  "id": 120,
+  "at": "At around the same",
+  "desc": "At around the same time, huge volcanoes were active in the place that is now Ind",
+  "text": "At around the same time, huge volcanoes were active in the place that is now India.",
+  "queries": [
+   [
+    "pixabay_video",
+    "volcano eruption"
+   ],
+   [
+    "pixabay_photo",
+    "volcano eruption"
+   ]
+  ],
+  "label": "volcano eruption",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "footage",
+  "para": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "pick": "nasa_iss069e033636",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 120
+ },
+ {
+  "id": 121,
+  "at": "They poured out so",
+  "desc": "They poured out so much lava that it still covers an area bigger than many count",
+  "text": "They poured out so much lava that it still covers an area bigger than many countries.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "pick": "nasa_0203323",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 121
+ },
+ {
+  "id": 122,
+  "at": "In some places, the",
+  "desc": "In some places, the old lava is more than two kilometers thick.",
+  "text": "In some places, the old lava is more than two kilometers thick.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "pick": "scene122-gas-hot",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 122
+ },
+ {
+  "id": 123,
+  "at": "The gases from it",
+  "desc": "The gases from it would have changed the climate as well. For many years, scient",
+  "text": "The gases from it would have changed the climate as well. For many years, scientists argued.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "use": "scene",
+  "para": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "pick": "scene123-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 123
+ },
+ {
+  "id": 124,
+  "at": "Was it the rock",
+  "desc": "Was it the rock from space, or was it the fire from below?",
+  "text": "Was it the rock from space, or was it the fire from below?",
+  "queries": [
+   [
+    "pixabay_video",
+    "campfire"
+   ],
+   [
+    "pixabay_photo",
+    "campfire"
+   ]
+  ],
+  "label": "campfire",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "pick": "pxi2821775",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 124
+ },
+ {
+  "id": 125,
+  "at": "Today, most of them",
+  "desc": "Today, most of them think that the asteroid did the killing. The timing fits too",
+  "text": "Today, most of them think that the asteroid did the killing. The timing fits too well.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "scene125-impact-asteroid",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 125
+ },
+ {
+  "id": 126,
+  "at": "The change in the",
+  "desc": "The change in the fossils is sudden, and it sits right at the line with the meta",
+  "text": "The change in the fossils is sudden, and it sits right at the line with the metal from space.",
+  "queries": [
+   [
+    "pixabay_video",
+    "fossil"
+   ],
+   [
+    "pixabay_video",
+    "rock layers"
+   ],
+   [
+    "pixabay_photo",
+    "fossil"
+   ],
+   [
+    "pixabay_photo",
+    "rock layers"
+   ]
+  ],
+  "label": "fossil",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "pxi1050247",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 126
+ },
+ {
+  "id": 127,
+  "at": "The volcanoes may have",
+  "desc": "The volcanoes may have made life harder before that, or after it.",
+  "text": "The volcanoes may have made life harder before that, or after it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "volcano eruption"
+   ],
+   [
+    "pixabay_photo",
+    "volcano eruption"
+   ]
+  ],
+  "label": "volcano eruption",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "nasa_sts068-150-045",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 127
+ },
+ {
+  "id": 128,
+  "at": "But some researchers still",
+  "desc": "But some researchers still disagree, and that is a good thing. That is how scien",
+  "text": "But some researchers still disagree, and that is a good thing. That is how science works.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "scene128-orbit-fallin",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 128
+ },
+ {
+  "id": 129,
+  "at": "You keep asking until",
+  "desc": "You keep asking until the answer cannot be shaken any more. It was not only the ",
+  "text": "You keep asking until the answer cannot be shaken any more. It was not only the dinosaurs.",
+  "queries": [
+   [
+    "pixabay_video",
+    "dinosaur skeleton"
+   ],
+   [
+    "pixabay_photo",
+    "dinosaur skeleton"
+   ]
+  ],
+  "label": "dinosaur skeleton",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "pxi1757352",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 129
+ },
+ {
+  "id": 130,
+  "at": "The giant flying reptiles,",
+  "desc": "The giant flying reptiles, some of them as big as a small plane, were gone.",
+  "text": "The giant flying reptiles, some of them as big as a small plane, were gone.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "stream",
+   "mode": "through"
+  },
+  "pick": "scene130-stream-through",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 130
+ },
+ {
+  "id": 131,
+  "at": "The huge hunters of",
+  "desc": "The huge hunters of the sea were gone.",
+  "text": "The huge hunters of the sea were gone.",
+  "queries": [
+   [
+    "pixabay_video",
+    "dinosaur"
+   ],
+   [
+    "pixabay_video",
+    "ocean waves"
+   ],
+   [
+    "pixabay_photo",
+    "dinosaur"
+   ],
+   [
+    "pixabay_photo",
+    "ocean waves"
+   ]
+  ],
+  "label": "dinosaur",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "footage",
+  "para": {
+   "type": "stream",
+   "mode": "through"
+  },
+  "pick": "pxi7570977",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 131
+ },
+ {
+  "id": 132,
+  "at": "So were the ammonites,",
+  "desc": "So were the ammonites, those beautiful animals with a shell like a ram's horn,",
+  "text": "So were the ammonites, those beautiful animals with a shell like a ram's horn,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "stream",
+   "mode": "through"
+  },
+  "use": "scene",
+  "para": {
+   "type": "stream",
+   "mode": "through"
+  },
+  "pick": "scene132-clocks-different",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 132
+ },
+ {
+  "id": 133,
+  "at": "which had lived in",
+  "desc": "which had lived in the oceans for more than three hundred million years.",
+  "text": "which had lived in the oceans for more than three hundred million years.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "stream",
+   "mode": "through"
+  },
+  "pick": "scene133-atom-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 133
+ },
+ {
+  "id": 134,
+  "at": "They had survived everything",
+  "desc": "They had survived everything before. They did not survive this. But crocodiles m",
+  "text": "They had survived everything before. They did not survive this. But crocodiles made it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "crocodile"
+   ],
+   [
+    "pixabay_photo",
+    "crocodile"
+   ]
+  ],
+  "label": "crocodile",
+  "scene": {
+   "type": "stream",
+   "mode": "through"
+  },
+  "use": "footage",
+  "para": {
+   "type": "stream",
+   "mode": "through"
+  },
+  "pick": "pxi245013",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 134
+ },
+ {
+  "id": 135,
+  "at": "So did turtles, frogs,",
+  "desc": "So did turtles, frogs, snakes, and sharks. Why them? They had something in commo",
+  "text": "So did turtles, frogs, snakes, and sharks. Why them? They had something in common.",
+  "queries": [
+   [
+    "pixabay_video",
+    "turtle"
+   ],
+   [
+    "pixabay_video",
+    "frog"
+   ],
+   [
+    "pixabay_photo",
+    "turtle"
+   ],
+   [
+    "pixabay_photo",
+    "frog"
+   ]
+  ],
+  "label": "turtle",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "pick": "pxi2361247",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 135
+ },
+ {
+  "id": 136,
+  "at": "Many of them lived",
+  "desc": "Many of them lived in or near fresh water,",
+  "text": "Many of them lived in or near fresh water,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "pick": "scene136-water-liquid",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 136
+ },
+ {
+  "id": 137,
+  "at": "where the food chain",
+  "desc": "where the food chain can run on dead leaves and mud for a while.",
+  "text": "where the food chain can run on dead leaves and mud for a while.",
+  "queries": [
+   [
+    "pixabay_video",
+    "leaf"
+   ],
+   [
+    "pixabay_video",
+    "mud"
+   ],
+   [
+    "pixabay_photo",
+    "leaf"
+   ],
+   [
+    "pixabay_photo",
+    "mud"
+   ]
+  ],
+  "label": "leaf",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "pick": "pxi21799",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 137
+ },
+ {
+  "id": 138,
+  "at": "And cold blooded animals",
+  "desc": "And cold blooded animals can wait. A crocodile can live for months without a mea",
+  "text": "And cold blooded animals can wait. A crocodile can live for months without a meal.",
+  "queries": [
+   [
+    "pixabay_video",
+    "snow forest"
+   ],
+   [
+    "pixabay_video",
+    "crocodile"
+   ],
+   [
+    "pixabay_photo",
+    "snow forest"
+   ],
+   [
+    "pixabay_photo",
+    "crocodile"
+   ]
+  ],
+  "label": "snow forest",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "pick": "pxi7641544",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 138
+ },
+ {
+  "id": 139,
+  "at": "In a disaster, being",
+  "desc": "In a disaster, being strong does not help you as much as being patient.",
+  "text": "In a disaster, being strong does not help you as much as being patient.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "pick": "scene139-bond-join",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 139
+ },
+ {
+  "id": 140,
+  "at": "It helps to feel",
+  "desc": "It helps to feel how much time we are talking about.",
+  "text": "It helps to feel how much time we are talking about.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "use": "scene",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "scene140-clocks-different",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 140
+ },
+ {
+  "id": 141,
+  "at": "You may imagine Tyrannosaurus",
+  "desc": "You may imagine Tyrannosaurus rex next to Stegosaurus, the one with the plates o",
+  "text": "You may imagine Tyrannosaurus rex next to Stegosaurus, the one with the plates on its back.",
+  "queries": [
+   [
+    "pixabay_video",
+    "dinosaur"
+   ],
+   [
+    "pixabay_video",
+    "dinosaur skeleton"
+   ],
+   [
+    "pixabay_photo",
+    "dinosaur"
+   ],
+   [
+    "pixabay_photo",
+    "dinosaur skeleton"
+   ]
+  ],
+  "label": "dinosaur",
+  "scene": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "use": "footage",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "pxi4681690",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 141
+ },
+ {
+  "id": 142,
+  "at": "They never met.",
+  "desc": "They never met.",
+  "text": "They never met.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "use": "scene",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "scene142-stream-through",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 142
+ },
+ {
+  "id": 143,
+  "at": "Stegosaurus had been gone",
+  "desc": "Stegosaurus had been gone for around eighty million years when the first Tyranno",
+  "text": "Stegosaurus had been gone for around eighty million years when the first Tyrannosaurus was born.",
+  "queries": [
+   [
+    "pixabay_video",
+    "dinosaur"
+   ],
+   [
+    "pixabay_video",
+    "dinosaur skeleton"
+   ],
+   [
+    "pixabay_photo",
+    "dinosaur"
+   ],
+   [
+    "pixabay_photo",
+    "dinosaur skeleton"
+   ]
+  ],
+  "label": "dinosaur",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "footage",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "pxi2368477",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 143
+ },
+ {
+  "id": 144,
+  "at": "That means Tyrannosaurus lived",
+  "desc": "That means Tyrannosaurus lived closer in time to you than to Stegosaurus.",
+  "text": "That means Tyrannosaurus lived closer in time to you than to Stegosaurus.",
+  "queries": [
+   [
+    "pixabay_video",
+    "dinosaur"
+   ],
+   [
+    "pixabay_video",
+    "dinosaur skeleton"
+   ],
+   [
+    "pixabay_photo",
+    "dinosaur"
+   ],
+   [
+    "pixabay_photo",
+    "dinosaur skeleton"
+   ]
+  ],
+  "label": "dinosaur",
+  "scene": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "use": "footage",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "pxi5218264",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 144
+ },
+ {
+  "id": 145,
+  "at": "That is how long",
+  "desc": "That is how long the age of the dinosaurs was.",
+  "text": "That is how long the age of the dinosaurs was.",
+  "queries": [
+   [
+    "pixabay_video",
+    "dinosaur skeleton"
+   ],
+   [
+    "pixabay_photo",
+    "dinosaur skeleton"
+   ]
+  ],
+  "label": "dinosaur skeleton",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "scene145-impact-asteroid",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 145
+ },
+ {
+  "id": 146,
+  "at": "And this was not",
+  "desc": "And this was not even the worst disaster in the history of life.",
+  "text": "And this was not even the worst disaster in the history of life.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "decay",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "decay",
+   "mode": "steady"
+  },
+  "pick": "scene146-decay-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 146
+ },
+ {
+  "id": 147,
+  "at": "About two hundred and",
+  "desc": "About two hundred and fifty two million years ago,",
+  "text": "About two hundred and fifty two million years ago,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "decay",
+   "mode": "steady"
+  },
+  "pick": "scene147-atom-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 147
+ },
+ {
+  "id": 148,
+  "at": "long before this asteroid,",
+  "desc": "long before this asteroid, something killed around nine out of every ten kinds o",
+  "text": "long before this asteroid, something killed around nine out of every ten kinds of animals in the",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "decay",
+   "mode": "steady"
+  },
+  "pick": "scene148-stream-through",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 148
+ },
+ {
+  "id": 149,
+  "at": "sea. Most scientists blame",
+  "desc": "sea. Most scientists blame giant volcanoes. Life has been pushed to the edge at ",
+  "text": "sea. Most scientists blame giant volcanoes. Life has been pushed to the edge at least five times.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ocean waves"
+   ],
+   [
+    "pixabay_video",
+    "volcano eruption"
+   ],
+   [
+    "pixabay_photo",
+    "ocean waves"
+   ],
+   [
+    "pixabay_photo",
+    "volcano eruption"
+   ]
+  ],
+  "label": "ocean waves",
+  "scene": {
+   "type": "decay",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "decay",
+   "mode": "steady"
+  },
+  "pick": "nasa_sts068-218-007",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 149
+ },
+ {
+  "id": 150,
+  "at": "Each time, something small",
+  "desc": "Each time, something small made it through.",
+  "text": "Each time, something small made it through.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "decay",
+   "mode": "steady"
+  },
+  "pick": "scene150-decay-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 150
+ },
+ {
+  "id": 151,
+  "at": "And each time, the",
+  "desc": "And each time, the world that came after looked completely different.",
+  "text": "And each time, the world that came after looked completely different.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "decay",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "decay",
+   "mode": "steady"
+  },
+  "pick": "scene151-atom-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 151
+ },
+ {
+  "id": 152,
+  "at": "Smaller rocks still arrive,",
+  "desc": "Smaller rocks still arrive, and some of them are not so small.",
+  "text": "Smaller rocks still arrive, and some of them are not so small.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rocky cliff"
+   ],
+   [
+    "pixabay_photo",
+    "rocky cliff"
+   ]
+  ],
+  "label": "rocky cliff",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "footage",
+  "para": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "pick": "nasa_PIA18596",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 152
+ },
+ {
+  "id": 153,
+  "at": "In nineteen hundred and",
+  "desc": "In nineteen hundred and eight, something exploded in the air over Siberia, and f",
+  "text": "In nineteen hundred and eight, something exploded in the air over Siberia, and flattened about eighty million trees.",
+  "queries": [
+   [
+    "pixabay_video",
+    "tree forest"
+   ],
+   [
+    "pixabay_photo",
+    "tree forest"
+   ]
+  ],
+  "label": "tree forest",
+  "scene": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "use": "footage",
+  "para": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "pick": "nasa_PIA05004",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 153
+ },
+ {
+  "id": 154,
+  "at": "Almost nobody lived there.",
+  "desc": "Almost nobody lived there.",
+  "text": "Almost nobody lived there.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "pick": "scene154-comet-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 154
+ },
+ {
+  "id": 155,
+  "at": "In twenty thirteen, a",
+  "desc": "In twenty thirteen, a rock about twenty meters wide broke apart over the Russian",
+  "text": "In twenty thirteen, a rock about twenty meters wide broke apart over the Russian city of Chelyabinsk.",
+  "queries": [
+   [
+    "pixabay_video",
+    "city skyline"
+   ],
+   [
+    "pixabay_photo",
+    "city skyline"
+   ]
+  ],
+  "label": "city skyline",
+  "scene": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "pick": "nasa_PIA13115",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 155
+ },
+ {
+  "id": 156,
+  "at": "The flash was brighter",
+  "desc": "The flash was brighter than the Sun for a moment.",
+  "text": "The flash was brighter than the Sun for a moment.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "pick": "nasa_PIA21632",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 156
+ },
+ {
+  "id": 157,
+  "at": "The shock wave broke",
+  "desc": "The shock wave broke thousands of windows, and about fifteen hundred people were",
+  "text": "The shock wave broke thousands of windows, and about fifteen hundred people were hurt,",
+  "queries": [
+   [
+    "pixabay_video",
+    "big wave"
+   ],
+   [
+    "pixabay_photo",
+    "big wave"
+   ]
+  ],
+  "label": "big wave",
+  "scene": {
+   "type": "charge",
+   "mode": "spark"
+  },
+  "use": "footage",
+  "para": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "pick": "scene157-charge-spark",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 157
+ },
+ {
+  "id": 158,
+  "at": "most of them by",
+  "desc": "most of them by flying glass.",
+  "text": "most of them by flying glass.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "pick": "nasa_PIA18823",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 158
+ },
+ {
+  "id": 159,
+  "at": "There is a lesson",
+  "desc": "There is a lesson in that, and it might save you one day.",
+  "text": "There is a lesson in that, and it might save you one day.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "pick": "scene159-wave-sound",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 159
+ },
+ {
+  "id": 160,
+  "at": "Many of those people",
+  "desc": "Many of those people saw the flash, and ran to the window to look.",
+  "text": "Many of those people saw the flash, and ran to the window to look.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "pick": "scene160-atom-steady",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 160
+ },
+ {
+  "id": 161,
+  "at": "The light comes first.",
+  "desc": "The light comes first. The sound and the shock come later, sometimes more than a",
+  "text": "The light comes first. The sound and the shock come later, sometimes more than a minute later.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "charge",
+   "mode": "spark"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "pick": "scene161-charge-spark",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 161
+ },
+ {
+  "id": 162,
+  "at": "So if you ever",
+  "desc": "So if you ever see a flash in the sky that is brighter than the Sun,",
+  "text": "So if you ever see a flash in the sky that is brighter than the Sun,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scatter",
+   "mode": "blue"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "pick": "nasa_PIA22661",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 162
+ },
+ {
+  "id": 163,
+  "at": "do not go to",
+  "desc": "do not go to the window. Get away from the glass, and cover your ears.",
+  "text": "do not go to the window. Get away from the glass, and cover your ears.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "sound"
+  },
+  "pick": "scene163-crystal-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 163
+ },
+ {
+  "id": 164,
+  "at": "So how would we",
+  "desc": "So how would we stop a big one?",
+  "text": "So how would we stop a big one?",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "pick": "scene164-orbit-steady",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 164
+ },
+ {
+  "id": 165,
+  "at": "In the movies, somebody",
+  "desc": "In the movies, somebody blows it up at the last second.",
+  "text": "In the movies, somebody blows it up at the last second.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "pick": "scene165-solar-planets",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 165
+ },
+ {
+  "id": 166,
+  "at": "In real life, that",
+  "desc": "In real life, that would be the worst plan.",
+  "text": "In real life, that would be the worst plan.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "pick": "scene166-spacetime-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 166
+ },
+ {
+  "id": 167,
+  "at": "It is much better",
+  "desc": "It is much better to find it early, and give it a very small push.",
+  "text": "It is much better to find it early, and give it a very small push.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "pick": "scene167-planet-earth",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 167
+ },
+ {
+  "id": 168,
+  "at": "If you change its",
+  "desc": "If you change its speed by less than the speed of a snail,",
+  "text": "If you change its speed by less than the speed of a snail,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "pick": "scene168-orbit-steady",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 168
+ },
+ {
+  "id": 169,
+  "at": "but you do it",
+  "desc": "but you do it many years ahead, it will miss us by thousands of kilometers.",
+  "text": "but you do it many years ahead, it will miss us by thousands of kilometers.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "pick": "scene169-solar-planets",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 169
+ },
+ {
+  "id": 170,
+  "at": "Time is the best",
+  "desc": "Time is the best weapon that we have. And time comes from looking.",
+  "text": "Time is the best weapon that we have. And time comes from looking.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "pick": "scene170-spacetime-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 170
+ },
+ {
+  "id": 171,
+  "at": "There is a date",
+  "desc": "There is a date you can put in your calendar.",
+  "text": "There is a date you can put in your calendar.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "laser",
+   "mode": "moon"
+  },
+  "use": "scene",
+  "para": {
+   "type": "laser",
+   "mode": "moon"
+  },
+  "pick": "scene171-laser-moon",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 171
+ },
+ {
+  "id": 172,
+  "at": "On April thirteenth, twenty",
+  "desc": "On April thirteenth, twenty twenty nine, an asteroid called Apophis will fly pas",
+  "text": "On April thirteenth, twenty twenty nine, an asteroid called Apophis will fly past the Earth.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "laser",
+   "mode": "moon"
+  },
+  "pick": "nasa_iss073e1068530",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 172
+ },
+ {
+  "id": 173,
+  "at": "It is more than",
+  "desc": "It is more than three hundred meters wide,",
+  "text": "It is more than three hundred meters wide,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "laser",
+   "mode": "moon"
+  },
+  "use": "scene",
+  "para": {
+   "type": "laser",
+   "mode": "moon"
+  },
+  "pick": "scene173-orbit-driftaway",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 173
+ },
+ {
+  "id": 174,
+  "at": "and it will come",
+  "desc": "and it will come closer to us than some of our satellites. It will not hit us.",
+  "text": "and it will come closer to us than some of our satellites. It will not hit us.",
+  "queries": [
+   [
+    "pixabay_video",
+    "satellite"
+   ],
+   [
+    "pixabay_photo",
+    "satellite"
+   ]
+  ],
+  "label": "satellite",
+  "scene": {
+   "type": "laser",
+   "mode": "moon"
+  },
+  "use": "footage",
+  "para": {
+   "type": "laser",
+   "mode": "moon"
+  },
+  "pick": "scene174-planet-moon",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 174
+ },
+ {
+  "id": 175,
+  "at": "Scientists have checked that",
+  "desc": "Scientists have checked that very carefully.",
+  "text": "Scientists have checked that very carefully.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "laser",
+   "mode": "moon"
+  },
+  "use": "scene",
+  "para": {
+   "type": "laser",
+   "mode": "moon"
+  },
+  "pick": "scene175-laser-moon",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 175
+ },
+ {
+  "id": 176,
+  "at": "But in parts of",
+  "desc": "But in parts of the world, people will be able to see it with their own eyes,",
+  "text": "But in parts of the world, people will be able to see it with their own eyes,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "laser",
+   "mode": "moon"
+  },
+  "use": "scene",
+  "para": {
+   "type": "laser",
+   "mode": "moon"
+  },
+  "pick": "scene176-wave-light",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 176
+ },
+ {
+  "id": 177,
+  "at": "a small moving star,",
+  "desc": "a small moving star, and wave as it goes by.",
+  "text": "a small moving star, and wave as it goes by.",
+  "queries": [
+   [
+    "pixabay_video",
+    "big wave"
+   ],
+   [
+    "pixabay_photo",
+    "big wave"
+   ]
+  ],
+  "label": "big wave",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "footage",
+  "para": {
+   "type": "laser",
+   "mode": "moon"
+  },
+  "pick": "pxi1630472",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 177
+ },
+ {
+  "id": 178,
+  "at": "Let us go back",
+  "desc": "Let us go back one last time, to the quiet world after the dark.",
+  "text": "Let us go back one last time, to the quiet world after the dark.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "nasa_iss040e091208",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 178
+ },
+ {
+  "id": 179,
+  "at": "How long did it",
+  "desc": "How long did it take for life to return? In the crater itself, it was surprising",
+  "text": "How long did it take for life to return? In the crater itself, it was surprisingly fast.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "scene179-impact-asteroid",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 179
+ },
+ {
+  "id": 180,
+  "at": "Scientists looked at the",
+  "desc": "Scientists looked at the tiny fossils in the rock above the impact.",
+  "text": "Scientists looked at the tiny fossils in the rock above the impact.",
+  "queries": [
+   [
+    "pixabay_video",
+    "fossil"
+   ],
+   [
+    "pixabay_photo",
+    "fossil"
+   ]
+  ],
+  "label": "fossil",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "nasa_iss066e023323",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 180
+ },
+ {
+  "id": 181,
+  "at": "Within a few years,",
+  "desc": "Within a few years, small creatures were living in the water right on top of the",
+  "text": "Within a few years, small creatures were living in the water right on top of the place",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "nasa_iss064e029005",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 181
+ },
+ {
+  "id": 182,
+  "at": "where the world had",
+  "desc": "where the world had ended. Life did not wait for permission. Everywhere else, it",
+  "text": "where the world had ended. Life did not wait for permission. Everywhere else, it took longer.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "pick": "scene182-planet-earth",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 182
+ },
+ {
+  "id": 183,
+  "at": "It took about ten",
+  "desc": "It took about ten million years before the number of different animals was back ",
+  "text": "It took about ten million years before the number of different animals was back to where it had been.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "scene183-crystal-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 183
+ },
+ {
+  "id": 184,
+  "at": "That is an important",
+  "desc": "That is an important lesson for us.",
+  "text": "That is an important lesson for us.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "scene184-atom-steady",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 184
+ },
+ {
+  "id": 185,
+  "at": "When we lose a",
+  "desc": "When we lose a kind of animal today, nature can replace it.",
+  "text": "When we lose a kind of animal today, nature can replace it.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "scene185-bond-join",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 185
+ },
+ {
+  "id": 186,
+  "at": "But it does not",
+  "desc": "But it does not work on our schedule. It works in millions of years.",
+  "text": "But it does not work on our schedule. It works in millions of years.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "scene186-gas-cold",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 186
+ },
+ {
+  "id": 187,
+  "at": "What we break in",
+  "desc": "What we break in one afternoon, no human being will ever see repaired.",
+  "text": "What we break in one afternoon, no human being will ever see repaired.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "scene187-crystal-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 187
+ },
+ {
+  "id": 188,
+  "at": "And the asteroid is",
+  "desc": "And the asteroid is still with us, in a way.",
+  "text": "And the asteroid is still with us, in a way.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "bond",
+   "mode": "join"
+  },
+  "pick": "scene188-impact-asteroid",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 188
+ },
+ {
+  "id": 189,
+  "at": "Its dust settled everywhere,",
+  "desc": "Its dust settled everywhere, and it became part of the soil.",
+  "text": "Its dust settled everywhere, and it became part of the soil.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ash cloud"
+   ],
+   [
+    "pixabay_photo",
+    "ash cloud"
+   ]
+  ],
+  "label": "ash cloud",
+  "scene": {
+   "type": "bond",
+   "mode": "join"
+  },
+  "use": "footage",
+  "para": {
+   "type": "bond",
+   "mode": "join"
+  },
+  "pick": "pxi10468212",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 189
+ },
+ {
+  "id": 190,
+  "at": "The metal from space",
+  "desc": "The metal from space lies in a thin line under fields and cities, all over the w",
+  "text": "The metal from space lies in a thin line under fields and cities, all over the world.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rock layers"
+   ],
+   [
+    "pixabay_video",
+    "city skyline"
+   ],
+   [
+    "pixabay_photo",
+    "rock layers"
+   ],
+   [
+    "pixabay_photo",
+    "city skyline"
+   ]
+  ],
+  "label": "rock layers",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "bond",
+   "mode": "join"
+  },
+  "pick": "nasa_iss072e340644",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 190
+ },
+ {
+  "id": 191,
+  "at": "Somewhere below you, there",
+  "desc": "Somewhere below you, there may be a few grains that were once part of a mountain",
+  "text": "Somewhere below you, there may be a few grains that were once part of a mountain between the planets.",
+  "queries": [
+   [
+    "pixabay_video",
+    "mountain peak"
+   ],
+   [
+    "pixabay_photo",
+    "mountain peak"
+   ]
+  ],
+  "label": "mountain peak",
+  "scene": {
+   "type": "solar",
+   "mode": "planets"
+  },
+  "use": "footage",
+  "para": {
+   "type": "bond",
+   "mode": "join"
+  },
+  "pick": "scene191-solar-planets",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 191
+ },
+ {
+  "id": 192,
+  "at": "The worst day in",
+  "desc": "The worst day in the history of life is not only a story.",
+  "text": "The worst day in the history of life is not only a story.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "bond",
+   "mode": "join"
+  },
+  "use": "scene",
+  "para": {
+   "type": "bond",
+   "mode": "join"
+  },
+  "pick": "scene192-bond-join",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 192
+ },
+ {
+  "id": 193,
+  "at": "It is a layer",
+  "desc": "It is a layer in the ground, and we are all standing on top of it.",
+  "text": "It is a layer in the ground, and we are all standing on top of it.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "bond",
+   "mode": "join"
+  },
+  "use": "scene",
+  "para": {
+   "type": "bond",
+   "mode": "join"
+  },
+  "pick": "scene193-crystal-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 193
+ },
+ {
+  "id": 194,
+  "at": "Now the second question.",
+  "desc": "Now the second question. Could it happen again? In principle, yes.",
+  "text": "Now the second question. Could it happen again? In principle, yes.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "pick": "scene194-orbit-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 194
+ },
+ {
+  "id": 195,
+  "at": "Rocks like this hit",
+  "desc": "Rocks like this hit the Earth very rarely, perhaps once every hundred million ye",
+  "text": "Rocks like this hit the Earth very rarely, perhaps once every hundred million years or so.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rocky cliff"
+   ],
+   [
+    "pixabay_photo",
+    "rocky cliff"
+   ]
+  ],
+  "label": "rocky cliff",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "footage",
+  "para": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "pick": "nasa_iss070e127437",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 195
+ },
+ {
+  "id": 196,
+  "at": "And we are looking",
+  "desc": "And we are looking for them.",
+  "text": "And we are looking for them.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "pick": "scene196-solar-planets",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 196
+ },
+ {
+  "id": 197,
+  "at": "Astronomers have already found",
+  "desc": "Astronomers have already found more than nine out of ten of the near Earth aster",
+  "text": "Astronomers have already found more than nine out of ten of the near Earth asteroids that are",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "pick": "scene197-impact-asteroid",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 197
+ },
+ {
+  "id": 198,
+  "at": "wider than one kilometer.",
+  "desc": "wider than one kilometer.",
+  "text": "wider than one kilometer.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "pick": "scene198-orbit-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 198
+ },
+ {
+  "id": 199,
+  "at": "None of the known",
+  "desc": "None of the known ones is expected to hit us in the next hundred years.",
+  "text": "None of the known ones is expected to hit us in the next hundred years.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "pick": "scene199-spacetime-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 199
+ },
+ {
+  "id": 200,
+  "at": "And for the first",
+  "desc": "And for the first time in the history of life, somebody can fight back.",
+  "text": "And for the first time in the history of life, somebody can fight back.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "scene200-planet-earth",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 200
+ },
+ {
+  "id": 201,
+  "at": "In September of twenty",
+  "desc": "In September of twenty twenty two, NASA crashed a small spacecraft into an aster",
+  "text": "In September of twenty twenty two, NASA crashed a small spacecraft into an asteroid called Dimorphos, on purpose.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "scene201-impact-asteroid",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 201
+ },
+ {
+  "id": 202,
+  "at": "It was never a",
+  "desc": "It was never a danger to us. It was a test.",
+  "text": "It was never a danger to us. It was a test.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "scene202-orbit-fallin",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 202
+ },
+ {
+  "id": 203,
+  "at": "The hit changed the",
+  "desc": "The hit changed the time it takes to circle its bigger partner by about half an ",
+  "text": "The hit changed the time it takes to circle its bigger partner by about half an hour.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "scene203-comet-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 203
+ },
+ {
+  "id": 204,
+  "at": "We moved a rock",
+  "desc": "We moved a rock in space.",
+  "text": "We moved a rock in space.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "pick": "scene204-planet-earth",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 204
+ },
+ {
+  "id": 205,
+  "at": "The dinosaurs ruled this",
+  "desc": "The dinosaurs ruled this planet for far longer than humans have existed.",
+  "text": "The dinosaurs ruled this planet for far longer than humans have existed.",
+  "queries": [
+   [
+    "pixabay_video",
+    "dinosaur skeleton"
+   ],
+   [
+    "pixabay_photo",
+    "dinosaur skeleton"
+   ]
+  ],
+  "label": "dinosaur skeleton",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "pick": "nasa_PIA17485",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 205
+ },
+ {
+  "id": 206,
+  "at": "They were not weak,",
+  "desc": "They were not weak, and they were not stupid. They just had no telescopes.",
+  "text": "They were not weak, and they were not stupid. They just had no telescopes.",
+  "queries": [
+   [
+    "pixabay_video",
+    "telescope observatory"
+   ],
+   [
+    "pixabay_photo",
+    "telescope observatory"
+   ],
+   [
+    "nasa_image",
+    "telescope observatory"
+   ]
+  ],
+  "label": "telescope observatory",
+  "scene": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "pick": "scene206-star-burn",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 206
+ },
+ {
+  "id": 207,
+  "at": "We do. That may",
+  "desc": "We do. That may be the biggest difference between their story and ours.",
+  "text": "We do. That may be the biggest difference between their story and ours.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "comet",
+   "mode": "steady"
+  },
+  "pick": "scene207-comet-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 207
+ },
+ {
+  "id": 208,
+  "at": "If you know a",
+  "desc": "If you know a young dinosaur fan, or a teacher, share this with them.",
+  "text": "If you know a young dinosaur fan, or a teacher, share this with them.",
+  "queries": [
+   [
+    "pixabay_video",
+    "dinosaur skeleton"
+   ],
+   [
+    "pixabay_photo",
+    "dinosaur skeleton"
+   ]
+  ],
+  "label": "dinosaur skeleton",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "footage",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "nasa_PIA21582",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 208
+ },
+ {
+  "id": 209,
+  "at": "Like the video, subscribe,",
+  "desc": "Like the video, subscribe, and tap the bell for the next chapter.",
+  "text": "Like the video, subscribe, and tap the bell for the next chapter.",
+  "queries": [
+   [
+    "pixabay_video",
+    "bell"
+   ],
+   [
+    "pixabay_photo",
+    "bell"
+   ]
+  ],
+  "label": "bell",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "footage",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "scene209-solar-planets",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 209
+ },
+ {
+  "id": 210,
+  "at": "And tell us in",
+  "desc": "And tell us in the comments.",
+  "text": "And tell us in the comments.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "scene210-star-burn",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 210
+ },
+ {
+  "id": 211,
+  "at": "If you could travel",
+  "desc": "If you could travel back and watch one hour of that day from a safe place,",
+  "text": "If you could travel back and watch one hour of that day from a safe place,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "nasa_PIA22645",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 211
+ },
+ {
+  "id": 212,
+  "at": "would you do it?",
+  "desc": "would you do it? Ask us any science question you have. We read every comment.",
+  "text": "would you do it? Ask us any science question you have. We read every comment.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "nasa_PIA21583",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 212
+ },
+ {
+  "id": 213,
+  "at": "And next time: why",
+  "desc": "And next time: why is the coldest known place in the universe not in deep space,",
+  "text": "And next time: why is the coldest known place in the universe not in deep space, but in a laboratory?",
+  "queries": [
+   [
+    "pixabay_video",
+    "laboratory"
+   ],
+   [
+    "pixabay_photo",
+    "laboratory"
+   ]
+  ],
+  "label": "laboratory",
+  "scene": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "use": "footage",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "scene213-expansion-stretch",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 213
+ }
+]
