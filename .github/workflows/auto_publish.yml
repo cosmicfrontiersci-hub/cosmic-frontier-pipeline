@@ -236,12 +236,27 @@ jobs:
           git diff --cached --quiet || git commit -m "Weekly trend discovery and topic demand scan"
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
 
+      - name: Finished voice parts of an earlier try
+        if: needs.check.outputs.kind == 'long'
+        uses: actions/cache/restore@v4
+        with:
+          path: tts_cache
+          key: voice-${{ github.run_id }}
+          restore-keys: voice-
+
       - name: Build and upload
         if: needs.check.outputs.kind != 'trends' && needs.check.outputs.kind != 'llmtest' && needs.check.outputs.kind != 'spares' && needs.check.outputs.kind != 'fix' && needs.check.outputs.kind != 'report'
         run: |
           ARGS=""
           if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="--dry-run"; fi
           python3 scripts/run_slot.py "${{ needs.check.outputs.kind }}" $ARGS
+
+      - name: Keep the voice parts, so a second try is quick
+        if: always() && needs.check.outputs.kind == 'long'
+        uses: actions/cache/save@v4
+        with:
+          path: tts_cache
+          key: voice-${{ github.run_id }}
 
       - name: Keep the video if something failed
         if: failure()

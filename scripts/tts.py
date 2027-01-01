@@ -52,7 +52,7 @@ def synth_checked(text, out_mp3, waits=(3, 10, 30, 60, 90, 150, 240, 300, 300, 0
     last = None
     for attempt, wait in enumerate(waits):
         try:
-            words = asyncio.run(synth(text, out_mp3))
+            words = asyncio.run(asyncio.wait_for(synth(text, out_mp3), 120))  # a dead connection must not hang the build
             if not words:
                 raise RuntimeError("no word timings")
             dur, expect = probe(out_mp3), words[-1]["end"]
@@ -92,7 +92,7 @@ def main(slug):
             w, dur = json.loads(keep.with_suffix(".json").read_text())
             print(f"voice {i + 1}/{len(parts)} (kept)", flush=True)
         else:
-            w, dur = synth_checked(part, mp3, (60, 300, 600, 900, 1200, 0)) if special else synth_checked(part, mp3)
+            w, dur = synth_checked(part, mp3, (20, 60, 180, 300, 600, 900, 0)) if special else synth_checked(part, mp3)
             if special:
                 keep.parent.mkdir(exist_ok=True)
                 shutil.copy(mp3, keep.with_suffix(".mp3"))
