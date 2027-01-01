@@ -16,7 +16,7 @@ def board(i):
     slug = f"0000-board-{i}"; ep = EPISODES / slug
     ep.mkdir(exist_ok=True)
     text = " ".join(t for _, t in ps)
-    g.write_episode(slug, "long", {"title": h["title"], "script": text, "_scenes": ps, "_hand": True, "_board": i, "_words": bank_series.words(h), "tags": []}, "2030-01-01T00:00:00Z", h["playlist"], "long")
+    g.write_episode(slug, "long", {"title": h["title"], "script": text, "_scenes": ps, "_hand": True, "_board": i, "_thumb_scene": h["thumbscene"], "_words": bank_series.words(h), "tags": []}, "2030-01-01T00:00:00Z", h["playlist"], "long")
     t, words = 0.0, []
     for w in text.split():
         words.append({"text": w.strip(".,?!"), "start": round(t, 3), "end": round(t + .3, 3)}); t += .335
