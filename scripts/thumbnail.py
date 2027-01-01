@@ -13,6 +13,28 @@ from playwright.sync_api import sync_playwright
 B = CFG["brand"]
 
 
+def strike(im, globe):
+    """The real Earth filling the lower right, with a glowing impact on its edge."""
+    import math, random
+    from PIL import Image, ImageChops, ImageDraw, ImageFilter
+    D = 1150; g = globe.resize((D, D), Image.LANCZOS).rotate(-20, Image.BICUBIC); cx, top = 940, 300; x = cx - D // 2
+    halo = Image.new("L", im.size, 0); halo.paste(g.getchannel("A"), (x, top)); im.paste((60, 130, 235), (0, 0), halo.filter(ImageFilter.GaussianBlur(40)).point(lambda v: int(v * .7)))
+    im.paste(g, (x, top), g)
+    def add(base, draw, blur):
+        l = Image.new("RGB", im.size); draw(ImageDraw.Draw(l)); return ImageChops.screen(base, l.filter(ImageFilter.GaussianBlur(blur)))
+    hx, hy, r = cx - 40, top + 14, random.Random(7)
+    im = add(im, lambda d: d.ellipse((hx - 330, hy - 230, hx + 330, hy + 190), fill=(190, 60, 8)), 75)
+    im = add(im, lambda d: d.ellipse((hx - 190, hy - 130, hx + 190, hy + 95), fill=(255, 130, 20)), 42)
+    rays = [(r.uniform(math.pi * 1.06, math.pi * 1.94), r.uniform(150, 330), r.uniform(3, 9)) for _ in range(90)]
+    def ej(d):
+        for a, n, w in rays:
+            c = (hx + math.cos(a) * n, hy + math.sin(a) * n * .85); b = (hx + math.cos(a) * n * .55, hy + math.sin(a) * n * .5)
+            d.line((b, c), fill=(255, 150, 50), width=int(w)); d.ellipse((c[0] - w, c[1] - w, c[0] + w, c[1] + w), fill=(255, 215, 130))
+    im = add(add(im, ej, 7), ej, 1.2)
+    im = add(im, lambda d: d.polygon([(hx - 14, hy), (hx + 14, hy - 6), (hx + 300, 0), (hx + 215, 0)], fill=(255, 170, 80)), 9)
+    return add(im, lambda d: d.ellipse((hx - 95, hy - 62, hx + 95, hy + 46), fill=(255, 250, 225)), 15)
+
+
 def frame(video, at, out):
     seek = [] if video.suffix.lower() in (".jpg", ".jpeg", ".png") else ["-ss", f"{at:.2f}"]
     subprocess.run(["ffmpeg", "-y", "-v", "error", *seek, "-i", str(video), "-frames:v", "1",
@@ -39,19 +61,23 @@ def main():
         else:  # the science itself, big and on the right; the words stay small on the left
             from PIL import Image
             import skia
-            real = {"planet:earth": "earth", "planet:venus": "venus", "planet:moon": "moon", "planet:saturn": "saturn"}.get(f"{sc['type']}:{sc['mode']}")
+            real = {"planet:earth": "earth", "planet:venus": "venus", "planet:moon": "moon", "planet:saturn": "saturn", "impact:asteroid": "earth"}.get(f"{sc['type']}:{sc['mode']}")
             if sc == {"type": "planet", "mode": "ice"} and "europa" in (str(meta.get("topic")) + script).lower():
                 real = "europa"
             globe = ROOT / "branding" / "globes" / f"{real}.png"
             if real and globe.exists():  # a real NASA photo of that world instead of a drawing
-                scenes.FN["sky"] = lambda k, m: scenes.backdrop(k); sc = {"type": "sky", "mode": "steady"}
+                scenes.FN["sky"] = lambda k, m: scenes.backdrop(k); sc0 = sc; sc = {"type": "sky", "mode": "steady"}
             f = scenes.frame(sc, 3.1, 5.0, 1280, 720, sum(map(ord, slug)) % 90, hero=True)
             im = Image.fromarray(f.makeImageSnapshot().toarray(colorType=skia.kRGBA_8888_ColorType)).convert("RGB")
             if real and globe.exists():
                 from PIL import ImageFilter
+                hit = sc0.get("type") == "impact"
+                if hit:  # an asteroid strikes the real Earth
+                    im = strike(im, Image.open(globe))
                 g = Image.open(globe); g = g.resize((int(g.width * .86), int(g.height * .86)), Image.LANCZOS); x, y = (925 if real != "saturn" else 860) - g.width // 2, 360 - g.height // 2
-                halo = Image.new("L", im.size, 0); halo.paste(g.getchannel("A"), (x, y)); halo = halo.filter(ImageFilter.GaussianBlur(46)).point(lambda v: int(v * .62))
-                im.paste((60, 130, 235) if real != "venus" else (240, 130, 40), (0, 0), halo); im.paste(g, (x, y), g)
+                if not hit:
+                    halo = Image.new("L", im.size, 0); halo.paste(g.getchannel("A"), (x, y)); halo = halo.filter(ImageFilter.GaussianBlur(46)).point(lambda v: int(v * .62))
+                    im.paste((60, 130, 235) if real != "venus" else (240, 130, 40), (0, 0), halo); im.paste(g, (x, y), g)
             im.save(bg, quality=94)
     bg64 = base64.b64encode(bg.read_bytes()).decode()
     font = (ROOT / "remotion" / "public" / "fonts" / "Montserrat.ttf").as_uri()
