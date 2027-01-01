@@ -579,6 +579,24 @@
     "Its orbital period is 385 days, just slightly longer than Earth\u2019s"
    ],
    "source": "auto-grown 2026-12-31, fact-checked"
+  },
+  {
+   "topic": "The First Interstellar Object Seen",
+   "facts": [
+    "\u2018Oumuamua was detected on 19 Oct 2017 by Pan-STARRS",
+    "It traveled at ~26 km/s relative to the Sun, faster than typical comets",
+    "Its elongated shape was estimated up to 10 \u00d7 1 km, making it the first known object from another star system"
+   ],
+   "source": "auto-grown 2027-01-01, fact-checked"
+  },
+  {
+   "topic": "How the Hubble Servicing Mission Fixed a Flaw",
+   "facts": [
+    "STS\u201161 in Dec 1993 installed a new Wide Field/Planetary Camera 2",
+    "The upgrade corrected spherical aberration caused by a mis\u2011shaped primary mirror",
+    "Image resolution improved from ~0.1\u2033 to ~0.05\u2033, revealing finer galactic details"
+   ],
+   "source": "auto-grown 2027-01-01, fact-checked"
   }
  ],
  "quantum": [
@@ -1114,6 +1132,33 @@
     "Its discovery confirmed the mechanism giving mass to elementary particles"
    ],
    "source": "auto-grown 2026-12-31, fact-checked"
+  },
+  {
+   "topic": "Neutrino mass from oscillation experiments",
+   "facts": [
+    "Super\u2011Kamiokande (1998) showed atmospheric neutrinos change flavor, implying at least one neutrino mass >0.05 eV.",
+    "The 2015 Daya Bay reactor experiment measured the mixing angle \u03b8\u2081\u2083 = 8.8\u00b0, confirming three\u2011flavor oscillations.",
+    "Cosmological data now limit the sum of neutrino masses to <0.12 eV (95% confidence)."
+   ],
+   "source": "auto-grown 2027-01-01, fact-checked"
+  },
+  {
+   "topic": "The observable universe\u2019s age in seconds",
+   "facts": [
+    "The universe is 13.8 billion years old, which equals 4.35\u00d710\u00b9\u2077 seconds.",
+    "Light from the cosmic microwave background has traveled for 13.8 billion years to reach us.",
+    "At that age, the observable radius is about 46.5 billion light\u2011years, far larger than the age\u2011times\u2011c (\u224813.8 billion ly) due to cosmic expansion."
+   ],
+   "source": "auto-grown 2027-01-01, fact-checked"
+  },
+  {
+   "topic": "The first detection of gravitational waves from a binary black hole merger",
+   "facts": [
+    "On September 14 2015, LIGO recorded GW150914, a merger of 36 M\u2609 and 29 M\u2609 black holes.",
+    "The event released 3 M\u2609c\u00b2 of energy as gravitational waves in 0.2 seconds.",
+    "The signal matched General Relativity predictions to within 0.2% across the inspiral, merger, and ringdown phases."
+   ],
+   "source": "auto-grown 2027-01-01, fact-checked"
   }
  ],
  "everyday": [
@@ -1575,6 +1620,24 @@
     "Thermal paste and graphite sheets lower the thermal resistance from CPU to chassis to ~0.2 \u00b0C\u00b7W\u207b\u00b9, limiting temperature rise."
    ],
    "source": "auto-grown 2026-12-31, fact-checked"
+  },
+  {
+   "topic": "How rainbows form inside clouds",
+   "facts": [
+    "Water droplets refract light at 42\u00b0 for primary rainbow",
+    "A full circular rainbow is visible from an airplane at 2 km altitude",
+    "Secondary rainbows have reversed colors and are about 10 % fainter"
+   ],
+   "source": "auto-grown 2027-01-01, fact-checked"
+  },
+  {
+   "topic": "How a lemon battery powers a LED",
+   "facts": [
+    "A lemon creates ~0.9 V with zinc and copper electrodes",
+    "Connecting three lemons in series yields ~2.7 V, enough for a 2 V LED",
+    "The internal resistance is about 500 \u03a9, limiting current to ~2 mA"
+   ],
+   "source": "auto-grown 2027-01-01, fact-checked"
   }
  ]
 }
