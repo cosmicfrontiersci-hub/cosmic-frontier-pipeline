@@ -1,0 +1,265 @@
+[
+ {
+  "id": 1,
+  "at": "What if a tiny",
+  "desc": "What if a tiny pinch of metal could paint the night sky?",
+  "text": "What if a tiny pinch of metal could paint the night sky?",
+  "queries": [
+   [
+    "pixabay_video",
+    "metal powder"
+   ],
+   [
+    "pixabay_photo",
+    "metal powder"
+   ]
+  ],
+  "label": "Metal pinch paints sky",
+  "scene": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "pick": "scene1-atom-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "Take a simple sparkler",
+  "desc": "Take a simple sparkler and watch an orange flare turn green,",
+  "text": "Take a simple sparkler and watch an orange flare turn green,",
+  "queries": [
+   [
+    "pixabay_video",
+    "sparkler flame"
+   ],
+   [
+    "pixabay_photo",
+    "sparkler flame"
+   ]
+  ],
+  "label": "Sparkler orange flare",
+  "scene": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "use": "footage",
+  "pick": "pxi3526113",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "blue or red as",
+  "desc": "blue or red as different metal salts melt inside.",
+  "text": "blue or red as different metal salts melt inside.",
+  "queries": [
+   [
+    "pixabay_video",
+    "metal salts melting"
+   ],
+   [
+    "pixabay_photo",
+    "metal salts melting"
+   ]
+  ],
+  "label": "Salts melt colors",
+  "scene": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "use": "footage",
+  "pick": "scene3-gas-hot",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "Strontium salts release red",
+  "desc": "Strontium salts release red light, barium salts give green, copper salts give bl",
+  "text": "Strontium salts release red light, barium salts give green, copper salts give blue, and sodium salts shine yellow.",
+  "queries": [
+   [
+    "pixabay_video",
+    "strontium salt"
+   ],
+   [
+    "pixabay_video",
+    "copper salt"
+   ],
+   [
+    "pixabay_photo",
+    "strontium salt"
+   ],
+   [
+    "pixabay_photo",
+    "copper salt"
+   ]
+  ],
+  "label": "Colorful metal salts",
+  "scene": {
+   "type": "prism",
+   "mode": "split"
+  },
+  "use": "scene",
+  "pick": "scene4-prism-split",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "When the firework explodes,",
+  "desc": "When the firework explodes, the heat excites the metal atoms, forcing electrons ",
+  "text": "When the firework explodes, the heat excites the metal atoms, forcing electrons to jump to higher energy levels.",
+  "queries": [
+   [
+    "pixabay_video",
+    "firework explosion"
+   ],
+   [
+    "pixabay_photo",
+    "firework explosion"
+   ]
+  ],
+  "label": "Heat excites atoms",
+  "scene": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "pick": "pxi10444646",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "As the electrons fall",
+  "desc": "As the electrons fall back, they release photons of a color, just like a neon si",
+  "text": "As the electrons fall back, they release photons of a color, just like a neon sign.",
+  "queries": [
+   [
+    "pixabay_video",
+    "neon sign glow"
+   ],
+   [
+    "pixabay_photo",
+    "neon sign glow"
+   ]
+  ],
+  "label": "Electrons emit photons",
+  "scene": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "use": "footage",
+  "pick": "scene6-wave-light",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "You can see this",
+  "desc": "You can see this at home by lighting a small sparkler and noticing the color cha",
+  "text": "You can see this at home by lighting a small sparkler and noticing the color changes",
+  "queries": [
+   [
+    "pixabay_video",
+    "home sparkler"
+   ],
+   [
+    "pixabay_photo",
+    "home sparkler"
+   ]
+  ],
+  "label": "Sparkler at home",
+  "scene": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "use": "footage",
+  "pick": "pxi10591282",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "as the metal particles",
+  "desc": "as the metal particles burn.",
+  "text": "as the metal particles burn.",
+  "queries": [
+   [
+    "pixabay_video",
+    "burning metal particles"
+   ],
+   [
+    "pixabay_photo",
+    "burning metal particles"
+   ],
+   [
+    "nasa_image",
+    "burning metal particles"
+   ]
+  ],
+  "label": "Metal particles burn",
+  "scene": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "use": "scene",
+  "pick": "scene8-gas-hot",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Like, subscribe, tap the",
+  "desc": "Like, subscribe, tap the bell, and ask your science question in the comments.",
+  "text": "Like, subscribe, tap the bell, and ask your science question in the comments.",
+  "queries": [],
+  "label": "Subscribe and comment",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_in"
+  },
+  "use": "scene",
+  "pick": "scene9-atom-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "What if a tiny",
+  "desc": "What if a tiny pinch of metal could paint the night sky?",
+  "text": "What if a tiny pinch of metal could paint the night sky?",
+  "queries": [
+   [
+    "pixabay_video",
+    "metal powder"
+   ],
+   [
+    "pixabay_photo",
+    "metal powder"
+   ]
+  ],
+  "label": "Metal pinch paints sky",
+  "scene": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "pick": "pxi3397061",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "shot": 1,
+  "file": "media/shot01_scene1-atom-steady.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 2,
+  "file": "media/shot02_pxi3526113.jpg",
+  "kind": "image",
+  "source": "pixabay",
+  "page": "https://pixabay.com/photos/sparkler-light-candles-celebration-3526113/",
+  "credit": "Beesmurf"
+ },
+ {
+  "shot": 3,
+  "file": "media/shot03_scene3-gas-hot.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 4,
+  "file": "media/shot04_scene4-prism-split.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 5,
+  "file": "media/shot05_pxi10444646.jpg",
+  "kind": "image",
+  "source": "pixabay",
+  "page": "https://pixabay.com/photos/fireworks-night-celebration-festive-10444646/",
+  "credit": "Ri_Lens"
+ },
+ {
+  "shot": 6,
+  "file": "media/shot06_scene6-wave-light.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 7,
+  "file": "media/shot07_pxi10591282.jpg",
+  "kind": "image",
+  "source": "pixabay",
+  "page": "https://pixabay.com/photos/hot-chocolate-marshmallows-coziness-10591282/",
+  "credit": "luz91827"
+ },
+ {
+  "shot": 8,
+  "file": "media/shot08_scene8-gas-hot.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 9,
+  "file": "media/shot09_scene9-atom-steady.mp4",
+  "kind": "video",
+  "source": "scene",
+  "page": "generated",
+  "credit": "Cosmic Frontier Science"
+ },
+ {
+  "shot": 10,
+  "file": "media/shot10_pxi3397061.jpg",
+  "kind": "image",
+  "source": "pixabay",
+  "page": "https://pixabay.com/photos/closeup-powder-art-glass-powdered-3397061/",
+  "credit": "xxx_Zephyr_xxx"
+ }
+]
