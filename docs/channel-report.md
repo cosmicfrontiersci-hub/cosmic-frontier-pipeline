@@ -1,8 +1,8 @@
-# Channel report (2026-12-29)
+# Channel report (2027-01-01)
 
-Subscribers 61, total views 21557, videos 103. Analytics window: 2026-10-30 to 2026-12-29.
+Subscribers 62, total views 22952, videos 111. Analytics window: 2026-11-02 to 2027-01-01.
 
-Channel totals in the window: {"views": 21506, "estimatedMinutesWatched": 6851, "averageViewDuration": 31, "averageViewPercentage": 63.67, "subscribersGained": 64, "subscribersLost": 3}
+Channel totals in the window: {"views": 21866, "estimatedMinutesWatched": 6892, "averageViewDuration": 30, "averageViewPercentage": 63.35000000000001, "subscribersGained": 64, "subscribersLost": 3}
 
 ## Videos
 
@@ -10,11 +10,12 @@ Channel totals in the window: {"views": 21506, "estimatedMinutesWatched": 6851, 
 |---|---|---|---|---|---|---|---|
 | The Coin-Sized Observable Universe | short 43s | public | 1238 | 23 | 89.5 | 38 | 9 |
 | The Mind‑Blowing Size of a Proton‑Scale | short 47s | public | 1211 | 31 | 119.0 | 55 | 4 |
-| What If Everything You Are Is Ancient Starlight | short 45s | public | 1069 | 12 | 57.5 | 25 | 2 |
+| What If Everything You Are Is Ancient Starlight | short 45s | public | 1070 | 12 | 57.4 | 25 | 2 |
 | What If Light You See Is Eight Minutes Old | short 39s | public | 1044 | 16 | 49.0 | 19 | 4 |
 | The Sun Holds Almost Everything | short 43s | public | 1020 | 21 | 93.0 | 40 | 3 |
-| Why Your Hand Never Actually Touches a Table | short 47s | public | 1013 | 20 | 42.5 | 19 | 5 |
+| Why Your Hand Never Actually Touches a Table | short 47s | public | 1015 | 20 | 42.5 | 19 | 5 |
 | What If a Penny Fell From a Skyscraper | short 45s | public | 906 | 18 | 44.2 | 19 | 2 |
+| Why Time Stops at a Black Hole’s Edge | short 45s | public | 900 | 6 | - | - | - |
 | Moon footprints last for ages | short 42s | public | 669 | 4 | 39.9 | 16 | 0 |
 | What If a Drop of Soap Erases Grease Instantly | short 42s | public | 553 | 12 | 41.5 | 17 | 2 |
 | The Hidden Pull of a Coin‑Sized Vacuum | short 46s | public | 539 | 15 | 82.3 | 37 | 1 |
@@ -29,13 +30,12 @@ Channel totals in the window: {"views": 21506, "estimatedMinutesWatched": 6851, 
 | The Stadium Inside an Atom: A Pea Holds All the  | short 45s | public | 411 | 6 | 50.7 | 22 | 1 |
 | Why the Universe Is Completely Silent | short 45s | public | 378 | 6 | 82.0 | 36 | 0 |
 | Your Sunlight Is Older Than the Pyramids | short 48s | public | 366 | 13 | 65.5 | 31 | 0 |
-| What If You Could Never TICKLE Yourself | short 44s | public | 336 | 7 | 39.3 | 17 | 1 |
+| What If You Could Never TICKLE Yourself | short 44s | public | 336 | 6 | 39.3 | 17 | 1 |
 | Jupiter's Great Red Spot: A Storm Bigger Than Ea | short 47s | public | 298 | 4 | 135.4 | 63 | 1 |
-| What If a 10-kilometer Rock Wiped Out Dinosaurs? | short 46s | public | 295 | 2 | - | - | - |
 | What If Ice Sank Instead of Floating? | short 49s | public | 290 | 11 | 53.7 | 26 | 0 |
+| What If a 10-kilometer Rock Wiped Out Dinosaurs? | short 46s | public | 287 | 2 | 35.9 | 16 | 0 |
 | Why the Universe Is Completely Silent | short 46s | public | 281 | 4 | 53.9 | 24 | 0 |
 | What If a Coin Is Tiny Compared to Hidden Univer | short 46s | public | 280 | 10 | 67.1 | 30 | 2 |
-| What If the Sky Were Red Instead of Blue? | short 43s | public | 250 | 4 | 129.8 | 55 | 1 |
 | What If the Sky Were Red Instead of Blue? | short 43s | public | 250 | 4 | 129.8 | 55 | 1 |
 | How Quantum Tunneling Powers the Sun | short 44s | public | 249 | 5 | 53.8 | 23 | 1 |
 | The Invisible Force That Stops You From Touching | short 44s | public | 229 | 3 | 60.2 | 26 | 1 |
@@ -55,18 +55,19 @@ Channel totals in the window: {"views": 21506, "estimatedMinutesWatched": 6851, 
 | Space Is Silent: Why No Sound Travels | short 42s | public | 143 | 3 | 222.0 | 93 | 0 |
 | The Uncertainty Principle Explained with a Grain | short 44s | public | 136 | 2 | 41.2 | 18 | 1 |
 | What If Microwaves Made Water Molecules Dance? | short 45s | public | 134 | 0 | 63.5 | 28 | 0 |
-| What If Trillions of Neutrinos Pass Through You | short 47s | public | 132 | 6 | 59.5 | 27 | 2 |
+| What If Trillions of Neutrinos Pass Through You | short 47s | public | 132 | 6 | 58.9 | 27 | 2 |
 | Olympus Mons: The Giant Shield Volcano on Mars | short 45s | public | 128 | 1 | 62.8 | 28 | 0 |
 | What If You Could Never Ticklish Yourself | short 43s | public | 125 | 1 | 38.1 | 16 | 0 |
 | What If Cutting Onions Triggered Endless Tears | short 44s | public | 124 | 6 | 47.3 | 20 | 0 |
 | What If a Popcorn Kernel Is a Miniature Bomb | short 42s | public | 115 | 4 | 49.5 | 20 | 0 |
 | What If Water Boils and Freezes Together | short 45s | public | 108 | 1 | 44.6 | 20 | 0 |
+| Why the Planck Length Is Smaller Than a Grain of | short 45s | public | 105 | 1 | - | - | - |
 | Why Space Is Silent: No Air, No Sound | short 45s | public | 96 | 1 | 42.0 | 18 | 0 |
 | The Tiny Planck Length That Dwarfs a Grain of Sa | short 46s | public | 95 | 1 | 54.7 | 25 | 0 |
 | What If a Water Droplet Trapped You at Ant Size | short 45s | public | 88 | 2 | 41.3 | 18 | 0 |
 | Metronome Beats 716 Times a Second: The Pulsar | short 45s | public | 84 | 3 | 93.4 | 42 | 0 |
 | What If the Sky Were Green Instead of Blue | short 43s | public | 81 | 1 | 67.2 | 28 | 0 |
-| What If Empty Space Pulls Metal Plates Together | short 48s | public | 80 | 1 | 54.8 | 26 | 0 |
+| What If Empty Space Pulls Metal Plates Together | short 48s | public | 80 | 1 | 53.7 | 25 | 0 |
 | What If Space Is Silent? Why No Sound | short 44s | public | 80 | 0 | 54.5 | 23 | 0 |
 | The Secret Life of a Coin‑Sized Qubit | short 45s | public | 79 | 2 | 33.0 | 14 | 0 |
 | The Gold‑Coated Mirror Segments Powering JWST | short 49s | public | 77 | 1 | 54.6 | 26 | 0 |
@@ -74,55 +75,62 @@ Channel totals in the window: {"views": 21506, "estimatedMinutesWatched": 6851, 
 | The Planck Length: Tiny Scale, Huge Mystery | short 45s | public | 74 | 5 | 55.6 | 25 | 1 |
 | Why GPS Needs Einstein: 38 Microseconds a Day | short 45s | public | 72 | 0 | 99.3 | 44 | 0 |
 | Why Your Finger Never Penetrates a Coin | short 43s | public | 68 | 1 | 80.1 | 34 | 0 |
+| Why Soap Bubbles Are Round and Colorful | short 45s | public | 64 | 0 | - | - | - |
+| How Fast the Moon Recedes: A Laser‑Powered Ruler | short 44s | public | 59 | 2 | - | - | - |
 | What If the Sky Were Violet Instead of Blue | short 44s | public | 59 | 2 | 34.1 | 14 | 0 |
 | Space is Silent, Even Though the Universe Hums w | short 44s | public | 51 | 0 | 80.9 | 35 | 0 |
 | The Tiny Scale Where Physics Breaks Down | short 45s | public | 49 | 1 | 51.8 | 23 | 0 |
 | Space Is Silent, But Radio Waves Talk | short 43s | public | 41 | 2 | 190.0 | 81 | 0 |
 | The Silent Vacuum of Space Revealed | short 44s | public | 40 | 2 | 51.7 | 22 | 0 |
+| What If You Can't Ticklish Yourself RIGHT NOW | short 39s | public | 39 | 1 | 46.9 | 18 | 1 |
 | Why Onions Make You Cry? The Gas That Tells a St | short 45s | public | 39 | 1 | 47.3 | 21 | 0 |
-| What If You Can't Ticklish Yourself RIGHT NOW | short 39s | public | 37 | 1 | 46.9 | 18 | 1 |
-| What If Your Mirror Shows the Back of the Univer | short 43s | public | 32 | 1 | 40.6 | 17 | 0 |
 | What If Superglue Works Like Magic | short 45s | public | 32 | 1 | 42.0 | 18 | 0 |
+| Why a Coffee Drop Leaves a Dark Ring | short 47s | public | 31 | 0 | - | - | - |
+| What If Your Mirror Shows the Back of the Univer | short 43s | public | 31 | 1 | 44.7 | 19 | 0 |
+| Double Your Height 89 Times and You Outgrow the  | long 1685s | public | 28 | 0 | - | - | - |
+| What If a Skater Pulls Her Arms In? Myth Buster | short 44s | public | 28 | 0 | 11.6 | 5 | 0 |
 | A Sugar Cube of Neutron Star Weighs a Billion To | long 483s | public | 25 | 1 | 27.0 | 130 | 0 |
 | Lightning's Fiery Spark: Hotter Than the Sun | short 44s | public | 25 | 1 | 70.8 | 31 | 0 |
 | Why Space Is Completely Silent | short 47s | public | 22 | 1 | 51.2 | 24 | 0 |
 | What If Your Brain Stops You From Tickling Yours | short 45s | public | 20 | 1 | 43.8 | 19 | 0 |
-| Spaghettification: How a Coin Falls Into a Black | short 44s | public | 18 | 0 | - | - | - |
+| Spaghettification: How a Coin Falls Into a Black | short 44s | public | 19 | 0 | 92.4 | 40 | 0 |
 | You Never Actually Touch Anything, Here Is Why | long 475s | public | 17 | 1 | 40.2 | 190 | 0 |
 | What Makes the Sky So Brilliantly Blue Everyday | short 43s | public | 16 | 0 | 27.7 | 11 | 0 |
 | Comet Tails Point Away From the Sun | short 45s | public | 15 | 1 | 65.3 | 29 | 0 |
 | What If Ice Cracks and Pops in Your Drink | short 44s | public | 14 | 0 | 35.0 | 15 | 0 |
+| What If Muons Outrun Their Own Clock? | short 41s | public | 13 | 0 | 60.8 | 24 | 0 |
 | What If a Simple Pot Turns Minutes Into Seconds | short 45s | public | 11 | 1 | 25 | 11 | 0 |
-| What If a Coin-Sized Black Hole Hums in Silent S | long 1560s | public | 11 | 1 | 3.0 | 46 | 0 |
-| What If Muons Outrun Their Own Clock? | short 41s | public | 10 | 0 | - | - | - |
-| What If a Penny Beats a Galaxy at Keeping Time | short 46s | public | 8 | 0 | 63.5 | 29 | 0 |
+| What If a Coin-Sized Black Hole Hums in Silent S | long 1560s | public | 11 | 1 | 2.7 | 41 | 0 |
+| What If a Flashlight Hides Light’s Double Secret | short 45s | public | 9 | 0 | 53.9 | 24 | 0 |
+| Neutrinos Pass Through You Every Second | short 41s | public | 8 | 1 | - | - | - |
+| What If a Dry Carpet Turns Your Shoes into Light | short 42s | public | 8 | 1 | 28.2 | 11 | 0 |
+| What If a Penny Beats a Galaxy at Keeping Time | short 46s | public | 8 | 0 | 60.5 | 27 | 0 |
 | What If Andromeda Rushed Into Your Hand | short 45s | public | 8 | 0 | 692.5 | 311 | 0 |
+| The Planck Length: Where Physics Breaks Down | long 488s | public | 8 | 0 | 19.7 | 96 | 0 |
 | What If a Coin, Ice Cube, and Touch All Defy Rea | long 1631s | public | 8 | 0 | 24.8 | 405 | 0 |
 | How Can the Universe Be 93 Billion Light-Years W | long 463s | public | 8 | 1 | 8.9 | 41 | 0 |
-| What If a Flashlight Hides Light’s Double Secret | short 45s | public | 7 | 0 | 44.2 | 19 | 0 |
-| The Moon Is Drifting Away—Why It Keeps Getting F | short 42s | public | 7 | 0 | 44.9 | 18 | 0 |
+| The Moon Is Drifting Away—Why It Keeps Getting F | short 42s | public | 7 | 0 | 45.7 | 19 | 0 |
 | Entanglement Can’t Send Messages: The Quantum Re | long 549s | public | 7 | 1 | 28.3 | 155 | 0 |
 | Everything You See Is the Past: Looking Back in  | long 494s | public | 7 | 0 | 40.5 | 200 | 1 |
-| What If a Dry Carpet Turns Your Shoes into Light | short 42s | public | 6 | 0 | - | - | - |
 | What If Two Coins Always Match No Matter Distanc | long 552s | public | 6 | 1 | 31.5 | 173 | 0 |
 | Space Is Silent, So Why Does a Black Hole Hum? | long 476s | public | 5 | 0 | 37.4 | 178 | 0 |
 | Photographing the Black Hole in Our Galaxy | long 463s | public | 4 | 1 | 57.5 | 266 | 0 |
 | Why a Cube of Ice Defies Gravity on Earth | long 547s | public | 3 | 1 | 29.4 | 161 | 0 |
 | How Can the Universe Be 93 Billion Light-Years W | long 488s | public | 3 | 1 | 76.8 | 374 | 0 |
 | Black Holes Are Not Vacuum Cleaners | long 541s | public | 2 | 0 | 15.6 | 84 | 0 |
+| You Have Never Been in the Same Place Twice | long 917s | private | 1 | 0 | - | - | - |
 | What If a Coin-Sized Black Hole Hummed Through S | long 1633s | public | 1 | 0 | 0.1 | 1 | 0 |
 | Photographing the Black Hole in Our Galaxy | short 30s | private | 1 | 0 | 99 | 29 | 0 |
-| How Fast the Moon Recedes: A Laser‑Powered Ruler | short 44s | private | 0 | 0 | - | - | - |
-| What If a Skater Pulls Her Arms In? Myth Buster | short 44s | private | 0 | 0 | - | - | - |
+| Why Fireworks Glow Red From Strontium and Other  | short 48s | private | 0 | 0 | - | - | - |
+| What If the Oldest Star Is Older Than the Univer | short 48s | private | 0 | 0 | - | - | - |
+| Myth Busted Pluto’s Heart Is Not a Warm Glow | short 44s | private | 0 | 0 | - | - | - |
+| You Have Never Been in the Same Place Twice | long 939s | private | 0 | 0 | - | - | - |
 | Photographing the Black Hole in Our Galaxy | short 26s | private | 0 | 0 | - | - | - |
 
 ## Day by day
 
 | Day | Views | Engaged | Minutes | Avg % | Subs | Shorts feed | Other sources |
 |---|---|---|---|---|---|---|---|
-| 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-11-26 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-11-28 | 1052 | 453 | 249 | 64 | 2 | 1000 | 52 |
@@ -152,35 +160,45 @@ Channel totals in the window: {"views": 21506, "estimatedMinutesWatched": 6851, 
 | 2026-12-22 | 147 | 97 | 45 | 38 | 2 | 90 | 57 |
 | 2026-12-23 | 95 | 56 | 26 | 50 | 0 | 67 | 28 |
 | 2026-12-24 | 994 | 458 | 206 | 52 | 4 | 956 | 38 |
-| 2026-12-25 | 350 | 174 | 85 | 61 | 0 | 330 | 20 |
+| 2026-12-25 | 350 | 174 | 85 | 60 | 0 | 330 | 20 |
 | 2026-12-26 | 83 | 53 | 35 | 84 | 0 | 76 | 7 |
-| 2026-12-27 | 53 | 22 | 9 | 20 | 1 | 43 | 10 |
+| 2026-12-27 | 52 | 21 | 8 | 19 | 1 | 44 | 8 |
+| 2026-12-28 | 53 | 31 | 15 | 32 | 0 | 41 | 12 |
+| 2026-12-29 | 308 | 74 | 25 | 37 | 0 | 290 | 18 |
 
 ## By publish time (newest first)
 
 | Published (UTC) | Video | Sec | Views | Avg view % |
 |---|---|---|---|---|
-| 2026-12-29T14:00 | What If a 10-kilometer Rock Wiped Out Dinosaurs? | 46 | 295 | - |
-| 2026-12-28T23:30 | What If a Dry Carpet Turns Your Shoes into Lightning? | 42 | 6 | - |
-| 2026-12-28T19:00 | What If Muons Outrun Their Own Clock? | 41 | 10 | - |
-| 2026-12-28T14:00 | Spaghettification: How a Coin Falls Into a Black Hole | 44 | 18 | - |
-| 2026-12-27T23:30 | What If Your Mirror Shows the Back of the Universe | 43 | 32 | 41 |
-| 2026-12-27T19:00 | What If a Flashlight Hides Light’s Double Secret | 45 | 7 | 44 |
+| 2026-12-31T23:30 | Why a Coffee Drop Leaves a Dark Ring | 47 | 31 | - |
+| 2026-12-31T19:00 | Why the Planck Length Is Smaller Than a Grain of Sand | 45 | 105 | - |
+| 2026-12-31T15:00 | Double Your Height 89 Times and You Outgrow the Universe | 1685 | 28 | - |
+| 2026-12-31T14:00 | Why Time Stops at a Black Hole’s Edge | 45 | 900 | - |
+| 2026-12-30T23:30 | Why Soap Bubbles Are Round and Colorful | 45 | 64 | - |
+| 2026-12-30T19:00 | Neutrinos Pass Through You Every Second | 41 | 8 | - |
+| 2026-12-30T14:00 | How Fast the Moon Recedes: A Laser‑Powered Ruler | 44 | 59 | - |
+| 2026-12-29T23:30 | What If a Skater Pulls Her Arms In? Myth Buster | 44 | 28 | 12 |
+| 2026-12-29T14:00 | What If a 10-kilometer Rock Wiped Out Dinosaurs? | 46 | 287 | 36 |
+| 2026-12-28T23:30 | What If a Dry Carpet Turns Your Shoes into Lightning? | 42 | 8 | 28 |
+| 2026-12-28T19:00 | What If Muons Outrun Their Own Clock? | 41 | 13 | 61 |
+| 2026-12-28T14:00 | Spaghettification: How a Coin Falls Into a Black Hole | 44 | 19 | 92 |
+| 2026-12-27T23:30 | What If Your Mirror Shows the Back of the Universe | 43 | 31 | 45 |
+| 2026-12-27T19:00 | What If a Flashlight Hides Light’s Double Secret | 45 | 9 | 54 |
 | 2026-12-27T15:00 | What If a Coin-Sized Black Hole Hummed Through Space | 1633 | 1 | 0 |
-| 2026-12-27T14:00 | The Moon Is Drifting Away—Why It Keeps Getting Farther | 42 | 7 | 45 |
+| 2026-12-27T14:00 | The Moon Is Drifting Away—Why It Keeps Getting Farther | 42 | 7 | 46 |
 | 2026-12-26T23:30 | What If Ice Cracks and Pops in Your Drink | 44 | 14 | 35 |
-| 2026-12-26T19:00 | What If a Penny Beats a Galaxy at Keeping Time | 46 | 8 | 63 |
+| 2026-12-26T19:00 | What If a Penny Beats a Galaxy at Keeping Time | 46 | 8 | 61 |
 | 2026-12-26T14:00 | Comet Tails Point Away From the Sun | 45 | 15 | 65 |
 | 2026-12-25T23:30 | What If Superglue Works Like Magic | 45 | 32 | 42 |
-| 2026-12-25T19:00 | What If Empty Space Pulls Metal Plates Together | 48 | 80 | 55 |
+| 2026-12-25T19:00 | What If Empty Space Pulls Metal Plates Together | 48 | 80 | 54 |
 | 2026-12-25T14:00 | What If Andromeda Rushed Into Your Hand | 45 | 8 | 693 |
 | 2026-12-24T23:30 | What If a Simple Pot Turns Minutes Into Seconds | 45 | 11 | 25 |
 | 2026-12-24T19:00 | What If Trillions of Neutrinos Pass Through You | 47 | 132 | 59 |
-| 2026-12-24T14:00 | What If Everything You Are Is Ancient Starlight | 45 | 1069 | 58 |
+| 2026-12-24T14:00 | What If Everything You Are Is Ancient Starlight | 45 | 1070 | 57 |
 | 2026-12-23T23:30 | What If Your Brain Stops You From Tickling Yourself | 45 | 20 | 44 |
 | 2026-12-23T19:00 | The Tiny Scale Where Physics Breaks Down | 45 | 49 | 52 |
 | 2026-12-23T14:00 | Space is Silent, Even Though the Universe Hums with Stars | 44 | 51 | 81 |
-| 2026-12-22T23:30 | What If You Can't Ticklish Yourself RIGHT NOW | 39 | 37 | 47 |
+| 2026-12-22T23:30 | What If You Can't Ticklish Yourself RIGHT NOW | 39 | 39 | 47 |
 | 2026-12-22T19:00 | The Planck Length: Tiny Scale, Huge Mystery | 45 | 74 | 56 |
 | 2026-12-22T14:00 | Why Space Is Completely Silent | 47 | 22 | 51 |
 | 2026-12-21T23:30 | Why Onions Make You Cry? The Gas That Tells a Story | 45 | 39 | 47 |
@@ -195,7 +213,7 @@ Channel totals in the window: {"views": 21506, "estimatedMinutesWatched": 6851, 
 | 2026-12-19T19:00 | What If Everything You Feel Is Just Invisible Repulsion | 48 | 75 | 54 |
 | 2026-12-19T15:00 | Black Holes Are Not Vacuum Cleaners | 541 | 2 | 16 |
 | 2026-12-19T14:00 | The Silent Vacuum of Space Revealed | 44 | 40 | 52 |
-| 2026-12-18T19:00 | Why Your Hand Never Actually Touches a Table | 47 | 1013 | 43 |
+| 2026-12-18T19:00 | Why Your Hand Never Actually Touches a Table | 47 | 1015 | 43 |
 | 2026-12-18T14:00 | Space Is Silent, But Radio Waves Talk | 43 | 41 | 190 |
 | 2026-12-17T23:30 | What If the Sky Were Violet Instead of Blue | 44 | 59 | 34 |
 | 2026-12-17T19:00 | You Never Really Touch Anything | 46 | 203 | 93 |
@@ -208,8 +226,8 @@ Channel totals in the window: {"views": 21506, "estimatedMinutesWatched": 6851, 
 | 2026-12-15T15:00 | Space Is Silent, So Why Does a Black Hole Hum? | 476 | 5 | 37 |
 | 2026-12-15T14:00 | Why the Universe Is Completely Silent | 46 | 281 | 54 |
 | 2026-12-14T23:30 | What If the Sky Were Red Instead of Blue? | 43 | 250 | 130 |
-| 2026-12-14T23:30 | What If the Sky Were Red Instead of Blue? | 43 | 250 | 130 |
 | 2026-12-14T19:00 | The Invisible Force That Stops You From Touching | 44 | 229 | 60 |
+| 2026-12-14T15:00 | The Planck Length: Where Physics Breaks Down | 488 | 8 | 20 |
 | 2026-12-14T14:00 | Why Space Is Absolutely Silent | 49 | 155 | 73 |
 | 2026-12-13T23:30 | What If Glass Is Not a Slow Liquid? | 41 | 478 | 45 |
 | 2026-12-13T19:00 | Why You Never Really Touch Anything | 46 | 482 | 37 |
@@ -266,16 +284,16 @@ Channel totals in the window: {"views": 21506, "estimatedMinutesWatched": 6851, 
 
 ## Shorts vs long
 
-{"creatorContentType": "shorts", "views": 21401, "estimatedMinutesWatched": 6630, "averageViewDuration": 30}
-{"creatorContentType": "videoOnDemand", "views": 115, "estimatedMinutesWatched": 224, "averageViewDuration": 169}
+{"creatorContentType": "shorts", "views": 21750, "estimatedMinutesWatched": 6667, "averageViewDuration": 30}
+{"creatorContentType": "videoOnDemand", "views": 116, "estimatedMinutesWatched": 224, "averageViewDuration": 167}
 
 ## Traffic sources (views)
 
-- SHORTS: 20152
-- YT_SEARCH: 691
+- SHORTS: 20484
+- YT_SEARCH: 718
 - YT_OTHER_PAGE: 354
 - YT_CHANNEL: 122
-- RELATED_VIDEO: 56
+- RELATED_VIDEO: 57
 - NOTIFICATION: 52
 - EXT_URL: 33
 - SUBSCRIBER: 30
