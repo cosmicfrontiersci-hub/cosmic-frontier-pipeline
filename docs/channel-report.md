@@ -1,6 +1,6 @@
 # Channel report (2027-01-01)
 
-Subscribers 62, total views 22952, videos 111. Analytics window: 2026-11-02 to 2027-01-01.
+Subscribers 62, total views 23087, videos 113. Analytics window: 2026-11-02 to 2027-01-01.
 
 Channel totals in the window: {"views": 21866, "estimatedMinutesWatched": 6892, "averageViewDuration": 30, "averageViewPercentage": 63.35000000000001, "subscribersGained": 64, "subscribersLost": 3}
 
@@ -84,9 +84,10 @@ Channel totals in the window: {"views": 21866, "estimatedMinutesWatched": 6892, 
 | The Silent Vacuum of Space Revealed | short 44s | public | 40 | 2 | 51.7 | 22 | 0 |
 | What If You Can't Ticklish Yourself RIGHT NOW | short 39s | public | 39 | 1 | 46.9 | 18 | 1 |
 | Why Onions Make You Cry? The Gas That Tells a St | short 45s | public | 39 | 1 | 47.3 | 21 | 0 |
+| Myth Busted Pluto’s Heart Is Not a Warm Glow | short 44s | public | 33 | 0 | - | - | - |
 | What If Superglue Works Like Magic | short 45s | public | 32 | 1 | 42.0 | 18 | 0 |
-| Why a Coffee Drop Leaves a Dark Ring | short 47s | public | 31 | 0 | - | - | - |
 | What If Your Mirror Shows the Back of the Univer | short 43s | public | 31 | 1 | 44.7 | 19 | 0 |
+| Why a Coffee Drop Leaves a Dark Ring | short 47s | public | 29 | 0 | - | - | - |
 | Double Your Height 89 Times and You Outgrow the  | long 1685s | public | 28 | 0 | - | - | - |
 | What If a Skater Pulls Her Arms In? Myth Buster | short 44s | public | 28 | 0 | 11.6 | 5 | 0 |
 | A Sugar Cube of Neutron Star Weighs a Billion To | long 483s | public | 25 | 1 | 27.0 | 130 | 0 |
@@ -121,10 +122,9 @@ Channel totals in the window: {"views": 21866, "estimatedMinutesWatched": 6892, 
 | You Have Never Been in the Same Place Twice | long 917s | private | 1 | 0 | - | - | - |
 | What If a Coin-Sized Black Hole Hummed Through S | long 1633s | public | 1 | 0 | 0.1 | 1 | 0 |
 | Photographing the Black Hole in Our Galaxy | short 30s | private | 1 | 0 | 99 | 29 | 0 |
+| You Have Never Been in the Same Place Twice | long 939s | public | 0 | 0 | - | - | - |
 | Why Fireworks Glow Red From Strontium and Other  | short 48s | private | 0 | 0 | - | - | - |
 | What If the Oldest Star Is Older Than the Univer | short 48s | private | 0 | 0 | - | - | - |
-| Myth Busted Pluto’s Heart Is Not a Warm Glow | short 44s | private | 0 | 0 | - | - | - |
-| You Have Never Been in the Same Place Twice | long 939s | private | 0 | 0 | - | - | - |
 | Photographing the Black Hole in Our Galaxy | short 26s | private | 0 | 0 | - | - | - |
 
 ## Day by day
@@ -170,7 +170,9 @@ Channel totals in the window: {"views": 21866, "estimatedMinutesWatched": 6892, 
 
 | Published (UTC) | Video | Sec | Views | Avg view % |
 |---|---|---|---|---|
-| 2026-12-31T23:30 | Why a Coffee Drop Leaves a Dark Ring | 47 | 31 | - |
+| 2027-01-01T15:00 | You Have Never Been in the Same Place Twice | 939 | 0 | - |
+| 2027-01-01T14:00 | Myth Busted Pluto’s Heart Is Not a Warm Glow | 44 | 33 | - |
+| 2026-12-31T23:30 | Why a Coffee Drop Leaves a Dark Ring | 47 | 29 | - |
 | 2026-12-31T19:00 | Why the Planck Length Is Smaller Than a Grain of Sand | 45 | 105 | - |
 | 2026-12-31T15:00 | Double Your Height 89 Times and You Outgrow the Universe | 1685 | 28 | - |
 | 2026-12-31T14:00 | Why Time Stops at a Black Hole’s Edge | 45 | 900 | - |
