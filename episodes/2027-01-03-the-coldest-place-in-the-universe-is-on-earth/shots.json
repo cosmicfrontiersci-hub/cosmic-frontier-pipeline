@@ -1,0 +1,4990 @@
+[
+ {
+  "id": 1,
+  "at": "How hot can something",
+  "desc": "How hot can something get? Nobody has found a clear limit.",
+  "text": "How hot can something get? Nobody has found a clear limit.",
+  "queries": [
+   [
+    "pixabay_video",
+    "hot metal"
+   ],
+   [
+    "pixabay_photo",
+    "hot metal"
+   ]
+  ],
+  "label": "hot metal",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "scene1-atom-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "The center of the",
+  "desc": "The center of the Sun is about fifteen million degrees,",
+  "text": "The center of the Sun is about fifteen million degrees,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "nasa_0601385",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "and some things in",
+  "desc": "and some things in space are much hotter than that.",
+  "text": "and some things in space are much hotter than that.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "nasa_PIA22113",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "But if you go",
+  "desc": "But if you go the other way, toward the cold, something strange happens.",
+  "text": "But if you go the other way, toward the cold, something strange happens.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice crystals"
+   ],
+   [
+    "pixabay_photo",
+    "ice crystals"
+   ]
+  ],
+  "label": "ice crystals",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "scene4-heat-flow",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "There is a floor.",
+  "desc": "There is a floor. A lowest possible temperature. And nothing in the universe has",
+  "text": "There is a floor. A lowest possible temperature. And nothing in the universe has ever reached it.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "nasa_PIA11237",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "It sits at about",
+  "desc": "It sits at about minus two hundred and seventy three degrees Celsius.",
+  "text": "It sits at about minus two hundred and seventy three degrees Celsius.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "pick": "scene6-gas-cold",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "That is almost minus",
+  "desc": "That is almost minus four hundred and sixty degrees Fahrenheit. We call it absol",
+  "text": "That is almost minus four hundred and sixty degrees Fahrenheit. We call it absolute zero.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "pick": "scene7-water-steam",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "You might guess that",
+  "desc": "You might guess that the nearest place to it is far away, somewhere between the ",
+  "text": "You might guess that the nearest place to it is far away, somewhere between the galaxies.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "pick": "nasa_PIA09579",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "It is not. The",
+  "desc": "It is not. The coldest known place in the universe has been here,",
+  "text": "It is not. The coldest known place in the universe has been here,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "pick": "scene9-expansion-stretch",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "on Earth, in a",
+  "desc": "on Earth, in a room with people drinking coffee next door.",
+  "text": "on Earth, in a room with people drinking coffee next door.",
+  "queries": [
+   [
+    "pixabay_video",
+    "coffee cup"
+   ],
+   [
+    "pixabay_photo",
+    "coffee cup"
+   ]
+  ],
+  "label": "coffee cup",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "footage",
+  "para": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "pick": "nasa_PIA18033",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ },
+ {
+  "id": 11,
+  "at": "To understand that, we",
+  "desc": "To understand that, we have to ask a simple question. What is temperature?",
+  "text": "To understand that, we have to ask a simple question. What is temperature?",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "pick": "scene11-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 11
+ },
+ {
+  "id": 12,
+  "at": "It feels like a",
+  "desc": "It feels like a thing, something that flows into you or out of you.",
+  "text": "It feels like a thing, something that flows into you or out of you.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "pick": "scene12-gas-hot",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 12
+ },
+ {
+  "id": 13,
+  "at": "But it is really",
+  "desc": "But it is really about motion. Everything is made of tiny particles, and they ne",
+  "text": "But it is really about motion. Everything is made of tiny particles, and they never stop moving.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "pick": "scene13-water-steam",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 13
+ },
+ {
+  "id": 14,
+  "at": "In the air around",
+  "desc": "In the air around you, the molecules are flying around at about five hundred met",
+  "text": "In the air around you, the molecules are flying around at about five hundred meters per second.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "pick": "scene14-heat-flow",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 14
+ },
+ {
+  "id": 15,
+  "at": "That is faster than",
+  "desc": "That is faster than a passenger jet. When something is hot, its particles move f",
+  "text": "That is faster than a passenger jet. When something is hot, its particles move fast.",
+  "queries": [
+   [
+    "pixabay_video",
+    "hot metal"
+   ],
+   [
+    "pixabay_photo",
+    "hot metal"
+   ]
+  ],
+  "label": "hot metal",
+  "scene": {
+   "type": "train",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "pick": "pxi819362",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 15
+ },
+ {
+  "id": 16,
+  "at": "When it is cold,",
+  "desc": "When it is cold, they move slowly. That is all.",
+  "text": "When it is cold, they move slowly. That is all.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice crystals"
+   ],
+   [
+    "pixabay_photo",
+    "ice crystals"
+   ]
+  ],
+  "label": "ice crystals",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "pick": "pxi1997289",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 16
+ },
+ {
+  "id": 17,
+  "at": "When you touch a",
+  "desc": "When you touch a hot cup, its fast particles bump into the slower ones in your h",
+  "text": "When you touch a hot cup, its fast particles bump into the slower ones in your hand,",
+  "queries": [
+   [
+    "pixabay_video",
+    "hot metal"
+   ],
+   [
+    "pixabay_photo",
+    "hot metal"
+   ]
+  ],
+  "label": "hot metal",
+  "scene": {
+   "type": "touch",
+   "mode": "repel"
+  },
+  "use": "footage",
+  "para": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "pick": "scene17-touch-repel",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 17
+ },
+ {
+  "id": 18,
+  "at": "and speed them up.",
+  "desc": "and speed them up. You feel that as heat.",
+  "text": "and speed them up. You feel that as heat.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "pick": "scene18-heat-flow",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 18
+ },
+ {
+  "id": 19,
+  "at": "When you touch ice,",
+  "desc": "When you touch ice, your hand gives its motion away.",
+  "text": "When you touch ice, your hand gives its motion away.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice"
+   ],
+   [
+    "pixabay_photo",
+    "ice"
+   ]
+  ],
+  "label": "ice",
+  "scene": {
+   "type": "touch",
+   "mode": "repel"
+  },
+  "use": "footage",
+  "para": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "pick": "pxi2360348",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 19
+ },
+ {
+  "id": 20,
+  "at": "Cold is not a",
+  "desc": "Cold is not a thing that comes in. It is motion going out.",
+  "text": "Cold is not a thing that comes in. It is motion going out.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice crystals"
+   ],
+   [
+    "pixabay_photo",
+    "ice crystals"
+   ]
+  ],
+  "label": "ice crystals",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "pick": "pxi1938842",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 20
+ },
+ {
+  "id": 21,
+  "at": "Now you can see",
+  "desc": "Now you can see why there must be a floor. You can always make something move fa",
+  "text": "Now you can see why there must be a floor. You can always make something move faster.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "scene21-crystal-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 21
+ },
+ {
+  "id": 22,
+  "at": "But if you keep",
+  "desc": "But if you keep taking motion away, at some point there is nothing left to take.",
+  "text": "But if you keep taking motion away, at some point there is nothing left to take.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "scene22-atom-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 22
+ },
+ {
+  "id": 23,
+  "at": "A car can go",
+  "desc": "A car can go slower and slower, but it cannot go slower than stopped.",
+  "text": "A car can go slower and slower, but it cannot go slower than stopped.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "scene23-bond-join",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 23
+ },
+ {
+  "id": 24,
+  "at": "Absolute zero is the",
+  "desc": "Absolute zero is the temperature where you have taken away all the motion that c",
+  "text": "Absolute zero is the temperature where you have taken away all the motion that can be taken away.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "scene24-heat-flow",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 24
+ },
+ {
+  "id": 25,
+  "at": "And please notice those",
+  "desc": "And please notice those last words. They hide a surprise. Let us walk down the s",
+  "text": "And please notice those last words. They hide a surprise. Let us walk down the stairs.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "pick": "scene25-crystal-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 25
+ },
+ {
+  "id": 26,
+  "at": "Water freezes at zero",
+  "desc": "Water freezes at zero degrees Celsius.",
+  "text": "Water freezes at zero degrees Celsius.",
+  "queries": [
+   [
+    "pixabay_video",
+    "frost"
+   ],
+   [
+    "pixabay_video",
+    "ice crystals"
+   ],
+   [
+    "pixabay_photo",
+    "frost"
+   ],
+   [
+    "pixabay_photo",
+    "ice crystals"
+   ]
+  ],
+  "label": "frost",
+  "scene": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "use": "footage",
+  "para": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "pick": "pxi1341881",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 26
+ },
+ {
+  "id": 27,
+  "at": "The coldest air ever",
+  "desc": "The coldest air ever measured by a weather station on the ground was in Antarcti",
+  "text": "The coldest air ever measured by a weather station on the ground was in Antarctica, in nineteen eighty three.",
+  "queries": [
+   [
+    "pixabay_video",
+    "snow mountain"
+   ],
+   [
+    "pixabay_photo",
+    "snow mountain"
+   ]
+  ],
+  "label": "snow mountain",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "pick": "nasa_sts121-331-019",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 27
+ },
+ {
+  "id": 28,
+  "at": "It was minus eighty",
+  "desc": "It was minus eighty nine degrees.",
+  "text": "It was minus eighty nine degrees.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "use": "scene",
+  "para": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "pick": "scene28-water-ice",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 28
+ },
+ {
+  "id": 29,
+  "at": "At minus one hundred",
+  "desc": "At minus one hundred and ninety six, the nitrogen in the air turns into a liquid",
+  "text": "At minus one hundred and ninety six, the nitrogen in the air turns into a liquid.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "pick": "scene29-bond-join",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 29
+ },
+ {
+  "id": 30,
+  "at": "If you dip a",
+  "desc": "If you dip a flower in it, the flower will break like glass.",
+  "text": "If you dip a flower in it, the flower will break like glass.",
+  "queries": [
+   [
+    "pixabay_video",
+    "flower"
+   ],
+   [
+    "pixabay_photo",
+    "flower"
+   ]
+  ],
+  "label": "flower",
+  "scene": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "pick": "pxi250016",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 30
+ },
+ {
+  "id": 31,
+  "at": "On the Moon there",
+  "desc": "On the Moon there are craters near the poles where the Sun has not been seen for",
+  "text": "On the Moon there are craters near the poles where the Sun has not been seen for",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "impact",
+   "mode": "asteroid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "planet",
+   "mode": "moon"
+  },
+  "pick": "nasa_chappy-oblique_26137996935_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 31
+ },
+ {
+  "id": 32,
+  "at": "billions of years. Some",
+  "desc": "billions of years. Some spots there are close to minus two hundred and fifty deg",
+  "text": "billions of years. Some spots there are close to minus two hundred and fifty degrees.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "planet",
+   "mode": "moon"
+  },
+  "pick": "scene32-planet-moon",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 32
+ },
+ {
+  "id": 33,
+  "at": "That is colder than",
+  "desc": "That is colder than the surface of Pluto.",
+  "text": "That is colder than the surface of Pluto.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "planet",
+   "mode": "moon"
+  },
+  "pick": "nasa_art002e021278",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 33
+ },
+ {
+  "id": 34,
+  "at": "And it is right",
+  "desc": "And it is right next door, on the same Moon that you can see from your window.",
+  "text": "And it is right next door, on the same Moon that you can see from your window.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "moon"
+  },
+  "use": "scene",
+  "para": {
+   "type": "planet",
+   "mode": "moon"
+  },
+  "pick": "nasa_art002e009282",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 34
+ },
+ {
+  "id": 35,
+  "at": "And empty space? It",
+  "desc": "And empty space? It is not at absolute zero either.",
+  "text": "And empty space? It is not at absolute zero either.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "vacuum",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "pick": "scene35-expansion-stretch",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 35
+ },
+ {
+  "id": 36,
+  "at": "The whole universe is",
+  "desc": "The whole universe is still filled with the faint glow of the big bang,",
+  "text": "The whole universe is still filled with the faint glow of the big bang,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "expansion",
+   "mode": "bang"
+  },
+  "use": "scene",
+  "para": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "pick": "nasa_hubble-spies-big-bang-frontiers_22202541749_o",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 36
+ },
+ {
+  "id": 37,
+  "at": "and that glow keeps",
+  "desc": "and that glow keeps everything a little bit warm.",
+  "text": "and that glow keeps everything a little bit warm.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "pick": "nasa_hubble-sees-a-legion-of-galaxies_25608651281_o",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 37
+ },
+ {
+  "id": 38,
+  "at": "Far from any star,",
+  "desc": "Far from any star, the temperature is about minus two hundred and seventy degree",
+  "text": "Far from any star, the temperature is about minus two hundred and seventy degrees.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "pick": "scene38-star-burn",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 38
+ },
+ {
+  "id": 39,
+  "at": "That is less than",
+  "desc": "That is less than three degrees above the floor.",
+  "text": "That is less than three degrees above the floor.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "use": "scene",
+  "para": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "pick": "nasa_PIA20054",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 39
+ },
+ {
+  "id": 40,
+  "at": "There is one natural",
+  "desc": "There is one natural place that is even colder.",
+  "text": "There is one natural place that is even colder.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "explode"
+  },
+  "pick": "nasa_0301839",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 40
+ },
+ {
+  "id": 41,
+  "at": "It is called the",
+  "desc": "It is called the Boomerang Nebula, about five thousand light years away.",
+  "text": "It is called the Boomerang Nebula, about five thousand light years away.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "explode"
+  },
+  "pick": "scene41-wave-light",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 41
+ },
+ {
+  "id": 42,
+  "at": "A dying star is",
+  "desc": "A dying star is blowing out its gas so quickly that the gas cools down as it",
+  "text": "A dying star is blowing out its gas so quickly that the gas cools down as it",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "explode"
+  },
+  "pick": "nasa_hubble-sees-a-dying-stars-final-moments_20149292766_o",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 42
+ },
+ {
+  "id": 43,
+  "at": "spreads, just like the",
+  "desc": "spreads, just like the spray from a can that feels cold on your fingers.",
+  "text": "spreads, just like the spray from a can that feels cold on your fingers.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice crystals"
+   ],
+   [
+    "pixabay_photo",
+    "ice crystals"
+   ]
+  ],
+  "label": "ice crystals",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "star",
+   "mode": "explode"
+  },
+  "pick": "nasa_PIA01320",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 43
+ },
+ {
+  "id": 44,
+  "at": "It is only about",
+  "desc": "It is only about one degree above absolute zero. That is the coldest natural pla",
+  "text": "It is only about one degree above absolute zero. That is the coldest natural place we know.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "explode"
+  },
+  "pick": "scene44-heat-flow",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 44
+ },
+ {
+  "id": 45,
+  "at": "So how did humans",
+  "desc": "So how did humans beat it?",
+  "text": "So how did humans beat it?",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "explode"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "explode"
+  },
+  "pick": "nasa_7890338",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 45
+ },
+ {
+  "id": 46,
+  "at": "If you enjoy a",
+  "desc": "If you enjoy a good impossible question, like this video and subscribe, so you n",
+  "text": "If you enjoy a good impossible question, like this video and subscribe, so you never miss the next one.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "laser",
+   "mode": "moon"
+  },
+  "use": "scene",
+  "para": {
+   "type": "laser",
+   "mode": "moon"
+  },
+  "pick": "scene46-laser-moon",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 46
+ },
+ {
+  "id": 47,
+  "at": "Because the answer sounds",
+  "desc": "Because the answer sounds completely wrong. To make the coldest stuff in the uni",
+  "text": "Because the answer sounds completely wrong. To make the coldest stuff in the universe, scientists use lasers.",
+  "queries": [
+   [
+    "pixabay_video",
+    "laboratory"
+   ],
+   [
+    "pixabay_video",
+    "laser"
+   ],
+   [
+    "pixabay_photo",
+    "laboratory"
+   ],
+   [
+    "pixabay_photo",
+    "laser"
+   ]
+  ],
+  "label": "laboratory",
+  "scene": {
+   "type": "laser",
+   "mode": "moon"
+  },
+  "use": "footage",
+  "para": {
+   "type": "laser",
+   "mode": "moon"
+  },
+  "pick": "pxi2815641",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 47
+ },
+ {
+  "id": 48,
+  "at": "The same kind of",
+  "desc": "The same kind of light that can cut through steel. How can light make something ",
+  "text": "The same kind of light that can cut through steel. How can light make something colder?",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "laser",
+   "mode": "moon"
+  },
+  "pick": "scene48-heat-flow",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 48
+ },
+ {
+  "id": 49,
+  "at": "Think of a bowling",
+  "desc": "Think of a bowling ball rolling toward you. Now throw tennis balls at it, one af",
+  "text": "Think of a bowling ball rolling toward you. Now throw tennis balls at it, one after another.",
+  "queries": [
+   [
+    "pixabay_video",
+    "billiard balls"
+   ],
+   [
+    "pixabay_photo",
+    "billiard balls"
+   ]
+  ],
+  "label": "billiard balls",
+  "scene": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "use": "footage",
+  "para": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "pick": "pxi3721944",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 49
+ },
+ {
+  "id": 50,
+  "at": "Each one is tiny,",
+  "desc": "Each one is tiny, but each one slows the bowling ball a little.",
+  "text": "Each one is tiny, but each one slows the bowling ball a little.",
+  "queries": [
+   [
+    "pixabay_video",
+    "billiard balls"
+   ],
+   [
+    "pixabay_photo",
+    "billiard balls"
+   ]
+  ],
+  "label": "billiard balls",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "footage",
+  "para": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "pick": "pxi4464686",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 50
+ },
+ {
+  "id": 51,
+  "at": "Light can do the",
+  "desc": "Light can do the same thing to an atom. It carries a small push.",
+  "text": "Light can do the same thing to an atom. It carries a small push.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "pick": "scene51-wave-light",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 51
+ },
+ {
+  "id": 52,
+  "at": "If the color of",
+  "desc": "If the color of the laser is chosen just right,",
+  "text": "If the color of the laser is chosen just right,",
+  "queries": [
+   [
+    "pixabay_video",
+    "laser"
+   ],
+   [
+    "pixabay_photo",
+    "laser"
+   ]
+  ],
+  "label": "laser",
+  "scene": {
+   "type": "laser",
+   "mode": "moon"
+  },
+  "use": "footage",
+  "para": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "pick": "pxi2819138",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 52
+ },
+ {
+  "id": 53,
+  "at": "the atoms that move",
+  "desc": "the atoms that move toward the light get pushed back, again and again, thousands",
+  "text": "the atoms that move toward the light get pushed back, again and again, thousands of times.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "pick": "scene53-atom-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 53
+ },
+ {
+  "id": 54,
+  "at": "Do this from all",
+  "desc": "Do this from all sides, and the atoms are stuck, as if they were moving through ",
+  "text": "Do this from all sides, and the atoms are stuck, as if they were moving through thick honey.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "pick": "scene54-gas-cold",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 54
+ },
+ {
+  "id": 55,
+  "at": "In a tiny moment",
+  "desc": "In a tiny moment they slow down from the speed of a jet to the speed of",
+  "text": "In a tiny moment they slow down from the speed of a jet to the speed of",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "pick": "scene55-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 55
+ },
+ {
+  "id": 56,
+  "at": "an insect crawling. The",
+  "desc": "an insect crawling. The people who worked this out won the Nobel Prize in ninete",
+  "text": "an insect crawling. The people who worked this out won the Nobel Prize in nineteen ninety seven.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "pick": "scene56-water-steam",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 56
+ },
+ {
+  "id": 57,
+  "at": "After that, they let",
+  "desc": "After that, they let the fastest atoms escape, the way steam escapes from a cup ",
+  "text": "After that, they let the fastest atoms escape, the way steam escapes from a cup of tea,",
+  "queries": [
+   [
+    "pixabay_video",
+    "steam kettle"
+   ],
+   [
+    "pixabay_video",
+    "tea cup"
+   ],
+   [
+    "pixabay_photo",
+    "steam kettle"
+   ],
+   [
+    "pixabay_photo",
+    "tea cup"
+   ]
+  ],
+  "label": "steam kettle",
+  "scene": {
+   "type": "water",
+   "mode": "steam"
+  },
+  "use": "footage",
+  "para": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "pick": "pxi829527",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 57
+ },
+ {
+  "id": 58,
+  "at": "and what is left",
+  "desc": "and what is left becomes colder still.",
+  "text": "and what is left becomes colder still.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "pick": "scene58-gas-cold",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 58
+ },
+ {
+  "id": 59,
+  "at": "In twenty twenty one,",
+  "desc": "In twenty twenty one, a team in Germany went further than anybody before.",
+  "text": "In twenty twenty one, a team in Germany went further than anybody before.",
+  "queries": [
+   [
+    "pixabay_video",
+    "laboratory"
+   ],
+   [
+    "pixabay_photo",
+    "laboratory"
+   ]
+  ],
+  "label": "laboratory",
+  "scene": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "pick": "pxi2030265",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 59
+ },
+ {
+  "id": 60,
+  "at": "They dropped a cloud",
+  "desc": "They dropped a cloud of atoms down a tall tower, so that it was falling freely.",
+  "text": "They dropped a cloud of atoms down a tall tower, so that it was falling freely.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "pick": "scene60-fall-steady",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 60
+ },
+ {
+  "id": 61,
+  "at": "For about two seconds,",
+  "desc": "For about two seconds, the cloud was only thirty eight trillionths of a degree a",
+  "text": "For about two seconds, the cloud was only thirty eight trillionths of a degree above absolute zero.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "pick": "scene61-spacetime-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 61
+ },
+ {
+  "id": 62,
+  "at": "As far as we",
+  "desc": "As far as we know, nothing in the natural universe is that cold.",
+  "text": "As far as we know, nothing in the natural universe is that cold.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice crystals"
+   ],
+   [
+    "pixabay_photo",
+    "ice crystals"
+   ]
+  ],
+  "label": "ice crystals",
+  "scene": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "use": "footage",
+  "para": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "pick": "pxi6538605",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 62
+ },
+ {
+  "id": 63,
+  "at": "It may be the",
+  "desc": "It may be the coldest anything has ever been. You may wonder why anybody would d",
+  "text": "It may be the coldest anything has ever been. You may wonder why anybody would do this.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "pick": "scene63-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 63
+ },
+ {
+  "id": 64,
+  "at": "It is not only",
+  "desc": "It is not only for the record.",
+  "text": "It is not only for the record.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "charge",
+   "mode": "attract"
+  },
+  "use": "scene",
+  "para": {
+   "type": "charge",
+   "mode": "attract"
+  },
+  "pick": "scene64-charge-attract",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 64
+ },
+ {
+  "id": 65,
+  "at": "When things get very",
+  "desc": "When things get very cold, nature shows a side that heat normally hides.",
+  "text": "When things get very cold, nature shows a side that heat normally hides.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice crystals"
+   ],
+   [
+    "pixabay_photo",
+    "ice crystals"
+   ]
+  ],
+  "label": "ice crystals",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "charge",
+   "mode": "attract"
+  },
+  "pick": "pxi2567399",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 65
+ },
+ {
+  "id": 66,
+  "at": "In nineteen eleven, a",
+  "desc": "In nineteen eleven, a Dutch scientist cooled down mercury and measured how well ",
+  "text": "In nineteen eleven, a Dutch scientist cooled down mercury and measured how well it carried electricity.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "charge",
+   "mode": "attract"
+  },
+  "use": "scene",
+  "para": {
+   "type": "charge",
+   "mode": "attract"
+  },
+  "pick": "scene66-atom-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 66
+ },
+ {
+  "id": 67,
+  "at": "At about four degrees",
+  "desc": "At about four degrees above absolute zero, its resistance did not just get small",
+  "text": "At about four degrees above absolute zero, its resistance did not just get small.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "charge",
+   "mode": "attract"
+  },
+  "pick": "scene67-charge-spark",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 67
+ },
+ {
+  "id": 68,
+  "at": "It vanished. We call",
+  "desc": "It vanished. We call this a superconductor.",
+  "text": "It vanished. We call this a superconductor.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "charge",
+   "mode": "attract"
+  },
+  "use": "scene",
+  "para": {
+   "type": "charge",
+   "mode": "attract"
+  },
+  "pick": "scene68-charge-repel",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 68
+ },
+ {
+  "id": 69,
+  "at": "Start a current in",
+  "desc": "Start a current in a ring of it, and it can keep flowing for years, without any ",
+  "text": "Start a current in a ring of it, and it can keep flowing for years, without any battery.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "magnet",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "magnet",
+   "mode": "steady"
+  },
+  "pick": "scene69-magnet-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 69
+ },
+ {
+  "id": 70,
+  "at": "You may have been",
+  "desc": "You may have been inside one of these machines.",
+  "text": "You may have been inside one of these machines.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "magnet",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "magnet",
+   "mode": "steady"
+  },
+  "pick": "scene70-atom-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 70
+ },
+ {
+  "id": 71,
+  "at": "The scanners in hospitals,",
+  "desc": "The scanners in hospitals, the ones that make detailed pictures of the body, use",
+  "text": "The scanners in hospitals, the ones that make detailed pictures of the body, use magnets like this.",
+  "queries": [
+   [
+    "pixabay_video",
+    "compass"
+   ],
+   [
+    "pixabay_photo",
+    "compass"
+   ]
+  ],
+  "label": "compass",
+  "scene": {
+   "type": "magnet",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "magnet",
+   "mode": "steady"
+  },
+  "pick": "scene71-charge-attract",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 71
+ },
+ {
+  "id": 72,
+  "at": "Inside, they are kept",
+  "desc": "Inside, they are kept cold with liquid helium, a few degrees above the floor.",
+  "text": "Inside, they are kept cold with liquid helium, a few degrees above the floor.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice crystals"
+   ],
+   [
+    "pixabay_photo",
+    "ice crystals"
+   ]
+  ],
+  "label": "ice crystals",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "magnet",
+   "mode": "steady"
+  },
+  "pick": "pxi1986657",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 72
+ },
+ {
+  "id": 73,
+  "at": "Helium itself does something",
+  "desc": "Helium itself does something even stranger.",
+  "text": "Helium itself does something even stranger.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "pick": "scene73-water-liquid",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 73
+ },
+ {
+  "id": 74,
+  "at": "Below about two degrees",
+  "desc": "Below about two degrees above absolute zero, it becomes a liquid that flows with",
+  "text": "Below about two degrees above absolute zero, it becomes a liquid that flows without any friction at all.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "pick": "scene74-bond-join",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 74
+ },
+ {
+  "id": 75,
+  "at": "It can creep up",
+  "desc": "It can creep up the walls of its container and drip off the outside.",
+  "text": "It can creep up the walls of its container and drip off the outside.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "pick": "scene75-bubbles-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 75
+ },
+ {
+  "id": 76,
+  "at": "It slips through cracks",
+  "desc": "It slips through cracks so small that normal liquids cannot pass.",
+  "text": "It slips through cracks so small that normal liquids cannot pass.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "pick": "scene76-atom-steady",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 76
+ },
+ {
+  "id": 77,
+  "at": "If you stir it,",
+  "desc": "If you stir it, parts of it can keep turning for as long as you care to watch.",
+  "text": "If you stir it, parts of it can keep turning for as long as you care to watch.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "pick": "scene77-water-liquid",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 77
+ },
+ {
+  "id": 78,
+  "at": "And then there is",
+  "desc": "And then there is the strangest one of all.",
+  "text": "And then there is the strangest one of all.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "bond",
+   "mode": "join"
+  },
+  "use": "scene",
+  "para": {
+   "type": "bond",
+   "mode": "join"
+  },
+  "pick": "scene78-bond-join",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 78
+ },
+ {
+  "id": 79,
+  "at": "In the nineteen twenties,",
+  "desc": "In the nineteen twenties, Albert Einstein used the ideas of an Indian physicist ",
+  "text": "In the nineteen twenties, Albert Einstein used the ideas of an Indian physicist named Satyendra Nath Bose,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "bond",
+   "mode": "join"
+  },
+  "use": "scene",
+  "para": {
+   "type": "bond",
+   "mode": "join"
+  },
+  "pick": "scene79-crystal-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 79
+ },
+ {
+  "id": 80,
+  "at": "and made a wild",
+  "desc": "and made a wild prediction.",
+  "text": "and made a wild prediction.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "bond",
+   "mode": "join"
+  },
+  "use": "scene",
+  "para": {
+   "type": "bond",
+   "mode": "join"
+  },
+  "pick": "scene80-atom-steady",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 80
+ },
+ {
+  "id": 81,
+  "at": "If you make a",
+  "desc": "If you make a gas of atoms cold enough, he said, the atoms will stop acting like",
+  "text": "If you make a gas of atoms cold enough, he said, the atoms will stop acting like separate things.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice crystals"
+   ],
+   [
+    "pixabay_photo",
+    "ice crystals"
+   ]
+  ],
+  "label": "ice crystals",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "bond",
+   "mode": "join"
+  },
+  "pick": "pxi1986676",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 81
+ },
+ {
+  "id": 82,
+  "at": "They will melt together",
+  "desc": "They will melt together into one single state, and behave like one giant atom.",
+  "text": "They will melt together into one single state, and behave like one giant atom.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "bond",
+   "mode": "join"
+  },
+  "pick": "scene82-bond-join",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 82
+ },
+ {
+  "id": 83,
+  "at": "It took seventy years",
+  "desc": "It took seventy years to prove him right.",
+  "text": "It took seventy years to prove him right.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "bond",
+   "mode": "join"
+  },
+  "use": "scene",
+  "para": {
+   "type": "bond",
+   "mode": "join"
+  },
+  "pick": "scene83-crystal-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 83
+ },
+ {
+  "id": 84,
+  "at": "In nineteen ninety five,",
+  "desc": "In nineteen ninety five, scientists in Colorado finally did it.",
+  "text": "In nineteen ninety five, scientists in Colorado finally did it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "laboratory"
+   ],
+   [
+    "pixabay_photo",
+    "laboratory"
+   ]
+  ],
+  "label": "laboratory",
+  "scene": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "pick": "pxi275984",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 84
+ },
+ {
+  "id": 85,
+  "at": "A few thousand atoms,",
+  "desc": "A few thousand atoms, colder than almost anything before, became one.",
+  "text": "A few thousand atoms, colder than almost anything before, became one.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "pick": "scene85-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 85
+ },
+ {
+  "id": 86,
+  "at": "It was a new",
+  "desc": "It was a new form of matter. Not a solid, not a liquid, not a gas.",
+  "text": "It was a new form of matter. Not a solid, not a liquid, not a gas.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "crystal",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "pick": "scene86-atom-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 86
+ },
+ {
+  "id": 87,
+  "at": "Today there is even",
+  "desc": "Today there is even a small laboratory on the International Space Station that m",
+  "text": "Today there is even a small laboratory on the International Space Station that makes clouds like this in orbit.",
+  "queries": [
+   [
+    "pixabay_video",
+    "laboratory"
+   ],
+   [
+    "pixabay_video",
+    "space station"
+   ],
+   [
+    "pixabay_photo",
+    "laboratory"
+   ],
+   [
+    "pixabay_photo",
+    "space station"
+   ],
+   [
+    "nasa_image",
+    "galaxy cluster lensing"
+   ]
+  ],
+  "label": "laboratory",
+  "scene": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "pick": "nasa_iss057e023121",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 87
+ },
+ {
+  "id": 88,
+  "at": "So we are down",
+  "desc": "So we are down to a few trillionths of a degree.",
+  "text": "So we are down to a few trillionths of a degree.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "use": "scene",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "scene88-clocks-different",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 88
+ },
+ {
+  "id": 89,
+  "at": "Why not just take",
+  "desc": "Why not just take the last step? Because the last step does not exist.",
+  "text": "Why not just take the last step? Because the last step does not exist.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "use": "scene",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "scene89-stream-through",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 89
+ },
+ {
+  "id": 90,
+  "at": "Every method of cooling",
+  "desc": "Every method of cooling removes some part of the heat that is left.",
+  "text": "Every method of cooling removes some part of the heat that is left.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "scene90-heat-flow",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 90
+ },
+ {
+  "id": 91,
+  "at": "Half of it. Then",
+  "desc": "Half of it. Then half of the rest. Then half of that.",
+  "text": "Half of it. Then half of the rest. Then half of that.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "use": "scene",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "scene91-spacetime-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 91
+ },
+ {
+  "id": 92,
+  "at": "You can get closer",
+  "desc": "You can get closer and closer forever. But you can never arrive.",
+  "text": "You can get closer and closer forever. But you can never arrive.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "use": "scene",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "scene92-clocks-different",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 92
+ },
+ {
+  "id": 93,
+  "at": "This is one of",
+  "desc": "This is one of the basic laws of nature. And now the surprise I promised.",
+  "text": "This is one of the basic laws of nature. And now the surprise I promised.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "use": "scene",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "scene93-stream-through",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 93
+ },
+ {
+  "id": 94,
+  "at": "Suppose you could do",
+  "desc": "Suppose you could do it. Suppose you could take away all the heat.",
+  "text": "Suppose you could do it. Suppose you could take away all the heat.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "vacuum",
+   "mode": "steady"
+  },
+  "pick": "scene94-heat-flow",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 94
+ },
+ {
+  "id": 95,
+  "at": "You would expect everything",
+  "desc": "You would expect everything to stand perfectly still. It would not.",
+  "text": "You would expect everything to stand perfectly still. It would not.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "vacuum",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "vacuum",
+   "mode": "steady"
+  },
+  "pick": "scene95-vacuum-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 95
+ },
+ {
+  "id": 96,
+  "at": "Quantum physics says that",
+  "desc": "Quantum physics says that a particle can never be completely at rest in a known ",
+  "text": "Quantum physics says that a particle can never be completely at rest in a known place.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "vacuum",
+   "mode": "steady"
+  },
+  "pick": "scene96-atom-steady",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 96
+ },
+ {
+  "id": 97,
+  "at": "There is always a",
+  "desc": "There is always a tiny trembling left.",
+  "text": "There is always a tiny trembling left.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "vacuum",
+   "mode": "steady"
+  },
+  "pick": "scene97-wave-light",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 97
+ },
+ {
+  "id": 98,
+  "at": "You cannot take it",
+  "desc": "You cannot take it away, because there is no energy there that could be taken.",
+  "text": "You cannot take it away, because there is no energy there that could be taken.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "vacuum",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "vacuum",
+   "mode": "steady"
+  },
+  "pick": "scene98-doubleslit-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 98
+ },
+ {
+  "id": 99,
+  "at": "You can even see",
+  "desc": "You can even see the effect.",
+  "text": "You can even see the effect.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "pick": "scene99-atom-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 99
+ },
+ {
+  "id": 100,
+  "at": "If you cool helium",
+  "desc": "If you cool helium at normal pressure, it never freezes solid, no matter how col",
+  "text": "If you cool helium at normal pressure, it never freezes solid, no matter how cold you make it.",
+  "queries": [
+   [
+    "pixabay_video",
+    "frost"
+   ],
+   [
+    "pixabay_video",
+    "ice crystals"
+   ],
+   [
+    "pixabay_photo",
+    "frost"
+   ],
+   [
+    "pixabay_photo",
+    "ice crystals"
+   ]
+  ],
+  "label": "frost",
+  "scene": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "use": "footage",
+  "para": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "pick": "pxi2080072",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 100
+ },
+ {
+  "id": 101,
+  "at": "That last trembling is",
+  "desc": "That last trembling is enough to keep the atoms from locking together.",
+  "text": "That last trembling is enough to keep the atoms from locking together.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "pick": "scene101-wave-light",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 101
+ },
+ {
+  "id": 102,
+  "at": "So at the very",
+  "desc": "So at the very bottom of the universe,",
+  "text": "So at the very bottom of the universe,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "pick": "scene102-expansion-stretch",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 102
+ },
+ {
+  "id": 103,
+  "at": "where everything should be",
+  "desc": "where everything should be silent and frozen, there is still a quiet dance going",
+  "text": "where everything should be silent and frozen, there is still a quiet dance going on.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "pick": "scene103-water-ice",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 103
+ },
+ {
+  "id": 104,
+  "at": "How did anybody know",
+  "desc": "How did anybody know that there was a floor, long before they could get close to",
+  "text": "How did anybody know that there was a floor, long before they could get close to it?",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "gas",
+   "mode": "pressure"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "pressure"
+  },
+  "pick": "scene104-gas-pressure",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 104
+ },
+ {
+  "id": 105,
+  "at": "The answer came from",
+  "desc": "The answer came from balloons and bottles.",
+  "text": "The answer came from balloons and bottles.",
+  "queries": [
+   [
+    "pixabay_video",
+    "balloon"
+   ],
+   [
+    "pixabay_photo",
+    "balloon"
+   ]
+  ],
+  "label": "balloon",
+  "scene": {
+   "type": "gas",
+   "mode": "pressure"
+  },
+  "use": "footage",
+  "para": {
+   "type": "gas",
+   "mode": "pressure"
+  },
+  "pick": "pxi1137015",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 105
+ },
+ {
+  "id": 106,
+  "at": "In the early seventeen",
+  "desc": "In the early seventeen hundreds, a French scientist named Guillaume Amontons not",
+  "text": "In the early seventeen hundreds, a French scientist named Guillaume Amontons noticed something about air.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "gas",
+   "mode": "hot"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "pressure"
+  },
+  "pick": "scene106-heat-flow",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 106
+ },
+ {
+  "id": 107,
+  "at": "When it gets colder,",
+  "desc": "When it gets colder, it pushes less. And it does so in a very regular way.",
+  "text": "When it gets colder, it pushes less. And it does so in a very regular way.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "pressure"
+  },
+  "pick": "scene107-water-steam",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 107
+ },
+ {
+  "id": 108,
+  "at": "Cool it by the",
+  "desc": "Cool it by the same amount, and the pressure drops by the same amount.",
+  "text": "Cool it by the same amount, and the pressure drops by the same amount.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "gas",
+   "mode": "pressure"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "pressure"
+  },
+  "pick": "scene108-gas-pressure",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 108
+ },
+ {
+  "id": 109,
+  "at": "So you can draw",
+  "desc": "So you can draw it on paper, and follow the line downward.",
+  "text": "So you can draw it on paper, and follow the line downward.",
+  "queries": [
+   [
+    "pixabay_video",
+    "paper"
+   ],
+   [
+    "pixabay_photo",
+    "paper"
+   ]
+  ],
+  "label": "paper",
+  "scene": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "use": "footage",
+  "para": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "pick": "pxi3155438",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 109
+ },
+ {
+  "id": 110,
+  "at": "At some point, the",
+  "desc": "At some point, the line hits zero. No pressure at all. No push.",
+  "text": "At some point, the line hits zero. No pressure at all. No push.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "gas",
+   "mode": "pressure"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "pick": "scene110-heat-flow",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 110
+ },
+ {
+  "id": 111,
+  "at": "It is like watching",
+  "desc": "It is like watching the level in a water tank go down at a steady speed.",
+  "text": "It is like watching the level in a water tank go down at a steady speed.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "pick": "scene111-water-liquid",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 111
+ },
+ {
+  "id": 112,
+  "at": "You do not have",
+  "desc": "You do not have to wait until it is empty to know when that will happen.",
+  "text": "You do not have to wait until it is empty to know when that will happen.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "pick": "scene112-gas-cold",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 112
+ },
+ {
+  "id": 113,
+  "at": "In eighteen forty eight,",
+  "desc": "In eighteen forty eight, William Thomson, who later became Lord Kelvin,",
+  "text": "In eighteen forty eight, William Thomson, who later became Lord Kelvin,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "pick": "scene113-gas-hot",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 113
+ },
+ {
+  "id": 114,
+  "at": "built a whole temperature",
+  "desc": "built a whole temperature scale on this idea, and it starts at the very bottom.",
+  "text": "built a whole temperature scale on this idea, and it starts at the very bottom.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "gas",
+   "mode": "cold"
+  },
+  "pick": "scene114-heat-flow",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 114
+ },
+ {
+  "id": 115,
+  "at": "After that, the race",
+  "desc": "After that, the race was on. One gas after another was turned into a liquid.",
+  "text": "After that, the race was on. One gas after another was turned into a liquid.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "water",
+   "mode": "steam"
+  },
+  "pick": "scene115-water-liquid",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 115
+ },
+ {
+  "id": 116,
+  "at": "Oxygen, nitrogen, hydrogen. The",
+  "desc": "Oxygen, nitrogen, hydrogen. The last one was helium. It resisted everybody.",
+  "text": "Oxygen, nitrogen, hydrogen. The last one was helium. It resisted everybody.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "steam"
+  },
+  "use": "scene",
+  "para": {
+   "type": "water",
+   "mode": "steam"
+  },
+  "pick": "scene116-bond-join",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 116
+ },
+ {
+  "id": 117,
+  "at": "In nineteen hundred and",
+  "desc": "In nineteen hundred and eight, Heike Kamerlingh Onnes in the Netherlands finally",
+  "text": "In nineteen hundred and eight, Heike Kamerlingh Onnes in the Netherlands finally won, after years of work.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "steam"
+  },
+  "use": "scene",
+  "para": {
+   "type": "water",
+   "mode": "steam"
+  },
+  "pick": "scene117-bubbles-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 117
+ },
+ {
+  "id": 118,
+  "at": "He made a small",
+  "desc": "He made a small cup of liquid helium.",
+  "text": "He made a small cup of liquid helium.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "water",
+   "mode": "steam"
+  },
+  "pick": "scene118-atom-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 118
+ },
+ {
+  "id": 119,
+  "at": "For a while, his",
+  "desc": "For a while, his laboratory was the coldest place on Earth.",
+  "text": "For a while, his laboratory was the coldest place on Earth.",
+  "queries": [
+   [
+    "pixabay_video",
+    "laboratory"
+   ],
+   [
+    "pixabay_photo",
+    "laboratory"
+   ]
+  ],
+  "label": "laboratory",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "water",
+   "mode": "steam"
+  },
+  "pick": "nasa_PIA18033",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 119
+ },
+ {
+  "id": 120,
+  "at": "That small cup opened",
+  "desc": "That small cup opened the door to everything that came later.",
+  "text": "That small cup opened the door to everything that came later.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "water",
+   "mode": "steam"
+  },
+  "pick": "scene120-water-steam",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 120
+ },
+ {
+  "id": 121,
+  "at": "One of the coldest",
+  "desc": "One of the coldest large places in the world is under the ground, near Geneva.",
+  "text": "One of the coldest large places in the world is under the ground, near Geneva.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "impact",
+   "mode": "particles"
+  },
+  "pick": "scene121-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 121
+ },
+ {
+  "id": 122,
+  "at": "The Large Hadron Collider",
+  "desc": "The Large Hadron Collider is a ring, twenty seven kilometers around.",
+  "text": "The Large Hadron Collider is a ring, twenty seven kilometers around.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "impact",
+   "mode": "particles"
+  },
+  "use": "scene",
+  "para": {
+   "type": "impact",
+   "mode": "particles"
+  },
+  "pick": "scene122-impact-particles",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 122
+ },
+ {
+  "id": 123,
+  "at": "It is full of",
+  "desc": "It is full of magnets that guide tiny particles at almost the speed of light.",
+  "text": "It is full of magnets that guide tiny particles at almost the speed of light.",
+  "queries": [
+   [
+    "pixabay_video",
+    "compass"
+   ],
+   [
+    "pixabay_photo",
+    "compass"
+   ]
+  ],
+  "label": "compass",
+  "scene": {
+   "type": "magnet",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "impact",
+   "mode": "particles"
+  },
+  "pick": "pxi2946959",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 123
+ },
+ {
+  "id": 124,
+  "at": "To work, those magnets",
+  "desc": "To work, those magnets have to be colder than outer space.",
+  "text": "To work, those magnets have to be colder than outer space.",
+  "queries": [
+   [
+    "pixabay_video",
+    "compass"
+   ],
+   [
+    "pixabay_photo",
+    "compass"
+   ]
+  ],
+  "label": "compass",
+  "scene": {
+   "type": "magnet",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "impact",
+   "mode": "particles"
+  },
+  "pick": "pxi5137269",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 124
+ },
+ {
+  "id": 125,
+  "at": "The whole ring is",
+  "desc": "The whole ring is cooled down to less than two degrees above absolute zero.",
+  "text": "The whole ring is cooled down to less than two degrees above absolute zero.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "impact",
+   "mode": "particles"
+  },
+  "use": "scene",
+  "para": {
+   "type": "impact",
+   "mode": "particles"
+  },
+  "pick": "scene125-orbit-fallin",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 125
+ },
+ {
+  "id": 126,
+  "at": "And now comes the",
+  "desc": "And now comes the crazy part.",
+  "text": "And now comes the crazy part.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "pick": "scene126-heat-flow",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 126
+ },
+ {
+  "id": 127,
+  "at": "When the particles smash",
+  "desc": "When the particles smash into each other, the tiny spot where they meet becomes ",
+  "text": "When the particles smash into each other, the tiny spot where they meet becomes more than one",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "impact",
+   "mode": "particles"
+  },
+  "use": "scene",
+  "para": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "pick": "scene127-impact-particles",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 127
+ },
+ {
+  "id": 128,
+  "at": "hundred thousand times hotter",
+  "desc": "hundred thousand times hotter than the center of the Sun.",
+  "text": "hundred thousand times hotter than the center of the Sun.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "pick": "nasa_PIA21632",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 128
+ },
+ {
+  "id": 129,
+  "at": "So in the same",
+  "desc": "So in the same machine, only a short distance apart,",
+  "text": "So in the same machine, only a short distance apart,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "pick": "scene129-gas-hot",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 129
+ },
+ {
+  "id": 130,
+  "at": "you have one of",
+  "desc": "you have one of the coldest places and one of the hottest places known to scienc",
+  "text": "you have one of the coldest places and one of the hottest places known to science.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "pick": "scene130-heat-flow",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 130
+ },
+ {
+  "id": 131,
+  "at": "You could not make",
+  "desc": "You could not make that up. Telescopes need the cold as well.",
+  "text": "You could not make that up. Telescopes need the cold as well.",
+  "queries": [
+   [
+    "pixabay_video",
+    "telescope observatory"
+   ],
+   [
+    "pixabay_video",
+    "ice crystals"
+   ],
+   [
+    "pixabay_photo",
+    "telescope observatory"
+   ],
+   [
+    "pixabay_photo",
+    "ice crystals"
+   ],
+   [
+    "nasa_image",
+    "telescope observatory"
+   ]
+  ],
+  "label": "telescope observatory",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "pick": "scene131-crystal-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 131
+ },
+ {
+  "id": 132,
+  "at": "The James Webb Space",
+  "desc": "The James Webb Space Telescope looks for heat from the first galaxies.",
+  "text": "The James Webb Space Telescope looks for heat from the first galaxies.",
+  "queries": [
+   [
+    "pixabay_video",
+    "telescope observatory"
+   ],
+   [
+    "pixabay_photo",
+    "telescope observatory"
+   ],
+   [
+    "nasa_image",
+    "telescope observatory"
+   ]
+  ],
+  "label": "telescope observatory",
+  "scene": {
+   "type": "galaxy",
+   "mode": "spiral"
+  },
+  "use": "footage",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "nasa_PIA08787",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 132
+ },
+ {
+  "id": 133,
+  "at": "But every warm thing",
+  "desc": "But every warm thing glows with heat, and so does a telescope.",
+  "text": "But every warm thing glows with heat, and so does a telescope.",
+  "queries": [
+   [
+    "pixabay_video",
+    "telescope observatory"
+   ],
+   [
+    "pixabay_photo",
+    "telescope observatory"
+   ],
+   [
+    "nasa_image",
+    "telescope observatory"
+   ]
+  ],
+  "label": "telescope observatory",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "scene133-star-burn",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 133
+ },
+ {
+  "id": 134,
+  "at": "If it were warm,",
+  "desc": "If it were warm, it would be blinded by its own light.",
+  "text": "If it were warm, it would be blinded by its own light.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "nasa_PIA22661",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 134
+ },
+ {
+  "id": 135,
+  "at": "So it hides behind",
+  "desc": "So it hides behind a shield as big as a tennis court, far from the Earth.",
+  "text": "So it hides behind a shield as big as a tennis court, far from the Earth.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "nasa_iss040e091208",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 135
+ },
+ {
+  "id": 136,
+  "at": "One of its instruments",
+  "desc": "One of its instruments is cooled down to only about seven degrees above absolute",
+  "text": "One of its instruments is cooled down to only about seven degrees above absolute zero.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "scene136-solar-planets",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 136
+ },
+ {
+  "id": 137,
+  "at": "Here is one of",
+  "desc": "Here is one of my favorite experiments of all time.",
+  "text": "Here is one of my favorite experiments of all time.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "pick": "scene137-wave-light",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 137
+ },
+ {
+  "id": 138,
+  "at": "You know that light",
+  "desc": "You know that light is the fastest thing there is.",
+  "text": "You know that light is the fastest thing there is.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "pick": "scene138-atom-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 138
+ },
+ {
+  "id": 139,
+  "at": "It could go around",
+  "desc": "It could go around the Earth more than seven times in one second.",
+  "text": "It could go around the Earth more than seven times in one second.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "planet",
+   "mode": "earth"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "pick": "nasa_iss066e023323",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 139
+ },
+ {
+  "id": 140,
+  "at": "In nineteen ninety nine,",
+  "desc": "In nineteen ninety nine, a team led by the Danish physicist Lene Hau sent a puls",
+  "text": "In nineteen ninety nine, a team led by the Danish physicist Lene Hau sent a pulse of",
+  "queries": [
+   [
+    "pixabay_video",
+    "laboratory"
+   ],
+   [
+    "pixabay_photo",
+    "laboratory"
+   ]
+  ],
+  "label": "laboratory",
+  "scene": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "use": "footage",
+  "para": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "pick": "pxi220005",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 140
+ },
+ {
+  "id": 141,
+  "at": "light into a cloud",
+  "desc": "light into a cloud of extremely cold atoms.",
+  "text": "light into a cloud of extremely cold atoms.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice crystals"
+   ],
+   [
+    "pixabay_photo",
+    "ice crystals"
+   ]
+  ],
+  "label": "ice crystals",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "pick": "scene141-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 141
+ },
+ {
+  "id": 142,
+  "at": "Inside the cloud, the",
+  "desc": "Inside the cloud, the pulse slowed down to about seventeen meters per second.",
+  "text": "Inside the cloud, the pulse slowed down to about seventeen meters per second.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "pick": "scene142-wave-light",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 142
+ },
+ {
+  "id": 143,
+  "at": "A good cyclist could",
+  "desc": "A good cyclist could have kept up with it.",
+  "text": "A good cyclist could have kept up with it.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "use": "scene",
+  "para": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "pick": "scene143-atom-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 143
+ },
+ {
+  "id": 144,
+  "at": "Two years later, they",
+  "desc": "Two years later, they did something even harder to believe. They stopped the lig",
+  "text": "Two years later, they did something even harder to believe. They stopped the light pulse completely.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "wave",
+   "mode": "light"
+  },
+  "use": "scene",
+  "para": {
+   "type": "vacuum",
+   "mode": "steady"
+  },
+  "pick": "scene144-vacuum-steady",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 144
+ },
+ {
+  "id": 145,
+  "at": "For a moment, all",
+  "desc": "For a moment, all of its information was stored in the cold atoms, like a letter",
+  "text": "For a moment, all of its information was stored in the cold atoms, like a letter in a drawer.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice crystals"
+   ],
+   [
+    "pixabay_photo",
+    "ice crystals"
+   ]
+  ],
+  "label": "ice crystals",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "vacuum",
+   "mode": "steady"
+  },
+  "pick": "pxi422532",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 145
+ },
+ {
+  "id": 146,
+  "at": "Then they let it",
+  "desc": "Then they let it go again, and it flew on as if nothing had happened.",
+  "text": "Then they let it go again, and it flew on as if nothing had happened.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "vacuum",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "vacuum",
+   "mode": "steady"
+  },
+  "pick": "scene146-wave-light",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 146
+ },
+ {
+  "id": 147,
+  "at": "It is not a",
+  "desc": "It is not a trick.",
+  "text": "It is not a trick.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "vacuum",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "vacuum",
+   "mode": "steady"
+  },
+  "pick": "scene147-atom-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 147
+ },
+ {
+  "id": 148,
+  "at": "The rule about the",
+  "desc": "The rule about the speed of light is still safe, because it is about light in em",
+  "text": "The rule about the speed of light is still safe, because it is about light in empty space.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "vacuum",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "vacuum",
+   "mode": "steady"
+  },
+  "pick": "scene148-vacuum-steady",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 148
+ },
+ {
+  "id": 149,
+  "at": "But inside the cold,",
+  "desc": "But inside the cold, light took a rest.",
+  "text": "But inside the cold, light took a rest.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice crystals"
+   ],
+   [
+    "pixabay_photo",
+    "ice crystals"
+   ]
+  ],
+  "label": "ice crystals",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "vacuum",
+   "mode": "steady"
+  },
+  "pick": "pxi6897046",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 149
+ },
+ {
+  "id": 150,
+  "at": "The most useful gift",
+  "desc": "The most useful gift of the cold may be time itself.",
+  "text": "The most useful gift of the cold may be time itself.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice crystals"
+   ],
+   [
+    "pixabay_photo",
+    "ice crystals"
+   ]
+  ],
+  "label": "ice crystals",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "pxi6769948",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 150
+ },
+ {
+  "id": 151,
+  "at": "The best clocks in",
+  "desc": "The best clocks in the world use atoms that have been slowed down with lasers.",
+  "text": "The best clocks in the world use atoms that have been slowed down with lasers.",
+  "queries": [
+   [
+    "pixabay_video",
+    "clock gears"
+   ],
+   [
+    "pixabay_video",
+    "laser"
+   ],
+   [
+    "pixabay_photo",
+    "clock gears"
+   ],
+   [
+    "pixabay_photo",
+    "laser"
+   ]
+  ],
+  "label": "clock gears",
+  "scene": {
+   "type": "laser",
+   "mode": "moon"
+  },
+  "use": "footage",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "scene151-laser-moon",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 151
+ },
+ {
+  "id": 152,
+  "at": "A slow atom can",
+  "desc": "A slow atom can be watched for longer, and so it can be measured better.",
+  "text": "A slow atom can be watched for longer, and so it can be measured better.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "scene152-atom-steady",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 152
+ },
+ {
+  "id": 153,
+  "at": "These clocks are so",
+  "desc": "These clocks are so exact that they notice if you lift them by a few centimeters",
+  "text": "These clocks are so exact that they notice if you lift them by a few centimeters.",
+  "queries": [
+   [
+    "pixabay_video",
+    "clock gears"
+   ],
+   [
+    "pixabay_photo",
+    "clock gears"
+   ]
+  ],
+  "label": "clock gears",
+  "scene": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "use": "footage",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "pxi4829796",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 153
+ },
+ {
+  "id": 154,
+  "at": "Without the science of",
+  "desc": "Without the science of the cold, we could not even ask some of the questions we ",
+  "text": "Without the science of the cold, we could not even ask some of the questions we ask today.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice crystals"
+   ],
+   [
+    "pixabay_photo",
+    "ice crystals"
+   ]
+  ],
+  "label": "ice crystals",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "pick": "pxi6566453",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 154
+ },
+ {
+  "id": 155,
+  "at": "You might think that",
+  "desc": "You might think that nothing alive can handle this. For us, that is true.",
+  "text": "You might think that nothing alive can handle this. For us, that is true.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "use": "scene",
+  "para": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "pick": "scene155-water-ice",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 155
+ },
+ {
+  "id": 156,
+  "at": "If your body temperature",
+  "desc": "If your body temperature drops by only a few degrees, you are in serious danger.",
+  "text": "If your body temperature drops by only a few degrees, you are in serious danger.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "pick": "scene156-heat-flow",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 156
+ },
+ {
+  "id": 157,
+  "at": "The problem is water.",
+  "desc": "The problem is water. When it freezes, it forms sharp crystals, and it takes up ",
+  "text": "The problem is water. When it freezes, it forms sharp crystals, and it takes up more space.",
+  "queries": [
+   [
+    "pixabay_video",
+    "frost"
+   ],
+   [
+    "pixabay_video",
+    "ice crystals"
+   ],
+   [
+    "pixabay_photo",
+    "frost"
+   ],
+   [
+    "pixabay_photo",
+    "ice crystals"
+   ]
+  ],
+  "label": "frost",
+  "scene": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "use": "footage",
+  "para": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "pick": "pxi1958650",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 157
+ },
+ {
+  "id": 158,
+  "at": "Inside a living cell,",
+  "desc": "Inside a living cell, that is like letting a hedgehog grow in a balloon.",
+  "text": "Inside a living cell, that is like letting a hedgehog grow in a balloon.",
+  "queries": [
+   [
+    "pixabay_video",
+    "cells microscope"
+   ],
+   [
+    "pixabay_video",
+    "balloon"
+   ],
+   [
+    "pixabay_photo",
+    "cells microscope"
+   ],
+   [
+    "pixabay_photo",
+    "balloon"
+   ]
+  ],
+  "label": "cells microscope",
+  "scene": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "use": "footage",
+  "para": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "pick": "pxi3709130",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 158
+ },
+ {
+  "id": 159,
+  "at": "But there is a",
+  "desc": "But there is a frog in North America that has found a way.",
+  "text": "But there is a frog in North America that has found a way.",
+  "queries": [
+   [
+    "pixabay_video",
+    "frog"
+   ],
+   [
+    "pixabay_photo",
+    "frog"
+   ]
+  ],
+  "label": "frog",
+  "scene": {
+   "type": "bond",
+   "mode": "break"
+  },
+  "use": "footage",
+  "para": {
+   "type": "bond",
+   "mode": "break"
+  },
+  "pick": "scene159-bond-break",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 159
+ },
+ {
+  "id": 160,
+  "at": "In winter, the wood",
+  "desc": "In winter, the wood frog freezes. Its heart stops. It does not breathe.",
+  "text": "In winter, the wood frog freezes. Its heart stops. It does not breathe.",
+  "queries": [
+   [
+    "pixabay_video",
+    "frog"
+   ],
+   [
+    "pixabay_video",
+    "frost"
+   ],
+   [
+    "pixabay_photo",
+    "frog"
+   ],
+   [
+    "pixabay_photo",
+    "frost"
+   ]
+  ],
+  "label": "frog",
+  "scene": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "use": "footage",
+  "para": {
+   "type": "bond",
+   "mode": "break"
+  },
+  "pick": "pxi5319326",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 160
+ },
+ {
+  "id": 161,
+  "at": "A large part of",
+  "desc": "A large part of the water in its body turns to ice. It feels like a stone.",
+  "text": "A large part of the water in its body turns to ice. It feels like a stone.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice"
+   ],
+   [
+    "pixabay_video",
+    "pebbles"
+   ],
+   [
+    "pixabay_photo",
+    "ice"
+   ],
+   [
+    "pixabay_photo",
+    "pebbles"
+   ]
+  ],
+  "label": "ice",
+  "scene": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "use": "footage",
+  "para": {
+   "type": "bond",
+   "mode": "break"
+  },
+  "pick": "pxi3506781",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 161
+ },
+ {
+  "id": 162,
+  "at": "And in spring, it",
+  "desc": "And in spring, it thaws, and after a few hours, it hops away.",
+  "text": "And in spring, it thaws, and after a few hours, it hops away.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "bond",
+   "mode": "break"
+  },
+  "use": "scene",
+  "para": {
+   "type": "bond",
+   "mode": "break"
+  },
+  "pick": "scene162-crystal-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 162
+ },
+ {
+  "id": 163,
+  "at": "It fills its cells",
+  "desc": "It fills its cells with sugar, so that the ice stays outside of them.",
+  "text": "It fills its cells with sugar, so that the ice stays outside of them.",
+  "queries": [
+   [
+    "pixabay_video",
+    "cells microscope"
+   ],
+   [
+    "pixabay_video",
+    "sugar cubes"
+   ],
+   [
+    "pixabay_photo",
+    "cells microscope"
+   ],
+   [
+    "pixabay_photo",
+    "sugar cubes"
+   ]
+  ],
+  "label": "cells microscope",
+  "scene": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "use": "footage",
+  "para": {
+   "type": "bond",
+   "mode": "break"
+  },
+  "pick": "pxi5040276",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 163
+ },
+ {
+  "id": 164,
+  "at": "It is a natural",
+  "desc": "It is a natural antifreeze. The champions are the tardigrades, the tiny water be",
+  "text": "It is a natural antifreeze. The champions are the tardigrades, the tiny water bears.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "ice"
+  },
+  "use": "scene",
+  "para": {
+   "type": "bond",
+   "mode": "break"
+  },
+  "pick": "scene164-water-ice",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 164
+ },
+ {
+  "id": 165,
+  "at": "When they dry out,",
+  "desc": "When they dry out, they curl up into a small ball, and almost everything in them",
+  "text": "When they dry out, they curl up into a small ball, and almost everything in them stops.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "neurons",
+   "mode": "steady"
+  },
+  "pick": "scene165-neurons-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 165
+ },
+ {
+  "id": 166,
+  "at": "In that state, some",
+  "desc": "In that state, some of them have been cooled down to a tiny fraction of a degree",
+  "text": "In that state, some of them have been cooled down to a tiny fraction of a degree",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "neurons",
+   "mode": "steady"
+  },
+  "pick": "scene166-charge-attract",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 166
+ },
+ {
+  "id": 167,
+  "at": "above absolute zero, far",
+  "desc": "above absolute zero, far colder than any place in space.",
+  "text": "above absolute zero, far colder than any place in space.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "neurons",
+   "mode": "steady"
+  },
+  "pick": "scene167-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 167
+ },
+ {
+  "id": 168,
+  "at": "And after they were",
+  "desc": "And after they were warmed up and given water, some started to walk again.",
+  "text": "And after they were warmed up and given water, some started to walk again.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "neurons",
+   "mode": "steady"
+  },
+  "pick": "scene168-touch-repel",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 168
+ },
+ {
+  "id": 169,
+  "at": "They have no idea",
+  "desc": "They have no idea that they had been colder than the universe.",
+  "text": "They have no idea that they had been colder than the universe.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "use": "scene",
+  "para": {
+   "type": "neurons",
+   "mode": "steady"
+  },
+  "pick": "scene169-expansion-stretch",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 169
+ },
+ {
+  "id": 170,
+  "at": "Think about that for",
+  "desc": "Think about that for a moment. Life is motion. Temperature is motion.",
+  "text": "Think about that for a moment. Life is motion. Temperature is motion.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "pick": "scene170-atom-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 170
+ },
+ {
+  "id": 171,
+  "at": "At the bottom of",
+  "desc": "At the bottom of the scale, almost all of that motion is gone.",
+  "text": "At the bottom of the scale, almost all of that motion is gone.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "pick": "scene171-wave-light",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 171
+ },
+ {
+  "id": 172,
+  "at": "And still, there are",
+  "desc": "And still, there are small creatures that can go down there, wait, and come back",
+  "text": "And still, there are small creatures that can go down there, wait, and come back.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "para": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "pick": "scene172-touch-repel",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 172
+ },
+ {
+  "id": 173,
+  "at": "The border between moving",
+  "desc": "The border between moving and not moving, between alive and not alive,",
+  "text": "The border between moving and not moving, between alive and not alive,",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "pick": "scene173-crystal-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 173
+ },
+ {
+  "id": 174,
+  "at": "is a lot softer",
+  "desc": "is a lot softer than we used to think.",
+  "text": "is a lot softer than we used to think.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "pick": "scene174-atom-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 174
+ },
+ {
+  "id": 175,
+  "at": "You may have asked",
+  "desc": "You may have asked yourself how anybody can measure such a temperature.",
+  "text": "You may have asked yourself how anybody can measure such a temperature.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "prism",
+   "mode": "split"
+  },
+  "pick": "scene175-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 175
+ },
+ {
+  "id": 176,
+  "at": "You cannot put a",
+  "desc": "You cannot put a thermometer into a cloud like that.",
+  "text": "You cannot put a thermometer into a cloud like that.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "prism",
+   "mode": "split"
+  },
+  "use": "scene",
+  "para": {
+   "type": "prism",
+   "mode": "split"
+  },
+  "pick": "scene176-prism-split",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 176
+ },
+ {
+  "id": 177,
+  "at": "The thermometer would be",
+  "desc": "The thermometer would be like a burning house to those atoms.",
+  "text": "The thermometer would be like a burning house to those atoms.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "prism",
+   "mode": "split"
+  },
+  "pick": "scene177-wave-light",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 177
+ },
+ {
+  "id": 178,
+  "at": "It would destroy the",
+  "desc": "It would destroy the cloud at once. So the scientists do something very simple.",
+  "text": "It would destroy the cloud at once. So the scientists do something very simple.",
+  "queries": [
+   [
+    "pixabay_video",
+    "laboratory"
+   ],
+   [
+    "pixabay_photo",
+    "laboratory"
+   ]
+  ],
+  "label": "laboratory",
+  "scene": {
+   "type": "prism",
+   "mode": "split"
+  },
+  "use": "footage",
+  "para": {
+   "type": "prism",
+   "mode": "split"
+  },
+  "pick": "pxi217043",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 178
+ },
+ {
+  "id": 179,
+  "at": "They switch off the",
+  "desc": "They switch off the trap, and they let the cloud go.",
+  "text": "They switch off the trap, and they let the cloud go.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "prism",
+   "mode": "split"
+  },
+  "use": "scene",
+  "para": {
+   "type": "prism",
+   "mode": "split"
+  },
+  "pick": "scene179-scatter-blue",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 179
+ },
+ {
+  "id": 180,
+  "at": "Then they wait, and",
+  "desc": "Then they wait, and they take a picture of its shadow.",
+  "text": "Then they wait, and they take a picture of its shadow.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "use": "scene",
+  "para": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "pick": "nasa_potw1903a",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 180
+ },
+ {
+  "id": 181,
+  "at": "If the atoms are",
+  "desc": "If the atoms are warm, they fly apart quickly, and the shadow gets big.",
+  "text": "If the atoms are warm, they fly apart quickly, and the shadow gets big.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "pick": "nasa_PIA10237",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 181
+ },
+ {
+  "id": 182,
+  "at": "If they are cold,",
+  "desc": "If they are cold, they hardly move, and the cloud stays small.",
+  "text": "If they are cold, they hardly move, and the cloud stays small.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice crystals"
+   ],
+   [
+    "pixabay_photo",
+    "ice crystals"
+   ]
+  ],
+  "label": "ice crystals",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "pick": "scene182-heat-flow",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 182
+ },
+ {
+  "id": 183,
+  "at": "So the size of",
+  "desc": "So the size of a shadow tells you the temperature.",
+  "text": "So the size of a shadow tells you the temperature.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "pick": "nasa_PIA20920",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 183
+ },
+ {
+  "id": 184,
+  "at": "In the experiment in",
+  "desc": "In the experiment in the falling tower, the cloud was still in one piece after t",
+  "text": "In the experiment in the falling tower, the cloud was still in one piece after two whole seconds.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "pick": "nasa_PIA15226",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 184
+ },
+ {
+  "id": 185,
+  "at": "For atoms, that is",
+  "desc": "For atoms, that is like standing still for a very long time.",
+  "text": "For atoms, that is like standing still for a very long time.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "pick": "scene185-atom-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 185
+ },
+ {
+  "id": 186,
+  "at": "This is also why",
+  "desc": "This is also why falling helps.",
+  "text": "This is also why falling helps.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "pick": "scene186-fall-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 186
+ },
+ {
+  "id": 187,
+  "at": "On the ground, gravity",
+  "desc": "On the ground, gravity pulls the cloud down before you have seen anything.",
+  "text": "On the ground, gravity pulls the cloud down before you have seen anything.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "pick": "scene187-orbit-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 187
+ },
+ {
+  "id": 188,
+  "at": "In free fall, the",
+  "desc": "In free fall, the atoms simply float, and you can watch them for longer.",
+  "text": "In free fall, the atoms simply float, and you can watch them for longer.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "pick": "scene188-solar-planets",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 188
+ },
+ {
+  "id": 189,
+  "at": "That is the reason",
+  "desc": "That is the reason for the small cold laboratory on the space station,",
+  "text": "That is the reason for the small cold laboratory on the space station,",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice crystals"
+   ],
+   [
+    "pixabay_video",
+    "laboratory"
+   ],
+   [
+    "pixabay_photo",
+    "ice crystals"
+   ],
+   [
+    "pixabay_photo",
+    "laboratory"
+   ]
+  ],
+  "label": "ice crystals",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "pick": "pxi2030261",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 189
+ },
+ {
+  "id": 190,
+  "at": "where everything is falling",
+  "desc": "where everything is falling all the time. The coldest things need the calmest pl",
+  "text": "where everything is falling all the time. The coldest things need the calmest places.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "pick": "scene190-heat-flow",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 190
+ },
+ {
+  "id": 191,
+  "at": "And there is something",
+  "desc": "And there is something nice about that.",
+  "text": "And there is something nice about that.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "pick": "scene191-orbit-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 191
+ },
+ {
+  "id": 192,
+  "at": "To see nature at",
+  "desc": "To see nature at its quietest, we have to be very quiet ourselves.",
+  "text": "To see nature at its quietest, we have to be very quiet ourselves.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "para": {
+   "type": "orbit",
+   "mode": "steady"
+  },
+  "pick": "scene192-solar-planets",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 192
+ },
+ {
+  "id": 193,
+  "at": "I find it hard",
+  "desc": "I find it hard to get used to this idea.",
+  "text": "I find it hard to get used to this idea.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "spin",
+   "mode": "pull_in"
+  },
+  "use": "scene",
+  "para": {
+   "type": "spin",
+   "mode": "pull_in"
+  },
+  "pick": "scene193-spin-pullin",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 193
+ },
+ {
+  "id": 194,
+  "at": "We look up at",
+  "desc": "We look up at the night and think that all the extreme places must be out there.",
+  "text": "We look up at the night and think that all the extreme places must be out there.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "spin",
+   "mode": "pull_in"
+  },
+  "use": "scene",
+  "para": {
+   "type": "spin",
+   "mode": "pull_in"
+  },
+  "pick": "scene194-turning-earth",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 194
+ },
+ {
+  "id": 195,
+  "at": "The hottest, the biggest,",
+  "desc": "The hottest, the biggest, the oldest.",
+  "text": "The hottest, the biggest, the oldest.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "spin",
+   "mode": "pull_in"
+  },
+  "pick": "scene195-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 195
+ },
+ {
+  "id": 196,
+  "at": "But the coldest one",
+  "desc": "But the coldest one was made by people, on a small planet, because they were cur",
+  "text": "But the coldest one was made by people, on a small planet, because they were curious.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "para": {
+   "type": "spin",
+   "mode": "pull_in"
+  },
+  "pick": "scene196-solar-planets",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 196
+ },
+ {
+  "id": 197,
+  "at": "Unless somebody far away",
+  "desc": "Unless somebody far away has laboratories too, this corner of space holds the re",
+  "text": "Unless somebody far away has laboratories too, this corner of space holds the record.",
+  "queries": [
+   [
+    "pixabay_video",
+    "laboratory"
+   ],
+   [
+    "pixabay_photo",
+    "laboratory"
+   ]
+  ],
+  "label": "laboratory",
+  "scene": {
+   "type": "spin",
+   "mode": "pull_in"
+  },
+  "use": "footage",
+  "para": {
+   "type": "spin",
+   "mode": "pull_in"
+  },
+  "pick": "pxi217041",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 197
+ },
+ {
+  "id": 198,
+  "at": "And these cold machines",
+  "desc": "And these cold machines are changing our world. They run the most exact clocks.",
+  "text": "And these cold machines are changing our world. They run the most exact clocks.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice crystals"
+   ],
+   [
+    "pixabay_video",
+    "clock gears"
+   ],
+   [
+    "pixabay_photo",
+    "ice crystals"
+   ],
+   [
+    "pixabay_photo",
+    "clock gears"
+   ]
+  ],
+  "label": "ice crystals",
+  "scene": {
+   "type": "clocks",
+   "mode": "different"
+  },
+  "use": "footage",
+  "para": {
+   "type": "expansion",
+   "mode": "bang"
+  },
+  "pick": "scene198-clocks-different",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 198
+ },
+ {
+  "id": 199,
+  "at": "They run many of",
+  "desc": "They run many of the first quantum computers. They let us feel tiny changes in g",
+  "text": "They run many of the first quantum computers. They let us feel tiny changes in gravity.",
+  "queries": [
+   [
+    "pixabay_video",
+    "computer chip"
+   ],
+   [
+    "pixabay_photo",
+    "computer chip"
+   ]
+  ],
+  "label": "computer chip",
+  "scene": {
+   "type": "fall",
+   "mode": "steady"
+  },
+  "use": "footage",
+  "para": {
+   "type": "expansion",
+   "mode": "bang"
+  },
+  "pick": "pxi453758",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 199
+ },
+ {
+  "id": 200,
+  "at": "All of that comes",
+  "desc": "All of that comes from one simple question that a child could ask.",
+  "text": "All of that comes from one simple question that a child could ask.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "expansion",
+   "mode": "bang"
+  },
+  "use": "scene",
+  "para": {
+   "type": "expansion",
+   "mode": "bang"
+  },
+  "pick": "scene200-expansion-bang",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 200
+ },
+ {
+  "id": 201,
+  "at": "How cold can it",
+  "desc": "How cold can it get?",
+  "text": "How cold can it get?",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice crystals"
+   ],
+   [
+    "pixabay_photo",
+    "ice crystals"
+   ]
+  ],
+  "label": "ice crystals",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "expansion",
+   "mode": "bang"
+  },
+  "pick": "scene201-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 201
+ },
+ {
+  "id": 202,
+  "at": "If you know somebody",
+  "desc": "If you know somebody who is always cold, or a student who loves physics, send th",
+  "text": "If you know somebody who is always cold, or a student who loves physics, send this to them.",
+  "queries": [
+   [
+    "pixabay_video",
+    "ice crystals"
+   ],
+   [
+    "pixabay_photo",
+    "ice crystals"
+   ]
+  ],
+  "label": "ice crystals",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "nasa_PIA21582",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 202
+ },
+ {
+  "id": 203,
+  "at": "Like the video, subscribe,",
+  "desc": "Like the video, subscribe, and tap the bell for the next chapter.",
+  "text": "Like the video, subscribe, and tap the bell for the next chapter.",
+  "queries": [
+   [
+    "pixabay_video",
+    "bell"
+   ],
+   [
+    "pixabay_photo",
+    "bell"
+   ]
+  ],
+  "label": "bell",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "footage",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "scene203-star-burn",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 203
+ },
+ {
+  "id": 204,
+  "at": "And tell us in",
+  "desc": "And tell us in the comments.",
+  "text": "And tell us in the comments.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "scene204-solar-planets",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 204
+ },
+ {
+  "id": 205,
+  "at": "What do you think",
+  "desc": "What do you think is stranger, a liquid that climbs walls, or thousands of atoms",
+  "text": "What do you think is stranger, a liquid that climbs walls, or thousands of atoms that become one?",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "water",
+   "mode": "liquid"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "nasa_PIA22645",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 205
+ },
+ {
+  "id": 206,
+  "at": "Ask us any science",
+  "desc": "Ask us any science question you have. We read every comment.",
+  "text": "Ask us any science question you have. We read every comment.",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "nasa_PIA21583",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 206
+ },
+ {
+  "id": 207,
+  "at": "And next time: if",
+  "desc": "And next time: if the universe is full of stars, why is the night sky not blazin",
+  "text": "And next time: if the universe is full of stars, why is the night sky not blazing with light?",
+  "queries": [],
+  "label": "",
+  "scene": {
+   "type": "expansion",
+   "mode": "stretch"
+  },
+  "use": "scene",
+  "para": {
+   "type": "star",
+   "mode": "burn"
+  },
+  "pick": "scene207-expansion-stretch",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 207
+ }
+]
