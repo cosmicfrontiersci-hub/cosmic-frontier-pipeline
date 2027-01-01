@@ -548,9 +548,10 @@ def auto(slug, fmt="short"):
         if shot_no == 0 and best and best["kind"] == "image":
             best = None  # the first second decides whether people stay: open on something that moves
         if best is None:
+            import scenes
             o = s
             if shot_no == 0 and hand and scenes.clean(meta.get("thumb_scene")):  # the video opens with the subject the viewer just clicked on
-                o = dict(s, para=scenes.clean(meta["thumb_scene"]), scene=None, text="")
+                o = dict(s, para=scenes.clean(meta["thumb_scene"]), scene=None, text="", desc="")
             best = scene_for(o, title, theme, dur, fmt, seen)
             nscenes += 1
         else:
