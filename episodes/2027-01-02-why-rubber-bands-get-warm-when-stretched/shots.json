@@ -1,0 +1,199 @@
+[
+ {
+  "id": 1,
+  "at": "What if a rubber",
+  "desc": "What if a rubber band suddenly feels hot after you pull it?",
+  "text": "What if a rubber band suddenly feels hot after you pull it?",
+  "queries": [
+   [
+    "pixabay_video",
+    "rubber band"
+   ],
+   [
+    "pixabay_photo",
+    "rubber band"
+   ]
+  ],
+  "label": "Rubber band heats",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "pick": "scene1-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 1
+ },
+ {
+  "id": 2,
+  "at": "A rubber band is",
+  "desc": "A rubber band is a long chain of molecules that can slide past each other.",
+  "text": "A rubber band is a long chain of molecules that can slide past each other.",
+  "queries": [],
+  "label": "Molecular chain",
+  "scene": {
+   "type": "atom",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "pick": "scene2-atom-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 2
+ },
+ {
+  "id": 3,
+  "at": "When you stretch it",
+  "desc": "When you stretch it quickly, the molecules straighten and lose wiggle room.",
+  "text": "When you stretch it quickly, the molecules straighten and lose wiggle room.",
+  "queries": [],
+  "label": "Molecules straighten",
+  "scene": {
+   "type": "spin",
+   "mode": "pull_in"
+  },
+  "use": "scene",
+  "pick": "scene3-spin-pullin",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 3
+ },
+ {
+  "id": 4,
+  "at": "That loss turns into",
+  "desc": "That loss turns into tiny vibrations, and those vibrations heat the band.",
+  "text": "That loss turns into tiny vibrations, and those vibrations heat the band.",
+  "queries": [],
+  "label": "Vibrations create heat",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "scene",
+  "pick": "scene4-heat-flow",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 4
+ },
+ {
+  "id": 5,
+  "at": "You can feel the",
+  "desc": "You can feel the warmth by holding the stretched band against your lips.",
+  "text": "You can feel the warmth by holding the stretched band against your lips.",
+  "queries": [
+   [
+    "pixabay_video",
+    "rubber band"
+   ],
+   [
+    "pixabay_photo",
+    "rubber band"
+   ]
+  ],
+  "label": "Feel warmth",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "pick": "pxi228046",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 5
+ },
+ {
+  "id": 6,
+  "at": "Like a spring that",
+  "desc": "Like a spring that snaps back, it turns motion into warmth.",
+  "text": "Like a spring that snaps back, it turns motion into warmth.",
+  "queries": [],
+  "label": "Spring to warmth",
+  "scene": {
+   "type": "spin",
+   "mode": "steady"
+  },
+  "use": "scene",
+  "pick": "scene6-spin-steady",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 6
+ },
+ {
+  "id": 7,
+  "at": "Like this, subscribe, and",
+  "desc": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "text": "Like this, subscribe, and tap the bell so you never miss the next mystery,",
+  "queries": [],
+  "label": "Subscribe now",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "pick": "scene7-heat-flow",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 7
+ },
+ {
+  "id": 8,
+  "at": "and watch the full",
+  "desc": "and watch the full video through the link in the description. Got a science ques",
+  "text": "and watch the full video through the link in the description. Got a science question?",
+  "queries": [],
+  "label": "Watch full video",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "pick": "scene8-gas-hot",
+  "fit": "cover",
+  "motion": "pan",
+  "pool": 8
+ },
+ {
+  "id": 9,
+  "at": "Ask it in the",
+  "desc": "Ask it in the comments.",
+  "text": "Ask it in the comments.",
+  "queries": [],
+  "label": "Ask in comments",
+  "scene": {
+   "type": "scale",
+   "mode": "zoom_out"
+  },
+  "use": "scene",
+  "pick": "scene9-crystal-steady",
+  "fit": "cover",
+  "motion": "in",
+  "pool": 9
+ },
+ {
+  "id": 10,
+  "at": "What if a rubber",
+  "desc": "What if a rubber band suddenly feels hot after you pull it?",
+  "text": "What if a rubber band suddenly feels hot after you pull it?",
+  "queries": [
+   [
+    "pixabay_video",
+    "rubber band"
+   ],
+   [
+    "pixabay_photo",
+    "rubber band"
+   ]
+  ],
+  "label": "Rubber band heats again",
+  "scene": {
+   "type": "heat",
+   "mode": "flow"
+  },
+  "use": "footage",
+  "pick": "pxi503028",
+  "fit": "cover",
+  "motion": "out",
+  "pool": 10
+ }
+]
