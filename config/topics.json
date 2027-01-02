@@ -597,6 +597,15 @@
     "Image resolution improved from ~0.1\u2033 to ~0.05\u2033, revealing finer galactic details"
    ],
    "source": "auto-grown 2027-01-01, fact-checked"
+  },
+  {
+   "topic": "Mars' Moon Phobos Orbits Fastest",
+   "facts": [
+    "Phobos orbits Mars every 7.66 hours",
+    "It is moving inward 1.8 cm per year",
+    "It will either crash or break apart by 50 million years"
+   ],
+   "source": "auto-grown 2027-01-02, fact-checked"
   }
  ],
  "quantum": [
@@ -1159,6 +1168,15 @@
     "The signal matched General Relativity predictions to within 0.2% across the inspiral, merger, and ringdown phases."
    ],
    "source": "auto-grown 2027-01-01, fact-checked"
+  },
+  {
+   "topic": "Neutrino Speed from Supernova 1987A",
+   "facts": [
+    "Neutrinos arrived 3 hours before visible light from SN 1987A in the Large Magellanic Cloud",
+    "Their travel time matched light within 0.2 % confirming they travel at <0.999999c",
+    "The burst lasted 13 seconds and involved ~20 neutrino detections on Earth"
+   ],
+   "source": "auto-grown 2027-01-02, fact-checked"
   }
  ],
  "everyday": [
